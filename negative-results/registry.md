@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE](#ng-2026-11-24-exch012-joint-correction-slope) | full instantaneous difference bound for the EXCH-011 local sandwich correction | Coefficient-time plus commutator cancels the homogeneous contribution but leaves a positive, growing low-high term at the original floor. No uniqueness refutation. |
 | [NG-2026-11-21-EXCH011-BARE-DIFFERENCE-STABILITY](#ng-2026-11-21-exch011-bare-difference-stability) | uniform bare instantaneous energy bounds on R-585 pairs; separately bounding one correction's time term | Same initial H and Q but distinct preparations violate the bare slope estimate; a localized coefficient-time form also diverges. Same-data uniqueness remains open. |
 | [NG-2026-11-21-EXCH008-WEAK-INITIAL-DRIFT](#ng-2026-11-21-exch008-weak-initial-drift) | uniform initial low-mode drift recovery from fixed Fourier prefixes and H, Q on the R-583 sublevel | Exact matched-sublevel families yield opposite invariant low-mode occupation derivatives. A weak limit with charge defect does not determine the phase-sensitive cubic drift. No finite-time no-go. |
 | [NG-2026-11-15-ALT002-BOUNDED-LINEAR-RESERVOIR](#ng-2026-11-15-alt002-bounded-linear-reservoir) | uniformly-in-time bounded full linear flow around a constant tensor reservoir | A nonzero zero-mean fixed-Q tangent Jordan shear survives every constant orientation and global-phase quotient. No nonlinear instability follows; scalar has the same shear. |
@@ -11238,3 +11239,27 @@ uniqueness question. The reservoir difference law is controlled;
 a coupled Class-II remainder or time-integrated cancellation estimate
 is missing. No same-data counterexample, all-method no-go, R-585
 contradiction or physical/T-054 promotion.
+
+### NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE -- partial cancellation leaves an unbounded slope
+
+**Branch / claim.** Close a uniform instantaneous difference estimate
+at R-585 regularity using the exact EXCH-011 correction
+`Lambda^-1 B_-(z) Lambda^-1 / Y`, now estimating its time and spatial
+terms together.
+
+**Failure mode.** The homogeneous amplitude piece cancels. In the
+original positive-floor scalar restriction the remaining coefficient
+is proportional to `tau'(A)-2 tau(A)/A=4 A^3 F'(A^2)`, which is
+strictly nonzero. A low radial and high phase mode produce positive
+growth in the full corrected initial slope, even for initial pairs
+with equal H and Q near a constant H2 datum. The original Class-II
+phase Hessian and other terms do not offset the growing contribution.
+
+**Evidence.** [Audit and witness](../strategy/physical-candidates/TECT-EXCH-012-combined-correction-v1.json),
+[exact run](../claims/C6-SPACETIME-SIGNATURE/runs/2026-11-24-exch012.json),
+independent Fourier and localized calculations, and hostile sign and
+weak-initial-derivative checks.
+
+**Consequence.** Only the named instantaneous estimate is refuted.
+Time-integrated estimates and different corrections remain possible.
+No same-datum nonuniqueness or conflict with R-585; C6 and T-054 unchanged.

@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-07-27-r092-augmented-production-covariance",
+      "branch": "R-093 append-only chronology metadata",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "explicit_negative_event:20260727-r-093-augmented-perspective-and-gibbs-gap-bound"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "This identifier is a deprecated metadata alias only. It adds no result and no failed route; all mathematical citations and future events must use the canonical `A13`-namespaced authority. The alias is kept solely because the changelog source is append-only.",
+        "evidence": "Changelog event `20260727-r-093-augmented-perspective-and-gibbs-gap-bound` contains the short tag. The mathematical authority was already registered, with the same event date and subject, as `AUDIT-2026-07-27-A13-R092-AUGMENTED-PRODUCTION-COVARIANCE`.",
+        "failure_mode": "The first append-only R-093 changelog event cited the production-covariance audit without its canonical `A13` namespace."
+      },
+      "detail_title": "deprecated short chronology alias",
+      "family_refs": [],
+      "kind": "audit",
+      "summary": "deprecated short alias created when the first R-093 changelog event omitted the `A13` namespace; it resolves only to the canonical `AUDIT-2026-07-27-A13-R092-AUGMENTED-PRODUCTION-COVARIANCE` authority and adds no mathematical result",
+      "tag": "AUDIT-2026-07-27-R092-AUGMENTED-PRODUCTION-COVARIANCE"
+    },
+    {
       "anchor": "audit-2026-07-27-a13-r093-root-factor-square-allocation",
       "branch": "R-093 root-local `2^(j-4k)` prototype and partial R-079 square completions",
       "claim_ref_basis": {
@@ -2202,26 +2222,6 @@
       "kind": "no_go",
       "summary": "fluctuation restoration",
       "tag": "NG-2026-legacy-ordered-vacuum"
-    },
-    {
-      "anchor": "ng-2026-legacy-convention",
-      "branch": "old $r=K(0)$ no-condensation convention",
-      "claim_ref_basis": {
-        "A1-KERNEL-CONV": "structured_exact"
-      },
-      "claim_refs": [
-        "A1-KERNEL-CONV"
-      ],
-      "detail": {
-        "consequence": "replaced by $r_{\\rm braz}=K(q_0)=\\mu^2$; A1-KERNEL-CONV registers the corrected convention",
-        "evidence": "legacy: Math426 cascade",
-        "failure_mode": "wrong variable convention"
-      },
-      "detail_title": "old $r=K(0)$ no-condensation convention",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "wrong variable convention",
-      "tag": "NG-2026-legacy-convention"
     }
   ],
   "kind": "negative_records",

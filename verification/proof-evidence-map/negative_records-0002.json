@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-duhamel-inner-product-only-common-dynamics",
+      "branch": "infer strong-star common dynamics from convergence of an operator and its adjoint only in the Kubo--Mori/Duhamel inner product",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-exp-000796-r-167-v1-1-weighted-cubic-graph-and"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "consequence": "Duhamel convergence alone is too weak. A fixed-beta equilibrium cutoff route must prove a uniform modular bandwidth, high-modular-energy tail, or equivalent two-sided/dual-state cutoff control. This does not reject KMS states, common dynamics, or the separate first-passage product route.",
+        "evidence": "Let `H e_n=n e_n`, `p_n=(1-exp(-beta))exp(-beta n)`, and `X_n=|e_n><e_0|`. Direct integration gives the squared Duhamel norms `(X_n,X_n)_D=(X_n*,X_n*)_D=(p_0-p_n)/(beta n)->0`. Nevertheless `X_n e_0=e_n`, and the symmetric GNS square norm tends to `p_0/2>0`. If all matrix elements instead have modular bandwidth `Omega`, the exact arithmetic/logarithmic-mean ratio gives the repair factor `(beta Omega/2)coth(beta Omega/2)`.",
+        "failure_mode": "Infer products, inverse and a common normal automorphism from convergence of an operator and its adjoint only in the Gibbs Kubo--Mori/Duhamel inner product."
+      },
+      "detail_title": "Kubo--Mori convergence does not imply strong-star convergence",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "for `H e_n=n e_n` and `X_n=|e_n><e_0|`, both squared Duhamel norms tend to zero as `(p_0-p_n)/(beta n)`, while `X_n e_0=e_n` and the symmetric GNS square norm stays positive. Require uniform modular bandwidth, high-modular-energy tails, or equivalent two-sided dual-state control",
+      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-DUHAMEL-INNER-PRODUCT-ONLY-COMMON-DYNAMICS"
+    },
+    {
       "anchor": "ng-2026-08-10-pre-a-st8-q3lock-critical-one-sided-energy-damped-leibniz-onsite-stability",
       "branch": "close the critical onsite step with one fixed Weyl-containing C-star-Leibniz seminorm that dominates a one-sided `p`-commutator",
       "claim_ref_basis": {
@@ -2181,29 +2201,6 @@
       "kind": "no_go",
       "summary": "the zero-control covariance-normal Gaussian has bounded value sixth moment and zero source cost but E|W|^2|grad W|^2 of order Lambda; the R-063 forest must remain coupled to cancel this derivative divergence",
       "tag": "NG-2026-07-31-A13-SEPARATE-FLOOR-WEIGHTED-CURRENT-ENERGY-ABSORPTION"
-    },
-    {
-      "anchor": "ng-2026-07-31-a13-refinement-uniform-last-block-ellipticity",
-      "branch": "reserve the final independent temporal source increment as a uniformly full-rank six-real Gaussian over every R-093 directed refinement",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "claim_route": "In every temporally faithful source chart and every R-093 directed refinement, reserve the labelled final independent source increment as a six-real Gaussian with covariance at least `lambda_* I_6`, where `lambda_*>0` is uniform in the chart and refinement.",
-        "consequence": "A nonzero final increment cannot be both independent and uniformly elliptic for every owner and every cofinal directed refinement. Fixed-chart terminal packets, pre-conditioning aggregate smoothing, and shell-dependent standardized covariance estimates remain viable. The production successor must use a once-owned weighted shell ledger carrying inverse covariance, value-gradient, increment, and regression costs rather than a uniform last-block eigenvalue.",
-        "evidence": "R-104 equations (2.1)--(2.7), its representation-preserving subdivision boundary and directed source union; R-125 strict-past/current- root conditioning; R-134 equations (6.2)--(7.7); the R-135 proof note and two independent covariance-refinement checks.",
-        "failure_mode": "Even total covariance `I_6` admits the representation-preserving decomposition `Delta C_1=(1-epsilon)I_6`, `Delta C_2=epsilon I_6`. The terminal law is unchanged while the last-block minimum eigenvalue is `epsilon->0`. In the continuous R-104 source factorisation, the only physical terminal Gaussian tail independent of `F_s` is `Y_s=int_s^1 J_t dW_t`; at a point its covariance has trace `int_s^1 ||J_t^*E_x^*||_HS^2 dt`, which tends to zero by absolute continuity as `s` tends to one. The R-134 negative-moment and jet costs then blow up like `epsilon^(-1)` and `epsilon^(-2)`."
-      },
-      "detail_title": "a labelled final source increment has no directed-refinement covariance floor",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "a representation-preserving split may give the last block covariance `epsilon I_6` with unchanged total covariance `I_6`; more generally the physical tail covariance tends to zero as the last cut approaches one, so no positive refinement-uniform eigenvalue floor survives",
-      "tag": "NG-2026-07-31-A13-REFINEMENT-UNIFORM-LAST-BLOCK-ELLIPTICITY"
     }
   ],
   "kind": "negative_records",

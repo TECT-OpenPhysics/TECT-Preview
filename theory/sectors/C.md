@@ -84,6 +84,7 @@ Tier profile: T6x4 T5x1 T1x1
 | NG-2026-11-15-EXCH006-AUGMENTED-CLOSURE | coherence is not a closed state | At constant PsiA=a(1,i,0), PsiB=a(i,1,0), chi=r, with |
 | NG-2026-11-21-EXCH008-WEAK-INITIAL-DRIFT | unresolved high modes change low occupation drift | Two admissible reservoir envelopes differ by the sign of |
 | NG-2026-11-21-EXCH011-BARE-DIFFERENCE-STABILITY | two stability routes fail | Translation-matched order preparations have equal |
+| NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE | partial cancellation leaves an unbounded slope | The homogeneous amplitude piece cancels. In the |
 
 ---
 

@@ -4381,6 +4381,54 @@
       "task_id": "T-054",
       "title": "EXCH-011: R-585 uniqueness hold with exact Class-II stability-estimate obstructions",
       "verdict": "parked"
+    },
+    {
+      "boundary": "No same-data nonuniqueness, no all-corrections or time-integrated no-go, no extra regularity assumed on the weak class, and no change to R-585, C6, T-054 or physical status.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "The radial amplitude dependence of the exact positive-floor coefficient supplies a low-high remainder, not a discarded factor or isolated time derivative. This rules out the selected energy and estimate, not all approaches.",
+      "evidence_refs": [
+        "strategy/physical-candidates/TECT-EXCH-012-combined-correction-v1.json#test",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-11-24-exch012.json#checks",
+        "strategy/research-idea-bank-v1.json#IDEA-008"
+      ],
+      "finding": "The named instantaneous correction is refuted even after combining the two terms: the homogeneous piece cancels but a nonzero floor-dependent residual gives the full normalized positive slope of order sqrt(kappa). Uniqueness remains HOLD_FOR_EVIDENCE.",
+      "formal_refs": {
+        "events": [
+          "20261124-exch-012-combined-class-ii-correction-fails-the"
+        ],
+        "negatives": [
+          "NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE"
+        ],
+        "results": []
+      },
+      "gate_ids": [
+        "PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE"
+      ],
+      "id": "EXP-001860",
+      "method": [
+        "Keep the original full R-585 equations, exact cutoffs and positive floors. Recall IDEA-008 for original normalization and matching total charge only. No change to time or prepared class.",
+        "In the first-component radial/phase plane test a low radial mode, high phase mode, and real background one mode below the latter. The half-period related actual initial pairs have identical H and Q and approach the same constant datum in H2.",
+        "Add the projected commutator and the coefficient-time term, with the full original Class-II Hessian and other terms audited. Check the original mixed coefficient and density floor. Show that the initial slope passes to actual R-585 weak branches from the smooth test data using Fourier Duhamel and tested Taylor remainders.",
+        "Independent low-high derivation and independent localized obstruction, hostile sign, regularity and quantifier review, 16 exact source/algebra checks. Onodera's structured high-regularity 1D result is not imported."
+      ],
+      "next_action": "Park the named correction. Revisit only for an explicit different correction or time-integrated bound controlling the identified residue along with remaining interactions at the pinned regularity, or a same-data witness.",
+      "provenance": "contemporaneous",
+      "question": "Do the coefficient-time and spatial-commutator terms for EXCH-011's named order-minus-two local sandwich correction cancel enough to close a uniform instantaneous difference bound at R-585 H2 regularity?",
+      "recorded_at": "2026-11-24T14:42:32Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001859",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-11-24",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-054",
+      "title": "EXCH-012: joint correction leaves a positive low-high residual",
+      "verdict": "failed"
     }
   ],
   "kind": "proof_explorations",

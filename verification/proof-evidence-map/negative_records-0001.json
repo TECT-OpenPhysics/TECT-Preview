@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-11-24-exch012-joint-correction-slope",
+      "branch": "full instantaneous difference bound for the EXCH-011 local sandwich correction",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "Close a uniform instantaneous difference estimate at R-585 regularity using the exact EXCH-011 correction `Lambda^-1 B_-(z) Lambda^-1 / Y`, now estimating its time and spatial terms together.",
+        "consequence": "Only the named instantaneous estimate is refuted. Time-integrated estimates and different corrections remain possible. No same-datum nonuniqueness or conflict with R-585; C6 and T-054 unchanged.",
+        "evidence": "[Audit and witness](../strategy/physical-candidates/TECT-EXCH-012-combined-correction-v1.json), [exact run](../claims/C6-SPACETIME-SIGNATURE/runs/2026-11-24-exch012.json), independent Fourier and localized calculations, and hostile sign and weak-initial-derivative checks.",
+        "failure_mode": "The homogeneous amplitude piece cancels. In the original positive-floor scalar restriction the remaining coefficient is proportional to `tau'(A)-2 tau(A)/A=4 A^3 F'(A^2)`, which is strictly nonzero. A low radial and high phase mode produce positive growth in the full corrected initial slope, even for initial pairs with equal H and Q near a constant H2 datum. The original Class-II phase Hessian and other terms do not offset the growing contribution."
+      },
+      "detail_title": "partial cancellation leaves an unbounded slope",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Coefficient-time plus commutator cancels the homogeneous contribution but leaves a positive, growing low-high term at the original floor. No uniqueness refutation.",
+      "tag": "NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE"
+    },
+    {
       "anchor": "ng-2026-11-21-exch011-bare-difference-stability",
       "branch": "uniform bare instantaneous energy bounds on R-585 pairs; separately bounding one correction's time term",
       "claim_ref_basis": {
@@ -1990,26 +2011,6 @@
       "kind": "no_go",
       "summary": "tail projections in `l_infinity` converge strong-star to zero in the faithful multiplication representation, but to `0 direct-sum 1` after adjoining a nonprincipal-ultrafilter character while faithfulness is retained. Keep fixed-representation W-star conclusions separate from a common abstract C-star alpha",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FAITHFUL-REPRESENTATION-STRONGSTAR-ABSTRACT-CSTAR-INFERENCE"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-duhamel-inner-product-only-common-dynamics",
-      "branch": "infer strong-star common dynamics from convergence of an operator and its adjoint only in the Kubo--Mori/Duhamel inner product",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-exp-000796-r-167-v1-1-weighted-cubic-graph-and"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "Duhamel convergence alone is too weak. A fixed-beta equilibrium cutoff route must prove a uniform modular bandwidth, high-modular-energy tail, or equivalent two-sided/dual-state cutoff control. This does not reject KMS states, common dynamics, or the separate first-passage product route.",
-        "evidence": "Let `H e_n=n e_n`, `p_n=(1-exp(-beta))exp(-beta n)`, and `X_n=|e_n><e_0|`. Direct integration gives the squared Duhamel norms `(X_n,X_n)_D=(X_n*,X_n*)_D=(p_0-p_n)/(beta n)->0`. Nevertheless `X_n e_0=e_n`, and the symmetric GNS square norm tends to `p_0/2>0`. If all matrix elements instead have modular bandwidth `Omega`, the exact arithmetic/logarithmic-mean ratio gives the repair factor `(beta Omega/2)coth(beta Omega/2)`.",
-        "failure_mode": "Infer products, inverse and a common normal automorphism from convergence of an operator and its adjoint only in the Gibbs Kubo--Mori/Duhamel inner product."
-      },
-      "detail_title": "Kubo--Mori convergence does not imply strong-star convergence",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "for `H e_n=n e_n` and `X_n=|e_n><e_0|`, both squared Duhamel norms tend to zero as `(p_0-p_n)/(beta n)`, while `X_n e_0=e_n` and the symmetric GNS square norm stays positive. Require uniform modular bandwidth, high-modular-energy tails, or equivalent two-sided dual-state control",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-DUHAMEL-INNER-PRODUCT-ONLY-COMMON-DYNAMICS"
     }
   ],
   "kind": "negative_records",
