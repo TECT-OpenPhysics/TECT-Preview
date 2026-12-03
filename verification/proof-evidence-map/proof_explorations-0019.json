@@ -4476,6 +4476,51 @@
       "task_id": "T-054",
       "title": "EXCH-013: signed finite-time control of the combined Class-II correction",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "Auxiliary scalar Taylor coefficient under original kinetic propagation only; full kinetic near-cancellation outside the wedge and nonlinear Duhamel errors remain open. No change to R-585, C6, T-054 or physical status.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "Original negative quadratic kinetic coefficient detunes the quartic resonance by order of the smaller squared radius; integration supplies a square-summable weight. No uniform fibre multiplicity or fitted coefficient is needed.",
+      "evidence_refs": [
+        "strategy/physical-candidates/TECT-EXCH-014-kinetic-detuning-v1.json#proof",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-03-exch014.json#checks",
+        "strategy/research-idea-bank-v1.json#IDEA-008"
+      ],
+      "finding": "Uniform integrated free-input H^2 x L^2 x L^2 bound on the full growing quartic resonance wedge of the mixed branch and all modes of the plus branch. The estimate also has a decaying two-high-input tail. No nonlinear stability claim.",
+      "formal_refs": {
+        "events": [
+          "20261203-exch-014-original-kinetic-detuning-controls-the"
+        ],
+        "negatives": [],
+        "results": []
+      },
+      "gate_ids": [
+        "PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE"
+      ],
+      "id": "EXP-001862",
+      "method": [
+        "Use the exact kinetic energy in P1 and the EXCH-013 bare Hessian expansion. IDEA-008 is recalled only as the unchanged EXCH normalization boundary; no new modeling or phase-control law is adopted. Reopen the idea only for separate model admission.",
+        "Recombine the original Y and Z kinetic terms in the free propagator, retain all other terms on the forcing side. Show quantitative detuning throughout a growing quartic wedge, and sum using translation Cauchy-Schwarz and square summability on Z^3. Independently count arithmetic rows on fixed-width strips.",
+        "Hostile tests cover zero modes, scaled exact resonances, fixed detuning at high frequency, both conjugation branches, and the distinction between free inputs and actual weak paths."
+      ],
+      "next_action": "Only on fresh authorization, test the displaced small kinetic-phase sum outside the proved wedge for the same bare mixed trilinear coefficient, without assuming a quantitative gap or using retuned dispersion. Leave nonlinear time errors separate.",
+      "provenance": "contemporaneous",
+      "question": "Can the entire quartic-resonant and bounded near-resonant mixed-sign bare Class-II Taylor sum on the scalar plane be controlled in finite time at H^2 x L^2 x L^2, with the original kinetic dispersion?",
+      "recorded_at": "2026-12-03T16:54:50Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001861",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-03",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-054",
+      "title": "EXCH-014: kinetic detuning bounds the bare quartic resonance wedge",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",

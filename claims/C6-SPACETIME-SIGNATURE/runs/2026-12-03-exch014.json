@@ -1,0 +1,37 @@
+{
+  "id": "EXCH-014",
+  "source_sha256": {
+    "claims/A1-PRODUCTION-FUNCTIONAL-REALISATION/production_functional_manifest.json": "88da7764302b20b0dde6e10902e94b1e26ec3c5274759c7fa51ca6302868b565",
+    "codes/foundations/n001_variational_backend.py": "e2b55702d48198b933968f002e3d7e3781075927fe9b2684047d585ed56f70fc",
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "strategy/physical-candidates/TECT-EXCH-010-result-v1.json": "eba4f9878431cb427062f57fd5a53510f616b93469b46faba608141348945934",
+    "strategy/physical-candidates/TECT-EXCH-011-uniqueness-audit-v1.json": "0bc500666ebf0b9aeefe29c8d02bc09e4a9795a118ceba3ab9eb7faea066c230",
+    "strategy/physical-candidates/TECT-EXCH-012-combined-correction-v1.json": "99c3e56427b42d6b6c0877fd67d81ae2b9f59762f2fcc47fcda664033271776f",
+    "verification/scripts/exch012_verify.py": "7f27139fd508f53a33ac105bb857503f5bb228795b968eff963369d15d08017a",
+    "strategy/physical-candidates/TECT-EXCH-013-time-integrated-correction-v1.json": "14464b3af3265ecac933f77e7a748857bb6d5e889c6a6fc896354eec4e277159",
+    "verification/scripts/exch013_verify.py": "4130c6b14b70233de2c1d3e7f418aeef1a9c60a96b2f4c3ddb4e4f846536c576"
+  },
+  "verifier_sha256": "4985865460c3239815004cbcfdc7afef24b897cb9e9c8fd20830fdb97cf26474",
+  "checks": {
+    "source_real_gradient_kinetic_sign": true,
+    "minus_phase_from_three_kinetic_frequencies": true,
+    "plus_phase_from_three_kinetic_frequencies": true,
+    "q_rationalization": true,
+    "half_minimum_slack": true,
+    "wedge_margin": true,
+    "plus_coercive_squares": true,
+    "two_bare_branches": true,
+    "scaled_pythagorean_witness_detunes": true,
+    "bounded_detuning_with_unbounded_high_index": true,
+    "zero_mode_needs_time_bound": true,
+    "opposite_high_all_plus": true,
+    "dyadic_convolution_and_tail_power": true,
+    "independent_integer_box_geometry": true
+  },
+  "box_pairs": 15625,
+  "Z": "-4626377063/5000000000",
+  "Y": "1",
+  "side": 16,
+  "theta": "4626377063/(625000000*pi**2)",
+  "scope": "Exact signs, symbols and test arithmetic only. Uniform convolution is analytic; no nonlinear estimate or uniqueness verifier."
+}

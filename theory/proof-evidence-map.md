@@ -60,11 +60,11 @@ flowchart LR
 | Reference-only interface pointers | 1 | External locators only; no claim, gate, obligation, or theorem authority |
 | Reusable result records | 410 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
 | Negative/audit records | 402 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
-| Proof explorations | 1861 | Route decisions: advanced 1351, failed 268, inconclusive 175, parked 67; non-tier-bearing |
-| Accepted chronological events | 1141 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
+| Proof explorations | 1862 | Route decisions: advanced 1352, failed 268, inconclusive 175, parked 67; non-tier-bearing |
+| Accepted chronological events | 1142 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
 | Tasks | 109 | 19 live; 90 completed |
 | Current route gates | 18 | 15 claim-card gates plus live-task child targets, deduplicated |
-| Proof evidence inventory | 439 lineage notes / 420 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3200 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
+| Proof evidence inventory | 439 lineage notes / 420 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3201 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
 
 ## Coverage diagnostics
 
@@ -28379,6 +28379,21 @@ This table is a review aid, not a substitute for the live TODO order.
 - **Formal authorities:** `event:20261203-exch-013-finite-time-control-of-the-class-ii-co`
 - **Located evidence:** [`strategy/physical-candidates/TECT-EXCH-013-time-integrated-correction-v1.json`](../strategy/physical-candidates/TECT-EXCH-013-time-integrated-correction-v1.json) (weak_path_proof); [`strategy/physical-candidates/TECT-EXCH-013-time-integrated-correction-v1.json`](../strategy/physical-candidates/TECT-EXCH-013-time-integrated-correction-v1.json) (bare_resonance_boundary); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-03-exch013.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-03-exch013.json) (checks); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-008)
 
+<a id="exp-001862"></a>
+#### EXP-001862 — EXCH-014: kinetic detuning bounds the bare quartic resonance wedge
+
+- **Review metadata:** reviewed 2026-12-03; recorded 2026-12-03T16:54:50Z; `contemporaneous`; verdict **advanced**.
+- **Structured scope:** claim [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md); gate [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze); task `T-054`.
+- **Question:** Can the entire quartic-resonant and bounded near-resonant mixed-sign bare Class-II Taylor sum on the scalar plane be controlled in finite time at H^2 x L^2 x L^2, with the original kinetic dispersion?
+- **Finite checks:** (1) Use the exact kinetic energy in P1 and the EXCH-013 bare Hessian expansion. IDEA-008 is recalled only as the unchanged EXCH normalization boundary; no new modeling or phase-control law is adopted. Reopen the idea only for separate model admission. (2) Recombine the original Y and Z kinetic terms in the free propagator, retain all other terms on the forcing side. Show quantitative detuning throughout a growing quartic wedge, and sum using translation Cauchy-Schwarz and square summability on Z^3. Independently count arithmetic rows on fixed-width strips. (3) Hostile tests cover zero modes, scaled exact resonances, fixed detuning at high frequency, both conjugation branches, and the distinction between free inputs and actual weak paths.
+- **Finding:** Uniform integrated free-input H^2 x L^2 x L^2 bound on the full growing quartic resonance wedge of the mixed branch and all modes of the plus branch. The estimate also has a decaying two-high-input tail. No nonlinear stability claim.
+- **Decision reason:** Original negative quadratic kinetic coefficient detunes the quartic resonance by order of the smaller squared radius; integration supplies a square-summable weight. No uniform fibre multiplicity or fitted coefficient is needed.
+- **Boundary:** Auxiliary scalar Taylor coefficient under original kinetic propagation only; full kinetic near-cancellation outside the wedge and nonlinear Duhamel errors remain open. No change to R-585, C6, T-054 or physical status.
+- **Next / revisit condition:** Only on fresh authorization, test the displaced small kinetic-phase sum outside the proved wedge for the same bare mixed trilinear coefficient, without assuming a quantitative gap or using retuned dispersion. Leave nonlinear time errors separate.
+- **Related explorations:** continues [EXP-001861](#exp-001861)
+- **Formal authorities:** `event:20261203-exch-014-original-kinetic-detuning-controls-the`
+- **Located evidence:** [`strategy/physical-candidates/TECT-EXCH-014-kinetic-detuning-v1.json`](../strategy/physical-candidates/TECT-EXCH-014-kinetic-detuning-v1.json) (proof); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-03-exch014.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-03-exch014.json) (checks); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-008)
+
 
 ## Claim evidence matrix
 
@@ -28433,7 +28448,7 @@ canonical registries; a dash means no unambiguous registry link, not proof absen
 | [C3-EP](../claims/C3-EP/claim.md)<br/>Equivalence principle via Fermi-frame ODE lemma | T6 / ACTIVE | ANALYTIC | [LINEAGE](../claims/C3-EP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824) | - | - | - |
 | [C4-GRAVITY-1LOOP](../claims/C4-GRAVITY-1LOOP/claim.md)<br/>Gravity sector closure at 1-loop | T5 / ACTIVE | ANALYTIC, EXECUTED | [LINEAGE](../claims/C4-GRAVITY-1LOOP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824), [EXP-000859](#exp-000859), +1 | [SCHEME-2LOOP](../claims/GATES.md#scheme-2loop) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
 | [C5-NEWTON-G](../claims/C5-NEWTON-G/claim.md)<br/>Newton-constant relation (T6/T7-SPLIT management) | T6 / ACTIVE | ANALYTIC, MATCHED | [LINEAGE](../claims/C5-NEWTON-G/LINEAGE.md) (0 notes; 0 runs) | - | [R-2026-legacy-newtonG-label](../negative-results/registry.md#r-2026-legacy-newtong-label) | [EXP-000859](#exp-000859), [EXP-000863](#exp-000863) | [GAP-3](../claims/GATES.md#gap-3), [PRED-G-FREEZE](../claims/GATES.md#pred-g-freeze) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
-| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (43 notes; 2438 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE](../negative-results/registry.md#ng-2026-11-24-exch012-joint-correction-slope), [NG-2026-11-21-EXCH011-BARE-DIFFERENCE-STABILITY](../negative-results/registry.md#ng-2026-11-21-exch011-bare-difference-stability), +144 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +908 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [EXCH-013: finite-time control of the Class-II correction pair] - 2026-12-03 | - |
+| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (43 notes; 2439 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE](../negative-results/registry.md#ng-2026-11-24-exch012-joint-correction-slope), [NG-2026-11-21-EXCH011-BARE-DIFFERENCE-STABILITY](../negative-results/registry.md#ng-2026-11-21-exch011-bare-difference-stability), +144 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +909 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [EXCH-014: original kinetic detuning controls the bare quartic resonance wedge] -... | - |
 
 ### Sector D
 
@@ -29305,6 +29320,7 @@ The newest 20 entries are shown here. All accepted events, including their notes
 
 | Date | Accepted change | Claims | Negative-result links |
 |---|---|---|---|
+| 2026-12-03 | [EXCH-014: original kinetic detuning controls the bare quartic resonance wedge] - 2026-12-03 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-03 | [EXCH-013: finite-time control of the Class-II correction pair] - 2026-12-03 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-11-24 | [EXCH-012: combined Class-II correction fails the instantaneous bound] - 2026-11-24 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-11-21 | [EXCH-011: Class-II uniqueness estimate audit] - 2026-11-21 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
@@ -29324,7 +29340,6 @@ The newest 20 entries are shown here. All accepted events, including their notes
 | 2026-11-12 | [A6 A7: self-repaired v0.1.2 package with external review explicitly deferred] - 2026-11-12 | [A6-CLASSII-K-COMPOSITE-DEFINITION](../claims/A6-CLASSII-K-COMPOSITE-DEFINITION/claim.md), [A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE](../claims/A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE/claim.md) | - |
 | 2026-11-12 | [C6 TECT-PHY-001: bounded source intake, phase-start clarification and durable idea retrieval] - 2026-11-12 | [A2-FULL-PRODUCTION-WELLPOSED](../claims/A2-FULL-PRODUCTION-WELLPOSED/claim.md), [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md), [F3-INFLATION-CMB](../claims/F3-INFLATION-CMB/claim.md) | - |
 | 2026-11-12 | [A6 A7: Xu comparison and targeted-review edition 0.1.1] - 2026-11-12 | [A6-CLASSII-K-COMPOSITE-DEFINITION](../claims/A6-CLASSII-K-COMPOSITE-DEFINITION/claim.md), [A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE](../claims/A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE/claim.md) | - |
-| 2026-11-12 | [A6 A7: fail closed on PDF QA status and seal review distribution r2] - 2026-11-12 | [A6-CLASSII-K-COMPOSITE-DEFINITION](../claims/A6-CLASSII-K-COMPOSITE-DEFINITION/claim.md), [A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE](../claims/A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE/claim.md) | - |
 
 ## Coverage and maintenance contract
 
