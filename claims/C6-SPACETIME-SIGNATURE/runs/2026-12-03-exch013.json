@@ -1,0 +1,41 @@
+{
+  "id": "EXCH-013",
+  "source_sha256": {
+    "claims/A1-PRODUCTION-FUNCTIONAL-REALISATION/production_functional_manifest.json": "88da7764302b20b0dde6e10902e94b1e26ec3c5274759c7fa51ca6302868b565",
+    "codes/foundations/n001_variational_backend.py": "e2b55702d48198b933968f002e3d7e3781075927fe9b2684047d585ed56f70fc",
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "strategy/physical-candidates/TECT-EXCH-010-result-v1.json": "eba4f9878431cb427062f57fd5a53510f616b93469b46faba608141348945934",
+    "strategy/physical-candidates/TECT-EXCH-011-uniqueness-audit-v1.json": "0bc500666ebf0b9aeefe29c8d02bc09e4a9795a118ceba3ab9eb7faea066c230",
+    "strategy/physical-candidates/TECT-EXCH-012-combined-correction-v1.json": "99c3e56427b42d6b6c0877fd67d81ae2b9f59762f2fcc47fcda664033271776f",
+    "verification/scripts/exch012_verify.py": "7f27139fd508f53a33ac105bb857503f5bb228795b968eff963369d15d08017a"
+  },
+  "verifier_sha256": "4130c6b14b70233de2c1d3e7f418aeef1a9c60a96b2f4c3ddb4e4f846536c576",
+  "checks": {
+    "pinned_floors_and_quartic_coefficient_positive": true,
+    "complex_coefficient_linearization": true,
+    "joint_minus_derivative_is_own_phase": true,
+    "joint_minus_free_resonant_derivative_zero": true,
+    "joint_plus_derivative_is_own_phase": true,
+    "joint_plus_free_resonant_derivative_zero": true,
+    "low_high_phase_degrees_and_positive_coefficients": true,
+    "low_high_cosine_average": true,
+    "divergent_derivative_small_primitive": true,
+    "three_dimensional_quartic_resonance": true,
+    "quadratic_detuning_not_discarded": true,
+    "bare_symbol_independent_gradient_expansion": true,
+    "bare_quartic_resonance_nonzero": true,
+    "nonresonance_without_large_detuning": true
+  },
+  "free_phase_degrees": [
+    3,
+    4
+  ],
+  "linearized_free_primitive_power": "-7/2",
+  "bare_test_squared_lengths": [
+    5,
+    12,
+    13
+  ],
+  "bare_test_symbol_before_common_factor": "2390625000029625000000135140625000360187500000/62500000000765625000003187500000004750000000001",
+  "scope": "Exact coefficient, sign, phase and arithmetic replay only. Weak-path calculus and bounds are analytical; uniqueness was not proved."
+}

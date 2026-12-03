@@ -4429,6 +4429,53 @@
       "task_id": "T-054",
       "title": "EXCH-012: joint correction leaves a positive low-high residual",
       "verdict": "failed"
+    },
+    {
+      "boundary": "No uniform instantaneous bound, all-term integrated stability, weak uniqueness or nonuniqueness, full-sequence convergence, infinite-volume or physical claim, no change to R-585, C6 or T-054.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "The combined correction is a derivative along the quartic flow with controlled lower-order force remainders, even for the full varying coefficient. The correction phase factor kills its own free resonant derivative only; an explicit exact quartic triad has a nonzero bare numerator.",
+      "evidence_refs": [
+        "strategy/physical-candidates/TECT-EXCH-013-time-integrated-correction-v1.json#weak_path_proof",
+        "strategy/physical-candidates/TECT-EXCH-013-time-integrated-correction-v1.json#bare_resonance_boundary",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-03-exch013.json#checks",
+        "strategy/research-idea-bank-v1.json#IDEA-008"
+      ],
+      "finding": "Auxiliary only: the signed finite-time integral of the named correction pair is bounded by epsilon times the two endpoint squared differences plus C_epsilon times the integral of the squared difference, on the original bounded R-585 weak class. The original bare Class-II term is not included. Uniqueness remains HOLD_FOR_EVIDENCE.",
+      "formal_refs": {
+        "events": [
+          "20261203-exch-013-finite-time-control-of-the-class-ii-co"
+        ],
+        "negatives": [],
+        "results": []
+      },
+      "gate_ids": [
+        "PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE"
+      ],
+      "id": "EXP-001861",
+      "method": [
+        "Recall IDEA-008 only for preserving the original state and normalization; the unadopted physical design supplies no dynamic input. No need to reopen the idea unless the proof target changes to model admission.",
+        "Separate the two conjugation branches of the linearized free Fourier correction and verify that the summed coefficient and spatial derivatives carry exactly their own quartic phase. Check the EXCH-012 witness and a nonresonant triad with no high-frequency detuning gain.",
+        "Prove the variable-coefficient endpoint identity by spatial truncation of actual weak paths. Use the original lower-force H^{-2} difference bound and remove the low rectangular block to obtain arbitrary endpoint smallness.",
+        "Independent Fourier and weak Sobolev proofs; adversarial control for signs, exact quartic/full dispersion difference and a nonzero bare Class-II resonant coefficient. Reproduced 14 exact source and phase checks. No Lean claim."
+      ],
+      "next_action": "Only reopen with a candidate integrated bound for the actual bare Class-II difference pairing, covering resonant and small-detuning sums and nonlinear remainder at R-585 regularity, or a valid obstruction to that bound. Do not repeat the correction-pair estimate.",
+      "provenance": "contemporaneous",
+      "question": "Can the named EXCH-012 correction residual be controlled over a finite time by separating exact quartic resonance from nonresonance, without stronger regularity than the original R-585 weak class?",
+      "recorded_at": "2026-12-03T15:48:38Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001860",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-03",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-054",
+      "title": "EXCH-013: signed finite-time control of the combined Class-II correction",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",

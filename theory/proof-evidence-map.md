@@ -60,11 +60,11 @@ flowchart LR
 | Reference-only interface pointers | 1 | External locators only; no claim, gate, obligation, or theorem authority |
 | Reusable result records | 410 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
 | Negative/audit records | 402 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
-| Proof explorations | 1860 | Route decisions: advanced 1350, failed 268, inconclusive 175, parked 67; non-tier-bearing |
-| Accepted chronological events | 1140 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
+| Proof explorations | 1861 | Route decisions: advanced 1351, failed 268, inconclusive 175, parked 67; non-tier-bearing |
+| Accepted chronological events | 1141 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
 | Tasks | 109 | 19 live; 90 completed |
 | Current route gates | 18 | 15 claim-card gates plus live-task child targets, deduplicated |
-| Proof evidence inventory | 439 lineage notes / 420 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3199 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
+| Proof evidence inventory | 439 lineage notes / 420 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3200 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
 
 ## Coverage diagnostics
 
@@ -28364,6 +28364,21 @@ This table is a review aid, not a substitute for the live TODO order.
 - **Formal authorities:** [NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE](../negative-results/registry.md#ng-2026-11-24-exch012-joint-correction-slope), `event:20261124-exch-012-combined-class-ii-correction-fails-the`
 - **Located evidence:** [`strategy/physical-candidates/TECT-EXCH-012-combined-correction-v1.json`](../strategy/physical-candidates/TECT-EXCH-012-combined-correction-v1.json) (test); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-11-24-exch012.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-11-24-exch012.json) (checks); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-008)
 
+<a id="exp-001861"></a>
+#### EXP-001861 — EXCH-013: signed finite-time control of the combined Class-II correction
+
+- **Review metadata:** reviewed 2026-12-03; recorded 2026-12-03T15:48:38Z; `contemporaneous`; verdict **advanced**.
+- **Structured scope:** claim [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md); gate [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze); task `T-054`.
+- **Question:** Can the named EXCH-012 correction residual be controlled over a finite time by separating exact quartic resonance from nonresonance, without stronger regularity than the original R-585 weak class?
+- **Finite checks:** (1) Recall IDEA-008 only for preserving the original state and normalization; the unadopted physical design supplies no dynamic input. No need to reopen the idea unless the proof target changes to model admission. (2) Separate the two conjugation branches of the linearized free Fourier correction and verify that the summed coefficient and spatial derivatives carry exactly their own quartic phase. Check the EXCH-012 witness and a nonresonant triad with no high-frequency detuning gain. (3) Prove the variable-coefficient endpoint identity by spatial truncation of actual weak paths. Use the original lower-force H^{-2} difference bound and remove the low rectangular block to obtain arbitrary endpoint smallness. (4) Independent Fourier and weak Sobolev proofs; adversarial control for signs, exact quartic/full dispersion difference and a nonzero bare Class-II resonant coefficient. Reproduced 14 exact source and phase checks. No Lean claim.
+- **Finding:** Auxiliary only: the signed finite-time integral of the named correction pair is bounded by epsilon times the two endpoint squared differences plus C_epsilon times the integral of the squared difference, on the original bounded R-585 weak class. The original bare Class-II term is not included. Uniqueness remains HOLD_FOR_EVIDENCE.
+- **Decision reason:** The combined correction is a derivative along the quartic flow with controlled lower-order force remainders, even for the full varying coefficient. The correction phase factor kills its own free resonant derivative only; an explicit exact quartic triad has a nonzero bare numerator.
+- **Boundary:** No uniform instantaneous bound, all-term integrated stability, weak uniqueness or nonuniqueness, full-sequence convergence, infinite-volume or physical claim, no change to R-585, C6 or T-054.
+- **Next / revisit condition:** Only reopen with a candidate integrated bound for the actual bare Class-II difference pairing, covering resonant and small-detuning sums and nonlinear remainder at R-585 regularity, or a valid obstruction to that bound. Do not repeat the correction-pair estimate.
+- **Related explorations:** continues [EXP-001860](#exp-001860)
+- **Formal authorities:** `event:20261203-exch-013-finite-time-control-of-the-class-ii-co`
+- **Located evidence:** [`strategy/physical-candidates/TECT-EXCH-013-time-integrated-correction-v1.json`](../strategy/physical-candidates/TECT-EXCH-013-time-integrated-correction-v1.json) (weak_path_proof); [`strategy/physical-candidates/TECT-EXCH-013-time-integrated-correction-v1.json`](../strategy/physical-candidates/TECT-EXCH-013-time-integrated-correction-v1.json) (bare_resonance_boundary); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-03-exch013.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-03-exch013.json) (checks); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-008)
+
 
 ## Claim evidence matrix
 
@@ -28418,7 +28433,7 @@ canonical registries; a dash means no unambiguous registry link, not proof absen
 | [C3-EP](../claims/C3-EP/claim.md)<br/>Equivalence principle via Fermi-frame ODE lemma | T6 / ACTIVE | ANALYTIC | [LINEAGE](../claims/C3-EP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824) | - | - | - |
 | [C4-GRAVITY-1LOOP](../claims/C4-GRAVITY-1LOOP/claim.md)<br/>Gravity sector closure at 1-loop | T5 / ACTIVE | ANALYTIC, EXECUTED | [LINEAGE](../claims/C4-GRAVITY-1LOOP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824), [EXP-000859](#exp-000859), +1 | [SCHEME-2LOOP](../claims/GATES.md#scheme-2loop) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
 | [C5-NEWTON-G](../claims/C5-NEWTON-G/claim.md)<br/>Newton-constant relation (T6/T7-SPLIT management) | T6 / ACTIVE | ANALYTIC, MATCHED | [LINEAGE](../claims/C5-NEWTON-G/LINEAGE.md) (0 notes; 0 runs) | - | [R-2026-legacy-newtonG-label](../negative-results/registry.md#r-2026-legacy-newtong-label) | [EXP-000859](#exp-000859), [EXP-000863](#exp-000863) | [GAP-3](../claims/GATES.md#gap-3), [PRED-G-FREEZE](../claims/GATES.md#pred-g-freeze) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
-| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (43 notes; 2437 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE](../negative-results/registry.md#ng-2026-11-24-exch012-joint-correction-slope), [NG-2026-11-21-EXCH011-BARE-DIFFERENCE-STABILITY](../negative-results/registry.md#ng-2026-11-21-exch011-bare-difference-stability), +144 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +907 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [EXCH-012: combined Class-II correction fails the instantaneous bound] - 2026-11-24 | - |
+| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (43 notes; 2438 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE](../negative-results/registry.md#ng-2026-11-24-exch012-joint-correction-slope), [NG-2026-11-21-EXCH011-BARE-DIFFERENCE-STABILITY](../negative-results/registry.md#ng-2026-11-21-exch011-bare-difference-stability), +144 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +908 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [EXCH-013: finite-time control of the Class-II correction pair] - 2026-12-03 | - |
 
 ### Sector D
 
@@ -29290,6 +29305,7 @@ The newest 20 entries are shown here. All accepted events, including their notes
 
 | Date | Accepted change | Claims | Negative-result links |
 |---|---|---|---|
+| 2026-12-03 | [EXCH-013: finite-time control of the Class-II correction pair] - 2026-12-03 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-11-24 | [EXCH-012: combined Class-II correction fails the instantaneous bound] - 2026-11-24 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-11-21 | [EXCH-011: Class-II uniqueness estimate audit] - 2026-11-21 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-11-21 | [R-585: original Class-II variation in the EXCH weak limit] - 2026-11-21 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
@@ -29309,7 +29325,6 @@ The newest 20 entries are shown here. All accepted events, including their notes
 | 2026-11-12 | [C6 TECT-PHY-001: bounded source intake, phase-start clarification and durable idea retrieval] - 2026-11-12 | [A2-FULL-PRODUCTION-WELLPOSED](../claims/A2-FULL-PRODUCTION-WELLPOSED/claim.md), [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md), [F3-INFLATION-CMB](../claims/F3-INFLATION-CMB/claim.md) | - |
 | 2026-11-12 | [A6 A7: Xu comparison and targeted-review edition 0.1.1] - 2026-11-12 | [A6-CLASSII-K-COMPOSITE-DEFINITION](../claims/A6-CLASSII-K-COMPOSITE-DEFINITION/claim.md), [A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE](../claims/A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE/claim.md) | - |
 | 2026-11-12 | [A6 A7: fail closed on PDF QA status and seal review distribution r2] - 2026-11-12 | [A6-CLASSII-K-COMPOSITE-DEFINITION](../claims/A6-CLASSII-K-COMPOSITE-DEFINITION/claim.md), [A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE](../claims/A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE/claim.md) | - |
-| 2026-11-12 | [A6 A7: canonical composite paper, internal proof audit and sealed review package] - 2026-11-12 | [A6-CLASSII-K-COMPOSITE-DEFINITION](../claims/A6-CLASSII-K-COMPOSITE-DEFINITION/claim.md), [A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE](../claims/A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE/claim.md) | - |
 
 ## Coverage and maintenance contract
 
