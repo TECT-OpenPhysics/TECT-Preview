@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-08-02-a13-r144-sextic-threshold-correction",
+      "branch": "require a separate sextic reserve after proving a positive source Hessian gap",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "R-144 Theorem 3.1 is corrected to a second conditional T-050 sufficient route: a cutoff/chart/refinement/control-uniform positive source Hessian/Feshbach gap, origin-force bound, and absolute anchor suffice, with no extra sextic reserve. The production hypotheses remain unproved, so T-050, A13, Nelson, and Sector A remain open. The false draft verdict is preserved by `EXP-000594` and `EXP-000600`; append-only correction records supersede those parts without rewriting history.",
+        "evidence": "The canonical T-050 gate in `claims/GATES.md` requires `epsilon_6<gamma/6`, with the A1 value `gamma/6=27/100`. Exact rational recomputation gives `3/20<27/100` and margin `27/100-3/20=3/25`. Independent hostile review found the mismatch before R-144 was release-gated; the corrected primary and standard-library certificates assert the canonical comparison directly.",
+        "failure_mode": "The pre-registration R-144 draft derived the source-Hessian bound with sextic loss `epsilon_6=3/20`, then compared that value with the stabilizer coefficient `3/20` and incorrectly required an additional positive sextic reserve before T-050."
+      },
+      "detail_title": "the draft Hessian route used the wrong sextic threshold",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "audit",
+      "summary": "the pre-registration R-144 draft compared `epsilon_6=3/20` with the stabilizer coefficient `3/20`, but the canonical T-050 threshold is `gamma/6=27/100`; the retained coefficient already has strict margin `3/25`",
+      "tag": "AUDIT-2026-08-02-A13-R144-SEXTIC-THRESHOLD-CORRECTION"
+    },
+    {
       "anchor": "audit-2026-08-02-a13-r144-fibre-schur-coefficient-correction",
       "branch": "identify the draft q567 tensor fixture with the registered R-142 active fibre after setting `c0=a`",
       "claim_ref_basis": {
@@ -2236,28 +2258,6 @@
       "kind": "no_go",
       "summary": "with one source block and `G(x)=x^2/2`, translations have infimum `1/2`, strictly above `(9/20)log(19/9)`; equality holds only over the directed union of temporally faithful refinements retaining past Gaussian information",
       "tag": "NG-2026-07-27-A13-FIXED-SOURCE-CHART-GIBBS-ATTAINMENT"
-    },
-    {
-      "anchor": "ng-2026-07-27-a13-fibre-entropy-uniform-reserve",
-      "branch": "an action-gap-independent positive lower bound on triangular fibre entropy used as a standalone near-packet budget",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "Fibre entropy records kernel/revisit cost exactly but has no uniform positive lower bound. It cannot be spent as an independent uniform `H_N` budget; coupled use of the actual, possibly vanishing, fibre term is not excluded. Full source OVERLAP remains exactly the Nelson objective.",
-        "evidence": "The exact identity at `q=10/9` is `A=F*+(9/10)H(nu|nu*)+(9/10)Phi`. Over the temporally faithful source union, R-087 CORE supplies near minimisers of `F*`. Their nonnegative relative- entropy and fibre gaps therefore both converge to zero; quantitatively each is at most `(10/9)` times the action gap.",
-        "failure_mode": "Assume an action-gap-independent positive lower bound on the source fibre entropy and spend it as a standalone budget for the remaining signed rational/linear near packet on every dangerous branch."
-      },
-      "detail_title": "exact bookkeeping is noncoercive",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "the exact Gibbs-gap identity gives `A-F*=(9/10)(H(nu|nu*)+Phi)` and source-union near minimisers force both nonnegative gaps, including `Phi`, to zero; coupled use of the actual fibre term is not excluded",
-      "tag": "NG-2026-07-27-A13-FIBRE-ENTROPY-UNIFORM-RESERVE"
     }
   ],
   "kind": "negative_records",

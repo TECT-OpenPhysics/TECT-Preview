@@ -1,0 +1,331 @@
+% Title: Intermittent density peaks without spatial symmetry
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-598; T-055-GEO-007, relative openness without synchronization
+
+\section{Purpose and scope}
+
+Does the recurrence of the secondary peaks in R-597 require its
+exact symmetries? \textbf{No, locally.} Nor does it require the
+two peaks to appear together. An arbitrarily near, fully
+asymmetric preparation even has intervals with just one of them.
+This is stability of a finite sequence of observations on
+solutions, not stability of a stationary phase.
+
+Keep P1 and EXCH with both floors, Class-II, original real
+pairing and original time $0\le\tau\le T=(\log 2)/g_2$.
+Use the three-dimensional periodic cube of side 16, volume
+4096 and rectangular $K/2K$ truncation. Fix any integer $K\ge2$.
+Fix $Q=11008/27$, $H/V=E_h$ and the initial RMS $\delta$ of
+order-density contrast exactly as in R-597. Let $U_\delta$
+denote its actual initial pair of fields. In the same rotating
+frame and normalized spatial $L^2$ norm of the full pair,
+allow \emph{every} preparation on these levels with
+\[
+ \|U-U_\delta\|<b_K\delta .
+\]
+There exist $b_K>0$ and $\delta_K>0$ working simultaneously
+for $0<\delta<\delta_K$. No symmetry is imposed on this ball.
+It contains relatively open sets with no nonidentity spatial
+torus isometry of the density at any time in the window.
+No numerical radius, cutoff uniformity or measure of typical
+preparations is asserted.
+
+\paragraph{Observable.}
+Count all local maxima of $\rho=|\Psi|^2$ on the angular
+torus. On four closed intervals each secondary has prominence
+$P>0.000019\,\delta$ for more than two original time units.
+Here $P$ is its height minus the highest path minimum to
+\emph{either} of the two higher primary peaks, exactly the
+target set of R-597, now moving. Neither pair need tie. Do
+not replace the target by just the single highest point or
+a prescribed direction. Between these intervals there are
+times of positive duration with only the primaries. The last
+interval ends at $T$; no extrapolation is made.
+
+\newpage
+\section{Uniform transfer away from seven singular times}
+
+Let $G=(\rho-\rho_{\rm ref})/\delta$ with the constant mixed
+reference density. The R-597 leading profile $G_0$ is
+$2a e^{g_2\tau}F$ up to its spatial constant, with $a=1/\sqrt2$
+and $F$ from R-597 section 2. Include the constant when taking
+norms. On the compact time interval the smooth finite-dimensional
+flow and the uniform local derivative bound around the reference
+give
+\[
+ \sup_\tau\|G(U,\tau)-G_0(\tau)\|_{C^2(\mathbb T^3)}
+ \le C_K(\delta+\|U-U_\delta\|/\delta).
+\]
+Indeed expand about $U_\delta$ by the mean value inequality
+for the flow and the density, then apply R-597 to the central
+orbit. All angular derivatives here are bounded linear
+operations at fixed cutoff before forming the density product.
+This is an estimate in angles, not a conversion of a perturbed
+field to a polynomial in cosines.
+
+Let $\omega$ be the dominant shell-8 frequency of R-597.
+Intersect $[0,T]$ with the following phase intervals:
+\[
+\begin{array}{rl}
+ I_n:& 2n\pi+[\pi/3,2\pi/3],\quad n=0,1,2,3,\\
+ J_n:& 2n\pi+[\pi,2\pi],\quad n=0,1,2,
+\end{array}
+\qquad\text{where phase}=\omega\tau .
+\]
+On the $I_n$ the leading secondary curvature test is strictly
+positive, and on the $J_n$ strictly negative. It is also
+negative on a closed initial interval of positive length.
+All $I_n$ have length greater than two, including the clipped
+last one. These are guaranteed intervals, not lifetimes.
+
+At each leading maximum the angular Hessian is negative
+definite on a small ball with a strict height gap to its
+boundary. At all other points either the gradient is nonzero
+or there is a strictly positive Hessian direction: use separate
+cosine convexity for interior coordinates and the corner signs
+of R-596. On the complement of these balls the maximum of the
+gradient norm and the largest Hessian eigenvalue has a positive
+minimum by compactness. Consequently exactly one strict maximum
+persists per ball and no new one elsewhere, uniformly on
+the indicated intervals. The two primary balls work on all
+of $[0,T]$. The same argument works outside arbitrarily small
+fixed neighborhoods of the seven leading crossings, after
+shrinking the admissible radius and seed bound.
+
+\newpage
+\section{Prominence for moving sites}
+
+For a continuous profile $f$ let
+\[
+ B_f(p)=\sup_{\gamma}\min_{0\le u\le1} f(\gamma(u))
+\]
+over all torus paths from the specified secondary to either
+primary. On the $I_n$ the two primaries remain strictly higher
+than either secondary by the uniform leading height gap.
+Write $P_f=f(p)-B_f(p)$; thus $P=\delta P_G$.
+At any one time write $e=\|G-G_0\|_\infty$.
+A maximum value over the same small closed ball changes by at
+most $e$, regardless of motion of the maximizer.
+
+For the pass, the endpoints may move as well. In each endpoint
+ball join the old and new maxima by a short segment. Under
+either profile its values are above the old pass by a common
+positive margin for sufficiently small perturbations, since
+R-597 gives a uniform strict drop on the compact cores.
+A near-optimal old path with these connectors gives
+$B_G\ge B_{G_0}-e$. Conversely, were $B_G>B_{G_0}+e$, a
+perturbed path strictly above this latter bound and the
+same connectors would produce an old path strictly above the
+old pass. Hence
+\[
+ |B_G-B_{G_0}|\le e,\qquad |P_G-P_{G_0}|\le 2e .
+\]
+These estimates involve no differentiable choice among tied
+passes. They apply to paths winding around the torus as well.
+
+The replay uses the unrounded uniform lower bound for
+$P_{G_0}$ from R-597 section 6. Even after subtracting
+$2\cdot10^{-6}$ it exceeds $0.000019$. Impose $e\le10^{-6}$
+in addition to the possibly much smaller geometric tolerances
+by section 2. This is a sufficient error budget, not a peak
+threshold or a computed initial-data radius. It follows that
+both secondary peaks satisfy the original relative prominence
+test on every $I_n$. No absolute floor survives, since the
+oscillation of the full density is uniformly $O_K(\delta)$.
+
+\newpage
+\section{The pass is still carried by saddles}
+
+The previous bound does not by itself identify a critical
+point. Here is an independent geometric argument for the
+actual path value. Use $X,Y,Z$ for cosines of the three
+angles, $s=(Y+Z)/2$, $v=(Y-Z)/2$. For the leading secondary
+at $(1,-1,-1)$, section 3 of R-597 gives the separating cut
+\[
+ \{X=0\}\ \cup\ \{X\ge0,\ s=s_*\}.
+\]
+The first plane lies strictly below the pass. On the second
+part the highest value occurs only at $X=1,v=0$, with four
+distinct angular lifts. On the compact $I_n$ the lifts stay
+away from coalescence. Work in disjoint small angular charts
+with coordinates $r=s-s_*$ and $w=(\theta_1,v)$, using the
+appropriate sine branches. The leading profile has positive
+second derivative in $r$ and strictly negative Hessian in
+$w$ there. Both signs persist for $G$.
+
+Replace the cut $r=0$ near each lift by $r=\psi(w)$ solving
+$G_r=0$. This graph is small in $C^1$ by the implicit function
+theorem. Its restricted height has Hessian
+\[
+ G_{ww}-G_{wr}G_{rr}^{-1}G_{rw}<0 .
+\]
+It has a unique maximum near the old saddle by strict concavity
+and the strict boundary gap. This point is a nondegenerate
+index-two saddle. Use a smooth cutoff in $w$ to return to
+$r=0$ on a fixed outer collar: the old strict height gap
+there and outside the charts remains. The modified surface
+still separates: replace $s-s_*$ locally by $s-s_*-\chi(w)\psi(w)$
+with a further cutoff in $r$ equal to one near zero. No
+extra zero occurs outside the inner $r$ strip. The endpoints
+keep opposite signs or must cross $X=0$.
+
+The largest of these four continued saddle heights is thus
+an upper bound. To realize each saddle, hold its $w$ fixed
+and vary $r$ through a short interval on both sides; strict
+convexity makes its height the minimum. Join both ends in
+the high collars to the original lifted diagonal, whose
+remaining parts and endpoint connectors stay strictly higher.
+This proves equality with the largest height, not an average.
+The opposite secondary uses its own leading cut, not a
+symmetry of the perturbed data. No saddle label need stay
+the winner as time varies.
+
+\newpage
+\section{Constructing a matched asymmetric neighborhood}
+
+The ball in section 1 is not merely a test on arbitrary
+density functions. Construct initial data by the R-595
+section 7 chart with the R-596 parameters and the original
+shell-8 input. The real shell-1 block obeys
+$x''=-Y_1X_1 x$. R-593 supplies four distinct positive squared
+frequencies. For $B=Y_1X_1$ and the real order row $l$ along
+the reference unit vector (extended by zero on the reservoir),
+the replay verifies
+\[
+ \det [l;\ lB;\ lB^2;\ lB^3]\ne0 .
+\]
+Thus every real eigenvector is visible: otherwise it is in
+the kernel of that stack. For the root $\Omega^2\in(0,.002)$
+scale its real displacement so that the full density
+differential is one. At $\tau=T/2$ give it zero imaginary
+displacement and propagate back by the same shell-1 generator
+to obtain the fixed initial vector $V$. Its density response is
+$D(\tau)=\cos(\Omega(\tau-T/2))>.39$ throughout. No time
+law or boundary condition is imposed on the nonlinear solution.
+
+Add to the R-596 off-chart direction the term
+\[
+ h V\sum_{j=1}^3 j(\cos\theta_j+\kappa\sin\theta_j),
+ \qquad h>0 .
+\]
+The entire off-chart direction is multiplied by the usual
+radial variable $t$, not by physical time. The charge normal
+and the two projected-density coordinates are solved as in
+R-595. The prescribed projections are still $ta f,tb s_4$
+with $a=b=1/\sqrt2$ and the same fast and slow shapes.
+Fourier orthogonality makes the extra divided quadratic energy
+$O(h^2)$ with no term linear in $h$. The original slow reversal
+derivative $p_4(b-2r_0)\ne0$ therefore restores $H$ exactly,
+changing its leading coefficient by $O(h^2)$. This uses the
+implicit equations at the R-596 solution, not an unspecified
+radius around zero off-chart input.
+
+Finally solve for the original initial density RMS:
+\[
+ \frac{\delta}{t}\to d_h=
+ \sqrt{1+h^2D(0)^2(1+\kappa^2)\sum_{j=1}^3j^2/2}.
+\]
+Freezing $t=\delta$ would be wrong. These exact data are
+$O_K(h\delta)$ from $U_\delta$ uniformly for bounded small
+$\kappa$, by the smooth scaled chart including its radial solve.
+
+\newpage
+\section{A three-peak interval and absence of hidden symmetry}
+
+First put $\kappa=0$ and fix a sufficiently small $h>0$.
+Consider the seven distinct \emph{leading} crossing times of
+R-597. At each one, in the old leading units after multiplying
+$G$ by $d_h/(2a e^{g_2\tau})$, the new leading field is
+\[
+ F + h\,\frac{D(\tau)}{2a e^{g_2\tau}}(X+2Y+3Z)+O_K(h^2)
+\]
+up to a constant. The error is a change of the real slow
+coefficient. At $(1,-1,-1)$ the two vanishing negative
+angular curvatures acquire strictly negative signs, and at
+$(-1,1,1)$ strictly positive signs. Indeed the increments
+are the signed coordinate values times their positive tilt
+coefficients, to first order. Separate cosine convexity
+still excludes every noncorner. The other corner tests
+retain their strict exclusions or maxima. Thus there are
+exactly three peaks on a small closed interval about each
+of the seven times, with the intervals disjoint and away
+from the guaranteed cores.
+
+Now take $\kappa>0$ sufficiently small \emph{after} fixing
+$h$. By the angular compactness argument of section 2 these
+three-peak intervals persist. The tolerances may shrink with
+$h$. A comparable sine and cosine tilt at a degenerate point
+would not justify the argument.
+
+Let $z_j,w_j$ be the Fourier coefficients of $G$ at $e_j,2e_j$
+in the convention with basis $e^{i n\cdot\theta}$. As
+$\delta\to0+$ the former tend to
+$hjD(\tau)(1-i\kappa)/(2d_h)$ and the latter to positive
+real numbers by the unchanged slow shape and small correction.
+Thus uniformly in time
+\[
+ 0<|z_1|<|z_2|<|z_3|,\qquad
+ {\rm Im}(w_j\overline{z_j}^{\,2})>0 .
+\]
+The ordered moduli forbid permutations. The imaginary parts
+are unchanged by translations but reverse sign under reflection
+of the corresponding axis. With no signed linear part left
+except the identity, nonzero first harmonics exclude all
+nontrivial translations. Signed permutations and translations
+exhaust flat cubic torus isometries: a lifted orthogonal map
+preserving the integer lattice permutes its signed unit vectors.
+All strict tests persist for small $\delta$ and on a relative
+ball of radius $b_{K,h,\kappa}\delta$ around these corrected
+data, by uniform continuity in the scaled norm of section 2.
+
+\newpage
+\section{Devil's-advocate review and verification}
+
+\textbf{Does every asymmetric preparation recur?} No. Start
+instead at the R-597 control with no shell-8 input. Its
+secondary test is uniformly negative; the other corner
+exclusions and both primaries are strict. Apply sections 2,
+5 and 6 with the same small visible shell-1 perturbation and
+the reversal root near zero. This gives a relatively open
+fully asymmetric two-peak family at the same levels. It is
+not a perturbation inside the guaranteed recurrence ball.
+
+\textbf{What is robust?} Four separated intervals with both
+secondary peaks and positive relative prominence, not exact
+simultaneous birth or loss. Each secondary region is empty
+of maxima on intervening gaps. We do not count every possible
+event within the transition neighborhoods. Neither the
+occupied fraction nor the seven transition times are invariants.
+The shell-8 preparation is still inherited; the theorem neither
+creates that wave nor proves selection or long-time capture.
+
+\textbf{Evidence boundary.} The primary run replays the R-597
+interval checks and encloses the shell-1 visibility determinant
+and clock response. An independent 92-digit calculation uses
+the scalar energy Hessian and full matrix exponential. The
+Fourier fixture tests the sign rule, not simultaneous control
+of the sine and cosine amplitudes. Seven Lean identities cover
+algebra only. The uniform ball, pass deformation and order of
+small parameters are analytic arguments. External review of
+these steps is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-598 (C6-SPACETIME-SIGNATURE); T-055-GEO-007.
+Precise statement: sections 1-4 relative recurrence; 5-7
+  asymmetric open sets with split counts or no recurrence.
+Scope: each K >= 2, small matched RMS, one original doubling.
+Dependencies: P1, EXCH, R-593, R-595, R-596, R-597.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/geo007_asymmetry.py
+Expected output: GEO007: PASS (64 checks).
+Falsification gate: lost visibility, inconsistent matching,
+  missed pass, nonuniform transfer, extra peak on a core.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no physical cell, persistent defect,
+  universal law, spacetime, Pre-A, QFT, gravity or continuum.
+Next required action: only if separately authorized, test
+  dependence on initial oscillatory content at fixed levels.
+\end{verbatim}

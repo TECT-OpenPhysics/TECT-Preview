@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-polynomial-all-rung-onsite-energy-conjugation",
+      "branch": "close the quartic commutator ladder with a polynomial-in-rung bound on `K^(j/2)V(t)K^(-(j+1)/2)`",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-exp-000794-r-167-exact-second-weighted-energy-m"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "consequence": "No fixed polynomial separate-rung theorem can close the common-alpha gate in the nontrivial confining model. A viable replacement must estimate the complete product by linked-cluster/Volterra cancellation, use a heat/strip-loss analytic ideal without commuting growing powers through every bond, or prove a KMS-specific state-weighted theorem. This does not prove that the exact thermodynamic dynamics is absent.",
+        "evidence": "Let the positive confining onsite Hamiltonian have eigenpairs `k phi_m=epsilon_m phi_m`, and choose an excited level with real nonzero transition vector `m_(n,a)=<phi_n,q_a phi_0>`. On two sites, `K=k tensor 1+1 tensor k` and `V=-c sum_a q_a tensor q_a` give `b_n=c sum_a m_(n,a)^2>0`. A single matrix element proves `||K^(j/2)V K^(-(j+1)/2)|| >= b_n( epsilon_n/epsilon_0)^(j/2) /sqrt(2 epsilon_0)`. Onsite interaction-picture evolution commutes with `K`, so the norm is time independent. The exact rational fixture `K=diag(1,4)`, `V=[[0,1],[1,0]]` has norm `2^j`.",
+        "failure_mode": "Close the infinite quartic commutator ladder by proving a uniform bound `||K^(j/2)V(t)K^(-(j+1)/2)||<=C(j+1)^alpha` for some finite `alpha`, and then multiply these separate rung estimates inside the Dyson/Volterra series."
+      },
+      "detail_title": "separate graph rungs grow exponentially",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "every nonzero upward onsite spectral transition gives an exponential lower bound in `j`, uniform in interaction-picture time; the exact `K=diag(1,4)` swap fixture has norm `2^j`. Retain product-level Volterra, heat-loss or state-weighted routes that do not commute growing powers through each bond",
+      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-POLYNOMIAL-ALL-RUNG-ONSITE-ENERGY-CONJUGATION"
+    },
+    {
       "anchor": "ng-2026-08-10-pre-a-st8-q3lock-pointwise-os-gram-naive-label-embedding",
       "branch": "turn pointwise convergence of OS Gram forms into the literal quotient-label map `[F]_n -> [F]_0` or an injective complete-GNS embedding",
       "claim_ref_basis": {
@@ -2161,28 +2181,6 @@
       "kind": "audit",
       "summary": "hostile pre-release review found that draft Eq. (3.2) displayed `Tr(C6 Gamma_R C6*)` instead of the exact registered owner `Tr(P C6 Gamma_R C6* P)`; the note and verifier were repaired before release, with constants and theorem scope unchanged",
       "tag": "AUDIT-2026-08-02-A13-R146-OUTPUT-PROJECTION-OMISSION"
-    },
-    {
-      "anchor": "audit-2026-08-02-a13-r144-sextic-threshold-correction",
-      "branch": "require a separate sextic reserve after proving a positive source Hessian gap",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "R-144 Theorem 3.1 is corrected to a second conditional T-050 sufficient route: a cutoff/chart/refinement/control-uniform positive source Hessian/Feshbach gap, origin-force bound, and absolute anchor suffice, with no extra sextic reserve. The production hypotheses remain unproved, so T-050, A13, Nelson, and Sector A remain open. The false draft verdict is preserved by `EXP-000594` and `EXP-000600`; append-only correction records supersede those parts without rewriting history.",
-        "evidence": "The canonical T-050 gate in `claims/GATES.md` requires `epsilon_6<gamma/6`, with the A1 value `gamma/6=27/100`. Exact rational recomputation gives `3/20<27/100` and margin `27/100-3/20=3/25`. Independent hostile review found the mismatch before R-144 was release-gated; the corrected primary and standard-library certificates assert the canonical comparison directly.",
-        "failure_mode": "The pre-registration R-144 draft derived the source-Hessian bound with sextic loss `epsilon_6=3/20`, then compared that value with the stabilizer coefficient `3/20` and incorrectly required an additional positive sextic reserve before T-050."
-      },
-      "detail_title": "the draft Hessian route used the wrong sextic threshold",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "audit",
-      "summary": "the pre-registration R-144 draft compared `epsilon_6=3/20` with the stabilizer coefficient `3/20`, but the canonical T-050 threshold is `gamma/6=27/100`; the retained coefficient already has strict margin `3/25`",
-      "tag": "AUDIT-2026-08-02-A13-R144-SEXTIC-THRESHOLD-CORRECTION"
     }
   ],
   "kind": "negative_records",

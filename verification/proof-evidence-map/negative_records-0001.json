@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-13-geo007-paired-universality",
+      "branch": "T-055-GEO-007 asymmetric data",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "R-597 recurrences always have paired changes under small symmetry breaking, or every fully asymmetric matched preparation has such recurrences.",
+        "consequence": "Preserve relative open recurrence near R-597; do not infer synchronized timing, typicality or persistent cells.",
+        "evidence": "[R-598](../claims/C6-SPACETIME-SIGNATURE/notes/geo007-asymmetry-261213-v1.0.tex.txt) sections 5-7, [contract](../strategy/physical-candidates/T-055-GEO-007-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo007.json).",
+        "failure_mode": "A visible shell-1 tilt separates the corner signs near seven leading transition times. A second, sufficiently small sine displacement removes the remaining spatial symmetry while keeping three-peak intervals. Near the control without the shell-8 input there is a fully asymmetric nonrecurrent family."
+      },
+      "detail_title": "neither compulsory pairing nor universal recurrence",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Three peaks near transitions exclude mandatory pairing. Other matched asymmetric states do not recur.",
+      "tag": "NG-2026-12-13-GEO007-PAIRED-UNIVERSALITY"
+    },
+    {
       "anchor": "ng-2026-12-13-geo006-unbroken-peaks",
       "branch": "T-055-GEO-006 on R-596",
       "claim_ref_basis": {
@@ -1998,26 +2019,6 @@
       "kind": "no_go",
       "summary": "one `5m`-edge backbone-with-leaves animal has at least `(4m)!` legal histories, so the resulting positive majorant `(4m)!a^(5m)/Gamma(1+5m/2)` has log growth `(3/2)m log m+O(m)` and zero radius. Resum branches and repeated edges before taking norms; no dynamics nonexistence is inferred",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-RAW-ABSOLUTE-CONNECTED-HISTORY-ANIMAL-MAJORANT"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-polynomial-all-rung-onsite-energy-conjugation",
-      "branch": "close the quartic commutator ladder with a polynomial-in-rung bound on `K^(j/2)V(t)K^(-(j+1)/2)`",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-exp-000794-r-167-exact-second-weighted-energy-m"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "No fixed polynomial separate-rung theorem can close the common-alpha gate in the nontrivial confining model. A viable replacement must estimate the complete product by linked-cluster/Volterra cancellation, use a heat/strip-loss analytic ideal without commuting growing powers through every bond, or prove a KMS-specific state-weighted theorem. This does not prove that the exact thermodynamic dynamics is absent.",
-        "evidence": "Let the positive confining onsite Hamiltonian have eigenpairs `k phi_m=epsilon_m phi_m`, and choose an excited level with real nonzero transition vector `m_(n,a)=<phi_n,q_a phi_0>`. On two sites, `K=k tensor 1+1 tensor k` and `V=-c sum_a q_a tensor q_a` give `b_n=c sum_a m_(n,a)^2>0`. A single matrix element proves `||K^(j/2)V K^(-(j+1)/2)|| >= b_n( epsilon_n/epsilon_0)^(j/2) /sqrt(2 epsilon_0)`. Onsite interaction-picture evolution commutes with `K`, so the norm is time independent. The exact rational fixture `K=diag(1,4)`, `V=[[0,1],[1,0]]` has norm `2^j`.",
-        "failure_mode": "Close the infinite quartic commutator ladder by proving a uniform bound `||K^(j/2)V(t)K^(-(j+1)/2)||<=C(j+1)^alpha` for some finite `alpha`, and then multiply these separate rung estimates inside the Dyson/Volterra series."
-      },
-      "detail_title": "separate graph rungs grow exponentially",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "every nonzero upward onsite spectral transition gives an exponential lower bound in `j`, uniform in interaction-picture time; the exact `K=diag(1,4)` swap fixture has norm `2^j`. Retain product-level Volterra, heat-loss or state-weighted routes that do not commute growing powers through each bond",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-POLYNOMIAL-ALL-RUNG-ONSITE-ENERGY-CONJUGATION"
     }
   ],
   "kind": "negative_records",

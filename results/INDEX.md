@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**422 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**423 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-598`](../RESULTS-LEDGER.md#r-598) | Asymmetric peak recurrence and the limit of paired timing | See authority |
 | [`R-597`](../RESULTS-LEDGER.md#r-597) | Relative prominence and intermittent secondary density peaks | See authority |
 | [`R-596`](../RESULTS-LEDGER.md#r-596) | Peak stability, metric ties and periodic Voronoi incidence | See authority |
 | [`R-595`](../RESULTS-LEDGER.md#r-595) | Conditional density competition with two growing shells | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-576`](../RESULTS-LEDGER.md#r-576) | PAH-v2 maximal-path freezing in declared local clocks | See authority |
 | [`R-575`](../RESULTS-LEDGER.md#r-575) | PAH-v2 original-time displayed-readout freezing | See authority |
 | [`R-574`](../RESULTS-LEDGER.md#r-574) | PAH-v2 fixed-time original-Gibbs semigroup counterexample | See authority |
-| [`R-573`](../RESULTS-LEDGER.md#r-573) | PAH-v2 original fine-Gibbs generator counterexample | See authority |
 
 Search without loading the full ledger:
 

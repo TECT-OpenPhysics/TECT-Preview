@@ -545,3 +545,14 @@ vanishes with the seed. No inference beyond the right endpoint.
 See the [proof](notes/geo006-persistence-261213-v1.0.tex.txt)
 and [certificate](../../strategy/physical-candidates/T-055-GEO-006-result-v1.json).
 No physical interpretation or C6 or T-054 promotion.
+
+### R-598 / T-055-GEO-007: asymmetric recurrence, not paired timing
+
+For sufficiently small initial RMS delta at each fixed cutoff
+K >= 2, a relatively open ball of matched field data around
+R-597 retains four separated positive-prominence intervals.
+Fully asymmetric preparations can have three-peak intervals
+near transitions; a different asymmetric family keeps only
+the two primaries. See the [proof](notes/geo007-asymmetry-261213-v1.0.tex.txt)
+and [certificate](../../strategy/physical-candidates/T-055-GEO-007-result-v1.json).
+No inference of a generic basin, physical cells or tier change.

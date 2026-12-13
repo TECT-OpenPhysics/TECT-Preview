@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-07-27-a13-fibre-entropy-uniform-reserve",
+      "branch": "an action-gap-independent positive lower bound on triangular fibre entropy used as a standalone near-packet budget",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "Fibre entropy records kernel/revisit cost exactly but has no uniform positive lower bound. It cannot be spent as an independent uniform `H_N` budget; coupled use of the actual, possibly vanishing, fibre term is not excluded. Full source OVERLAP remains exactly the Nelson objective.",
+        "evidence": "The exact identity at `q=10/9` is `A=F*+(9/10)H(nu|nu*)+(9/10)Phi`. Over the temporally faithful source union, R-087 CORE supplies near minimisers of `F*`. Their nonnegative relative- entropy and fibre gaps therefore both converge to zero; quantitatively each is at most `(10/9)` times the action gap.",
+        "failure_mode": "Assume an action-gap-independent positive lower bound on the source fibre entropy and spend it as a standalone budget for the remaining signed rational/linear near packet on every dangerous branch."
+      },
+      "detail_title": "exact bookkeeping is noncoercive",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "the exact Gibbs-gap identity gives `A-F*=(9/10)(H(nu|nu*)+Phi)` and source-union near minimisers force both nonnegative gaps, including `Phi`, to zero; coupled use of the actual fibre term is not excluded",
+      "tag": "NG-2026-07-27-A13-FIBRE-ENTROPY-UNIFORM-RESERVE"
+    },
+    {
       "anchor": "ng-2026-07-27-a13-complete-owner-cross-row-schur-reserve",
       "branch": "use R-098 posterior superadditivity as an additional positive reserve after restoring the complete R-099 Schur square and matching payment owner",
       "claim_ref_basis": {
@@ -2198,27 +2220,6 @@
       "kind": "retraction",
       "summary": "the estimate took $\\|\\Sigma_2^{\\rm pd}\\|/\\Delta F_{\\rm margin}\\sim0.04$ …",
       "tag": "R-2026-06-09-res5-ca0-doublecount"
-    },
-    {
-      "anchor": "ng-2026-06-09-res5-bare-susceptibility-ratio",
-      "branch": "RES-5/GAP-2 closure via the BARE susceptibility-ratio bound (B1)",
-      "claim_ref_basis": {
-        "B1-RH-ENUM": "explicit_negative_event:20260609-res-5-susceptibility-ratio-bare-route-eliminate"
-      },
-      "claim_refs": [
-        "B1-RH-ENUM"
-      ],
-      "detail": {
-        "annotated_2026_06_09": "(res5-oneloop-loop-disentangling v1.0): the bare chi^(k)~int G^k are the condensate-expansion coefficients of the EXACT one-loop log-det (converges, peak node 0.574<1), NOT the loop expansion -- so the bare-ratio 9.05 does NOT bear on RES-5; RES-5 is the LOOP expansion (2-loop+, SC-SCOPE=two-loop). Framing conflation self-caught; residual corrected to the higher-loop difference.",
-        "consequence": "the elementary bare-ratio route is ELIMINATED; B1 T6 on {H-LAYER} UNAFFECTED (no claim withdrawn); the genuine residual is the COMMON-MODE-SUBTRACTED ratio $\\chi_{\\rm pd}^{(k+1)}/\\chi_{\\rm pd}^{(k)}$ (SC-SCOPE's ~4% n=3 is the subtracted, not bare, value) -- a strong-coupling research frontier.",
-        "evidence": "res5_susceptibility_ratio.py 4/4; res5-susceptibility-ratio-bareroute v1.0",
-        "failure_mode": "the bare Gaussian-sea ratio $\\chi^{(3)}/\\chi^{(2)}\\sim 4\\int G^3/\\int G^2 = 9.05 > 1/(2a_0)=5.23$, so $r_2(\\text{bare})=0.866>1/2$; bare ratios $\\int G^{n+1}/\\int G^n\\to1/\\hat r\\approx2.5$ (strong-coupling, growing)"
-      },
-      "detail_title": "RES-5/GAP-2 closure via the BARE susceptibility-ratio bound (B1)",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "the bare Gaussian-sea ratio …",
-      "tag": "NG-2026-06-09-res5-bare-susceptibility-ratio"
     }
   ],
   "kind": "negative_records",

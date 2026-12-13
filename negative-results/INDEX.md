@@ -5,12 +5,13 @@
 
 Authorities: `negative-results/registry.md`.
 
-**409 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 333 · retraction: 5
+**410 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 334 · retraction: 5
 
 Latest 25 records:
 
 | ID | Type | Tested route |
 |---|---|---|
+| [`NG-2026-12-13-GEO007-PAIRED-UNIVERSALITY`](registry.md#ng-2026-12-13-geo007-paired-universality) | no_go | T-055-GEO-007 asymmetric data |
 | [`NG-2026-12-13-GEO006-UNBROKEN-PEAKS`](registry.md#ng-2026-12-13-geo006-unbroken-peaks) | no_go | T-055-GEO-006 on R-596 |
 | [`NG-2026-12-13-GEO005-PEAK-PRESERVATION`](registry.md#ng-2026-12-13-geo005-peak-preservation) | no_go | T-055-GEO-005 over one doubling |
 | [`NG-2026-12-13-GEO004-EXACT-BCC`](registry.md#ng-2026-12-13-geo004-exact-bcc) | no_go | T-055-GEO-004 at matched initial contrast |
@@ -35,7 +36,6 @@ Latest 25 records:
 | [`AUDIT-2026-09-09-PAH-OMC-028-NONLINEAR-CLOSURE`](registry.md#audit-2026-09-09-pah-omc-028-nonlinear-closure) | audit | R-530 single-vector contraction to nonlinear form-Cauchy inference |
 | [`NG-2026-09-08-PAH-OMC-022-SOURCE-LEVEL-SEMIGROUP-WELLPOSEDNESS`](registry.md#ng-2026-09-08-pah-omc-022-source-level-semigroup-wellposedness) | no_go | original immutable PAH-001 stationary-semigroup proposition |
 | [`NG-2026-09-08-PAH-OMC-020-FINITE-SECOND-ORDER-SEMIGROUP-DEFECT`](registry.md#ng-2026-09-08-pah-omc-020-finite-second-order-semigroup-defect) | no_go | exponentiate the R-493 support-dependent first-order identity into the fixed-pair finite semigroup lift |
-| [`NG-2026-09-06-PAH-OMC-018-UNACCELERATED-RADIAL-NULLSPACE`](registry.md#ng-2026-09-06-pah-omc-018-unaccelerated-radial-nullspace) | no_go | infer surviving radial kinetics from the resolved counting state's static nondegeneracy at unchanged time scale |
 
 Search without loading the full registry:
 

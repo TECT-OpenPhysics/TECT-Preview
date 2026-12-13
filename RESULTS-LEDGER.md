@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-598](#r-598) | T-055-GEO-007 | Recurrence survives small symmetry breaking; paired timing and universality fail. |
 | [R-597](#r-597) | T-055-GEO-006 | Three complete secondary-peak episodes and one still active; positive relative saddle drops. |
 | [R-596](#r-596) | T-055-GEO-005 | Full-density BCC incidence persists locally; an exact trajectory changes from two peaks to four. |
 | [R-595](#r-595) | T-055-GEO-004 | Matched slow anisotropy breaks the exact BCC winner; a strict counterexample survives oscillatory modes. |
@@ -20945,6 +20946,20 @@ uninterrupted survival. See [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo006-p
 [certificate](strategy/physical-candidates/T-055-GEO-006-result-v1.json) and
 [obstruction](negative-results/registry.md#ng-2026-12-13-geo006-unbroken-peaks).
 No change to the model or mainline.
+
+<a id="r-598"></a>
+### R-598 -- Asymmetric peak recurrence and the limit of paired timing
+
+At each fixed K >= 2, all sufficiently small relative field
+perturbations on the R-597 levels keep four separated intervals
+longer than two with both secondary prominences above 0.000019
+times the initial RMS, and no secondary maxima on intervening
+gaps. Fully asymmetric open sets exhibit three-peak transition
+intervals. Other matched asymmetric preparations have no such
+recurrence. See [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo007-asymmetry-261213-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-GEO-007-result-v1.json) and
+[boundary](negative-results/registry.md#ng-2026-12-13-geo007-paired-universality).
+C6 T1 unchanged; no universal, physical or mainline inference.
 
 ## Notes on status
 

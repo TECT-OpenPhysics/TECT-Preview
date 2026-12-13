@@ -631,3 +631,18 @@ only to the same exact preparation and time window. Prove the
 global pass and time cover directly; independently reconstruct
 the angular Hessian, test alternate paths and the vanishing
 seed limit. No external theorem or priority claim.
+
+### 2026-12-13 -- T-055-GEO-007 / R-598: asymmetric recurrence
+
+Bounded search for parametric Morse stability, peak prominence,
+mountain passes and legacy transfer. [Cohen-Steiner, Edelsbrunner
+and Harer, Main Theorem](https://doi.org/10.1007/s00454-006-1276-5):
+continuous torus functions satisfy the domain condition;
+tameness is unassessed and unnecessary. NOT IMPORTED: diagram
+distance alone gives neither a labeled moving pass nor matched
+dynamics. No legacy source supplies these. Use R-597 away from
+its transition times, R-595 section 7 for the exact level
+corrections and R-593 for the shell blocks. Prove the local
+pass deformation, full-field control and asymmetric witnesses
+directly. Audit the signed Fourier invariant and cutoff order.
+No physical selection or originality claim.
