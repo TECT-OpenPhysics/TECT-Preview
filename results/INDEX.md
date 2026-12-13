@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**414 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**415 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-590`](../RESULTS-LEDGER.md#r-590) | Actual EXCH phases and the one-carrier remainder | See authority |
 | [`R-589`](../RESULTS-LEDGER.md#r-589) | Full Class-II difference and signed residual | See authority |
 | [`R-588`](../RESULTS-LEDGER.md#r-588) | Joint quadratic variation on the mixed mask | See authority |
 | [`R-587`](../RESULTS-LEDGER.md#r-587) | Duhamel variation on actual weak paths | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-568`](../RESULTS-LEDGER.md#r-568) | PAH-OMC-029 fixed-generator Markov uniqueness | See authority |
 | [`R-567`](../RESULTS-LEDGER.md#r-567) | PAH-OMC-028 nonlinear closure proof repair | See authority |
 | [`R-566`](../RESULTS-LEDGER.md#r-566) | PAH-OMC-026 cut-set to owner-packet sufficiency crosswalk | See authority |
-| [`R-565`](../RESULTS-LEDGER.md#r-565) | PAH-OMC-025 route-independent minimal owner cut-set | See authority |
 
 Search without loading the full ledger:
 

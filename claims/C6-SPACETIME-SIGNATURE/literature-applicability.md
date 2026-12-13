@@ -488,3 +488,19 @@ No further external or legacy theorem is imported. Independent
 checks cover the real-pairing sign, both floors, the zero mode,
 low-output weak increments and convolution before time restriction.
 The remaining signed band estimate in R-589 section 7 is UNPROVED.
+
+### EXCH-020
+
+R-590 uses the original forces and weak estimates of R-585,
+R-587 and R-589, with no transfer of free evolution to coefficients.
+Bourgain and Demeter, [The proof of the l2 decoupling conjecture](https://arxiv.org/pdf/1403.5335),
+v3, Theorem 2.2 and (9), pp. 4-5: use n=4 and p=10/3 on
+compact elliptic quartic graph patches away from zero. Separation
+1/K, parameter K^-2, ball radius comparable to K^2. Section 5
+checks periodic repetition, recentering and the exact lower-order
+phase on K^-2 windows. Section 6 pays for shorter windows by
+localization and interpolation. The epsilon loss is retained.
+Neither a uniform shifted slab bound nor nonlinear uniqueness
+follows from this import. Onodera [arXiv:2607.06301](https://arxiv.org/abs/2607.06301)
+is not used: one spatial dimension and higher regularity do not
+match the present three-dimensional H2 weak class.

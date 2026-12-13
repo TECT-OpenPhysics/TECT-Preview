@@ -1,0 +1,470 @@
+% Title: Actual EXCH coefficient phases and the one-carrier remainder
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-590; reduction only, absorption unresolved
+
+\section{Purpose and scope}
+
+Use R-589 throughout, including its two retained spatial sets,
+ordered jet labels, imaginary part and signs. Take two actual R-585
+limits, possibly with different initial data. Keep the side-16
+periodic three-torus, volume-normalized real pairing, exact rectangular
+$K,2K$ preparation, original proposed P1 functional and EXCH-001
+Hamiltonian, positive floors and dimensionless canonical time.
+Only the Fourier cutoff was removed. On a fixed window $[-T,T]$,
+$B$ controls the order $H^2$ and initial reservoir $L^\infty$ norms.
+Write $w,\eta$ for the order and reservoir differences,
+$e=(\|w\|_2^2+\|\eta\|_2^2)/2$. For either orientation of an
+interval $I$ from $s$ to $t$, put $E_I=\sup_I e$.
+
+\begin{theorem}
+For every $\delta>0$, with $\mathcal R$ exactly as in R-589
+section 6 and $\mathcal S$ specified in section 2 below,
+\[
+ \left|\int_s^t(\mathcal R-\mathcal S)\right|
+ \le \delta E_I+C_{B,\delta}|I| E_I,\qquad
+ \left|\int_s^t\mathcal S\right|
+ \le \delta E_I+C_{B,\delta}|I| E_I^{23/24}.
+\]
+No higher
+regularity of either solution is used.
+\end{theorem}
+
+The open target is $\int_s^t\mathcal R\le C_B e(s)+\theta E_I$
+for some $\theta<1$ uniformly on sufficiently short intervals.
+The first bound reduces this to the same test on $\mathcal S$
+(up to a change of strict fraction and length). The second bound
+does \emph{not} prove it. Section 8 gives one sufficient discrete
+estimate that need not be necessary.
+
+The word carrier here means an actual Fourier factor of the order
+field, not a new state, wave assumption or physical degree of freedom.
+We use no law for a composite coefficient other than that of its
+arguments.
+
+\newpage
+\section{The exact selection defining the remainder}
+
+For each retained ordered summand relabel the smaller difference
+mode as $j$ and the larger as $k$, carrying their jet labels along.
+Preserve both original ordered pairs, with no added copies at ties.
+Let $m=j+k$, $N\le|k|<2N$ dyadic,
+$H=N^{2/5}$, $h=2\pi/16$ and
+$\omega_p=Yh^4 |p|^4+Zh^2|p|^2$.
+Undo the time filter of R-589 first: its discarded primitive
+already satisfies the first type of bound by that note's section 6.
+Use the unfiltered expression on the actual interval, not an
+equation for clamped data.
+
+For each segment field $y=(\Psi^++\Psi^-)/2+\theta w$,
+$|\theta|\le1/2$, set $y_0=P_{|p|\le H}y$, $v=y-y_0$.
+A component of a jet coefficient before segment averaging is
+a sum of terms
+\[
+ A(y)\prod_{a=1}^{2-r}\partial_{i_a}y^{(a)},\qquad
+ r=\text{number of derivatives on the two differences},
+\]
+by R-589 section 3. Use real components, or equivalently expand
+them into complex and conjugate components with the original factors.
+All $A$ are smooth on the bounded range by the floors.
+
+Define $\mathcal S$ by the following deletions from this unfiltered
+sum, keeping its coefficients, segment integral and spatial tests.
+\begin{enumerate}
+\item If $r=2$, use only $DA(y_0)[v]$. If $r=1$, use only
+$A(y_0)\partial_i v$. Keep nothing for $r=0$.
+\item Retain only the nonconjugated order mode $\ell$ of $v$
+in those expressions. With $q$ the frequency of the remaining
+low coefficient, require
+\[
+ |q|\le H,\quad \ell=j+k-q,\quad
+ N/32\le|\ell|\le128N,\quad |j|>\sqrt N .
+\]
+\item Require $|\omega_j+\omega_k-\omega_\ell|\le N^{7/3}$.
+If the smaller difference mode carries a derivative require also
+$|j|>N^{7/8}$.
+\end{enumerate}
+The remaining jet multipliers are those of R-589:
+$-ihj_i$ or $-ihk_i$ for differentiated conjugate differences;
+the derivative on the retained background gives $ih\ell_i$.
+No Fourier factor is frozen.
+
+\newpage
+\section{Actual profiles and finite expansion}
+
+With hats denoting spatial Fourier coefficients put
+$U_p=e^{i\omega_p t}\widehat y_p$,
+$W_p=e^{i\omega_p t}\widehat w_p$ in complex coordinates.
+For almost every time, uniformly in the segment,
+\[
+ \|U\|_{H^2}+\|\dot U\|_2+\|\dot W\|_2\lesssim_B1,
+ \qquad \|W\|_2+\|\dot W\|_{H^{-2}}\lesssim_B\sqrt e.
+\]
+Indeed the segment is a fixed combination of the two actual paths.
+After rotation, each derivative is the rotated remaining force
+times $-i$ (or the corresponding linear combination). R-587
+section 2 bounds the individual forces in $L^2$ by expanding the
+divergence and using $H^2\subset L^\infty\cap W^{1,4}$.
+R-589 section 5 bounds the difference in $H^{-2}$, not
+Lipschitz in $L^2$. Thus each background factor of frequency $p$
+in the real expansion is either $e^{-i\omega_p t}U_p$ or
+$e^{i\omega_p t}\bar U_{-p}$. The two difference factors together
+carry $e^{i(\omega_j+\omega_k)t}$ times the conjugate profiles.
+This derives the phases without identifying a profile with its
+initial value.
+
+Expand $A$ at $y_0$ through degree 19 with integral remainder,
+and split the attached gradients into low and high.
+Since $\|\widehat v\|_1\lesssim_B H^{-1/2}$ by Cauchy,
+the remainder times up to two gradients has $L^2$ norm
+$O_B(H^{-10})$. The $\ell^1$ sum on $|m|\le4N$ costs at most
+$O_B(N^{3/2}H^{-10})$. Including the jets costs at most
+$O_B(N^{7/2}H^{-10}e)=O_B(N^{-1/2}e)$ even with deletions,
+by Cauchy on the two differences at each output.
+
+Each remaining product has $0\le n\le21$ high factors,
+and a low coefficient $A_0$ including $d$ low gradients.
+For $s=2,6$ it satisfies
+\[
+ \|A_0\|_{H^s}\lesssim_B H^{s-2+d},\qquad
+ \|\dot A_0\|_{H^2}\lesssim_B H^{4+d}.
+\]
+Indeed derivatives through order $s-2$ can be applied in the
+$H^2$ algebra, each costing $H$ on a low argument. Smooth
+composition costs a bounded constant before differentiating.
+For the time bound use $P_{\le H}\dot y$ in $H^2$ at cost
+$O_B(H^4)$ by R-589.
+
+\newpage
+\section{Extreme frequencies}
+
+All decompositions can first be taken on finite spatial sums of
+the actual fields. For any fixed $N$, the original and Taylor
+coefficients are limits of such products by $H^2$ convergence,
+including $L^4$ convergence of gradients at each time. The
+estimates below justify the ensuing sums. Bounded $N$ costs
+$C_{B,N_0}\int_I e$ and is implicit in all tail arguments.
+
+If all high factors have length below $N/32$ (including $n=0$),
+the original joint phase
+$\Phi=\omega_j+\omega_k+\sum_i\pm\omega_{p_i}$
+has size at least $cN^4$ for large $N$: even 21 subtracted
+quartics cannot cancel the largest one. This is also true
+for a single comparable background with plus sign.
+Integrate by parts once in this phase, using the actual profiles.
+Jet multipliers cost $O(N^{2-d})$ including differentiated
+high factors in these cases. Use the $\ell^1$ norms of $A_0$
+and of each high factor and Cauchy on the two differences for
+fixed coefficient indices. Before any derivative the spatial
+coefficient product without jets costs at most
+$C_B H^d H^{-n/2}$. Thus endpoints cost at most
+$C_B N^{-2}E_I$.
+
+Differentiating $A_0$ instead costs at most
+$C_B N^{-2}H^4 e$ in the integrand. A differentiated high
+profile has $\ell^1$ cost $O_B(N^{3/2})$ by the individual
+force estimate, giving $O_B(N^{-1/2}e)$. A differentiated
+difference costs $O_B(N^2\sqrt e)$ on this band. If $n>0$,
+the $H^{-1/2}$ gain on an undifferentiated background remains.
+If $n=0$, $q=m$ and the retained R-589 condition
+$|m|>N^{4/7}$ gives an $\ell^1$ gain $N^{-2/7}$ from the
+$H^2$ coefficient. Thus the interior costs sum.
+
+If the largest background length exceeds $128N$, let $L$
+be its dyadic scale. Unless a second factor has length at least
+$L/64$, momentum requires $|q|\gtrsim L$, since $|m|\le4N$
+and there are at most 20 other factors. The low coefficient
+tail in $\ell^1$ costs $C_B H^{4+d} L^{-9/2}$ by section 3.
+The leading factor costs $C_B L^{-1/2}$, all derivatives outside
+the low coefficient at most $C L^{2-d}$. The result is bounded
+by $C_B H^4 L^{-3} e$ and sums over both scales.
+
+\newpage
+\section{Short windows and the cost of modulation}
+
+Use scale $L=N$ when the largest background length is in
+$[N/32,128N]$ and the preceding $L$ otherwise.
+Use a smooth partition of unity by translates of a fixed
+compactly supported function of $L^2 t$, with bounded overlap
+and bounded support length in this variable. It is obtained
+by normalizing translates of a bump positive on $[-1,1]$.
+Keep the pieces supported inside $I$. On the two omitted edge
+strips of length $O(L^{-2})$, use direct bounds:
+for $L=N$ the leading background in $\ell^1$ saves $N^{-1/2}$
+against the two derivatives, giving $O_B(N^{-1/2}E_I)$ after
+integration; for $L\gg N$ the two large factors save $L^{-1}$
+giving $O_B(L^{-1}E_I)$. The latter sums even with the
+$O(\log L)$ choices of $N$. This works also on shorter intervals.
+All endpoint tails in this proof can thus be made arbitrarily
+small. Bounded scales always admit a direct length estimate.
+
+On each interior support interval $J$ of length comparable to
+$L^{-2}$ reflect the profile functions into a periodic interval
+of twice the length. For an array $V$ their Fourier coefficients
+$V_b$ in that interval satisfy, in any spatial Hilbert norm,
+\[
+ \sum_b\|V_b\|\lesssim
+ {\cal A}_J(V):=
+ \left(\mathop{\rm avg}_J(\|V\|^2+L^{-4}\|\dot V\|^2)\right)^{1/2}.
+\]
+The part with $|b|\ge P\ge1$ gains $P^{-1/2}$ by weighted
+Cauchy and Parseval. This is an exact representation on $J$,
+not a periodicity assumption on the flow.
+Thus a comparable background costs $C_B L^{-2}$ in $\ell^2$,
+an extra background of dyadic length $K\le128L$ costs
+$C_B K^{-1/2}$ in $\ell^1$ by counting frequencies, and $A_0$
+costs $C_B H^d$ in spatial $\ell^1$ with gain $H^{-1/2}$ for
+$|q|>H$ by section 3 ($H^4\le L^2$).
+Each difference on any subset of $|j|\le 2N$ costs
+$C_B(\mathop{\rm avg}_J e)^{1/2}$ in $\ell^2$.
+
+\newpage
+After this expansion and division by window length, the time
+cutoff gives a multiplier bounded by
+$C_M(1+|\Phi/L^2+\sigma|)^{-M}$ for every fixed $M$,
+where $\sigma$ is the signed sum of the integer temporal
+indices times a fixed constant. Translation of the window
+changes only constant phases. The spatial momentum relation
+is unchanged. To estimate these positive sums cover by unit
+slabs in $\Phi/L^2$ with rapidly decreasing weights.
+A slab at any center is bounded by a constant times a Gaussian
+centered there. Its Fourier representation reduces the unrestricted
+positive sum to an integral of a product of spatial waves with
+Gaussian time weight on scale $L^{-2}$. Indeed insert the Fourier
+integral of the Gaussian and impose momentum by spatial averaging;
+the center and any fixed shifts are characters of modulus one.
+Use absolute values \emph{after} these operations. Arbitrary
+spatial deletions are allowed by first enlarging positive sums.
+
+\paragraph{Precise imported estimate.}
+Use Bourgain and Demeter, \emph{The proof of the $\ell^2$
+decoupling conjecture}, arXiv:1403.5335v3,
+\url{https://arxiv.org/pdf/1403.5335}, Theorem 2.2 and (9),
+pp.~4--5. On a dyadic shell $|p|\asymp K$ the linear exponential
+sum with frequencies $(p,\pm\omega_p)$ has normalized
+$L^{10/3}_{t,x}$ norm $\lesssim_\epsilon K^\epsilon$ times
+the $\ell^2$ data norm on any interval of length $K^{-2}$.
+Indeed use the compact annulus graph $(\xi,|\xi|^4)$ in dimension
+four, with positive definite Hessian off zero, separation
+$1/K$, decoupling parameter $K^{-2}$ and ball radius comparable
+to $K^2$. In spatial coordinates of period $K$ and time coordinate
+proportional to $K^4t$, repeating space fills a comparable box;
+cover by boundedly many such balls. Frequencies on the graph
+are based on $\xi=p/K$. Reverse time for the other sign.
+After recentering, Taylor expansion of the quadratic phase
+costs a bounded exponential series since $K^2|t-t_0|=O(1)$.
+The same estimates hold for normalized Gaussian averages at
+that scale by summing translated windows. No epsilon-free
+periodic estimate is imported.
+
+\newpage
+\section{Payments on the larger bands}
+
+A difference on $|j|\asymp K\le 2N$ costs, in normalized
+$L^{5/2}$ of the exponential sum at scale $N^{-2}$, at most
+\[
+ C_\epsilon N^\epsilon
+ \min(K^{3/10},(N/K)^{3/10})
+\]
+times its data norm. Use spatial Bernstein for the first bound.
+For the second, localize the $10/3$ estimate from $K^{-2}$
+to $N^{-2}$ at cost $(N/K)^{3/5}$ up to a constant, and
+interpolate halfway with the exact normalized $L^2$ bound.
+Bounded modes are harmless. Summing dyadically costs at most
+$C_\epsilon N^{3/20+\epsilon}$. In what follows take
+$\epsilon=1/1000$ per wave.
+
+For $L\gg N$ the two comparable background factors are tested
+in $10/3$, and both differences in $5$ by spatial Bernstein.
+Including all derivatives and section 5 data costs, the bound
+per unit length divided by $\mathop{\rm avg}_J e$ is
+\[
+ C_B L^2 L^{-4+2\epsilon}N^{9/5}
+ \lesssim_B L^{-1/5+2\epsilon}.
+\]
+Here and below the ratio notation means a bound by the factor
+times the average, even at zero. Other background factors sum
+in $\ell^1$; assign all their derivatives the crude scale $O(L)$.
+Classify by the two largest bands with deterministic tie breaks;
+after taking positive majorants all order restrictions can be
+dropped within selected bands. There are boundedly many choices
+of comparable dyadic sizes relative to $L$.
+
+For $L=N$, use $10/3$ on a comparable background and on $k$,
+and $5/2$ on the other difference. The leading background
+pays the two derivatives, leaving at most
+$C_B N^\alpha$, $\alpha=3/20+3\epsilon$.
+A second high factor sums with gain
+$\sum_{K\gtrsim H} K^{-1/2}\lesssim H^{-1/2}=N^{-1/5}$,
+which more than pays this loss. For a single background the
+same gain applies when $|q|>H$. Each low gradient in the
+coefficient gives $H/N$ instead of one. This removes in
+particular every $r=0$ contribution. These bounds apply
+uniformly before segment integration.
+
+\newpage
+For the single remaining mixed phase, $|\Phi|>N^{7/3}$ costs
+a summable power too. Either one of the bounded number of
+temporal indices exceeds $c N^{1/3}$ in absolute value, costing
+an extra $N^{-1/6}$ by section 5, or the cutoff transform has
+arbitrary polynomial decay there. For the latter assertion
+choose $c$ small so $|\Phi/L^2+\sigma|>N^{1/3}/2$ and sum
+the rapidly decaying unit-slab weights. This also explains why
+the retained frequency test uses the actual high background,
+not the total coefficient frequency $m$.
+
+If the smaller difference carries a derivative, at $K\le N^{7/8}$
+there is the additional factor $K/N$. The second $5/2$ estimate
+now sums at cost $O_B(N^{3\epsilon-7/80})$. A final dyadic
+piece straddling the stated threshold is split by restriction.
+Only the undifferentiated smaller input needs the following
+extra argument.
+
+\section{Small input by a lattice cap estimate}
+
+Let $|j|\le\sqrt N$, $|k|,|\ell|\asymp N$,
+$\ell=j+k-q$. On any slab
+$|\omega_j+\omega_k-\omega_\ell-\lambda|\le N^2$
+with arbitrary real center $\lambda$, the positive convolution
+sum costs a constant times the three $\ell^2$ norms.
+Indeed $|\omega_j|\lesssim N^2$. For fixed $|k|^2$ there
+are boundedly many possible $|\ell|^2$ and conversely, since
+the large shell spacings are comparable to $N^2$.
+Group $k,\ell$ in cubes of side $\sqrt N$; their cubes are
+matched with bounded overlap up to translation by $-q$.
+
+It suffices on each pair of shells and cubes to use spatial
+Holder with exponents $2,4,4$, a character for $q$, and a
+uniform $L^4$ estimate on each spherical cap. Then sum by
+Cauchy over shell and cube pairs, leaving the full low norm.
+For the cap estimate subdivide into boundedly many pieces of
+diameter at most $\beta\sqrt N$, for a sufficiently small
+fixed $\beta>0$ depending only on comparability constants.
+
+\newpage
+Expand the fourth power integral of one piece. An additive
+quadruple is a parallelogram $p,p+h,p+d,p+h+d$ on a sphere
+and hence $h\cdot d=0$. Zero edges cost at most twice the fourth
+power of the data norm. Orient nonzero edges, swapping as needed,
+so the primitive integer vectors $v,u$ of $h,d$ satisfy $|v|\ge|u|$.
+Fix $p,h$. Since $2p\cdot d=-|d|^2$, and similarly for $h$,
+the unit directions of both edges have projection
+$O(\beta/\sqrt N)$ on $\widehat p$. Thus all candidate $u$
+are within angle $O(\beta/\sqrt N)$ of the line of $p\times v$,
+being perpendicular to $v$. Two such candidates satisfy
+\[
+ |u\times u'|\lesssim \beta |v|^2/\sqrt N
+                   \lesssim \beta^2 |v|.
+\]
+A nonzero cross product is an integer multiple of $v$, impossible
+for the fixed small $\beta$. One line allows only one nonzero
+$d$ by the sphere equation. Charge the four absolute amplitudes
+by the mean of squared products along the two opposite $h$ edges.
+The opposite edge enjoys the same multiplicity by reversing $d$.
+This proves the cap bound for arbitrary weights, without a
+divisor loss.
+
+\section{Summation and the missing estimate}
+
+On comparable high bands define the following sufficient test.
+For arbitrary nonnegative arrays $f,g,h$ require
+\[
+ \sum f_j g_k h_\ell\lesssim \|f\|_2\|g\|_2\|h\|_2
+\]
+uniformly for $\ell=j+k-q$, $|q|\le N^{2/5}$,
+$\sqrt N<|j|\le |k|$, $N\le|k|<2N$,
+$N/32\le|\ell|\le128N$ and
+\[
+ |\Phi|\le N^{7/3},\qquad
+ |\Phi-\lambda|\le N^2,\qquad
+ \Phi=\omega_j+\omega_k-\omega_\ell .
+\]
+The center $\lambda$ is arbitrary. Importantly, the low role
+$j$ is \emph{not} separately dyadically restricted. This
+sufficient test enlarges the R-589 spatial sets. Failure of
+this test need not refute the signed estimate.
+
+\newpage
+Here are details of the summation, including the conditional
+implication. For a uniform slab constant, as proved on the small
+input in section 7 or hypothetically on the rest, the normalized
+cost of an interior piece is bounded by
+\[
+ C_B\sqrt{E_I}\,
+ {\cal A}_J(W_{\sim N})\, N^2 {\cal A}_J(U_{\sim N})
+\]
+where the bands have fixed finite overlap across dyadic $N$,
+the smaller difference is bounded using all modes up to $2N$,
+and $U$ denotes the segment profile. Sum with weight $|J|$
+by Cauchy. Over all pieces and $N$,
+\[
+ \begin{aligned}
+ \sum |J| {\cal A}_J(W_{\sim N})^2
+ &\lesssim \int_I\sum_N
+ (\|W_{\sim N}\|_2^2+N^{-4}\|\dot W_{\sim N}\|_2^2)
+ \lesssim_B \int_I e,\\
+ \sum |J| N^4{\cal A}_J(U_{\sim N})^2
+ &\lesssim \int_I\sum_N
+ (N^4\|U_{\sim N}\|_2^2+\|\dot U_{\sim N}\|_2^2)
+ \lesssim_B |I|.
+ \end{aligned}
+\]
+This gives $C_B |I| E_I$. No sum of bandwise time suprema
+or uniform continuity in $H^2$ is used. This proves the
+first assertion without the hypothetical test. If the test
+holds the same argument applies to $\mathcal S$, so the desired
+estimate even holds with no initial term by first making the
+endpoint tails small and then shortening $I$.
+
+Unconditionally, section 6 gives the power $N^\alpha$ on
+$\mathcal S$. The cost of the higher difference in section 5
+is also $O_B(N^{-2})$ by the individual estimates in section 3.
+Taking the geometric mean with weights $1/12$ on this latter
+bound and $11/12$ on $O_B(\sqrt{E_I})$ costs
+$C_B N^{-1/6} E_I^{11/24}$. The other difference contributes
+$\sqrt{E_I}$. Thus $\alpha-1/6<0$ suffices for the second
+assertion. This loss in the distance exponent cannot be erased
+by choosing a fixed small time interval.
+
+\newpage
+\section{Devil's-advocate review}
+
+\begin{itemize}
+\item \textbf{Freezing a moving coefficient?} No. Even the
+low coefficient is differentiated or expanded in time. Reflection
+is only on an interior window; the true profile derivative includes
+the exchange force and the full nonlinear divergence.
+\item \textbf{Is a signed comparison lost?} The two-sided
+estimate is on the error of deletion. $\mathcal S$ itself retains
+the imaginary part, ordered labels, signs and amplitudes. Its
+instantaneous sum converges absolutely: at scale $N$ use
+$\ell^1$ on the background at cost $O_B(N^{-1/2})$, bounded
+$\ell^1$ on the low coefficient, and $O_B(N^{-2})$ on the
+higher difference in $\ell^2$, paying both jets. The bounds
+vanish when $E_I=0$.
+\item \textbf{Can a loss be hidden in the data?} No. The
+loss is in a difference that may be arbitrarily small, including
+for distinct initial values. Neither a lower bound on that
+difference nor equality of initial data enters the proof.
+\item \textbf{What is checked?} Exact algebra, exponents and
+limited lattice checks supplement the argument, not a formal
+proof of the analytic estimates. External review of the passage
+to actual paths, cap multiplicity and scale summation is invited.
+\end{itemize}
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-590 (C6-SPACETIME-SIGNATURE); EXCH-020.
+Precise statement: section 1; signed absorption remains open.
+Scope: two actual R-585 limits, fixed torus, finite time.
+Dependencies: R-585, R-587, R-589; Bourgain-Demeter (9).
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/exch020_band.py
+Expected output: EXCH020: PASS (partial checks).
+Falsification gate: wrong phase, invalid slab transfer, cap
+  multiplicity, window cost or divergent scale summation.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no uniqueness or physical conclusion.
+Next required action: test the uniform slab bound in section 8.
+\end{verbatim}

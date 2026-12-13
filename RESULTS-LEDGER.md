@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-590](#r-590) | Actual EXCH coefficient phases | One high order mode remains. Power 23/24 of supremum energy does not give signed absorption. |
 | [R-589](#r-589) | Full Class-II signed reduction | Actual R-585 difference energy reduced to one time-band estimate. All jets controlled on the R-588 mask. Not uniqueness. |
 | [R-588](#r-588) | Joint mixed Class-II variation | R-585 paths, R-586 mask, R-587 product: cutoff-independent quadratic L2 bound with interval-length gain. Not uniqueness. |
 | [R-587](#r-587) | Actual mixed Class-II profile variation | R-585 regularity suffices for cutoff-independent variation on the R-586 mask. No separated midpoint quadratic L2 bound; joint quadratic control open. |
@@ -20845,6 +20846,16 @@ shell counts, weak time shifts and a time primitive are used on
 different pieces. The [proof](claims/C6-SPACETIME-SIGNATURE/notes/vector-residual-261213-v1.0.tex.txt)
 and [certificate](strategy/physical-candidates/TECT-EXCH-019-result-v1.json) leave the one-sided
 band estimate open. No uniqueness or C6/T-054 promotion.
+
+### R-590 -- Actual EXCH phases and the one-carrier remainder
+
+For two actual R-585 limits, even with unequal data, put E = sup e
+on the testing interval. The oriented R-589 integral minus the
+section 2 mixed remainder costs at most delta E + C(B,delta)|I| E.
+The remainder itself costs at most delta E + C(B,delta)|I| E^(23/24).
+The [proof](claims/C6-SPACETIME-SIGNATURE/notes/one-carrier-261213-v1.0.tex.txt)
+and [certificate](strategy/physical-candidates/TECT-EXCH-020-result-v1.json)
+leave signed absorption open. No uniqueness or C6/T-054 promotion.
 
 ## Notes on status
 

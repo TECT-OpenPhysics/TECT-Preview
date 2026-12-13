@@ -454,3 +454,14 @@ remove further terms, leaving one signed temporal band integral.
 Only its stated one-sided estimate would close the short-interval
 argument. See the [certificate](../../strategy/physical-candidates/TECT-EXCH-019-result-v1.json).
 No uniqueness verdict, C6 tier change or T-054 promotion.
+
+### R-590 / EXCH-020: actual phases and one high order mode
+
+For unequal data as well, [sections 1-2](notes/one-carrier-261213-v1.0.tex.txt)
+remove all but a signed mixed term with one comparable order
+frequency. The error admits an arbitrarily small fraction of
+the supremum distance energy plus a length times that energy.
+The remaining length term has power 23/24 of the energy, not 1.
+The [certificate](../../strategy/physical-candidates/TECT-EXCH-020-result-v1.json)
+records HOLD_FOR_EVIDENCE on uniform absorption. No actual-path
+counterexample, uniqueness, C6 tier change or T-054 promotion.

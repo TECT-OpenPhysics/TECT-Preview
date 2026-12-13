@@ -58,13 +58,13 @@ flowchart LR
 |---|---:|---|
 | Status cards | 49 | 48 active; 1 refuted |
 | Reference-only interface pointers | 1 | External locators only; no claim, gate, obligation, or theorem authority |
-| Reusable result records | 414 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
+| Reusable result records | 415 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
 | Negative/audit records | 404 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
-| Proof explorations | 1869 | Route decisions: advanced 1357, failed 268, inconclusive 177, parked 67; non-tier-bearing |
-| Accepted chronological events | 1149 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
+| Proof explorations | 1870 | Route decisions: advanced 1358, failed 268, inconclusive 177, parked 67; non-tier-bearing |
+| Accepted chronological events | 1150 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
 | Tasks | 109 | 19 live; 90 completed |
 | Current route gates | 18 | 15 claim-card gates plus live-task child targets, deduplicated |
-| Proof evidence inventory | 443 lineage notes / 424 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3208 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
+| Proof evidence inventory | 444 lineage notes / 425 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3209 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
 
 ## Coverage diagnostics
 
@@ -76,7 +76,7 @@ These are visible migration or metadata debts, not silently dropped records.
 | Historical/superseded notes without sibling PDF | 19 | Paths remain in machine inventory; current-note PDF enforcement is unchanged |
 | Grandfathered notes with incomplete standard footer | 118 | Kept visible; notes first issued on/after 2026-07-24 fail the map gate if any mandatory footer label is absent |
 | Claim cards listing a gate whose registered status begins `CLOSED` | 0 | Exposed as reconciliation debt; the map does not silently flip claim cards |
-| Claim-unbound reusable results / negative records | 154 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
+| Claim-unbound reusable results / negative records | 155 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
 | Completed-task references to retired gate identifiers | 5 | Preserved as `historical_gate_reference` nodes anchored to `todo/todo.json`, never mislinked to the current gate registry |
 | Changelog tokens that are not current claim-card IDs | 480 | Preserved in event metadata but never promoted to claim edges; many are historical proof-unit IDs from the legacy extractor |
 | Changelog negative tags absent from the indexed registry | 4 | Preserved as historical event text, rendered without a false registry anchor, and excluded from negative graph edges |
@@ -28501,6 +28501,21 @@ This table is a review aid, not a substitute for the live TODO order.
 - **Formal authorities:** [R-589](../RESULTS-LEDGER.md#r-589), `event:20261213-r-589-exch-019-reduce-the-full-class-ii-differe`
 - **Located evidence:** [`strategy/physical-candidates/TECT-EXCH-019-result-v1.json`](../strategy/physical-candidates/TECT-EXCH-019-result-v1.json) (residual); [`claims/C6-SPACETIME-SIGNATURE/notes/vector-residual-261213-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/vector-residual-261213-v1.0.tex.txt) (The-single-residual-and-its-temporal-band); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch019.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch019.json) (powers); [`verification/lean/Tect/ExchangeResidual.lean`](../verification/lean/Tect/ExchangeResidual.lean) (primitive_gain); [`claims/C6-SPACETIME-SIGNATURE/literature-applicability.md`](../claims/C6-SPACETIME-SIGNATURE/literature-applicability.md) (EXCH-019); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-008)
 
+<a id="exp-001870"></a>
+#### EXP-001870 — EXCH-020: actual coefficient phases reduced to one mixed order mode; absorption open
+
+- **Review metadata:** reviewed 2026-12-13; recorded 2026-12-13T09:22:24Z; `contemporaneous`; verdict **advanced**.
+- **Structured scope:** claim [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md); gate [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze); task `T-054`.
+- **Question:** For two actual R-585 limits, allowing unequal initial data, does the oriented integral of R-589 section 6 satisfy integral_s^t R <= C_B e(s)+theta E_I uniformly on short intervals, theta<1?
+- **Finite checks:** (1) IDEA-008: audit the exact exchange force in the rotated profile. Input delta: moving nonlinear backgrounds on short windows. Use for normalization only; defer a physical interpretation until a separately approved state and time bridge. (2) Undo the time filter by R-589's off-band primitive. For the segment order y rotate U=exp(i omega t)y_hat and the order difference W likewise. The equations bound U in H2, its profile derivative in L2, and the difference profile derivative in H^-2 by C_B sqrt(e). Expand smooth coefficient factors around y_(<=H) through degree 19 with integral remainder, H=N^(2/5). The real factors contribute signed original quartic-plus-quadratic phases and moving profiles, not free waves. Reflect profiles on interior windows of length comparable to L^-2, retaining derivatives, and bound both edge strips directly. No time change. (3) Transfer positive shifted slabs by Gaussian averaging and Bourgain-Demeter arXiv:1403.5335v3 Theorem 2.2 (9) on elliptic annuli. Oriented primitive edges bound the L4 cap constant when the smaller input is at most sqrt(N). Sum high profiles by time-integrated square sums. Above that threshold a cost N^(3/20+3/1000) is paid by interpolation of the higher difference with its individual bound, losing distance power. (4) 27 exact checks including the R-589 replay, actual profile rotation, both signs, regularized reciprocal, finite oriented rectangle stress and rational margins. Nine partial Lean identities. Three independent hostile reads covering source and extreme bands, modulation transfer and exponents, cap and summation. Zero-edge union clarified. Eleven rendered pages inspected. No external review or formalized PDE proof.
+- **Finding:** With e=(||w||_2^2+||eta||_2^2)/2 and E_I=sup_I e, for every delta>0: |integral_s^t (R-S)| <= delta E_I + C(B,delta)|I| E_I, and |integral_s^t S| <= delta E_I + C(B,delta)|I| E_I^(23/24). Only the first has quadratic distance scaling. Neither an absorption proof nor an actual-path counterexample. Signed absorption: HOLD_FOR_EVIDENCE.
+- **Decision reason:** R-590 section 2: keep R-589 spatial tests, both ordered labels, segment average and Im. For N<=|k|<2N, |j|<=|k|, only DA(y_low)[v] with two differentiated differences or A(y_low) times a derivative of v with one. The single unconjugated high order mode ell=j+k-q has N/32<=|ell|<=128N, |q|<=H. Require |j|>sqrt(N), also |j|>N^(7/8) if differentiated, and |Phi|=|omega_j+omega_k-omega_ell|<=N^(7/3).
+- **Boundary:** No proof or disproof of uniqueness, universal optimality of the cuts, arbitrary-data stability, finite projected reservoir pointwise control, energy equality, whole-sequence convergence, physical dynamics, Pre-A, spacetime, QFT, gravity, continuum or TOE. R-587 separated obstruction stands. C6 T1 and T-054 unchanged. One sufficient test is a uniform l2 x l2 x l2 positive bound for the combined j range on the shifted |Phi-lambda|<=N^2 slabs of section 8, all real centers. Failure need not disprove signed absorption. The factor E_I^(-1/24) in the current relative bound diverges at small distance; e(s) need not control E_I a priori.
+- **Next / revisit condition:** Test the single uniform shifted-slab inequality of section 8 across all smaller-input scales together. Only an actual solution pair can refute the signed target. No automatic successor.
+- **Related explorations:** continues [EXP-001869](#exp-001869)
+- **Formal authorities:** [R-590](../RESULTS-LEDGER.md#r-590), `event:20261213-r-590-exch-020-isolate-one-mixed-order-mode-on`
+- **Located evidence:** [`strategy/physical-candidates/TECT-EXCH-020-result-v1.json`](../strategy/physical-candidates/TECT-EXCH-020-result-v1.json) (residual); [`claims/C6-SPACETIME-SIGNATURE/notes/one-carrier-261213-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/one-carrier-261213-v1.0.tex.txt) (Summation-and-the-missing-estimate); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch020.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch020.json) (powers); [`verification/lean/Tect/ExchangeBand.lean`](../verification/lean/Tect/ExchangeBand.lean) (distance_exponent); [`claims/C6-SPACETIME-SIGNATURE/literature-applicability.md`](../claims/C6-SPACETIME-SIGNATURE/literature-applicability.md) (EXCH-020); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-008)
+
 
 ## Claim evidence matrix
 
@@ -28555,7 +28570,7 @@ canonical registries; a dash means no unambiguous registry link, not proof absen
 | [C3-EP](../claims/C3-EP/claim.md)<br/>Equivalence principle via Fermi-frame ODE lemma | T6 / ACTIVE | ANALYTIC | [LINEAGE](../claims/C3-EP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824) | - | - | - |
 | [C4-GRAVITY-1LOOP](../claims/C4-GRAVITY-1LOOP/claim.md)<br/>Gravity sector closure at 1-loop | T5 / ACTIVE | ANALYTIC, EXECUTED | [LINEAGE](../claims/C4-GRAVITY-1LOOP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824), [EXP-000859](#exp-000859), +1 | [SCHEME-2LOOP](../claims/GATES.md#scheme-2loop) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
 | [C5-NEWTON-G](../claims/C5-NEWTON-G/claim.md)<br/>Newton-constant relation (T6/T7-SPLIT management) | T6 / ACTIVE | ANALYTIC, MATCHED | [LINEAGE](../claims/C5-NEWTON-G/LINEAGE.md) (0 notes; 0 runs) | - | [R-2026-legacy-newtonG-label](../negative-results/registry.md#r-2026-legacy-newtong-label) | [EXP-000859](#exp-000859), [EXP-000863](#exp-000863) | [GAP-3](../claims/GATES.md#gap-3), [PRED-G-FREEZE](../claims/GATES.md#pred-g-freeze) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
-| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (47 notes; 2446 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-13-EXCH017-SPLIT-PROFILE](../negative-results/registry.md#ng-2026-12-13-exch017-split-profile), [NG-2026-12-13-EXCH015-GLOBAL-TWO-HIGH-TAIL](../negative-results/registry.md#ng-2026-12-13-exch015-global-two-high-tail), +146 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +916 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-589 EXCH-019: reduce the full Class-II difference to a signed band] - 2026-12-13 | - |
+| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (48 notes; 2447 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-13-EXCH017-SPLIT-PROFILE](../negative-results/registry.md#ng-2026-12-13-exch017-split-profile), [NG-2026-12-13-EXCH015-GLOBAL-TWO-HIGH-TAIL](../negative-results/registry.md#ng-2026-12-13-exch015-global-two-high-tail), +146 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +917 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-590 EXCH-020: isolate one mixed order mode on actual paths] - 2026-12-13 | - |
 
 ### Sector D
 
@@ -28594,6 +28609,7 @@ entries are no-go lemmas, partial reductions, or conditional consolidations.
 
 | Result | Host claim(s) / same-event route history | Core verified content | Honest boundary |
 |---|---|---|---|
+| [R-590](../RESULTS-LEDGER.md#r-590) Actual EXCH coefficient phases | - | One high order mode remains. Power 23/24 of supremum energy does not give signed absorption. | See the detailed result record. |
 | [R-589](../RESULTS-LEDGER.md#r-589) Full Class-II signed reduction | - | Actual R-585 difference energy reduced to one time-band estimate. All jets controlled on the R-588 mask. Not uniqueness. | See the detailed result record. |
 | [R-588](../RESULTS-LEDGER.md#r-588) Joint mixed Class-II variation | - | R-585 paths, R-586 mask, R-587 product: cutoff-independent quadratic L2 bound with interval-length gain. Not uniqueness. | See the detailed result record. |
 | [R-587](../RESULTS-LEDGER.md#r-587) Actual mixed Class-II profile variation | -; same event: [NG-2026-12-13-EXCH017-SPLIT-PROFILE](../negative-results/registry.md#ng-2026-12-13-exch017-split-profile) | R-585 regularity suffices for cutoff-independent variation on the R-586 mask. No separated midpoint quadratic L2 bound; joint quadratic control open. | See the detailed result record. |
@@ -29433,6 +29449,7 @@ The newest 20 entries are shown here. All accepted events, including their notes
 
 | Date | Accepted change | Claims | Negative-result links |
 |---|---|---|---|
+| 2026-12-13 | [R-590 EXCH-020: isolate one mixed order mode on actual paths] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-13 | [R-589 EXCH-019: reduce the full Class-II difference to a signed band] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-13 | [R-588 EXCH-018B: joint quadratic variation through small input ratios] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-13 | [EXCH-018: joint variation on comparable radii; low ratio unresolved] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
@@ -29452,7 +29469,6 @@ The newest 20 entries are shown here. All accepted events, including their notes
 | 2026-11-15 | [C6 EXCH005: bounded new native analyzer intake and evidence hold] - 2026-11-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-11-13 | [C6 EXCH004: native pair-readout calibration and unused-response hold] - 2026-11-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-11-12 | [C6 R580: phase-sensitive conserved exchange and physical state bridge hold] - 2026-11-12 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
-| 2026-11-12 | [Verification: emit generated dossiers as explicit UTF8 LF] - 2026-11-12 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 
 ## Coverage and maintenance contract
 

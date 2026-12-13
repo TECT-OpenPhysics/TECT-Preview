@@ -1,0 +1,40 @@
+{
+  "id": "TECT-EXCH-020-RESULT-v1",
+  "date": "2026-12-13",
+  "classification": "auxiliary_support",
+  "result_id": "R-590",
+  "exploration_id": "EXP-001870",
+  "overall_verdict": "HOLD_FOR_EVIDENCE",
+  "partial_result": "ACTUAL_PHASE_AND_ONE_CARRIER_REDUCTION",
+  "uniqueness": "HOLD_FOR_EVIDENCE",
+  "question": "For two actual R-585 limits, allowing unequal initial data, does the oriented integral of R-589 section 6 satisfy integral_s^t R <= C_B e(s)+theta E_I uniformly on short intervals, theta<1?",
+  "statement": "With e=(||w||_2^2+||eta||_2^2)/2 and E_I=sup_I e, for every delta>0: |integral_s^t (R-S)| <= delta E_I + C(B,delta)|I| E_I, and |integral_s^t S| <= delta E_I + C(B,delta)|I| E_I^(23/24). Only the first has quadratic distance scaling. Neither an absorption proof nor an actual-path counterexample.",
+  "scope": "Actual R-585 weak limits, order in C H^(15/8) bounded in H2, reservoir in C L4 from bounded initial reservoir data. Fixed periodic side 16 in 3D, volume-normalized real pairing, finite window, dimensionless canonical EXCH-001 time, original P1 functional and K/2K preparation. No positive lower bound on the order amplitude. No projected reservoir L-infinity assumption.",
+  "phases": "Undo the time filter by R-589's off-band primitive. For the segment order y rotate U=exp(i omega t)y_hat and the order difference W likewise. The equations bound U in H2, its profile derivative in L2, and the difference profile derivative in H^-2 by C_B sqrt(e). Expand smooth coefficient factors around y_(<=H) through degree 19 with integral remainder, H=N^(2/5). The real factors contribute signed original quartic-plus-quadratic phases and moving profiles, not free waves. Reflect profiles on interior windows of length comparable to L^-2, retaining derivatives, and bound both edge strips directly. No time change.",
+  "residual": "R-590 section 2: keep R-589 spatial tests, both ordered labels, segment average and Im. For N<=|k|<2N, |j|<=|k|, only DA(y_low)[v] with two differentiated differences or A(y_low) times a derivative of v with one. The single unconjugated high order mode ell=j+k-q has N/32<=|ell|<=128N, |q|<=H. Require |j|>sqrt(N), also |j|>N^(7/8) if differentiated, and |Phi|=|omega_j+omega_k-omega_ell|<=N^(7/3).",
+  "method": "Transfer positive shifted slabs by Gaussian averaging and Bourgain-Demeter arXiv:1403.5335v3 Theorem 2.2 (9) on elliptic annuli. Oriented primitive edges bound the L4 cap constant when the smaller input is at most sqrt(N). Sum high profiles by time-integrated square sums. Above that threshold a cost N^(3/20+3/1000) is paid by interpolation of the higher difference with its individual bound, losing distance power.",
+  "missing_estimate": "One sufficient test is a uniform l2 x l2 x l2 positive bound for the combined j range on the shifted |Phi-lambda|<=N^2 slabs of section 8, all real centers. Failure need not disprove signed absorption. The factor E_I^(-1/24) in the current relative bound diverges at small distance; e(s) need not control E_I a priori.",
+  "evidence_grade": [
+    "ANALYTIC",
+    "INHERITED",
+    "EXACT",
+    "EXECUTED",
+    "CONDITIONAL"
+  ],
+  "evidence_sha256": {
+    "claims/C6-SPACETIME-SIGNATURE/notes/one-carrier-261213-v1.0.tex.txt": "f0685adbcb545f461e3ac18d850e280e1f425d094ce80ae51e35bbcd6c46b914",
+    "claims/C6-SPACETIME-SIGNATURE/notes/one-carrier-261213-v1.0.pdf": "7b4938747e8cd18125c31e19b4b8926ac9af994c3c9a4021735ffc515050d668",
+    "verification/scripts/exch020_band.py": "e40370e0226837cbb8bacda0b7b58b6a027fe2a8bc7ca742b6ad497deddc632f",
+    "verification/lean/Tect/ExchangeBand.lean": "f788f3e1aa3dd0396812d87f404e9f059d0532a8a868290a3e0e4a28ff7bc0e1",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch020.json": "ae76c1d408e1abf2afff23b34bf641cd4e77905717236d7ffee5d5be706ff770",
+    "strategy/physical-candidates/TECT-EXCH-019-result-v1.json": "89fa3085bb9da1a864c7503293a1cfe4bdc55056aea6aa14e2e811e7c5314dab",
+    "claims/C6-SPACETIME-SIGNATURE/notes/vector-residual-261213-v1.0.tex.txt": "be2ef1f80d6f910410c6a8cb1ca11b0cfd1227cc708e471c39cc3e829a90e410"
+  },
+  "verification": "27 exact checks including the R-589 replay, actual profile rotation, both signs, regularized reciprocal, finite oriented rectangle stress and rational margins. Nine partial Lean identities. Three independent hostile reads covering source and extreme bands, modulation transfer and exponents, cap and summation. Zero-edge union clarified. Eleven rendered pages inspected. No external review or formalized PDE proof.",
+  "reproduce": "python -B -X utf8 verification/scripts/exch020_band.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/exch020_band.py --lean-cache verification/lean/.lake/packages",
+  "expected": "EXCH020: PASS",
+  "falsifier": "Incorrect source signs, lost Taylor or derivative term, invalid time or cap estimate, nonsummable error or actual violation of the two section 1 bounds.",
+  "next_action": "Test the single uniform shifted-slab inequality of section 8 across all smaller-input scales together. Only an actual solution pair can refute the signed target. No automatic successor.",
+  "non_claims": "No proof or disproof of uniqueness, universal optimality of the cuts, arbitrary-data stability, finite projected reservoir pointwise control, energy equality, whole-sequence convergence, physical dynamics, Pre-A, spacetime, QFT, gravity, continuum or TOE. R-587 separated obstruction stands. C6 T1 and T-054 unchanged."
+}
