@@ -494,3 +494,17 @@ and [certificate](../../strategy/physical-candidates/T-055-GEO-002-result-v1.jso
 contrast scale at the reference energy does not supply a uniform
 width above it. Equal fastest rates allow competing shapes. No
 spontaneous departure from exact uniformity, B3 revival or C6 change.
+
+### R-594 / T-055-GEO-003: nonlinear preference without a universal crystal
+
+At the R-593 homogeneous energy, the full order-density RMS after
+one linear doubling time has a unique maximizing shell shape up
+to translation on the fastest family for small matched initial RMS.
+Its peaks are body-centered. Nearby nonsymmetric shapes are steered
+more than by a linear control on identical data. The first small
+exit still records the initial direction. See the
+[proof](notes/geo003-competition-261213-v1.0.tex.txt) and
+[certificate](../../strategy/physical-candidates/T-055-GEO-003-result-v1.json).
+No irreversible ordering, B3 revival, physical identification or
+C6 tier change. The regular-volume recurrence proof does not
+determine the generic late fate of fastest trajectories.

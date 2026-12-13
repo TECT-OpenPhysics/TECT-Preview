@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**418 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**419 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-594`](../RESULTS-LEDGER.md#r-594) | Local nonlinear density competition at equal initial contrast | See authority |
 | [`R-593`](../RESULTS-LEDGER.md#r-593) | Nonlinear density growth at fixed energy and charge | See authority |
 | [`R-592`](../RESULTS-LEDGER.md#r-592) | Invariant rigidity of the fixed-charge EXCH minimum | See authority |
 | [`R-591`](../RESULTS-LEDGER.md#r-591) | Shifted EXCH slabs across smaller inputs | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-572`](../RESULTS-LEDGER.md#r-572) | PAH-v2 full-cylinder sup generator counterexample | See authority |
 | [`R-571`](../RESULTS-LEDGER.md#r-571) | PAH-v2 full comparison-definition admission | See authority |
 | [`R-570`](../RESULTS-LEDGER.md#r-570) | PAH-v2 labelled finite operator consistency | See authority |
-| [`R-569`](../RESULTS-LEDGER.md#r-569) | PAH-OMC-030 finite-strip to minimal Markov bridge | See authority |
 
 Search without loading the full ledger:
 

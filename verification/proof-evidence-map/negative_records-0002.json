@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-fixed-s-coefficientwise-first-passage-branch-response",
+      "branch": "bound every fixed-order first-passage branch/repeat response in the same finite graph power before resumming the exact bond subflow",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-exp-000798-r-167-v1-2-modular-cutoff-and-unitar"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "consequence": "The fixed-`s` coefficientwise first-passage gate is closed negatively as stated; this is not a dynamics no-go. On a tree the unique-path sequential-activation Duhamel formula survives. A square leaves an alternate path after one chosen backbone is removed, so a general lattice needs an all-bond unitary Trotter construction or a cut/forest resummation.",
+        "evidence": "For one component, let `V_j=-c q_0q_j` and `W_0(a)=exp(-ia p_0/hbar)`. The CCR and commutativity of all bond multipliers give `ad_(V_m)...ad_(V_1)W_0=(-ca)^m(prod_j q_j)W_0`; all `m!` orderings have the same sign. One repeated edge similarly gives `ad_V^nW_0=(-ca)^nq_y^nW_0`. On translated product bumps, `||A^s psi_R||=O(R^(4s))` while the displayed commutator is bounded below by `const R^m`. Hence both one-sided graph operators are unbounded for `m>4s`: the first failures are `m=3` at `s=1/2` and `m=4` at `s=3/4`, both within a degree-six lattice star. In contrast, the complete star subflow is exactly `exp[-icat sum_jq_j/hbar]W_0(a)`, a unitary.",
+        "failure_mode": "Keep one finite graph exponent `s` and bound every raw fixed-order branch or repeated-edge commutator before summing the exact bond subflow. This is the literal response target left by R-167 v1.1."
+      },
+      "detail_title": "fixed graph power cannot absorb raw branches or repeats",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "exact star commutators grow as a product of one leaf coordinate per branch, so three leaves defeat `s=1/2` and four defeat `s=3/4`; repeated edges do the same. The full star nevertheless resums to a unitary phase. Retain the unique-path tree theorem and replace the false coefficient target by all-bond unitary Trotter or cut/forest resummation",
+      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FIXED-S-COEFFICIENTWISE-FIRST-PASSAGE-BRANCH-RESPONSE"
+    },
+    {
       "anchor": "ng-2026-08-10-pre-a-st8-q3lock-fixed-beta-envelope-automatic-cross-beta-gluing",
       "branch": "infer one beta-independent dynamics merely from separately valid fixed-beta OS/KMS envelopes",
       "claim_ref_basis": {
@@ -2169,29 +2189,6 @@
       "kind": "audit",
       "summary": "R-129 remains valid but nonsharp for T-050: after subtracting the one-use stabilizers, `Vren=a_pi-T_pi`, so the direct thresholds are `eta<5/11`, `zeta<27/100`, with exact extra headroom `1/220` and `3/25`",
       "tag": "AUDIT-2026-08-02-A13-R129-TRACE-EXCESS-ACCEPTANCE-WINDOW"
-    },
-    {
-      "anchor": "ng-2026-07-31-a13-wedge-only-future-telescope",
-      "branch": "obtain a terminal-minus-prefix future identity after retaining only a moving insertion-dependent wedge mask",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "This rejects a wedge-only endpoint telescope and separate payment of the positive far square. It does not reject the complete signed future terminal-minus-prefix identity, a direct estimate of that complete owner, or a future decomposition supplied with an independently proved bound for its internal variation and near cross.",
-        "evidence": "R-139 proof-note Section 6; independent alternating-mask and coherent far/near fixtures in both R-139 executables.",
-        "failure_mode": "Apply the complete signed future endpoint telescope only to the insertion-dependent wedge cells and infer that the masked sum depends solely on terminal and prefix endpoints. For scalar endpoint coordinates `K_e` and masks `chi_e`, exact discrete summation by parts gives `sum_(e=a)^N chi_e(K_e-K_(e-1))` `=chi_N K_N-chi_a K_(a-1)+sum_(e=a)^(N-1)(chi_e-chi_(e+1))K_e`. Only a constant complete-future mask removes the internal variation. If `K_e` alternates between zero and one and `chi_e` selects the positive increments, the masked sum grows with the number of insertions although the terminal endpoint returns to its initial value. Independently, coherent vectors `y_F=u`, `y_N=-u` have zero complete half-energy, positive far square `||u||^2/2`, and cancelling near cross owner `-||u||^2/2`.",
-        "revisit_condition": "Revisit a masked split only after proving that the production mask is constant along the endpoint sequence or after controlling the exact variation term together with its once-owned near/forest companion."
-      },
-      "detail_title": "a moving wedge mask leaves internal endpoint variation",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "discrete summation by parts leaves the internal variation `sum_e(chi_e-chi_(e+1))K_e`; alternating endpoints make this term grow while the terminal difference is zero, and a coherent far/near fixture exposes the same cancellation double-spend",
-      "tag": "NG-2026-07-31-A13-WEDGE-ONLY-FUTURE-TELESCOPE"
     }
   ],
   "kind": "negative_records",

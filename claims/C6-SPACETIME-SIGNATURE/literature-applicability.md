@@ -573,3 +573,16 @@ The search found no exact replacement for this calculation; no priority
 or novelty inference. R-579's pure-reservoir instability is not the
 mixed-state mechanism. R-592 supplies the comparison with the actual
 global minimum, not a linearization about the excited state.
+
+### 2026-12-13 -- T-055-GEO-003 / R-594: shell triangles and dynamics
+
+The [Alexander-McTague argument](https://courses.physics.ucsd.edu/2020/Spring/physics239/GOODIES/WC_Alexander.pdf)
+suggests examining closed wave-vector triangles, while the
+[1999 reassessment](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.59.5613)
+warns against universalizing a crystal preference. Equilibrium
+free-energy comparisons do not imply time-dependent gain under
+the constrained EXCH Hamiltonian. The symmetry analogy supplies
+neither the coefficient nor its sign. R-593 supplies the analytic
+family; R-594 derives the projected forcing, sharp phase optimization,
+matched linear control, seed dependence and recurrence separately.
+No imported cell law, B3 premise or novelty claim.

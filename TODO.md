@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 92
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 93
 
 ## In progress
 
@@ -333,4 +333,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-13_
 - **T-111** T-055-GEO-002: determine actual growth of invariant spatial contrast from a uniform mixed EXCH relative equilibrium  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - Parallel T-055 child, R-593 / EXP-001873 / event 1153. Actual invariant density growth from small spatial seeds at fixed H and Q; see strategy/physical-candidates/T-055-GEO-002-result-v1.json. Only with an independently fixed comparison, test nonlinear competition between phase arrangements on the N=2 shell at the same H,Q and contrast. Distinguish seed inheritance from dynamical preference; no automatic cell ranking. TECT-YM method only. C6 and T-054 unchanged.
+  - _updated 2026-12-13_
+- **T-112** T-055-GEO-003: test nonlinear competition versus shape inheritance in all fastest R-593 modes  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-594 / EXP-001874: local body-centered density preference beyond linear readout. Seed direction survives. No universal capture. Revisit only under a specified preparation class or proof error.
   - _updated 2026-12-13_

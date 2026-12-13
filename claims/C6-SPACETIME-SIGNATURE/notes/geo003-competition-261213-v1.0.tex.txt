@@ -1,0 +1,498 @@
+% Title: Nonlinear density competition without a universal crystal
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-594; T-055-GEO-003, local preference and finite-system recurrence
+
+\section{Purpose and scope}
+
+R-593 found a real fastest growth rate $g$ shared by twelve real
+harmonics. A perfectly symmetric seed can preserve its own symmetry.
+Does the actual flow also steer nearby asymmetric density profiles?
+We distinguish measured gain, directional steering and irreversible
+selection. The answer depends on which is meant.
+
+\paragraph{Setting.}
+Use exactly the R-593 homogeneous relative equilibrium and energy
+density $E_h$, $H/V=E_h$, $Q=11008/27$, side 16 in three dimensions,
+$V=4096$, exact periodic integration, cutoffs $|n_j|\le K$ for
+$\Psi\in\mathbb C^3$ and $|n_j|\le2K$ for $\chi\in\mathbb C$,
+every finite integer $K\ge1$. Keep the entire P1 energy and both
+positive floors. The reservoir adds
+$|\chi|^2/2+|\chi|^4/4-e\Re(\bar\chi\Psi^T\Psi)$ to the integrand,
+$e=1/16$. The charge integrand is $|\Psi|^2/2+|\chi|^2$.
+Use normalized averages and their real $L^2$ norm. No thermostat,
+damping or fitted drive is present.
+
+\paragraph{The comparison.}
+Let $\rho=|\Psi|^2$, $D=\|\rho-\langle\rho\rangle\|_2$,
+and $P$ the projection onto $S=\{n:|n|^2=2\}$.
+Use the full R-593 analytic fastest family. Fix $D(0)=\delta>0$
+small and allow \emph{every} real unit initial shape
+$f=P\rho(0)/\|P\rho(0)\|_2$. Evolve for the same canonical time
+$T=(\log 2)/g$ for everyone. Write $\theta=2\pi x/16$.
+
+\paragraph{Theorem.}
+For all sufficiently small $\delta$, the unique maximum of
+$D(T)$ modulo translations occurs at
+\[
+ f_+(\theta)=\frac{2}{\sqrt3}
+ (\cos\theta_1\cos\theta_2+\cos\theta_2\cos\theta_3+
+ \cos\theta_3\cos\theta_1).
+\]
+The minimum occurs at $-f_+$. Near the maximizing orbit, normalized
+shapes contract transversely over this interval. A matched linear
+control explains only part of this effect. No single output is
+forced: initial directional information survives, and on the full
+regular joint level almost every state is recurrent.
+
+\newpage
+\section{Which data are actually matched?}
+
+Let $z$ be the real eight-coordinate displacement in the frame
+rotating with the homogeneous solution. Write $L=D\rho$ at that
+base for the pointwise differential, not the RMS function $D$.
+Normalize the real fastest internal eigenvector $W$ by $LW=1$.
+It exists by the visibility check in R-593. In its notation let
+$A=A_2$ be the full real eight-by-eight generator on $S$,
+$A=\left(\begin{smallmatrix}0&Y_2\\-X_2&0\end{smallmatrix}\right)$.
+
+R-593 sections 5-6 give, for real shell inputs $h$, an invariant chart
+\[
+ z=Z_K(h)=Wh+O(\|h\|^2),\qquad
+ \Phi_\tau Z_K(h)=Z_K(e^{g\tau}h)
+\]
+as long as the chart stays small. This uses the original time,
+not an amplitude evolution fitted to a pattern. In particular
+$H,Q$ agree exactly by backward convergence. The series is jointly
+analytic in the twelve real input coordinates: the degree-$j$
+recursion is homogeneous polynomial in those coordinates and
+the same absolute majorant applies to their complexifications
+with the real fields split first. On a smaller ball this bounds
+any fixed number of derivatives uniformly in $K$ (Cauchy estimates
+in the fixed input dimension). All norms on this input space
+are equivalent independently of $K$.
+
+Write $q=P\rho$. At zero $D_hq=I$. Hence $q$ itself is a valid
+local coordinate with uniform radius, by contraction of the
+quadratic remainder. For $q=af$, $a>0$, the remaining nonconstant
+modes of $\rho$ have norm $O(a^2)$. Orthogonality gives
+$D=a+O(a^3)$, so the implicit equation for $D=\delta$ gives
+$a=\delta+O(\delta^3)$, uniquely. The remainders hold with
+two shape derivatives, by dividing $D^2$ by $a^2$ before
+taking a square root. This fixes both the \emph{actual} input
+RMS and its normalized projected direction, not just the
+coordinates used to label trajectories.
+
+This is a comparison over the fastest analytic family at $E_h$.
+Free slower transients, nearby energy levels and arbitrary
+states with the same density are not added to that competition.
+The recurrence statement in section 9 has a different domain.
+
+\newpage
+\section{The projected quadratic forcing}
+
+Use real coordinates $(\Re\Psi,\Re\chi,\Im\Psi,\Im\chi)$,
+$J(x,y)=(y,-x)$ and the Euclidean real pairing. Let $V_0$
+denote the derivative-free density of $H-\mu Q$. Its quadratic
+gradient coefficient at the base is
+$R_0=\tfrac12 D^3V_0[W,W,\cdot]^\sharp$. The fourth-order
+dispersion is linear in the field equation. Write the current
+energy density as $\tfrac12\sum_i\partial_i z^TG(z)\partial_i z$
+with the base shift understood. For the upper Pauli moments
+$m_A=\Psi^\dagger T_A\Psi$ set
+\[
+ l_A=\nabla_z m_A,\quad
+ k_A=l_A-\frac{m_A}{\rho+10^{-12}}\nabla_z\rho,\quad
+ G=\sum_A\big[a l_A l_A^T+b(l_A k_A^T+k_A l_A^T)+c k_A k_A^T\big].
+\]
+Here $(a,b,c)=(.018,.0075,.009375)/(4+10^{-12})$.
+At the homogeneous base the second-order projected current
+gradient is $R_cP(h^2)$, where, for $\omega=2(\pi/8)^2$,
+\[
+ R_c=\frac{\omega}{2}G'[W]W+
+ \frac{\omega}{4}\left(W^TG'[e_j]W\right)_j .
+\]
+Indeed test the variation against $v\varphi$ for any constant
+vector $v$ and shell function $\varphi$. By periodic integration
+by parts and $-\Delta h=\omega h$, $-\Delta\varphi=\omega\varphi$,
+\[
+ \langle h\nabla h\cdot\nabla\varphi\rangle
+ =\langle\varphi|\nabla h|^2\rangle
+ =\frac{\omega}{2}\langle\varphi h^2\rangle .
+\]
+The first term differentiates one of the two gradients; the
+second differentiates the metric. Ordered input pairs already
+occur in $h^2$. No extra factor two applies. Every projected
+output on $S$ is admitted even at $K=1$.
+
+Consequently put
+\[
+ Z=(2gI-A)^{-1}J(R_0+R_c),\quad
+ q_0=|W_\Psi|^2,\quad \kappa=q_0+LZ .
+\]
+The chart recursion at degree two gives
+$PZ_K(h)=Wh+ZP(h^2)+O(\|h\|^3)$, whence
+$q=h+\kappa P(h^2)+O(\|h\|^3)$. The square $q_0$ is a
+readout contribution, not itself evidence of nonlinear dynamics.
+
+\newpage
+\section{Compare the same initial field, not two fitted seeds}
+
+The actual trajectory doubles its chart input over $T$. In terms
+of the exact initial $q$, the projected density after this step is
+\[
+ q_{\rm out}=2q+2\kappa P(q^2)+O(\|q\|^3).
+\]
+For the diagnostic control only, propagate the \emph{same full
+initial displacement} by the linearized generator, then square
+the field to measure density in precisely the same way.
+With $E=\exp(TA)$ this gives the same expansion with
+\[
+ \kappa_{\rm lin}=q_0+\tfrac12 L(E-2I)Z,\qquad
+ \kappa-\kappa_{\rm lin}=\tfrac12 L(4I-E)Z .
+\]
+The control is not a competing Hamiltonian solution. It retains
+the initial nonlinear displacement and the nonlinear readout.
+Non-shell initial terms cannot enter the projected linear term.
+For either evolution, other density harmonics are $O(\delta^2)$
+in $L^2$. For the control this expansion is uniform: the
+bounded-time linear flow is uniformly bounded on the weighted
+space used in R-593. At high frequencies the order Hessian
+is $dI+O(1+|n|^2)$ with $d\asymp |n|^4$. Its uncoupled
+Hamiltonian flow preserves this positive form with bounded
+condition number. The reservoir block has bounded entries and
+the cross coupling is bounded. Variation of constants and
+Gronwall give the assertion; the remaining low blocks are finite.
+
+\paragraph{Certified enclosures.}
+All open intervals below come from outward rational bounds,
+not the independent floating-point regression.
+\[
+\begin{array}{lc}
+ q_0 &(391813,391814)\\
+ LZ &(89455,89456)\\
+ \kappa &(481269,481270)\\
+ \kappa_{\rm lin} &(320438,320439)\\
+ \kappa-\kappa_{\rm lin} &(160831,160832)
+\end{array}
+\]
+These are Taylor coefficients in the normalization $LW=1$,
+not gains at a finite laboratory amplitude. No numerical radius
+of validity is asserted. For an additional linear field probe,
+if $W=(x,y)$ then the left eigenrow $\ell=(y^T,x^T)/(2x^Ty)$
+has $\ell W=1$ and $3<\ell Z<4$. It too detects nonlinear mixing.
+The correction can be removed in chart coordinates; the test is
+specifically about the preregistered observable in physical space.
+
+\newpage
+\section{Exhausting phases and shapes on the shell}
+
+Define $C(f)=\langle f^3\rangle$ and
+$B(f)=P(f^2)-C(f)f=\nabla_{\rm sphere} C(f)/3$.
+By the previous section and orthogonality,
+\[
+ \frac{D(T)}{2\delta}=1+\kappa\delta C(f)+O_{C^2}(\delta^2),
+ \qquad
+ f_{\rm out}=f+\kappa\delta B(f)+O_{C^2}(\delta^2).
+\]
+The same holds for the control with its own coefficient.
+The error bounds are uniform over the full unit sphere.
+In particular skewness changes at first order by
+$3\kappa\delta\|B(f)\|_2^2$, not by the initial skewness itself.
+
+Take the four points $p_i=(\pm1,\pm1,\pm1)/2$ with positive
+sign product. Their twelve differences are exactly $S$.
+Encode the real shell profile by the zero-diagonal Hermitian matrix
+$F$ whose $ij$ entry is its coefficient at $p_i-p_j$.
+Then
+\[
+ \operatorname{tr} F^2=1,\qquad P(f^2)\longleftrightarrow
+ 2\,{\rm off}(F^2),\qquad C(f)=2\operatorname{tr} F^3 .
+\]
+Here $\operatorname{off}$ kills the diagonal. Affine independence
+forces any two differences summing to $p_i-p_j$ to form a path
+through a third vertex, in either order. This proves the factor two.
+
+The four eigenvalues have zero sum and unit square sum. At an
+extremum over this larger spectral sphere the multiplier equation
+is a quadratic for every eigenvalue. Two equal pairs give zero
+cubic sum. The remaining multiplicities are one and three, giving
+$|C|\le2/\sqrt3$. Equality requires
+\[
+ F=\pm a(zz^*-I),\qquad a=1/\sqrt{12},\qquad |z_i|=1,
+\]
+by the spectral theorem and zero diagonal. These are all attainable.
+The three phase differences are translations: solve the three
+independent linear equations with rows $p_i-p_4$ over the reals.
+Thus the only global extrema, modulo translations, are $f_+$ and
+$-f_+$. For an individual stripe $C=0$. This argument does not
+restrict phases to real Fourier coefficients or impose equal amplitudes.
+
+\newpage
+\section{Exact small-contrast ranking and local steering}
+
+A leading-order maximum alone would not establish the exact
+winner. At $F_+=a({\bf1}{\bf1}^*-I)$ let $H$ now denote a
+tangent matrix, $r=H{\bf1}$, $\sum r_i=0$.
+Differentiating $B$ in section 5 gives
+\[
+ DB[H]=2a\,\operatorname{off}(r{\bf1}^*+{\bf1}r^*)-8aH .
+\]
+Indeed the tangent differential of $C$ vanishes there. The
+row sum of the off-diagonal matrix on the right is $3r-\bar r$.
+Thus the row map is onto the real and imaginary zero-sum
+row spaces, each of dimension three. The derivative has eigenvalues
+$-4a$ on the real-row lift, zero on the imaginary-row lift
+(the three translations), and $-8a$ on the five-dimensional
+row-zero kernel. The lifts are the displayed off-diagonal
+matrices. The derivative is self-adjoint since $3DB$ is the
+spherical Hessian. Signs reverse at $-f_+$.
+
+Consider either the normalized gain minus one divided by $\delta$,
+or the difference of actual and linear normalized gains divided
+by $\delta$. Their limits are strictly positive multiples of $C$.
+The exact functions are invariant under translations and signed
+coordinate permutations. The latter group fixes only the line
+of $f_+$ on this real shell. Hence both poles remain stationary
+on the sphere. In a smooth local slice perpendicular to translations
+the Hessian is strictly negative at the positive pole and strictly
+positive at the negative pole, uniformly for sufficiently small
+$\delta$ by the $C^2$ estimates. Such a slice follows by solving
+the three orthogonality equations for translations: their derivative
+is the invertible Gram matrix of the three translation tangents.
+The residual lattice stabilizer acts trivially on the shell.
+Compactness gives a strict leading gap outside the two neighborhoods.
+This proves the claimed exact global rankings.
+
+The shape map fixes both poles by symmetry and continuity.
+In orthonormal slice coordinates its derivative at $f_+$ is
+$I+\kappa\delta DB+O(\delta^2)$ on the eight normal directions.
+The first-order part remains strictly contracting in symmetric
+part on a fixed small ball. The uniform $C^2$ remainder gives
+a Lipschitz factor at most $1-2a\kappa\delta$ after shrinking
+the ball and $\delta$. The negative pole expands transversely.
+This is a local result for one doubling, not an iteration at
+artificially reset amplitude.
+
+\newpage
+\section{A missing mode and a test for inheritance}
+
+Take a two-wave seed, not a crystal, with exact initial shape
+\[
+ f=\cos(\theta_1+\theta_2)+\cos(-\theta_1+\theta_3).
+\]
+It has unit norm, $C(f)=0$ and $P(f^2)=\cos(\theta_2+\theta_3)$.
+The third cosine coefficient of the projected density starts
+at zero. At time $T$ it is $2\kappa\delta^2+O(\delta^3)$, and
+its excess over the matched linear control is
+$2(\kappa-\kappa_{\rm lin})\delta^2+O(\delta^3)>0$.
+The control matters: a zero initial \emph{density} coefficient
+need not imply a zero coefficient in every hidden field.
+This test requires neither phase alignment of the full star
+nor an inserted interaction. It detects actual coupling in a
+prescribed measurement.
+
+In contrast a single stripe remains a stripe in the projected
+shape: continuous translations along its layers and reflection
+about a crest force this, up to translation and normalization.
+The symmetric seed also preserves its own symmetry. Neither
+of these two observations alone would establish a preference.
+
+\paragraph{Seed memory at a common exit contrast.}
+Write $h=t v$ with $\|v\|=1$. At full contrast $b$ the normalized
+projected density is
+\[
+ S_b(v)=v+\kappa b B(v)+O_{C^2}(b^2).
+\]
+Indeed $D=t+\kappa C(v)t^2+O(t^3)$ by section 3, with positive
+derivative near zero. The chart direction $v$ is constant.
+For small $b$, $S_b$ is a diffeomorphism: its derivative is
+close to the identity, and the perturbation has ambient chord
+Lipschitz constant less than one by comparison of spherical
+distance and chord length. Injectivity and compact local
+invertibility give surjectivity. It is translation equivariant.
+For $0<\epsilon<b$ the exact first-passage shape map is therefore
+$S_b S_\epsilon^{-1}$. As $\epsilon$ tends to zero at fixed small
+$b$, this converges in $C^1$ to $S_b$, not to a constant map.
+No open set of fastest directions loses its shape information
+in this limit. This argument uses the actual crossing of a
+contrast level, not a change of the equation's clock.
+
+\newpage
+\section{How much is actual mode competition?}
+
+There are three distinct tests.
+
+\begin{enumerate}
+\item \textbf{Total contrast.} The RMS and shape response is
+measured in the original order density. The positive maximum
+has body-centered \emph{maxima}: the products of cosines can
+all equal one only at $(0,0,0)$ and $(\pi,\pi,\pi)$ modulo $2\pi$.
+The symmetry-preserving branch is the one in R-593 section 8,
+so the statement about its two maxima also holds for the full
+density at small contrast.
+\item \textbf{Matched dynamical excess.} Comparing against the
+linear control replaces $\kappa$ by $\kappa-\kappa_{\rm lin}>0$
+in the gain difference and the first angular displacement
+difference. In particular, for every fixed nonstationary shape
+the excess change in $C$ is positive at first order. Both maps
+fix the positive orbit; in its slice the actual derivative has
+strictly smaller norm on every unit tangent vector than the
+linear-control derivative for small $\delta$. This follows by
+subtracting squared norms and using the negative definite $DB$.
+\item \textbf{Linear probe of the growing eigenspace.}
+Let $p_*=\ell Pz$ in the specified rotating frame. Its control
+value at $T$ is exactly twice its initial value because
+$\ell A=g\ell$. The full chart gives
+\[
+ p_*(T)-2p_*(0)=2(\ell Z)\delta^2 P(f^2)+O(\delta^3).
+\]
+This detects transfer without squaring the measured field. It
+is an auxiliary coordinate test, not a new physical observable.
+\end{enumerate}
+
+Together these checks rule out a pure readout artifact. They
+do not give a coordinate-independent attractor. In particular
+the upper sign in section 6 describes a bias in the specified
+density, not a new free-energy ordering. The fastest family
+has much lower dimension than the full fixed-charge state space.
+A distribution of seeds, external noise or an experimental
+preparation has not been assumed.
+
+\newpage
+\section{No positive-volume irreversible capture on the regular level}
+
+There is also a late-time obstruction, separate from the chart.
+Fix finite $K$. Use the natural conditional Liouville volume
+$d\sigma/|\nabla H\wedge\nabla Q|$ on the regular part of the
+joint level, in orthonormal real Fourier coordinates. It is
+invariant because the Hamiltonian flow preserves volume and
+both coordinate functions $H,Q$. Indeed in local coordinates
+$(H,Q,y)$ the volume Jacobian on the remaining coordinates
+is exactly the conditional weight. The flow is complete by
+compactness of the charge sphere and both regularity strata
+are invariant. We need finiteness at this specific, possibly
+critical energy, not merely almost every energy.
+
+\paragraph{Rank at a critical point.}
+On the charge sphere write $F=H|_Q$. A pure reservoir has energy
+density at least $s/4+s^2/16$ by Jensen, where $s=2Q/V$, strictly above $E_h$:
+the constant pure reservoir is an endpoint of section 2 of
+R-593, not the minimum. At a critical point of $F$ on our level
+therefore some $\Psi_j$ is not identically zero. The full
+Hessian of $H-\eta Q$, with the critical multiplier $\eta$,
+has mixed block
+\[
+ \delta\Psi_j\longmapsto -2e\Psi_j\,\delta\Psi_j
+ \quad\text{in the reservoir row}.
+\]
+The $2K$ cutoff retains this product exactly. Multiplication
+is injective since Laurent polynomials have no zero divisors.
+The real rank is at least $2(2K+1)^3$; restriction to the
+charge tangent removes at most one row and column. Hence
+the constrained Hessian has at least two directions of the
+same strict sign.
+
+\paragraph{Local volume bound.}
+Take charge-sphere coordinates $(x,y)$ with $x\in\mathbb R^2$
+in these directions. Reverse the sign of $F$ if necessary.
+On a small product chart $D_x^2 F\ge cI$; the implicit function
+theorem supplies the interior fiber minimum $a(y)$ nearby.
+On rays from it $\partial_r F\ge cr$. Thus the area in an
+$x$-disk with $|F-b|<\eta'$ is at most $4\pi\eta'/c$
+by polar integration. On a smaller chart the remaining volume
+weight, including $1/|\nabla Q|$, is bounded. At regular points
+use $F$ as one coordinate for the same order of bound.
+
+\newpage
+\section{Recurrence and its precise limitation}
+
+A finite subcover of the compact level covers all sufficiently
+thin energy slabs on this charge sphere. Thus their weighted
+volume is $O(\eta')$. For any smooth cutoff between zero and one
+supported in a compact subset of the regular locus, divide the
+cutoff slab volume by $2\eta'$ and take $\eta'\to0$. Local energy
+coordinates give exactly the regular conditional integral, bounded
+by a constant independent of the cutoff. Exhaustion proves
+finiteness. The regular part is nonempty: on the small nonzero
+fastest branch $\dot D=gD+O(D^2)>0$, whereas a joint critical
+point evolves by charge rotation and keeps $D$ constant.
+
+Apply the unit-time map. The points of any measurable set that
+never return to it have disjoint forward iterates, so have measure
+zero. Points with only finitely many returns lie in countably many
+inverse images of that null set. Apply this to a countable basis:
+almost every regular point returns arbitrarily close to itself
+infinitely often. Consequently a continuous measurement cannot
+remain forever separated from its initial value on a set of
+positive regular volume. This applies also to the distance to a
+fixed translated pattern orbit, or to the normalized shell shape
+at points with nonzero initial projection (continuity near returns
+suffices). In particular a fixed separated pattern cannot
+irreversibly capture such a basin.
+
+This does not exclude very long residence, time-average bias or
+recurrent patterns. It is not an almost-everywhere statement for
+the exceptional fastest family, which converges backward and
+has lower dimension. Section 7 independently handles that family's
+small exit. Moreover the stripe subspace is invariant for all time
+by uniqueness and translations, so not even on this family can
+every trajectory approach a common nonzero three-dimensional
+pattern. No classification of its generic late-time behavior
+is inferred.
+
+\section{Devil's-advocate review}
+
+\textbf{An imposed lattice?} Only the periodic box and the original
+cutoffs were imposed. The optimization included unequal weights
+and arbitrary phases; it is specific to this shell and box.
+\textbf{Readout masquerading as interaction?} The matched control
+and independent linear probe in section 8 answer different parts
+of that objection. \textbf{Irreversible ordering?} Local transverse
+contraction acts on measured shapes over one prescribed interval,
+not on phase volume. Neither repeated resetting nor an infinite
+volume limit is allowed.
+
+\newpage
+\section{Reproduction and evidence limits}
+
+The primary replay checks the pinned inputs, recomputes the
+R-593 mode, and uses rational enclosures for the metric derivatives,
+the quadratic gradient and the projected inverse. For the control,
+use $\log 2=2\,{\rm arctanh}(1/3)$ with a geometric tail bound.
+The scaled matrix $TA/64$ has infinity norm below one. The
+exponential series through degree 42 therefore has entrywise
+remainder at most $2/43!$; enclose and square six times.
+The separate high-precision check differentiates the energy
+in field and slope coordinates, polarizes its third derivatives
+and uses an augmented matrix exponential. Its agreement is a
+regression, not the source of interval signs. Lean checks nine
+algebraic identities, not analytic existence, extremality,
+error bounds or recurrence. Independent external review is invited.
+
+The shell triangle argument is related to weak-crystallization
+geometry. No equilibrium expansion, material identification
+or lattice selection theorem supplies the sign here. The sign
+comes from P1 and EXCH in the fixed observable and time window.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-594 (C6-SPACETIME-SIGNATURE); T-055-GEO-003.
+Precise statement: sections 1 and 6-10; strict local-time
+  density preference, no universal shape at small exit.
+Scope: side 16, three dimensions, Q = 11008/27,
+  H/V = E_h, all finite K >= 1, K/2K, canonical time.
+Dependencies: R-593, original P1, EXCH-001/002.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/geo003_competition.py
+Expected output: GEO003: PASS (50 checks; partial Lean
+  not rerun unless the Lean cache is supplied).
+Falsification gate: wrong quadratic forcing, enclosures,
+  constrained Hessian, seed map or regular volume bound.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no Kelvin cells, permanent order,
+  physical space, gravity, QFT or continuum conclusion.
+Next required action: test robustness to slower transients
+  only with a specified full-state preparation class.
+\end{verbatim}

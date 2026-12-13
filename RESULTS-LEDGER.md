@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-594](#r-594) | T-055-GEO-003 | Body-centered density gain and local steering on the fastest family without universal shape selection. |
 | [R-593](#r-593) | T-055-GEO-002 | Nonlinear density contrast growth from homogeneous mixed EXCH data with arbitrarily small spatial seeds. |
 | [R-592](#r-592) | T-055-GEO-001 | Every R-579 minimum has spatially constant invariant data. |
 | [R-591](#r-591) | Shifted EXCH slabs | Joint lower range uniform through N^(51/100); full bound loses N^(3/46+epsilon). |
@@ -20888,6 +20889,17 @@ give a common scale over finite cutoffs at the reference energy,
 and a nearby energy interval at each fixed cutoff. Stripes and
 body-centered maxima are both possible. No selected foam,
 persistence, physical identification or mainline promotion.
+
+### R-594 -- Local nonlinear density competition at equal initial contrast
+
+At the R-593 homogeneous energy and charge, among all fastest
+profiles with the same sufficiently small initial RMS, body-centered
+peaks uniquely maximize gain up to translation over one linear
+doubling time. There is extra steering beyond linearized evolution
+from the same fields. See the [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo003-competition-261213-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-GEO-003-result-v1.json) and
+[seed-memory obstruction](negative-results/registry.md#ng-2026-12-13-geo003-seed-erasure).
+Not universal capture, a foam, or a C6 or T-054 promotion.
 
 ## Notes on status
 

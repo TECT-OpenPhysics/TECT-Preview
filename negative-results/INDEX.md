@@ -5,12 +5,13 @@
 
 Authorities: `negative-results/registry.md`.
 
-**405 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 329 · retraction: 5
+**406 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 330 · retraction: 5
 
 Latest 25 records:
 
 | ID | Type | Tested route |
 |---|---|---|
+| [`NG-2026-12-13-GEO003-SEED-ERASURE`](registry.md#ng-2026-12-13-geo003-seed-erasure) | no_go | T-055-GEO-003 at small exit |
 | [`NG-2026-12-13-GEO001-INVARIANT-ORDER`](registry.md#ng-2026-12-13-geo001-invariant-order) | no_go | T-055-GEO-001 at R-579 minima |
 | [`NG-2026-12-13-EXCH017-SPLIT-PROFILE`](registry.md#ng-2026-12-13-exch017-split-profile) | no_go | EXCH-017 separated midpoint Duhamel derivative on R-585 pairs |
 | [`NG-2026-12-13-EXCH015-GLOBAL-TWO-HIGH-TAIL`](registry.md#ng-2026-12-13-exch015-global-two-high-tail) | no_go | extend EXCH-014 two-high-input tail decay to the full signed mixed free form |
@@ -35,7 +36,6 @@ Latest 25 records:
 | [`NG-2026-09-05-PAH-OMC-015-COUNTING-CUTOFF-DEGENERACY`](registry.md#ng-2026-09-05-pah-omc-015-counting-cutoff-degeneracy) | no_go | require all four R-488 squared norms to survive the full-Q counting ensemble's restricted cutoff-before-volume limit |
 | [`AUDIT-2026-09-05-Q3LOCK-TANGENT-BETA-AND-WEIGHT-DIRECTION`](registry.md#audit-2026-09-05-q3lock-tangent-beta-and-weight-direction) | audit | reuse later source-tangent normalization and weighted diagonal displays |
 | [`AUDIT-2026-09-05-Q3LOCK-SEAM-COEFFICIENT-TRANSCRIPTION`](registry.md#audit-2026-09-05-q3lock-seam-coefficient-transcription) | audit | reuse the displayed 48 seam constant in the later pressure audit |
-| [`AUDIT-2026-09-05-Q3LOCK-HARMONIC-SPATIAL-DOUBLE-ALLOCATION`](registry.md#audit-2026-09-05-q3lock-harmonic-spatial-double-allocation) | audit | combine allocated Q3LOCK onsite potential with full spatial differences |
 
 Search without loading the full registry:
 

@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-13-geo003-seed-erasure",
+      "branch": "T-055-GEO-003 at small exit",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-GEO-003: letting the initial contrast vanish forces one shape at a fixed small positive exit contrast.",
+        "consequence": "Retain the short-time preference, not universal selection. Reopen only for a proof error or a distinct supported preparation and observation criterion. No inserted relaxation.",
+        "evidence": "[R-594](../claims/C6-SPACETIME-SIGNATURE/notes/geo003-competition-261213-v1.0.tex.txt) sections 7, 9-10, [contract](../strategy/physical-candidates/T-055-GEO-003-contract-v1.json), [replay](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo003.json).",
+        "failure_mode": "The limiting map of fastest directions is an equivariant diffeomorphism. Even modulo translations an open set cannot collapse to one orbit. Stripe symmetry persists. Separately, regular conditional volume on the joint level is finite and invariant, excluding permanent capture away from initial measurements for a positive volume of regular data. This measure argument does not classify the lower-dimensional family at late times."
+      },
+      "detail_title": "no seed erasure at common small exit",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Direction survives vanishing seed amplitude. No universal pattern.",
+      "tag": "NG-2026-12-13-GEO003-SEED-ERASURE"
+    },
+    {
       "anchor": "ng-2026-12-13-geo001-invariant-order",
       "branch": "T-055-GEO-001 at R-579 minima",
       "claim_ref_basis": {
@@ -1994,26 +2015,6 @@
       "kind": "no_go",
       "summary": "every such cutoff has global Fourier second moment `kappa_R>=3(g+3lambda)R^2`, so the speed furnished by that theorem diverges at least quadratically. This rejects only that theorem/moment route, not exact common dynamics or an energy-weighted locality proof",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FOURIER-SECOND-MOMENT-UNIFORM-NORM-LR-CUTOFF"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-fixed-s-coefficientwise-first-passage-branch-response",
-      "branch": "bound every fixed-order first-passage branch/repeat response in the same finite graph power before resumming the exact bond subflow",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-exp-000798-r-167-v1-2-modular-cutoff-and-unitar"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "The fixed-`s` coefficientwise first-passage gate is closed negatively as stated; this is not a dynamics no-go. On a tree the unique-path sequential-activation Duhamel formula survives. A square leaves an alternate path after one chosen backbone is removed, so a general lattice needs an all-bond unitary Trotter construction or a cut/forest resummation.",
-        "evidence": "For one component, let `V_j=-c q_0q_j` and `W_0(a)=exp(-ia p_0/hbar)`. The CCR and commutativity of all bond multipliers give `ad_(V_m)...ad_(V_1)W_0=(-ca)^m(prod_j q_j)W_0`; all `m!` orderings have the same sign. One repeated edge similarly gives `ad_V^nW_0=(-ca)^nq_y^nW_0`. On translated product bumps, `||A^s psi_R||=O(R^(4s))` while the displayed commutator is bounded below by `const R^m`. Hence both one-sided graph operators are unbounded for `m>4s`: the first failures are `m=3` at `s=1/2` and `m=4` at `s=3/4`, both within a degree-six lattice star. In contrast, the complete star subflow is exactly `exp[-icat sum_jq_j/hbar]W_0(a)`, a unitary.",
-        "failure_mode": "Keep one finite graph exponent `s` and bound every raw fixed-order branch or repeated-edge commutator before summing the exact bond subflow. This is the literal response target left by R-167 v1.1."
-      },
-      "detail_title": "fixed graph power cannot absorb raw branches or repeats",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "exact star commutators grow as a product of one leaf coordinate per branch, so three leaves defeat `s=1/2` and four defeat `s=3/4`; repeated edges do the same. The full star nevertheless resums to a unitary phase. Retain the unique-path tree theorem and replace the false coefficient target by all-bond unitary Trotter or cut/forest resummation",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FIXED-S-COEFFICIENTWISE-FIRST-PASSAGE-BRANCH-RESPONSE"
     }
   ],
   "kind": "negative_records",

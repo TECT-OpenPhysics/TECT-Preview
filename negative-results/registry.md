@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-13-GEO003-SEED-ERASURE](#ng-2026-12-13-geo003-seed-erasure) | T-055-GEO-003 at small exit | Direction survives vanishing seed amplitude. No universal pattern. |
 | [NG-2026-12-13-GEO001-INVARIANT-ORDER](#ng-2026-12-13-geo001-invariant-order) | T-055-GEO-001 at R-579 minima | Locked planes only. No invariant cells at this charge and volume. |
 | [NG-2026-12-13-EXCH017-SPLIT-PROFILE](#ng-2026-12-13-exch017-split-profile) | EXCH-017 separated midpoint Duhamel derivative on R-585 pairs | Translated solutions violate quadratic L2 control uniformly on subintervals. No statement against joint cancellation or uniqueness. |
 | [NG-2026-12-13-EXCH015-GLOBAL-TWO-HIGH-TAIL](#ng-2026-12-13-exch015-global-two-high-tail) | extend EXCH-014 two-high-input tail decay to the full signed mixed free form | Exact displaced bounded-phase triads have nonvanishing normalized finite-time response. Uniform boundedness and nonlinear uniqueness are not refuted. |
@@ -11321,3 +11322,23 @@ controls the remaining depressions. This is not just a trial comparison.
 **Consequence.** Do not extract Kelvin or A15 sites in this sector.
 Reopen on a proof error or independent evidence of a different
 admissible state with invariant contrast. No other state is excluded.
+
+### NG-2026-12-13-GEO003-SEED-ERASURE -- no seed erasure at common small exit
+
+**Branch / claim.** T-055-GEO-003: letting the initial contrast
+vanish forces one shape at a fixed small positive exit contrast.
+
+**Failure mode.** The limiting map of fastest directions is an
+equivariant diffeomorphism. Even modulo translations an open set
+cannot collapse to one orbit. Stripe symmetry persists. Separately,
+regular conditional volume on the joint level is finite and invariant,
+excluding permanent capture away from initial measurements for a
+positive volume of regular data. This measure argument does not
+classify the lower-dimensional family at late times.
+
+**Evidence.** [R-594](../claims/C6-SPACETIME-SIGNATURE/notes/geo003-competition-261213-v1.0.tex.txt) sections 7, 9-10,
+[contract](../strategy/physical-candidates/T-055-GEO-003-contract-v1.json), [replay](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo003.json).
+
+**Consequence.** Retain the short-time preference, not universal
+selection. Reopen only for a proof error or a distinct supported
+preparation and observation criterion. No inserted relaxation.
