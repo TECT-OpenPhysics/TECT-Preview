@@ -1,0 +1,32 @@
+{
+  "id": "TECT-EXCH-016-RESULT-v1",
+  "date": "2026-12-13",
+  "classification": "auxiliary_support",
+  "result_id": "R-586",
+  "exploration_id": "EXP-001865",
+  "overall_verdict": "PROVED_FREE_MIXED_ENDPOINT",
+  "statement": "With R=1+c, a<=b, a>R^(3/4), |E|<R^(5/12), the EXCH-015 mixed Class-II first scalar background variation on free inputs has a cutoff-independent H^2 x L^2 x L^2 bound on any interval of length <=T. Absolute values may be taken termwise after time integration. Exchange the two inputs for the other half.",
+  "scope": "Same original P1 and EXCH-001 coefficients and positive floors, fixed A>0, free kinetic group, fixed side-16 periodic 3-torus, real pairing divided by the volume, rectangular cutoffs, dimensionless canonical time. Retain j+k=m, a=|j|^2, b=|k|^2, c=|m|^2, E=P(a)+P(b)-P(c), P(x)=x^2-gamma x, lambda=Y(2pi/16)^4, gamma=-Z/[Y(2pi/16)^2]. M=A F(A^2)(a+b)+A^3 F'(A^2)(c-j dot k). Fixed factors unchanged.",
+  "method": "For each of three pair projections drop the third support restriction. On a complete rectangle, the integer matrix of missing squared radii has mixed rank <=3. Shifted roots, positive kernel determinants and cofactor bounds with row-dependent error allow three rank reductions. Orthogonal affine spans and a line polynomial exclude K_{r,r} at r=ceil(const D^(5/4)). Tidor-Yu followed by size-ranked summation gives D^(5/8); integration leaves dyadically summable D^(-3/8). D is comparable to 1+|E|. No prior partial estimate is used.",
+  "source_applicability": "claims/C6-SPACETIME-SIGNATURE/literature-applicability.md#EXCH-016; Jonathan Tidor and Hung-Hsun Hans Yu, arXiv:2407.20221v3, Theorem 5.2 p.16. Only the bounded-degree d=3 unequal-size graph bound is inherited. The local proof discharges the rectangle hypothesis.",
+  "evidence_grade": [
+    "ANALYTIC",
+    "INHERITED",
+    "EXACT",
+    "EXECUTED"
+  ],
+  "evidence_sha256": {
+    "claims/C6-SPACETIME-SIGNATURE/notes/mixed-endpoint-261213-v1.0.tex.txt": "e571669a0ebdc6b4ac453fe9614b055b418261328a3490276202db38de9b4707",
+    "claims/C6-SPACETIME-SIGNATURE/notes/mixed-endpoint-261213-v1.0.pdf": "16e41ba422a3ce3bb5ba014d255db929feb64404662dc4e32a89eea1914c1dfd",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch016-endpoint.json": "852ba06d776b8416d0ddc251f56b75557261bf2643b761bc9dd9504aad3924f1",
+    "verification/scripts/exch016_endpoint.py": "d2f7932bc748655929eba741884b065453945025dbf292cc4d2bcf4d64bcefca",
+    "verification/lean/Tect/ExchangeIncidence.lean": "0dabc500124655c4c61f68d156b52d5d17ac0de0682ee99d86654ecfcd6267b3"
+  },
+  "verification": "31 checks including source replay, rational interval stress tests, all rank/exponent cases and kernel algebra. Six partial Lean algebra lemmas on the pinned toolchain. Independent and hostile review of projection signs, nonuniform determinant, rank loss, line and summation cases. Six pages rendered and reviewed. Neither an external referee report nor a full mechanized proof.",
+  "reproduce": "python -B -X utf8 verification/scripts/exch016_endpoint.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/exch016_endpoint.py --lean-cache verification/lean/.lake/packages",
+  "expected": "EXCH016 ENDPOINT: PASS",
+  "falsifier": "An invalid mixed determinant comparison, a gap in rank descent or the graph hypotheses, nonuniform weighted summation, or an actual normalized divergent family in this mask.",
+  "next_action": "Separate nonlinear profile question only: can the actual Duhamel terms be controlled at R-585 regularity without placing them in the free group? No automatic successor.",
+  "non_claims": "No estimate for time-dependent nonlinear profiles, uniqueness, nonuniqueness, vanishing global operator tails, physical Pre-A, spacetime, QFT, gravity, continuum or TOE. C6 T1 stays T1. No T-054 gate change."
+}

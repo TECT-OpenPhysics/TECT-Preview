@@ -368,3 +368,39 @@ phase quotient; no undeclared local gauge. Limit guard: cutoff-independent
 finite-time LINEAR bound is not full nonlinear/common-core/limit dynamics.
 Residual R582 is source-specific native order classification plus universal
 constant-reservoir shear. No physical selection or mainline promotion.
+
+## EXCH-016 / R-586: three finite projections (2026-12-13)
+
+**APPLIES, INHERITED.** For the free mixed H2 endpoint use Jonathan Tidor
+and Hung-Hsun Hans Yu, [Multilevel polynomial partitioning and semialgebraic
+hypergraphs](https://arxiv.org/pdf/2407.20221v3#page=16), Theorem 5.2,
+printed p.16, arXiv:2407.20221v3. Independent reading checked the unequal
+part sizes and dependence on the forbidden biclique size. We inherit the
+published argument as an external mathematical input, not a kernel proof.
+The only import is the edge bound O(sqrt(u) (mn)^(3/4) + u(m+n)) for
+K_{u,u}-free bipartite semialgebraic graphs of bounded total degree on
+two finite point sets of sizes m,n in R^3. No epsilon loss is allowed.
+
+- SATISFIED: use two tagged finite sets of integer wavevectors in R^3;
+  translate one set if disjoint point locations are required. For each
+  ordered choice of the two roles the missing vector is affine.
+- SATISFIED: polynomial inequalities describe a<=b, c in a dyadic
+  shell, a^4>(1+c)^3 and |E|<=2D. No membership test for an arbitrary
+  third amplitude support. Coefficients vary but total degree is bounded.
+- SATISFIED by the local proof, not imported: exclusion for
+  u=ceil(const D^(5/4)) on all three projections. The rank argument
+  works on complete rectangles only. It would not follow from a row count.
+- Internal inputs SATISFIED: EXCH-014/015 fix the same positive floors,
+  coefficients, real normalized pairing, rectangular modes and side-16
+  torus, fixed finite canonical time and scalar free variation. The
+  EXCH-016 partial audit is historical, not a premise of this estimate.
+  No legacy data, fitted dispersion, physical sector or state transfer.
+
+Hostile checks: the kinetic shift survives completing the square;
+the small missing radius is not assumed comparable to c; no infinite
+volume or nonlinear evolution limit enters a finite graph estimate.
+Residual work: prove the rectangle exclusion with nonuniform scales,
+sum the weighted dyadic incidence bound, and then the time kernel.
+Search scope: shifted-square restriction and sharp semialgebraic
+Zarankiewicz estimates. No unshifted restriction estimate or novelty
+claim is imported.

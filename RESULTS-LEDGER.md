@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-586](#r-586) | Free mixed Class-II endpoint | Three-projection estimate on the EXCH-016 mask, fixed volume and finite time; uniform H2 x L2 x L2, no nonlinear uniqueness. |
 | [R-585](#r-585) | Original Class-II variation in the EXCH weak limit | For R-584 common projected data, a common subsequence gives the original Class-II variation in C(time; H^{-1}) and the coupled weak equations without a defect. No uniqueness or energy equality. |
 | [R-584](#r-584) | Common-data finite-window reservoir tails | Under the original K/2K projections of one H2 order and bounded reservoir datum, original EXCH reservoirs have uniformly vanishing L2 Fourier tails on each finite canonical time window. Fixed volume, no full coupled or physical limit. |
 | [R-583](#r-583) | Uniform low-energy charge fractions | For the original finite EXCH-001 below the pure-order energy, both integrated charge shares have a positive cutoff- and time-independent floor at fixed volume and charge. |
@@ -20796,6 +20797,17 @@ and [certificate](strategy/physical-candidates/TECT-EXCH-010-result-v1.json).
 Independent and hostile review and a pinned exact replay. No uniqueness,
 full-sequence convergence, full energy equality or physical/volume
 promotion. C6 T1 and T-054 remain unchanged.
+
+### R-586 -- integrated free mixed Class-II endpoint
+
+For the EXCH-015 free term at fixed A, volume and finite time, the mask
+a<=b, a>(1+c)^(3/4), |E|<(1+c)^(5/12) admits a uniform H2 x L2 x L2
+bound, also after exchange. The [proof](claims/C6-SPACETIME-SIGNATURE/notes/mixed-endpoint-261213-v1.0.tex.txt)
+excludes large bicliques via integer mixed ranks and uses Tidor-Yu
+Theorem 5.2 in dimension three. See the
+[certificate](strategy/physical-candidates/TECT-EXCH-016-result-v1.json).
+This closes the remaining free mixed mask, not the R-585 nonlinear
+uniqueness question. No C6 tier or T-054 gate change.
 
 ## Notes on status
 

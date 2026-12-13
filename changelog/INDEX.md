@@ -5,7 +5,7 @@ Compact generated reader surface. The append-only authority is
 record 568 / commit `4db22f4e` and no longer grows.
 Post-cutover full bodies live exactly once in bounded pages under `pages/`.
 
-**1144 accepted events** · latest 25 shown below · machine locator: `index.json`
+**1145 accepted events** · latest 25 shown below · machine locator: `index.json`
 
 Search the complete authority without loading every page:
 
@@ -17,6 +17,7 @@ python verification/scripts/changelog.py search --text <phrase>
 
 | Date | Event | Claims | Full entry |
 |---|---|---|---|
+| 2026-12-13 | `20261213-r-586-exch-016-mixed-class-ii-endpoint-by-integ` — [R-586 EXCH-016: mixed Class-II endpoint by integer rank descent] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-586-exch-016-mixed-class-ii-endpoint-by-integ) |
 | 2026-12-13 | `20261213-exch-016-crossed-output-curves-and-short-radial` — [EXCH-016: crossed output curves and short radial blocks] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-exch-016-crossed-output-curves-and-short-radial) |
 | 2026-12-13 | `20261213-exch-015-displaced-kinetic-phase-bounds-and-a-n` — [EXCH-015: displaced kinetic-phase bounds and a nondecaying high-input family] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-exch-015-displaced-kinetic-phase-bounds-and-a-n) |
 | 2026-12-03 | `20261203-exch-014-original-kinetic-detuning-controls-the` — [EXCH-014: original kinetic detuning controls the bare quartic resonance wedge] - 2026-12-03 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261203-exch-014-original-kinetic-detuning-controls-the) |
@@ -41,7 +42,6 @@ python verification/scripts/changelog.py search --text <phrase>
 | 2026-11-12 | `20261112-a6-a7-xu-comparison-and-targeted-review-edition` — [A6 A7: Xu comparison and targeted-review edition 0.1.1] - 2026-11-12 | A6-CLASSII-K-COMPOSITE-DEFINITION, A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE | [bounded page](pages/001119-001168.md#20261112-a6-a7-xu-comparison-and-targeted-review-edition) |
 | 2026-11-12 | `20261112-a6-a7-fail-closed-on-pdf-qa-status-and-seal-rev` — [A6 A7: fail closed on PDF QA status and seal review distribution r2] - 2026-11-12 | A6-CLASSII-K-COMPOSITE-DEFINITION, A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE | [bounded page](pages/001119-001168.md#20261112-a6-a7-fail-closed-on-pdf-qa-status-and-seal-rev) |
 | 2026-11-12 | `20261112-a6-a7-canonical-composite-paper-internal-proof` — [A6 A7: canonical composite paper, internal proof audit and sealed review package] - 2026-11-12 | A6-CLASSII-K-COMPOSITE-DEFINITION, A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE | [bounded page](pages/001119-001168.md#20261112-a6-a7-canonical-composite-paper-internal-proof) |
-| 2026-11-12 | `20261112-c6-r-577-exact-displayed-state-markov-insuffici` — [C6 R-577: exact displayed-state Markov insufficiency under original Gibbs dynamics] - 2026-11-12 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261112-c6-r-577-exact-displayed-state-markov-insuffici) |
 
 ## Post-cutover pages
 
@@ -49,7 +49,7 @@ Each full event body after the cutover occurs in exactly one page.
 
 | Ordinals | Events | Page |
 |---|---:|---|
-| 1119–1144 | 26 | [001119-001168.md](pages/001119-001168.md) |
+| 1119–1145 | 27 | [001119-001168.md](pages/001119-001168.md) |
 | 1069–1118 | 50 | [001069-001118.md](pages/001069-001118.md) |
 | 1019–1068 | 50 | [001019-001068.md](pages/001019-001068.md) |
 | 969–1018 | 50 | [000969-001018.md](pages/000969-001018.md) |

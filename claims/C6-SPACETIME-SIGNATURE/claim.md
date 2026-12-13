@@ -406,3 +406,15 @@ and [proof](notes/classii-weak-limit-261121-v1.0.tex.txt). This identifies
 subsequential equations only; uniqueness, whole-sequence convergence,
 energy equality and physical promotion are not inferred. C6 and T-054
 are unchanged.
+
+### R-586: free mixed Class-II endpoint on the EXCH-016 mask
+
+On the fixed side-16 torus and original finite time windows, the
+integrated mixed scalar first background variation is uniformly bounded
+on H2 x L2 x L2 for a<=b, a>(1+c)^(3/4), |E|<(1+c)^(5/12), and
+by exchange for the other order. The [result card](../../strategy/physical-candidates/TECT-EXCH-016-result-v1.json)
+and [synthesis](notes/mixed-endpoint-261213-v1.0.tex.txt) give the
+original assumptions, inherited graph theorem, mixed-rank argument,
+falsifier, checks and reproduction. Only free inputs are covered.
+Nonlinear profile control and uniqueness remain open. C6 T1 and
+T-054 do not change.

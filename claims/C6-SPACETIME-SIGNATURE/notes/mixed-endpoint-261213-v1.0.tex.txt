@@ -1,0 +1,288 @@
+% Title: The mixed Class-II endpoint for free kinetic inputs
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-586; auxiliary fixed-volume estimate, inherited incidence theorem
+
+\section{Purpose and scope}
+On the side-16 periodic three-torus use the original rectangular Fourier
+projections, real pairing divided by volume, and dimensionless canonical
+time. We estimate just the mixed term of the first background variation
+at a real constant $A>0$ on the scalar test plane of EXCH-014/015.
+All inputs are free kinetic waves. Put $h=2\pi/16$, $\lambda=Yh^4>0$,
+$\gamma=-Z/(Yh^2)>0$ with the pinned P1 coefficients (no rounding),
+and $P(x)=x^2-\gamma x$. For $j,k,m\in\mathbb Z^3$ set
+\[
+ m=j+k,\quad a=|j|^2,\quad b=|k|^2,\quad c=|m|^2,\quad R=1+c,
+ \qquad E=P(a)+P(b)-P(c).
+\]
+Order $a\le b$, treating the other half by exchange. With $F,F'$ the
+unchanged scalar coefficient and derivative at $A^2$, retain
+$M=AF(a+b)+A^3 F'(c-j\cdot k)$, up to the same fixed pairing factors.
+
+\begin{theorem}
+For every $T>0$ and every time interval $I$ of length at most $T$,
+on the mask $\mathcal M=\{a>R^{3/4},\ |E|<R^{5/12}\}$,
+\[
+ \sum_{\mathcal M}|M\zeta_m\overline{f_jg_k}|
+ \left|\int_I e^{i\lambda E t}\,dt\right|
+ \ \lesssim_{A,T}\ \|\zeta\|_{H^2}\|f\|_2\|g\|_2 .
+\]
+The bound is independent of cutoff and survives deletions. In particular
+it bounds the signed original sum, with no fitting of time or phase.
+\end{theorem}
+
+Use dyadic $C\le c<2C$, $D\le1+|E|<2D$. Bounded $c$ permits only
+finitely many inputs. At large $C$, $b\asymp C$ by ordering and the
+phase, $|M|\lesssim_A R$, and time integration costs $O_{T,\lambda}(1/D)$,
+including $D=1$. We will bound the positive convolution sum with
+$U_m=R|\zeta_m|$ by $O(D^{5/8})$ times the three sequence norms,
+localizing only $g$ and $U$ to the indicated scales.
+
+The essential step is to exclude large complete rectangles of allowed
+pairs in \emph{each} projection. This avoids estimating all pairs by
+the most crowded output curve. The earlier partial bounds of
+EXP-001864 are not needed in this proof.
+
+\newpage
+\section{Three graphs, one integer matrix}
+For any two roles among $j,k,m$ define an edge when the third vector
+determined by $j+k=m$ satisfies the ordered conditions together with
+the other two:
+\[
+ a\le b,\qquad C\le c<2C,\qquad a^4>(1+c)^3,\qquad |E|\le 2D .
+\]
+Here $1\le D\lesssim C^{5/12}$. This is a superset: in particular we do
+\emph{not} require membership of the third vector in its amplitude
+support. The polynomial description has bounded total degree.
+
+On a complete rectangle of such edges write $n$ for the missing squared
+radius. Its integer matrix is the squared length of a sum or difference
+of two integer vectors. Subtract the base row and base column, adding
+back their corner. The resulting mixed differences are twice signed
+dot products of vector differences. Their rank is at most three, and
+the rank bound persists on restriction and rebasing. Completing squares
+gives
+\[
+ (n-\gamma/2)^2=S+t+O(D),\qquad
+ S+t=\begin{cases}
+ P(a)+P(b)+\gamma^2/4 & (n=c),\\
+ P(c)-P(b)+\gamma^2/4 & (n=a),\\
+ P(c)-P(a)+\gamma^2/4 & (n=b).
+ \end{cases}
+\]
+Each right hand side is a sum of a row and a column variable. Its
+minimum over the rectangle is at least a constant times $C^{3/2}$
+since every $n\gtrsim C^{3/4}$. Subtract the two minima separately and
+distribute their positive sum equally between the variables. After
+interchanging sides if necessary, keep the upper half of the side with
+larger median and the lower half of the other. Thus $S\ge T_0=\max t$
+and $0\le t\le T_0$. Use the following coordinates once, for the
+whole retained rectangle:
+\[
+ H^2=\min S+T_0,\qquad u=H/\sqrt{S+T_0},\qquad
+ v=(T_0-t)/H^2,\quad 0<u\le1,\quad 0\le v\le1/2 .
+\]
+In particular $H\gtrsim C^{3/4}$. The actual matrix satisfies
+\[
+ n=\gamma/2+H L(u,v)+O(Du/H),\qquad
+ L(u,v)=u^{-1}\sqrt{1-u^2v}.
+\]
+This follows by rationalizing the positive root, since
+$S+t\ge(S+T_0)/2$. The row factor $u$ in the error is essential:
+we have not assumed comparable missing radii across a rectangle.
+Identical coordinates give identical rows or columns by integrality
+and $D/H=o(1)$.
+
+\newpage
+\section{A determinant estimate with nonuniform gaps}
+For increasing nodes $u_0<\cdots<u_s$, $v_0<\cdots<v_s$, let
+$\Delta L$ have entries $L(u_i,v_j)-L(u_i,v_0)-L(u_0,v_j)+L(u_0,v_0)$
+for $1\le i,j\le s$. Write $V(u)=\prod_{i<j}(u_j-u_i)$, including
+the base node. Uniformly for $1\le s\le4$,
+\begin{equation}
+ |\det\Delta L|\asymp V(u)V(v)\prod_{i=1}^s u_i^{i-1}. \tag{1}
+\end{equation}
+The same assertion applies to every square submatrix, keeping both
+base nodes and reindexing the selected ones.
+
+Indeed, use adjacent differences instead of differences from the
+base (unit triangular operations). The mixed derivative is
+$-\tfrac12(1-u^2v)^{-3/2}$. Multilinearity in rows and columns
+expresses the determinant as an integral of the derivative determinant
+over $x_i\in[u_{i-1},u_i]$, $y_i\in[v_{i-1},v_i]$.
+For the $s$ integration nodes per side,
+\[
+ \det[(1-x_i^2 y_j)^{-3/2}]_{i,j=1}^s
+ \asymp V(x^2)V(y).
+\]
+For the upper bound take successive Newton divided differences in
+$x^2$ and $y$; the finitely many mixed derivatives are uniformly
+bounded on the compact product since $x^2 y\le1/2$. For the lower
+bound use the positive binomial series, apply Cauchy--Binet to partial
+sums and keep powers $0,\ldots,s-1$. All other terms are nonnegative:
+a determinant of increasing monomials on ordered positive nodes
+has positive sign. In fact a nonzero combination of $s$ such powers
+has at most $s-1$ positive roots by division by the lowest power and
+Rolle induction. The sign follows by taking the smallest node toward
+zero after the same division and expanding along that row. Continuity
+handles zero nodes and the series limit.
+
+For clarity, integrating the product of ordinary Vandermondes yields
+a factor comparable to $V(u)V(v)$. Each gap contributes its length.
+Each remaining difference $x_j-x_i$ for $i<j$ is bounded by
+$u_j-u_{i-1}$ and bounded below by a fixed fraction of it on the
+middle thirds of the gaps. Likewise for $y$. Finally $x_j+x_i$ is
+at most $2u_j$ and at least $u_j/3$ on those thirds. These are exactly
+the extra powers in (1); no minimum ratio of consecutive nodes is used.
+
+\newpage
+\section{Descending the mixed rank}
+Suppose the integer mixed rank is less than $s$, successively
+$s=4,3,2$. We retain a fraction $\gtrsim D^{-1/4}$ of each side and
+decrease this upper bound by one. Select $s+1$ ordered quantile nodes
+per side so each consecutive closed gap contains a fixed fraction of
+that side, counting vectors. For instance take ranks
+$1+\lfloor i(n_0-1)/s\rfloor$, $0\le i\le s$, for size $n_0$.
+We need only start with sufficiently many vectors. A repeated node
+lets us retain that entire constant gap and reach rank zero at once.
+
+Otherwise let $A_0=H\Delta L$, and let $B_0$ be the error in the
+actual mixed matrix. Since we base at the smallest $u$, row $i$ of
+$B_0$ is $O(Du_i/H)$. Define
+\[
+ d_i=\prod_{l\ne i}|u_i-u_l|,\quad e_j=\prod_{l\ne j}|v_j-v_l|,
+ \quad P_i=d_i u_i^{i-2}\prod_{l>i}u_l
+ \qquad(1\le i,j\le s).
+\]
+By (1), deletion of row $i$ and column $j$ gives
+$|(A_0^{-1})_{ji}|\lesssim1/(H P_i u_i e_j)$.
+Since $A_0+B_0$ is singular, $\|A_0^{-1}B_0\|_\infty\ge1$;
+hence $(\min_i P_i)(\min_j e_j)\lesssim D/H^2$.
+
+At the minimizing nodes take the nearest adjacent gaps of lengths
+$w,z$, respectively. The right endpoint $U$ of the first gap is at
+most $2u_i$, since the previous node exists. Moreover
+$P_i\ge w^s u_i^{s-2}$ and $e_j\ge z^s$, so
+$(wz)^s U^{s-2}\lesssim D/H^2$.
+Partition each gap into $\lceil B D^{1/4}\rceil$ equal parts for
+a large fixed $B$, retaining a most populated part on each side.
+For new widths $w',z'$ we have
+\[
+ w'z' U^{(s-2)/s}\ \lesssim\
+ B^{-2} H^{-2/s} D^{1/s-1/2}. \tag{2}
+\]
+Consider any mixed $(s-1)$-minor based at the retained minima. Expand
+by the number $q$ of error rows and then by their columns. With
+$l=s-1-q$ and $p=l(l+1)/2$, each part costs at most a constant times
+\[
+ H^l(w'z')^p U^{l(l-1)/2}(DU/H)^q
+ \ \lesssim\ B^{-2p} H^{-q(q+1)/s} D^{q+p(1/s-1/2)}
+ U^{q(q+1)/s}.
+\]
+This uses (1) also for smaller minors, with empty determinant one.
+For $q=0$ fix $B$ large to make the contribution less than $1/2$.
+For $q>0$ the bound is $o(1)$: substituting $H\gtrsim C^{3/4}$
+and $D\lesssim C^{5/12}$ gives worst powers of $C$ for $s=2,3,4$
+respectively $-1/3,-11/72,-13/48$. Thus every such integer minor
+is zero. This proves the rank step including the last rectangular
+differences at $s=2$.
+
+\newpage
+\section{Line obstruction and weighted summation}
+At rank zero the two affine difference spans are orthogonal in
+$\mathbb R^3$. One set is contained in a line. Fix an opposite vertex
+and write the line as $x_0+t h_0$ with primitive integer direction
+$h_0$ and integer $t$ (singletons are harmless). For variable input
+at fixed output the phase polynomial has quartic coefficient
+$2|h_0|^4$. In all other cases it is, up to sign, a difference
+$P(|x\pm y|^2)-P(|x|^2)$ plus a constant for fixed $y$.
+The cubic coefficient is $\pm4|h_0|^2 h_0\cdot y$. If it vanishes,
+the quadratic coefficient is $2|h_0|^2(|x_0\pm y|^2-|x_0|^2)$.
+If this too vanishes the phase has magnitude $|P(|y|^2)|>2D$.
+Otherwise the leading coefficient has magnitude at least one and
+degree $d\ge2$. Factoring over $\mathbb C$ places every admissible
+integer within $(2D)^{1/d}$ of some root. There are $O(D^{1/2})$
+such integers. Accounting for the three restrictions, each projection
+is therefore $K_{r,r}$-free for $r=\lceil B_0' D^{5/4}\rceil$ with a
+sufficiently large fixed constant: $5/4=3/4+1/2$.
+
+Use Tidor and Yu, \emph{Multilevel polynomial partitioning and
+semialgebraic hypergraphs}, Theorem 5.2, p.~16,
+\url{https://arxiv.org/pdf/2407.20221v3}. In dimension three, for our
+bounded degree and part sizes $M_1,M_2$, the edge bound is
+\[
+ O\big(\sqrt r(M_1M_2)^{3/4}+r(M_1+M_2)\big).
+\]
+We use finite tagged sets (translate one if necessary); this is an
+inherited incidence theorem, not a consequence of the algebra checks.
+
+Sort each amplitude by decreasing size. For ranks $2^i$ through
+$2^{i+1}-1$ put $A_i=2^{i/2}$ times the block supremum, and likewise
+for the other inputs. These sequences have controlled $\ell^2$ norms
+by the preceding full block. In any of six orders write the block
+sizes as upper bounds $x=2^i\le y=2^j\le z=2^k$. Apply the edge bound
+to the smallest two; each pair determines the third. Also use $xy$.
+After division by $\sqrt{xyz}$ the count is bounded by a constant times
+\[
+ \sqrt r\,2^{-(k-j)/2}
+ \left(2^{-(j-i)/4}+2^{-|i-\log_2 r|/2}\right).
+\]
+Indeed the linear term uses $\min(xy,ry)$. The first kernel sums
+by fixing both gaps, using two $\ell^2$ norms and one supremum, then
+summing the geometric series. For the second, sum $i$ against the
+translated peak and apply Cauchy to $j,k$ at fixed gap. Thus the cost
+is $O(\sqrt r)=O(D^{5/8})$. Time integration leaves $D^{-3/8}$,
+summable dyadically. Sum $C$ by Cauchy on the localized $g,U$ with
+bounded overlap, retaining the full $f$ norm. This proves the theorem.
+
+\newpage
+\section{Devil's-advocate review}
+\begin{itemize}
+\item \textbf{Does the sign of the kinetic shift matter?}
+The missing square is completed before taking the root, with
+$+\,\gamma^2/4$ in each case. The sign of the remaining $E$ error
+may change; only its size is used. No quartic-only phase or
+asymptotic replacement of the coefficient enters.
+\item \textbf{Can the root be close to zero?}
+The missing squared radius can be far below $C$, but not below
+a constant times $C^{3/4}$. The median split is on summands, not
+on amplitudes. A global uniform error in place of the row-dependent
+error would not justify the inverse estimate on disparate scales.
+\item \textbf{Are arbitrary support masks semialgebraic?}
+No. Only the pairwise supersets have been used, not projections
+testing a third arbitrary support. Omitting one projection would
+lose the choice of the two smallest blocks. An estimate with an
+unspecified power loss in cardinality would not suffice.
+\item \textbf{Is this a nonlinear stability theorem?}
+No. Taking absolute values after time integration works for fixed
+free amplitudes. Replacing them by actual Duhamel profiles requires
+new estimates; the weak solution of R-585 need not be a free wave.
+There is no conclusion about uniqueness, vanishing operator tails,
+infinite volume or physical interpretation.
+\end{itemize}
+
+\noindent\textbf{Verification boundary.}
+The certificate pins the original sources and the exact checks.
+The six Lean lemmas cover scalar algebra only. The determinant
+comparison, uniform constants, external incidence theorem and
+summation are mathematical arguments, not formalized in Lean.
+External scrutiny of the cofactor estimate and the three projections
+is particularly invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-586 (C6-SPACETIME-SIGNATURE); EXCH-016.
+Precise statement: uniform integrated mixed H2 x L2 x L2 bound
+  on a>R^(3/4), |E|<R^(5/12), with ordered inputs and exchange.
+Scope: scalar free Taylor term, side 16, fixed finite time.
+Dependencies: EXCH-014/015 conventions; Tidor-Yu Theorem 5.2.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/exch016_endpoint.py
+Expected output: EXCH016 ENDPOINT: PASS (algebra only).
+Falsification gate: invalid projection, mixed minor or summation,
+  or normalized divergent masked lattice inputs.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no nonlinear or physical conclusion.
+Next required action: separate nonlinear profile control.
+\end{verbatim}

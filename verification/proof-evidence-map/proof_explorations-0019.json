@@ -4617,6 +4617,57 @@
       "task_id": "T-054",
       "title": "EXCH-016: crossed output curves and short radial blocks on the mixed mask",
       "verdict": "inconclusive"
+    },
+    {
+      "boundary": "No estimate for time-dependent nonlinear profiles, uniqueness, nonuniqueness, vanishing global operator tails, physical Pre-A, spacetime, QFT, gravity, continuum or TOE. C6 T1 stays T1. No T-054 gate change.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "Estimating incidences on each of three pair projections avoids the worst crossed row. The dependence on biclique size is essential; the exponents leave an absolutely summable time weight.",
+      "evidence_refs": [
+        "strategy/physical-candidates/TECT-EXCH-016-result-v1.json#statement",
+        "claims/C6-SPACETIME-SIGNATURE/notes/mixed-endpoint-261213-v1.0.tex.txt#Theorem-1",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch016-endpoint.json#checks",
+        "verification/lean/Tect/ExchangeIncidence.lean#minor_scale",
+        "claims/C6-SPACETIME-SIGNATURE/literature-applicability.md#EXCH-016",
+        "strategy/research-idea-bank-v1.json#IDEA-008"
+      ],
+      "finding": "With R=1+c, a<=b, a>R^(3/4), |E|<R^(5/12), the EXCH-015 mixed Class-II first scalar background variation on free inputs has a cutoff-independent H^2 x L^2 x L^2 bound on any interval of length <=T. Absolute values may be taken termwise after time integration. Exchange the two inputs for the other half.",
+      "formal_refs": {
+        "events": [
+          "20261213-r-586-exch-016-mixed-class-ii-endpoint-by-integ"
+        ],
+        "negatives": [],
+        "results": [
+          "R-586"
+        ]
+      },
+      "gate_ids": [
+        "PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE"
+      ],
+      "id": "EXP-001865",
+      "method": [
+        "IDEA-008 fixes the normalization to audit only, no new physical premise. Defer owner identification unless new inputs are admitted.",
+        "For each of three pair projections drop the third support restriction. On a complete rectangle, the integer matrix of missing squared radii has mixed rank <=3. Shifted roots, positive kernel determinants and cofactor bounds with row-dependent error allow three rank reductions. Orthogonal affine spans and a line polynomial exclude K_{r,r} at r=ceil(const D^(5/4)). Tidor-Yu followed by size-ranked summation gives D^(5/8); integration leaves dyadically summable D^(-3/8). D is comparable to 1+|E|. No prior partial estimate is used.",
+        "claims/C6-SPACETIME-SIGNATURE/literature-applicability.md#EXCH-016; Jonathan Tidor and Hung-Hsun Hans Yu, arXiv:2407.20221v3, Theorem 5.2 p.16. Only the bounded-degree d=3 unequal-size graph bound is inherited. The local proof discharges the rectangle hypothesis.",
+        "31 checks including source replay, rational interval stress tests, all rank/exponent cases and kernel algebra. Six partial Lean algebra lemmas on the pinned toolchain. Independent and hostile review of projection signs, nonuniform determinant, rank loss, line and summation cases. Six pages rendered and reviewed. Neither an external referee report nor a full mechanized proof."
+      ],
+      "next_action": "Separate nonlinear profile question only: can the actual Duhamel terms be controlled at R-585 regularity without placing them in the free group? No automatic successor.",
+      "provenance": "contemporaneous",
+      "question": "Is the EXCH-015 free mixed Class-II sum uniformly bounded at H^2 x L^2 x L^2 on a>R^(3/4), |E|<R^(5/12), or do normalized actual lattice inputs give multimode divergence?",
+      "recorded_at": "2026-12-13T04:31:27Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001864",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-13",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-054",
+      "title": "R-586 EXCH-016: integer rank descent and three weighted projections",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",
