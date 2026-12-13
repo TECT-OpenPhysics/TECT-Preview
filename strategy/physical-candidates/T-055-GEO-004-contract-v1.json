@@ -1,0 +1,44 @@
+{
+  "id": "T-055-GEO-004-CONTRACT-v1",
+  "date": "2026-12-13",
+  "task_id": "T-113",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "base": "c756ba6a08f8077b1bc93b703a0c8f7164dc7430",
+  "source_sha256": {
+    "strategy/physical-candidates/T-055-GEO-003-result-v1.json": "edea91170574cfec78da8872dc6db809d1af2d800573597ca7a6ee4bb6657dac",
+    "strategy/physical-candidates/T-055-GEO-003-contract-v1.json": "f3ebf74713d33ef600e77ade0e63f0694612e355e2543ef5591ed679ec908d5f",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo003-competition-261213-v1.0.tex.txt": "2b983809f8785612532c838d1e80e56fd2b52d994eda452ee6d927761d278a10",
+    "verification/scripts/geo003_competition.py": "67c6c1528e535c8e2d35ae2a33a6fc06da609a9ab59993b712ec114f9b1f36cc",
+    "verification/scripts/geo003_independent.py": "861e056ae59f683918fb793f36ea82e152d38ec3768b94f9e695b0ed4d3edb50",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo003.json": "5342474af5eea0ff94d3a7b2377dc085535216f56baca01f4e618a3351047b0b",
+    "strategy/physical-candidates/T-055-GEO-002-result-v1.json": "0f6348bb580ccdad14957759ad8294582b2666eb6a0691ae01edd1afae56b6ec",
+    "strategy/physical-candidates/T-055-GEO-002-contract-v1.json": "a4e19c2a11574d574b2689b9ea084c4221c5d8ac3cb1c06b455b88b9ed3c3622",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo002-growth-261213-v1.0.tex.txt": "6efa9ea9b4e3ba81c1b92ed5822b30a13aa68c5a5969f596f713fe8b24ea89b3",
+    "verification/scripts/geo002_growth.py": "0500cdff9fb8f512e106f851eb059f67816abbdb94b3fb3972d13e34025191be",
+    "verification/scripts/geo002_independent.py": "8f6e1faa154823a059ef2b89ac25d7df30e7d661920bef9a3c598f967a4fdcb4",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo002.json": "b87a709c40034f0f59631a2102b840dc7d478b08e9e7c29342fb80ff0afaad49",
+    "codes/foundations/n001_variational_backend.py": "e2b55702d48198b933968f002e3d7e3781075927fe9b2684047d585ed56f70fc",
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "strategy/physical-candidates/TECT-EXCH-002-contract-v1.json": "5dad4605d24d338d0ff4a8c169607595d7c59f247c15a4388185fceee31d75cc",
+    "strategy/physical-candidates/TECT-EXCH-002-result-v1.json": "212f5e4d55613c83e856158ca485798afffd9b20301acc4b8533ac90d98e7ef5",
+    "claims/A1-PRODUCTION-FUNCTIONAL-REALISATION/production_functional_manifest.json": "88da7764302b20b0dde6e10902e94b1e26ec3c5274759c7fa51ca6302868b565"
+  },
+  "question": "Does R-594's exact BCC maximizer remain preferred for all sufficiently small perturbations with the same slow and non-growing background? Can an admissible distortion beat even the best translation, also after removing linear propagation of identical initial data?",
+  "scope": "Original H, tau, real pairing, positive floors and Class-II. Three-dimensional periodic side 16, V=4096, normalized spatial averages for reporting. All fixed integers K>=1, rectangular K/2K, Q=11008/27, no limits or dissipation. H/V=E_h exactly. The two-growing-shell test is for each fixed K>=2 (N=4 is absent at K=1); no uniform radius requested.",
+  "clock": "One linear doubling interval log(2)/g in unchanged tau, common to all samples. Also test passage from arbitrarily small contrast to a fixed small contrast; no time rescaling of dynamics.",
+  "inputs": "Full fields O(delta) near the same mixed state modulo phase in R-593 X at each fixed cutoff. Fix exact H,Q and initial full order-density RMS delta. Rank by the normalized actual P2 density f. Allow all phases, all real unit f and s on N=2 and N=4; prescribe actual projections ta f, tb s with common fractions a,b>0, a^2+b^2=1, t set by full RMS. Fix s and the other preparation parameters across f. Vary b/a, including arbitrarily small fixed ratios. A counterexample in an admissible subclass suffices; seek strict gaps surviving added non-growing directions.",
+  "preparation": "Benchmark on the analytic unstable chart including both growing shells. Also superpose t times small independent field displacements including oscillatory nonconstant modes outside both shells. Restore Q with the uniform charge direction, H with the difference of growing and decaying modes on s, and projected density with the two chart inputs. Use the local branch through zero correction, no fitted evolution. Test arbitrary off-chart perturbations separately where linear leading outputs need not match.",
+  "tests": [
+    "Compare full final RMS in the original clock at T=log(2)/g2 and its excess over the R-594 same-initial-field linear control. Demand common leading output gain for the primary counterexample, not just changed linear readout.",
+    "First fix s, including one axial unit cosine at N=4, and allow every translation of the BCC competitor. Check normalized shell motion. Distinguish strict small-amplitude statements from leading coefficients. If a joint optimization over s is used, label it separately.",
+    "Separate vanishing seeds at fixed small exit from fixed-time gain. No assumption on frequencies being equal, occupancy, preparation measure or attractor."
+  ],
+  "hold": "If mixed signs or exact level restoration fail, name the missing comparison. A particular background or a leading-order switch is not a statistical conclusion.",
+  "ideas": [
+    "IDEA-008",
+    "IDEA-009",
+    "IDEA-012"
+  ],
+  "non_claims": "No change to P1, EXCH, PAH, B3, C6 or T-054. No inferred foam walls, thermodynamic or continuum result, physical preparation, space, Pre-A, QFT or gravity. No model or time change, generic long-time selection or refutation of R-594 on its own family."
+}

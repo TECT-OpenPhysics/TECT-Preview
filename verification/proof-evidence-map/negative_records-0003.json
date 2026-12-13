@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-08-02-a13-r129-trace-excess-acceptance-window",
+      "branch": "treat the R-129 positive-augmented-action window `eta<9/20`, `zeta<3/20` as the full direct T-050 trace-excess acceptance range",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "R-129 is not retracted and none of its exact identities is changed. Its displayed window is retained as a valid stronger positive-augmented-action criterion. R-145 records the weaker direct trace-excess theorem. No production trace-excess estimate, T-050 closure, A13 closure, Nelson theorem, or Sector-A closure follows from this audit.",
+        "evidence": "R-143 and R-144 give the owner-complete identity `A_pi=a_pi+(9/20)X+(3/20)Y6-T_pi`, hence `E V_J^ren(Z_h)=a_pi-T_pi`. Therefore a uniform bound `T_pi<=eta X+zeta Y6+B` implies T-050 whenever `eta<1/(2p)=5/11` and `zeta<gamma/6=27/100`. The exact additional headrooms over R-129 are `1/220` and `3/25`.",
+        "failure_mode": "The R-129 successor language treated `eta<9/20` and `zeta<3/20` as the direct acceptance range for the complete trace excess. Those inequalities make the augmented action nonnegative up to its anchor, but T-050 asks for a lower bound on the renormalised potential after the source and sextic stabilizers are subtracted."
+      },
+      "detail_title": "R-129 positive-action window is sufficient but nonsharp for direct T-050 trace excess",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "audit",
+      "summary": "R-129 remains valid but nonsharp for T-050: after subtracting the one-use stabilizers, `Vren=a_pi-T_pi`, so the direct thresholds are `eta<5/11`, `zeta<27/100`, with exact extra headroom `1/220` and `3/25`",
+      "tag": "AUDIT-2026-08-02-A13-R129-TRACE-EXCESS-ACCEPTANCE-WINDOW"
+    },
+    {
       "anchor": "ng-2026-07-31-a13-wedge-only-future-telescope",
       "branch": "obtain a terminal-minus-prefix future identity after retaining only a moving insertion-dependent wedge mask",
       "claim_ref_basis": {
@@ -2236,28 +2258,6 @@
       "kind": "no_go",
       "summary": "coefficient conditioning costs `I(G;B)`; equiprobable `N`-bin reveals cost `log N`, and the smooth non-atomic deterministic production reveal has infinite mutual information",
       "tag": "NG-2026-07-27-A13-COEFFICIENT-REVEAL-FREE-CONDITIONING"
-    },
-    {
-      "anchor": "ng-2026-07-27-a13-causal-orthogonal-qr",
-      "branch": "filtration-preserving orthogonal QR compression of repeated physical covariance ranges",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "Revisited ranges must be handled by the original triangular source coordinates and exact entropy/packet ledger, not by causal QR. This is a method no-go, not a failure of covariance union.",
-        "evidence": "A block-lower-triangular orthogonal map has a lower-triangular inverse, but its inverse is its block-upper-triangular transpose. It is therefore block diagonal. No nontrivial past-to-future orthogonal mixing is available.",
-        "failure_mode": "Orthogonalise repeated physical covariance ranges while preserving the original filtration, then reuse the regular no-revisit proof."
-      },
-      "detail_title": "orthogonality and strict causality do not mix ranges",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "every finite block-lower-triangular orthogonal map is block diagonal, so causal orthogonal changes cannot combine revisited ranges across time",
-      "tag": "NG-2026-07-27-A13-CAUSAL-ORTHOGONAL-QR"
     }
   ],
   "kind": "negative_records",

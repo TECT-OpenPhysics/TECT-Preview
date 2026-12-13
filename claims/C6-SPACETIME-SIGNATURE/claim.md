@@ -508,3 +508,17 @@ exit still records the initial direction. See the
 No irreversible ordering, B3 revival, physical identification or
 C6 tier change. The regular-volume recurrence proof does not
 determine the generic late fate of fastest trajectories.
+
+### R-595 / T-055-GEO-004: the background changes the exact winner
+
+With fast and slow growing inputs, unequal slow axial amplitudes
+admit a distortion beating the best translated BCC profile in
+both scores at sufficiently small matched initial contrast. Small
+independent oscillatory perturbations preserve the strict gaps.
+Equal slow amplitudes preserve aligned BCC winners on the growing
+chart. The fixed-time test and the vanishing-seed first-exit
+limit are different. See the
+[proof](notes/geo004-robustness-261213-v1.0.tex.txt) and
+[certificate](../../strategy/physical-candidates/T-055-GEO-004-result-v1.json).
+Neither statistical rarity nor the loss of all approximate order
+follows. No tier or physical promotion.

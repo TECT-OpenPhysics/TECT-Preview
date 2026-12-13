@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-13-GEO004-EXACT-BCC](#ng-2026-12-13-geo004-exact-bcc) | T-055-GEO-004 at matched initial contrast | Slow anisotropy breaks exact BCC optimality even with the same leading linear gain. |
 | [NG-2026-12-13-GEO003-SEED-ERASURE](#ng-2026-12-13-geo003-seed-erasure) | T-055-GEO-003 at small exit | Direction survives vanishing seed amplitude. No universal pattern. |
 | [NG-2026-12-13-GEO001-INVARIANT-ORDER](#ng-2026-12-13-geo001-invariant-order) | T-055-GEO-001 at R-579 minima | Locked planes only. No invariant cells at this charge and volume. |
 | [NG-2026-12-13-EXCH017-SPLIT-PROFILE](#ng-2026-12-13-exch017-split-profile) | EXCH-017 separated midpoint Duhamel derivative on R-585 pairs | Translated solutions violate quadratic L2 control uniformly on subintervals. No statement against joint cancellation or uniqueness. |
@@ -11342,3 +11343,20 @@ classify the lower-dimensional family at late times.
 **Consequence.** Retain the short-time preference, not universal
 selection. Reopen only for a proof error or a distinct supported
 preparation and observation criterion. No inserted relaxation.
+
+### NG-2026-12-13-GEO004-EXACT-BCC -- exact BCC does not survive all backgrounds
+
+**Branch / claim.** Extend the exact R-594 fast-profile winner to
+general small initial fields with a common slow background.
+
+**Failure mode.** Slow sqrt(2) cos(2 theta_1), equal fast and slow amplitudes. Replace balanced opposite-plane powers (1/3,1/3,1/3) by (1/4,3/8,3/8) in the aligned cosine pairs. Leading linear norms agree. Even an initially aligned fast BCC is steered away from balance in this background.
+The strict gaps in actual and matched excess RMS persist with
+small non-growing off-shell fields after exact charge and energy
+restoration. This tests a shared background, not a reoptimized one.
+
+**Evidence.** [R-595](../claims/C6-SPACETIME-SIGNATURE/notes/geo004-robustness-261213-v1.0.tex.txt) sections 5-8,
+[contract](../strategy/physical-candidates/T-055-GEO-004-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo004.json).
+
+**Consequence.** Retain R-594 on its own family. An exact winner
+is not the same as approximate morphology or persistence. Reopen
+for a precise error or a separately specified robustness target.

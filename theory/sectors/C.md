@@ -89,6 +89,7 @@ Tier profile: T6x4 T5x1 T1x1
 | NG-2026-12-13-EXCH017-SPLIT-PROFILE | separated profile obstruction | Actual R-585 preparations and their spatial translates |
 | NG-2026-12-13-GEO001-INVARIANT-ORDER | no cells at the fixed-sector minimum | Every minimum is one plane and its locked double. |
 | NG-2026-12-13-GEO003-SEED-ERASURE | no seed erasure at common small exit | The limiting map of fastest directions is an |
+| NG-2026-12-13-GEO004-EXACT-BCC | exact BCC does not survive all backgrounds | Slow sqrt(2) cos(2 theta_1), equal fast and slow amplitudes. Replace balanced opposite-plane powers (1/3,1/3,1/3) by (1/4,3/8,3/8) in the… |
 
 ---
 

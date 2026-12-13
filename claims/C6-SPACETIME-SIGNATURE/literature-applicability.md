@@ -586,3 +586,18 @@ neither the coefficient nor its sign. R-593 supplies the analytic
 family; R-594 derives the projected forcing, sharp phase optimization,
 matched linear control, seed dependence and recurrence separately.
 No imported cell law, B3 premise or novelty claim.
+
+### 2026-12-13 -- T-055-GEO-004 / R-595: two growing shells
+
+Bounded search for two-shell phase-field-crystal competition,
+110/200 ordering and slow transients. [Wu, Adland and Karma,
+Phys. Rev. E 81, 061601 (2010)](https://arxiv.org/abs/1001.1349)
+study a two-mode phase-field crystal model for FCC ordering.
+DOES-NOT-APPLY to this gain comparison: different density stars,
+functional, dynamical and ensemble assumptions. No sign or response
+coefficient imported. No matching mixed EXCH estimate identified
+in the legacy/result and failure searches. R-593 supplies finite
+spectra and observability; R-594 supplies the fastest comparison,
+not mixed coefficients. R-595 derives these from the original
+Hamiltonian and checks them against scalar energy polarization.
+No priority claim, equilibrium identification or legacy B3 premise.

@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-fourier-second-moment-uniform-norm-lr-cutoff",
+      "branch": "obtain a cutoff-uniform operator-norm Lieb--Robinson speed for the exact Q3LOCK quartic by applying the bounded-Weyl theorem to Fourier--Stieltjes cutoffs that agree on expanding balls",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-pre-a-round1-and-weighted-energy-truth-first-ch"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "consequence": "This particular cutoff plus global-second-moment theorem cannot close the common-alpha gate uniformly. The result is not a proof that the exact dynamics, a different resolvent-algebra construction, or an energy-weighted locality estimate does not exist. Continue with higher weighted-energy moments and a thermodynamic Cauchy estimate.",
+        "evidence": "If `V_R(q)=integral exp(i k.q) mu_R(dk)` and `kappa_R=integral |k|^2 |mu_R|(dk)`, differentiation gives `sup_(q,|v|=1)|v^T D^2V_R(q)v|<=kappa_R`. Along a Q3 coordinate ray, exactly three edges meet the occupied vertex and `W4(t e)=(g+3lambda)t^4/4`. Therefore `kappa_R>=3(g+3lambda)R^2`. The audited theorem's exponent depends linearly on this global second moment. Primary symbolic, independent exact-arithmetic, and integrated checks are stored with EXP-000792.",
+        "failure_mode": "Apply the bounded-Weyl-integral oscillator theorem to smooth Fourier--Stieltjes cutoffs `V_R` that agree with the exact ST8/Q3LOCK quartic on `|q|<=R`, and infer a cutoff-uniform operator-norm Lieb--Robinson speed as `R` tends to infinity."
+      },
+      "detail_title": "bounded-Weyl cutoff speed is not uniform",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "every such cutoff has global Fourier second moment `kappa_R>=3(g+3lambda)R^2`, so the speed furnished by that theorem diverges at least quadratically. This rejects only that theorem/moment route, not exact common dynamics or an energy-weighted locality proof",
+      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FOURIER-SECOND-MOMENT-UNIFORM-NORM-LR-CUTOFF"
+    },
+    {
       "anchor": "ng-2026-08-10-pre-a-st8-q3lock-fixed-s-coefficientwise-first-passage-branch-response",
       "branch": "bound every fixed-order first-passage branch/repeat response in the same finite graph power before resumming the exact bond subflow",
       "claim_ref_basis": {
@@ -2167,28 +2187,6 @@
       "kind": "audit",
       "summary": "the displayed `2114970` is `nN`, while the physical mode is `2nN=4229940`; sharp shell membership gives gaps `(6,7,8)`, so the witness is superseded only in its q567 label and replaced by the dyadic same-sign family `(10,20,40)` with carriers `(4M,2M,M)`",
       "tag": "AUDIT-2026-08-02-A13-R142-Q567-PHYSICAL-OUTPUT-FACTOR-TWO"
-    },
-    {
-      "anchor": "audit-2026-08-02-a13-r129-trace-excess-acceptance-window",
-      "branch": "treat the R-129 positive-augmented-action window `eta<9/20`, `zeta<3/20` as the full direct T-050 trace-excess acceptance range",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "R-129 is not retracted and none of its exact identities is changed. Its displayed window is retained as a valid stronger positive-augmented-action criterion. R-145 records the weaker direct trace-excess theorem. No production trace-excess estimate, T-050 closure, A13 closure, Nelson theorem, or Sector-A closure follows from this audit.",
-        "evidence": "R-143 and R-144 give the owner-complete identity `A_pi=a_pi+(9/20)X+(3/20)Y6-T_pi`, hence `E V_J^ren(Z_h)=a_pi-T_pi`. Therefore a uniform bound `T_pi<=eta X+zeta Y6+B` implies T-050 whenever `eta<1/(2p)=5/11` and `zeta<gamma/6=27/100`. The exact additional headrooms over R-129 are `1/220` and `3/25`.",
-        "failure_mode": "The R-129 successor language treated `eta<9/20` and `zeta<3/20` as the direct acceptance range for the complete trace excess. Those inequalities make the augmented action nonnegative up to its anchor, but T-050 asks for a lower bound on the renormalised potential after the source and sextic stabilizers are subtracted."
-      },
-      "detail_title": "R-129 positive-action window is sufficient but nonsharp for direct T-050 trace excess",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "audit",
-      "summary": "R-129 remains valid but nonsharp for T-050: after subtracting the one-use stabilizers, `Vren=a_pi-T_pi`, so the direct thresholds are `eta<5/11`, `zeta<27/100`, with exact extra headroom `1/220` and `3/25`",
-      "tag": "AUDIT-2026-08-02-A13-R129-TRACE-EXCESS-ACCEPTANCE-WINDOW"
     }
   ],
   "kind": "negative_records",

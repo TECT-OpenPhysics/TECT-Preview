@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-595](#r-595) | T-055-GEO-004 | Matched slow anisotropy breaks the exact BCC winner; a strict counterexample survives oscillatory modes. |
 | [R-594](#r-594) | T-055-GEO-003 | Body-centered density gain and local steering on the fastest family without universal shape selection. |
 | [R-593](#r-593) | T-055-GEO-002 | Nonlinear density contrast growth from homogeneous mixed EXCH data with arbitrarily small spatial seeds. |
 | [R-592](#r-592) | T-055-GEO-001 | Every R-579 minimum has spatially constant invariant data. |
@@ -20900,6 +20901,20 @@ from the same fields. See the [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo003
 [certificate](strategy/physical-candidates/T-055-GEO-003-result-v1.json) and
 [seed-memory obstruction](negative-results/registry.md#ng-2026-12-13-geo003-seed-erasure).
 Not universal capture, a foam, or a C6 or T-054 promotion.
+
+### R-595 -- Conditional density competition with two growing shells
+
+At the exact R-593 levels for each fixed K >= 2, unequal slow
+axial amplitudes allow a common fast distortion to beat every
+translated BCC seed over one doubling in total and matched excess
+RMS, for sufficiently small contrast. This survives small
+off-shell oscillatory data. Equal slow amplitudes on the growing
+chart preserve aligned BCC winners. At small first exit the
+fastest map returns for vanishing seeds with nonzero leading
+fastest projection. See the [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo004-robustness-261213-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-GEO-004-result-v1.json) and
+[boundary](negative-results/registry.md#ng-2026-12-13-geo004-exact-bcc).
+No statistical, persistent-cell, physical or mainline inference.
 
 ## Notes on status
 

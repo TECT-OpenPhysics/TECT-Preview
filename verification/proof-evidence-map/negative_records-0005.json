@@ -1,6 +1,32 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-06-07-scscope-endpoint-joint",
+      "branch": "SC-SCOPE all-orders endpoint (B5/B1)",
+      "claim_ref_basis": {
+        "B1-RH-ENUM": "structured_unique_family:B1",
+        "B5-BEYOND-LAYER-BOUND": "structured_unique_family:B5"
+      },
+      "claim_refs": [
+        "B1-RH-ENUM",
+        "B5-BEYOND-LAYER-BOUND"
+      ],
+      "detail": {
+        "consequence": "SC-SCOPE stays OPEN at the endpoint; B1 T6 selection UNAFFECTED (SC-SCOPE is a named hypothesis); path = joint incompatible-pairing argument or sharper per-transfer bounds.",
+        "evidence": "scscope_joint_endpoint.py 5/5; scscope-endpoint-joint-assessment v1.0",
+        "failure_mode": "the individually-positive third-order channels (sunset x1.13, quartic-difference x1.29, tadpole 0) JOINTLY over-consume the endpoint layer margin by x1.32 -> joint endpoint x0.757 < 1",
+        "update_2026_06_07": "(scscope_joint_pairing.py 4/4, scscope-joint-pairing v1.0): the joint incompatible-pairing was carried out in its MOST FAVOURABLE form and recovers only x0.757 -> x0.905 < 1; the sunset ALONE is x1.076 (near-saturating). Per-transfer/pairing refinements EXHAUSTED. Remaining routes: a sharper STEP-5B endpoint floor (rho >~ 3.9 at I=2e-3) OR accept second-cumulant scope at the I=2e-3 endpoint (all-orders lift is FEASIBLE for I<=1e-3, floor x8.8). B1 T6 unaffected"
+      },
+      "detail_title": "SC-SCOPE all-orders endpoint (B5/B1)",
+      "family_refs": [
+        "B1",
+        "B5"
+      ],
+      "kind": "no_go",
+      "summary": "the individually-positive third-order channels …",
+      "tag": "NG-2026-06-07-scscope-endpoint-joint"
+    },
+    {
       "anchor": "f-2026-04-30-flat-cartan",
       "branch": "Pillar-4 sub-task-2 \"closure completed\" (flat-Cartan forcing, Mechanism A)",
       "claim_ref_basis": {

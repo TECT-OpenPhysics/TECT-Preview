@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**419 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**420 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-595`](../RESULTS-LEDGER.md#r-595) | Conditional density competition with two growing shells | See authority |
 | [`R-594`](../RESULTS-LEDGER.md#r-594) | Local nonlinear density competition at equal initial contrast | See authority |
 | [`R-593`](../RESULTS-LEDGER.md#r-593) | Nonlinear density growth at fixed energy and charge | See authority |
 | [`R-592`](../RESULTS-LEDGER.md#r-592) | Invariant rigidity of the fixed-charge EXCH minimum | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-573`](../RESULTS-LEDGER.md#r-573) | PAH-v2 original fine-Gibbs generator counterexample | See authority |
 | [`R-572`](../RESULTS-LEDGER.md#r-572) | PAH-v2 full-cylinder sup generator counterexample | See authority |
 | [`R-571`](../RESULTS-LEDGER.md#r-571) | PAH-v2 full comparison-definition admission | See authority |
-| [`R-570`](../RESULTS-LEDGER.md#r-570) | PAH-v2 labelled finite operator consistency | See authority |
 
 Search without loading the full ledger:
 

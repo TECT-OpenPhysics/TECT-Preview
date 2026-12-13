@@ -5,12 +5,13 @@
 
 Authorities: `negative-results/registry.md`.
 
-**406 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 330 · retraction: 5
+**407 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 331 · retraction: 5
 
 Latest 25 records:
 
 | ID | Type | Tested route |
 |---|---|---|
+| [`NG-2026-12-13-GEO004-EXACT-BCC`](registry.md#ng-2026-12-13-geo004-exact-bcc) | no_go | T-055-GEO-004 at matched initial contrast |
 | [`NG-2026-12-13-GEO003-SEED-ERASURE`](registry.md#ng-2026-12-13-geo003-seed-erasure) | no_go | T-055-GEO-003 at small exit |
 | [`NG-2026-12-13-GEO001-INVARIANT-ORDER`](registry.md#ng-2026-12-13-geo001-invariant-order) | no_go | T-055-GEO-001 at R-579 minima |
 | [`NG-2026-12-13-EXCH017-SPLIT-PROFILE`](registry.md#ng-2026-12-13-exch017-split-profile) | no_go | EXCH-017 separated midpoint Duhamel derivative on R-585 pairs |
@@ -35,7 +36,6 @@ Latest 25 records:
 | [`NG-2026-09-06-PAH-OMC-018-UNACCELERATED-RADIAL-NULLSPACE`](registry.md#ng-2026-09-06-pah-omc-018-unaccelerated-radial-nullspace) | no_go | infer surviving radial kinetics from the resolved counting state's static nondegeneracy at unchanged time scale |
 | [`NG-2026-09-05-PAH-OMC-015-COUNTING-CUTOFF-DEGENERACY`](registry.md#ng-2026-09-05-pah-omc-015-counting-cutoff-degeneracy) | no_go | require all four R-488 squared norms to survive the full-Q counting ensemble's restricted cutoff-before-volume limit |
 | [`AUDIT-2026-09-05-Q3LOCK-TANGENT-BETA-AND-WEIGHT-DIRECTION`](registry.md#audit-2026-09-05-q3lock-tangent-beta-and-weight-direction) | audit | reuse later source-tangent normalization and weighted diagonal displays |
-| [`AUDIT-2026-09-05-Q3LOCK-SEAM-COEFFICIENT-TRANSCRIPTION`](registry.md#audit-2026-09-05-q3lock-seam-coefficient-transcription) | audit | reuse the displayed 48 seam constant in the later pressure audit |
 
 Search without loading the full registry:
 

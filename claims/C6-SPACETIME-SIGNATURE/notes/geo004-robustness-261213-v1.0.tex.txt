@@ -1,0 +1,514 @@
+% Title: When slower modes break the body-centered preference
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-595; T-055-GEO-004, conditioned mode competition at fixed H and Q
+
+\section{Purpose and scope}
+
+The exact winner in R-594 is not robust to general small
+perturbations. One can change the winner without changing the
+leading linear gain among competitors. This holds also for the
+extra gain after subtracting linear propagation of the very same
+initial fields. The comparison is of order-density peaks, not cells.
+
+\paragraph{Model.}
+Use R-593 and R-594 without alteration. This is the three-dimensional
+periodic box of side 16, $V=4096$, rectangular cutoffs $K$ for
+$\Psi\in\mathbb C^3$ and $2K$ for $\chi\in\mathbb C$, exact
+integration, both P1 floors and the original Class-II currents.
+EXCH adds $|\chi|^2/2+|\chi|^4/4-\Re(\bar\chi\Psi^T\Psi)/16$
+to the P1 energy density. Keep $Q=\int(|\Psi|^2/2+|\chi|^2)=11008/27$,
+$H/V=E_h$ at the R-593 homogeneous mixed reference. Fix any finite
+$K\ge2$; the slow shell is absent at $K=1$. No limit in $K$.
+
+\paragraph{Question and answer.}
+Write $P_j$ for projection to $|n|^2=j$, $\theta=2\pi x/16$,
+$\rho=|\Psi|^2$ and $D=\|\rho-\langle\rho\rangle\|_2$ using
+normalized spatial averages. Prescribe $D(0)=\delta>0$ small and
+\[
+ P_2\rho(0)=ta f,\qquad P_4\rho(0)=tb s,\qquad
+ a,b>0,\quad a^2+b^2=1 .
+\]
+Here $t>0$ is a radial scale, not time. Vary every real unit
+fast profile $f$ at a fixed real unit slow profile $s$.
+With $g=g_2$ the largest growth rate, compare
+\[
+ G=D(T),\quad G_{\rm ex}=D(T)-D_{\rm lin}(T),\quad
+ T=(\log 2)/g
+\]
+in the unmodified canonical clock. The control uses the linearized
+flow from the identical full displacement and the same density square.
+
+On the two-growing-shell chart, unequal axial amplitudes of $s$
+always allow a common distortion beating every translated positive
+body-centered (BCC) seed for both scores. The strict gap survives
+small independent oscillatory additions. Equal axial amplitudes
+preserve an aligned BCC winner on the chart. All assertions concern
+sufficiently small $\delta$ for fixed preparation parameters.
+
+\newpage
+\section{Building the two-shell family at the exact levels}
+
+In the rotating frame of R-593 use real coordinates
+$(\Re\Psi,\Re\chi,\Im\Psi,\Im\chi)$, $J(x,y)=(y,-x)$.
+The displacement satisfies $\dot z=A z+N(z)$ with analytic
+$N=O(|z|^2)$ at each finite cutoff. Let $A_j$ denote the
+eight-dimensional Fourier block. Normalize its real growing
+vectors $W_i$ by $LW_i=1$, $L$ the differential of $\rho$ at
+the reference, $i=2,4$. The R-593 spectrum and visibility tests give
+\[
+ g_4<g_2<2g_4,\qquad
+ \|e^{A u}\|\le M e^{g_2 u}\quad(u\ge0).
+\]
+The fastest eigenvalue is semisimple, one simple eigenvalue per
+real spatial harmonic, and lower Jordan growth is absorbed by
+the strict gap. Constants hereafter may depend on $K$.
+
+Choose $g_2/2<\nu<g_4$. For small real shell coordinates $h_i$,
+solve in the norm $\sup_{u\le0}e^{-\nu u}|z(u)|$:
+\[
+ z(u)=\sum_i e^{g_i u}W_i h_i+
+ \int_{-\infty}^u e^{A(u-v)}N(z(v))\,dv .
+\]
+On a ball of radius $r$ the integral has norm at most
+$MC r^2/(2\nu-g_2)$ and Lipschitz factor at most
+$MC' r/(2\nu-g_2)$. These bounds apply also after complexifying
+real coordinates locally. Contraction and uniform convergence
+on a smaller ball give an analytic chart $Z(h)=z(0)$. Shifting
+time and using uniqueness identifies its flow with
+$h_i\mapsto e^{g_i u}h_i$ while small. Backward convergence
+gives exactly the required $H,Q$. On $h_4=0$ the Taylor recursion
+agrees with the R-593 fastest chart.
+
+The derivative of the two projected densities in $h$ is the
+identity. Invert locally and impose the displayed projections
+of section 1. Other nonconstant densities of the order field
+start at order $t^2$; Parseval gives $D(0)=t+O(t^3)$ and hence
+$t=\delta+O(\delta^3)$. Factor $t^2$ out of $D^2$ before using
+the implicit function theorem. Compactness of the two unit spheres
+makes the expansions uniform with two shape derivatives.
+
+\newpage
+\section{Mixed quadratic forcing and the matched subtraction}
+
+For ordered pairs $i,j$ and output $o$ in $\{2,4\}$ write
+$k_i=i(\pi/8)^2$ and $\sigma=g_i+g_j$. Denote by $V_0$ the
+derivative-free density of $H-\mu Q$ and by $M(z)$ the real
+current metric $G(z)$ of R-594 section 3, with the identical
+Pauli moments, coefficients and floors. Derivatives are at the
+homogeneous base. Define
+\[
+\begin{aligned}
+ c_{ij}&=(W_i^T M'[e_\ell]W_j)_\ell,\\
+ 4R_c&=(k_o+k_j-k_i)M'[W_i]W_j\\
+ &\quad +(k_o+k_i-k_j)M'[W_j]W_i+(k_i+k_j-k_o)c_{ij},\\
+ R_0&=\tfrac12 D^3V_0[W_i,W_j,\cdot]^\sharp,\\
+ Z_{o;ij}&=(\sigma I-A_o)^{-1}J(R_0+R_c),\\
+ R_{o;ij}&=L Z_{o;ij}+(W_i)_\Psi\cdot(W_j)_\Psi .
+\end{aligned}
+\]
+Here the dot includes real and imaginary order coordinates.
+The inverse exists by the strict gap. Test the cubic current
+energy $\frac12\sum_\ell(\partial_\ell z)^TM'[z]\partial_\ell z$
+against a shell-$o$ field and symmetrize in the two inputs.
+Each gradient pair uses the exact periodic identity
+\[
+ 2\langle u_i\nabla u_j\cdot\nabla u_o\rangle
+ =(k_j+k_o-k_i)\langle u_i u_j u_o\rangle,
+\]
+by applying the Laplacian to the product. Thus for $4;22$ the
+last term vanishes, whereas $2;24$ retains the derivative of
+the metric in the $W_2$ direction, not the reverse. The remaining
+dispersion is linear. Fourier projection introduces no aliasing.
+
+At quadratic order the chart contributes $Z_{o;ij}P_o(h_i h_j)$
+by the backward integral. The corresponding density term uses
+$R_{o;ij}$. Let $e_i=e^{g_i T}$, $e_2=2$, $e_4=h$. Invert the
+initial density expansion, subtracting this quadratic density
+term in the input chart coordinate. For $u_2=af,u_4=bs$, the
+output at shell $o$ becomes
+\[
+ \delta e_o u_o+\delta^2\sum_{i,j}C_{o;ij}P_o(u_i u_j)
+ +O(\delta^3),\quad C_{o;ij}=(e_i e_j-e_o)R_{o;ij}.
+\]
+In actual minus control, both the initial inversion and direct
+density square cancel. The corresponding second coefficient is
+$D_{o;ij}=L(e_i e_j I-e^{A_oT}) Z_{o;ij}$.
+
+\newpage
+\section{What contributes to the gain?}
+
+For $X=C,D$ use the index order output then inputs, and write
+\[
+ A_X=2X_{2;22},\qquad B_X=4X_{2;24}+h X_{4;22},\qquad
+ d=\sqrt{4a^2+h^2 b^2}.
+\]
+With $c(f)=\langle f^3\rangle$ and $m_s(f)=\langle s f^2\rangle$
+put
+\[
+ F_X(f,s)=A_X a^3 c(f)+B_X a^2 b\,m_s(f).
+\]
+Then, on the chart at matched initial RMS,
+\[
+ G=\delta d+\frac{\delta^2}{d}F_C+O_{C^2}(\delta^3),
+ \qquad G_{\rm ex}=\frac{\delta^2}{d}F_D+O_{C^2}(\delta^3).
+\]
+In fact a pair of axial shell-4 waves sums only to squared
+length $0,8,16$. The only triples are $222,224$ up to order.
+Take the inner product of the first two output coefficients:
+the fast output has two mixed permutations and leading multiplier
+two, the slow one has just one fast pair and multiplier $h$.
+All other harmonics start at second order and cannot contribute
+to this term of the norm. The same first coefficient for the
+control justifies subtracting the two \emph{norms}, not taking
+the norm of a subtraction.
+
+\paragraph{Certified intervals.}
+The reproducible outward enclosures imply $1.976<h<1.977$ and
+\[
+\begin{array}{c|rr}
+ & C&D\\ \hline
+ 2;22 &(962538,962539)&(321662,321663)\\
+ 2;24 &(465569,465570)&(158005,158006)\\
+ 4;22 &(972718,972719)&(318110,318111)\\ \hline
+ A_X &(1925076,1925077)&(643324,643325)\\
+ B_X &(3785293,3785294)&(1260910,1260911)
+\end{array}
+\]
+The first row recovers twice the corresponding R-594 normalized
+coefficients. Large Taylor coefficients do not specify an
+admissible numerical amplitude. Both mixed coefficients have
+strict sign without assuming free time evolution for the actual
+nonlinear fields. Only the first variation is free.
+
+\newpage
+\section{A sharp fixed-background test for every phase}
+
+Translate the origin independently in the three coordinates so that
+\[
+ s=\sqrt2\sum_i \alpha_i\cos 2\theta_i,\qquad
+ \alpha_i\ge0,\quad \sum_i\alpha_i^2=1 .
+\]
+This does not limit the fast phases. Let
+$h_i=\sqrt2(\cos\theta_i,\sin\theta_i)^T$ in this section.
+Write every real fast unit profile uniquely as
+\[
+ f=\sum_{\rm cyclic}h_i^T M_{ij}h_j,\qquad
+ t_k=\|M_{ij}\|_F^2\quad(k\ne i,j),\qquad\sum t_k=1 .
+\]
+Independence of the three coordinates gives
+$c(f)=6\,{\rm tr}(M_{12}M_{23}M_{31})\le6\sqrt{t_1t_2t_3}$.
+Only cycles survive: an odd number of factors in any coordinate
+integrates to zero. The inequality follows by matrix Cauchy-Schwarz.
+In $m_s$, cross terms between different pairs vanish by parity,
+and $\langle\sqrt2\cos(2\theta_i) h_i h_i^T\rangle=
+{\rm diag}(1,-1)/\sqrt2$. Thus, with
+$A=A_X a^3>0$, $B=B_X a^2 b>0$,
+\[
+ F_X\le 6 A\sqrt{t_1t_2t_3}+
+          \frac B{\sqrt2}\sum_i\alpha_i(1-t_i).
+\]
+Every bound is attained simultaneously at every point of the
+simplex by
+\[
+ f_t=\sum_{\rm cyclic}\sqrt{t_k}\,u_i u_j,\qquad
+ u_i=\sqrt2\cos\theta_i .
+\]
+In particular $t_i=1/3$ gives exactly the positive BCC profile
+of R-594, positioned optimally among all its translates.
+
+For unequal amplitudes let $\bar\alpha=\sum_i\alpha_i/3$ and
+$t_i=1/3-\epsilon(\alpha_i-\bar\alpha)$. The cubic has zero
+derivative at balance while the second term increases with
+derivative $B\sum_i(\alpha_i-\bar\alpha)^2/\sqrt2>0$.
+Choose one fixed small $\epsilon>0$ for both scores. This strictly
+beats the leading scores of \emph{every} translated BCC profile.
+Uniform remainder bounds keep both gaps strict for the actual
+finite-time observables for all sufficiently small $\delta$.
+No assertion is uniform as $b$ or the anisotropy tends to zero.
+
+\newpage
+\section{A witness, steering, and the symmetric exception}
+
+\paragraph{One axial wave.}
+For $s=\sqrt2\cos 2\theta_1$ take $t_1=z^2$ and
+$t_2=t_3=(1-z^2)/2$. This maximizes the product at fixed $z$.
+The sharp objective is
+\[
+ (1-z^2)(3Az+B/\sqrt2),\qquad 0\le z\le1 .
+\]
+Its derivative at $z=1/\sqrt3$ is $-\sqrt{2/3}\,B$.
+For $a=b=1/\sqrt2$ the same explicit witness $z=1/2$
+works for both scores: after dividing by $a^3$ its advantage is
+\[
+ (9/8-2/\sqrt3)A_X+
+ (3/8-1/3)\sqrt2\,B_X>0 .
+\]
+Indeed the axial term is $(1-z^2)/\sqrt2$, so the difference
+is $(3/4-2/3)/\sqrt2$. This compares exact output norms for
+small data by section 5, not just a finite grid of phases.
+
+\paragraph{Direction of motion.}
+At the best aligned BCC input write $z$ for the normalized
+coefficient of $u_2u_3$ in the fast shell. The $222$ contribution
+is radial by R-594. In the mixed term $P_2(sf)$, the two pairs
+containing axis 1 are multiplied by $1/\sqrt2$ and the opposite
+one by zero, by elementary trigonometry. Normalizing the output
+of section 3 gives
+\[
+ z_{\rm out}-z=-\delta b\, C_{2;24}\,
+       z(1-z^2)/\sqrt2+O(\delta^2).
+\]
+For actual minus control of this normalized coefficient replace
+$C$ by $D$. Both changes are strictly negative. Thus even a
+perfectly balanced fast pattern can be steered away from balance.
+This concerns the measured component, not a phase-volume sink.
+
+\paragraph{Equal axial amplitudes.}
+If $\alpha_i=1/\sqrt3$ the mixed upper bound is constant on
+the simplex. Its equality space uses only cosine-cosine entries,
+since every axis participates with positive weight. Maximizing
+the cubic there requires equal absolute coefficients and positive
+product. These four sign choices differ by half-period translations
+preserving $s$. The cubic Hessian is strictly negative transverse
+to translations by R-594. The mixed Hessian is nonpositive and
+strictly negative on nonzero translation tangents since these
+leave the cosine-cosine space to first order. Thus their sum is
+strictly negative on the entire tangent. The aligned positive
+point stays stationary for each exact score by signed coordinate
+permutations, whose fixed space is its line. A uniform $C^2$
+remainder and compactness give precisely these four winners
+for small $\delta$ on this chart.
+
+\newpage
+\section{Adding genuine non-growing data without changing the levels}
+
+For any fixed $a,b,s$ with unequal slow amplitudes the strict
+comparison is not confined to unstable trajectories. Add $t w$ to
+the initial chart field where $w$ is an arbitrary sufficiently
+small real displacement on nonconstant modes outside shells 2 and 4.
+These modes have no exponential growth in the linearization
+(R-593 section 4); shell 1 alone already gives oscillatory examples.
+The same $w$ is used for every $f$ and need not tend to zero
+with $\delta$. Correct the field by
+\[
+ t r (W_4^- - W_4)s+\lambda n_Q ,
+\]
+where $W_4^-$ reverses the imaginary coordinates of $W_4$ and
+$n_Q$ is the constant charge normal at the base. This changes
+only the initial data, never the evolution. The decaying lift
+has the same density differential as the growing one.
+
+For each bounded small $r,w$, solve the two projected density
+equations and the charge equation for chart coordinates and
+$\lambda$. At $t=0$ the derivative is block diagonal with the
+identity on projected densities and a nonzero charge derivative.
+Thus the input coordinates are $t(af,bs)+O(t^2)$ and
+$\lambda=O(t^2)$. Write $\mathcal H$ for the Hessian of
+$(H-\mu Q)/V$ in normalized real pairing, and $p_4$ for its
+pairing of $W_4s$ against $W_4^-s$. The certificate gives
+$-1295<p_4<-1294$. In fact for $W_4=(x,y)$ this pairing is
+$x^TX_4x-y^TY_4y$. Each eigenvector is individually null for
+the form because the linear flow preserves it and its amplitude
+scales exponentially.
+
+After charge restoration divide the energy difference per volume
+by $t^2$ using stationarity of $H-\mu Q$. The quotient is analytic;
+at $t=0$ Fourier orthogonality leaves exactly
+\[
+ p_4 r(b-r)+\tfrac12\langle w,\mathcal H w\rangle .
+\]
+The derivative at $w=0,r=0$ is $p_4 b\ne0$. The implicit function
+theorem now restores energy exactly, with leading value $r_0(w)$
+independent of $f$. At $w=0$ the solution has $r=\lambda=0$
+for all small $t$ by uniqueness and the chart conservation laws.
+
+Finally $D(0)/t$ has positive analytic extension with value
+$\sqrt{1+\|Lw\|^2}$, so solve uniquely for $t$ from $D(0)=\delta$.
+One may not prescribe $t=\delta$ independently. This last
+adjustment is necessary for genuinely visible extra harmonics.
+
+\newpage
+\section{Why the reversal survives the extra modes}
+
+The common leading coefficient of both full norms, actual and
+control, is now
+\[
+ d_w^2=\frac{4a^2+[(b-r_0)h+r_0/h]^2+
+                   \|Le^{AT}w\|^2}{1+\|Lw\|^2},
+ \qquad d_w>0 ,
+\]
+where the formula gives its square. The linear flow preserves the
+spatial blocks, so no interference term with $w$ enters this norm.
+In particular the measured effect cannot be attributed to larger
+linear gain for the distorted seed. Both $(G-\delta d_w)/\delta^2$
+and $G_{\rm ex}/\delta^2$ extend continuously in $(\delta,w,f)$
+to $\delta=0$ by finite-time analyticity and a nonzero norm after
+factoring out $\delta$. At $w=0$ their respective values there
+are $F_C/d,F_D/d$.
+
+Take the fixed competitor of section 5 and the compact orbit of
+all translated BCC fast profiles. Its two strictly positive gaps
+survive uniformly on this orbit for all sufficiently small
+$\|w\|$ and $\delta>0$. In particular one may use a nonzero
+shell-1 wave with leading order-density signal, for example in the
+real order direction of the base. Then all three types of
+perturbations are present at first order. The slow growing
+coefficient $b-r_0$ stays positive.
+
+\paragraph{How general is this?}
+The contrast, charge and energy constraints are regular in the
+solved variables for each such $\delta>0$; undoing the divisions
+only multiplies Jacobians by nonzero powers of $t$. Thus the
+strict comparisons also persist at fixed small $\delta$ for
+nearby full-field preparation parameters, including additional
+hidden components at shells 2 and 4: take a complement to the
+solved directions, shift the inputs there and solve again. The
+gap to the translated orbit is uniform by compactness. These
+neighborhoods can shrink with $\delta$; arbitrary hidden
+directions need not keep a common leading linear gain. The
+explicit matched off-shell family above is the stronger test
+in that respect.
+
+No initial probability measure is used. This is a counterexample
+to a universal preference with an open range of backgrounds,
+not a statement that BCC is statistically rare. A fixed tiny
+anisotropy can have a tiny effect. Exact loss of optimality
+is not the loss of every approximately body-centered pattern.
+
+\newpage
+\section{Diagnostic only: if the slow profile can be optimized}
+
+This is a different experiment. On the two-shell chart at fixed
+$a,b$, maximize over $s$ too. The following result is about the
+first shape-dependent coefficients, not exact finite-amplitude
+transition thresholds. Continue to use $A=A_Xa^3$,
+$B=B_Xa^2b$. The sharp bound in section 5 and Cauchy-Schwarz
+give the exact reduced objective
+\[
+ 6A\sqrt{t_1t_2t_3}+B\sqrt{(1+\sum t_i^2)/2},
+\]
+since one can align the slow amplitudes with $1-t_i$.
+Put $\sum t_i^2=(1+2r^2)/3$, $0\le r\le1$. At fixed $r$ the
+largest product occurs at
+$(1+2r,1-r,1-r)/3$ up to permutation. At an interior extremum
+with $0<r<1$, multipliers for the log product give
+$1/t_i=\lambda+\mu t_i$, so two coordinates agree. The other
+choice corresponds to $-r$ when feasible, with product smaller
+by $4r^3/27$. Boundary products are zero. The endpoints follow
+directly. Thus maximize
+\[
+ \frac{2A(1-r)\sqrt{1+2r}+B\sqrt{2+r^2}}{\sqrt3}.
+\]
+For $r>0$ the derivative has the sign of
+$B-6A\sqrt{(2+r^2)/(1+2r)}$, increasing on $(0,1)$.
+Only endpoints can win. Their scores are
+$2A/\sqrt3+\sqrt{2/3}B$ (balanced BCC) and $B$ (one plane
+product). The switch occurs at
+\[
+ (b/a)_X=2(\sqrt3+\sqrt2) A_X/B_X .
+\]
+The certified intervals are $(3.200,3.201)$ for total gain and
+$(3.210,3.211)$ for matched excess. At a tie, both endpoint
+types attain the leading maximum. At the plane endpoint,
+saturation requires a single rank-one product by the cosine
+bound of section 5, with no third-axis dependence.
+
+Consequently even an optimized slow wave can change which
+leading shape is preferred. The narrow difference of thresholds
+also illustrates why a density readout and a matched dynamical
+comparison must be kept separate. This optimization neither
+models dissipation nor allows the original fixed background to
+be retuned during evolution.
+
+\newpage
+\section{A different limit: first passage from vanishing seeds}
+
+The reversal is for a fixed elapsed time. At fixed finite cutoff,
+let $z_\epsilon(0)=\epsilon V+o(\epsilon)$ be arbitrary small
+initial data on the same levels, and assume the growing spectral
+projection at rate $g$ is $W_2 v\ne0$ for $V$. The actual density
+projection alone need not give this spectral coordinate. Then
+at a fixed sufficiently small exit contrast $d_*>0$, as
+$\epsilon\downarrow0$ the first-passage normalized shell shape
+tends to $S_{d_*}(v/\|v\|)$ of R-594 section 7. In particular
+this is not independent of $v$.
+
+\paragraph{Growing-time proof.}
+Set $y(u)=Z(\epsilon e^{gu}v,0)$ and fix $\eta=g-g_4>0$.
+As long as $\epsilon e^{gu}\le c$ for a small constant $c$,
+both solutions have size at most $C\epsilon e^{gu}$. Indeed
+Duhamel with the full propagator bound from section 2 gives,
+under this bootstrap, a nonlinear term bounded by
+$C' C^2(\epsilon e^{gu})^2$; choose $C$ for the linear term
+first, then $c$ for strict improvement. Off the fastest space
+the propagator is bounded by $M'e^{g_4 u}$ by semisimplicity
+of the slow growing block. For
+$r(u)=e^{-gu}|z_\epsilon(u)-y(u)|$ this yields
+\[
+ r(u)\le o(\epsilon)+C\epsilon e^{-\eta u}
+   +C\int_0^u\epsilon e^{gs}r(s)\,ds.
+\]
+Iterate the scalar integral inequality. The exponential factor
+is bounded by $\exp(Cc/g)$, and integrating the decaying term
+costs at most $C'\epsilon^2 e^{g_4 u}$. Hence $r(u)/\epsilon$
+tends to zero on compact windows in $u-g^{-1}\log(1/\epsilon)$
+within the small regime. The displaced trajectories converge
+there also in first time derivative by the equation.
+
+The limiting fastest trajectory has strictly increasing small
+contrast by R-594. Choose $d_*$ inside its small range. The
+bootstrap puts all sufficiently early shifted times below
+$d_*/2$; compact-window convergence then gives convergence of
+the first crossing and its shape, since the limiting crossing
+is transverse. In section 7 the projected growing direction
+is proportional to $af$. No such conclusion for vanishing
+relative fast input or for a fixed macroscopic exit is needed.
+
+\newpage
+\section{Devil's-advocate review and replay}
+
+\textbf{An unfair head start?} The two leading shell powers are
+matched, the initial full RMS is exact and the common linear gain
+is derived, not fitted. The background is shared, not rotated
+separately to favor one candidate. Every BCC translation is tested.
+\textbf{A missing factor?} The two ordered fast-slow terms enter
+the fast output; the slow output uses one fast-fast term. The
+independent check differentiates the scalar energy on closing
+Fourier triangles and uses an augmented matrix exponential.
+\textbf{A stronger physical inference?} The preparation class,
+box and observable are specified. No distribution, material clock,
+foam extraction, thermodynamic limit or irreversible dynamics
+is inferred. The first-passage argument does not iterate the
+one-step test at reset amplitude.
+
+The primary replay uses the R-593 interval primitives. For
+$e^{A_j T}$ it uses the R-594 logarithm bounds, verifies infinity
+norm below one after dividing by 128, encloses the Taylor series
+through degree 44 with entrywise tail $2/45!$, then squares seven
+times. The independent 92-digit calculation is a regression, not
+the interval proof. Lean covers nine algebraic identities only.
+External review of the analytic and implementation steps is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-595 (C6-SPACETIME-SIGNATURE); T-055-GEO-004.
+Precise statement: sections 1, 5-8 and 10. Exact BCC
+  preference fails for shared unequal slow backgrounds;
+  aligned symmetric exception on the growing chart.
+Scope: side 16, three dimensions, Q = 11008/27, H/V = E_h,
+  each fixed K >= 2, K/2K, small RMS, original time.
+Dependencies: R-593, R-594, original P1 and EXCH-001/002.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/geo004_robustness.py
+Expected output: GEO004: PASS (70 checks; partial Lean
+  not rerun unless the Lean cache is supplied).
+Falsification gate: incorrect mixed jet, norm subtraction,
+  energy restoration, phase bound or exit estimate.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no persistent lattice, physical
+  space, Pre-A, QFT, gravity or continuum result.
+Next required action: quantify distortion rather than exact
+  symmetry only under a specified tolerance and data class.
+\end{verbatim}

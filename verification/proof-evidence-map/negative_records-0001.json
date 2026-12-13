@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-13-geo004-exact-bcc",
+      "branch": "T-055-GEO-004 at matched initial contrast",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "Extend the exact R-594 fast-profile winner to general small initial fields with a common slow background.",
+        "consequence": "Retain R-594 on its own family. An exact winner is not the same as approximate morphology or persistence. Reopen for a precise error or a separately specified robustness target.",
+        "evidence": "[R-595](../claims/C6-SPACETIME-SIGNATURE/notes/geo004-robustness-261213-v1.0.tex.txt) sections 5-8, [contract](../strategy/physical-candidates/T-055-GEO-004-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo004.json).",
+        "failure_mode": "Slow sqrt(2) cos(2 theta_1), equal fast and slow amplitudes. Replace balanced opposite-plane powers (1/3,1/3,1/3) by (1/4,3/8,3/8) in the aligned cosine pairs. Leading linear norms agree. Even an initially aligned fast BCC is steered away from balance in this background. The strict gaps in actual and matched excess RMS persist with small non-growing off-shell fields after exact charge and energy restoration. This tests a shared background, not a reoptimized one."
+      },
+      "detail_title": "exact BCC does not survive all backgrounds",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Slow anisotropy breaks exact BCC optimality even with the same leading linear gain.",
+      "tag": "NG-2026-12-13-GEO004-EXACT-BCC"
+    },
+    {
       "anchor": "ng-2026-12-13-geo003-seed-erasure",
       "branch": "T-055-GEO-003 at small exit",
       "claim_ref_basis": {
@@ -1995,26 +2016,6 @@
       "kind": "no_go",
       "summary": "strip analyticity first makes `[H,A]` bounded; configuration translations and momentum boosts at an extreme support site then force `[q_x,A]=[p_x,A]=0`, and sitewise irreducibility makes `A` scalar. Retain direct `D,delta D`, nonlocal spectral analytic, state-weighted or weaker topology routes",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FULL-GIBBS-HALF-MODULAR-LOCAL-SEPARATING-CLASS"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-fourier-second-moment-uniform-norm-lr-cutoff",
-      "branch": "obtain a cutoff-uniform operator-norm Lieb--Robinson speed for the exact Q3LOCK quartic by applying the bounded-Weyl theorem to Fourier--Stieltjes cutoffs that agree on expanding balls",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-pre-a-round1-and-weighted-energy-truth-first-ch"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "This particular cutoff plus global-second-moment theorem cannot close the common-alpha gate uniformly. The result is not a proof that the exact dynamics, a different resolvent-algebra construction, or an energy-weighted locality estimate does not exist. Continue with higher weighted-energy moments and a thermodynamic Cauchy estimate.",
-        "evidence": "If `V_R(q)=integral exp(i k.q) mu_R(dk)` and `kappa_R=integral |k|^2 |mu_R|(dk)`, differentiation gives `sup_(q,|v|=1)|v^T D^2V_R(q)v|<=kappa_R`. Along a Q3 coordinate ray, exactly three edges meet the occupied vertex and `W4(t e)=(g+3lambda)t^4/4`. Therefore `kappa_R>=3(g+3lambda)R^2`. The audited theorem's exponent depends linearly on this global second moment. Primary symbolic, independent exact-arithmetic, and integrated checks are stored with EXP-000792.",
-        "failure_mode": "Apply the bounded-Weyl-integral oscillator theorem to smooth Fourier--Stieltjes cutoffs `V_R` that agree with the exact ST8/Q3LOCK quartic on `|q|<=R`, and infer a cutoff-uniform operator-norm Lieb--Robinson speed as `R` tends to infinity."
-      },
-      "detail_title": "bounded-Weyl cutoff speed is not uniform",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "every such cutoff has global Fourier second moment `kappa_R>=3(g+3lambda)R^2`, so the speed furnished by that theorem diverges at least quadratically. This rejects only that theorem/moment route, not exact common dynamics or an energy-weighted locality proof",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FOURIER-SECOND-MOMENT-UNIFORM-NORM-LR-CUTOFF"
     }
   ],
   "kind": "negative_records",
