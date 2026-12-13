@@ -465,3 +465,12 @@ The remaining length term has power 23/24 of the energy, not 1.
 The [certificate](../../strategy/physical-candidates/TECT-EXCH-020-result-v1.json)
 records HOLD_FOR_EVIDENCE on uniform absorption. No actual-path
 counterexample, uniqueness, C6 tier change or T-054 promotion.
+
+### R-591 / EXCH-021: joint shifted slabs
+
+The [proof](notes/shifted-slab-261213-v1.0.tex.txt) bounds the
+R-590 section 8 positive test uniformly through N^(51/100)
+with all smaller modes together. The full sum still costs
+N^(3/46+epsilon). The [certificate](../../strategy/physical-candidates/TECT-EXCH-021-result-v1.json)
+records HOLD_FOR_EVIDENCE on full uniformity. No normalized
+divergence, signed absorption or weak uniqueness verdict.

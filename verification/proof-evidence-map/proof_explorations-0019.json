@@ -4920,6 +4920,58 @@
       "task_id": "T-054",
       "title": "EXCH-020: actual coefficient phases reduced to one mixed order mode; absorption open",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "No full uniform slab verdict, sharp exponent, signed absorption, weak uniqueness or nonuniqueness, new dynamics, physical Pre-A, spacetime, QFT, gravity, continuum or TOE. C6 T1 and T-054 unchanged.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "Section 7: many global representations for fixed j and both radii via Gaussian integers. Matching ratio exactly one, not divergent. A positive bound is only sufficient for signed absorption and a counterexample to that bound would not imply nonlinear nonuniqueness.",
+      "evidence_refs": [
+        "strategy/physical-candidates/TECT-EXCH-021-result-v1.json#full_range",
+        "claims/C6-SPACETIME-SIGNATURE/notes/shifted-slab-261213-v1.0.tex.txt#Five-points-force-a-short-common-axis",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch021.json#powers",
+        "verification/lean/Tect/ExchangeSlab.lean#common_axis_margin",
+        "claims/C6-SPACETIME-SIGNATURE/literature-applicability.md#EXCH-021",
+        "strategy/research-idea-bank-v1.json#IDEA-008"
+      ],
+      "finding": "Relative to the product of the three l2 norms, the partial sum up to N^(51/100) costs O(1) across all its scales. Up to N^(3/4) the cost is O_epsilon(N^epsilon); on the entire set O_epsilon(N^(3/46+epsilon)), every epsilon>0. Neither a uniform full bound nor a divergent example. Full shifted uniformity: HOLD_FOR_EVIDENCE.",
+      "formal_refs": {
+        "events": [
+          "20261213-r-591-exch-021-control-a-growing-joint-range-of"
+        ],
+        "negatives": [],
+        "results": [
+          "R-591"
+        ]
+      },
+      "gate_ids": [
+        "PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE"
+      ],
+      "id": "EXP-001871",
+      "method": [
+        "IDEA-008: the new input is a positive counting problem. Check preservation of the original mixed phase, not a new conversion law. Defer its physical use until an independently justified state and time bridge.",
+        "Integer lattice in three dimensions, original side-16 P1 symbols omega(p) = Y(pi/8)^4 |p|^4 + Z(pi/8)^2 |p|^2. Fixed dyadic N, |q|<=N^(2/5), arbitrary real lambda, ell=j+k-q, sqrt(N)<|j|<=|k|, N<=|k|<2N, N/32<=|ell|<=128N. Keep |Phi|<=N^(7/3), |Phi-lambda|<=N^2 for Phi=omega(j)+omega(k)-omega(ell). Nonnegative arrays in counting l2. No sum over q or lambda.",
+        "One common spatial and radial partition on the growing low range. Match squared-radius bins, split exact integer gaps per shifted difference and expand orthogonal rectangles. Charge short edges to diagonals and long ones to parallel pairs. Five completions perpendicular to a long primitive vector force a special short radial axis by integer conic minors and interpolation. Two special directions share the axis.",
+        "Bin the three original energies at width N^3. Match the high bins at fixed low bin. Linearize with the exact bounded quartic remainder inside unit radial shells in the auxiliary Gaussian integral. Kinoshita, Nakamura and Sanwal arXiv:2212.01805 Theorem 1.7, p.7 with d=3 p=4, retains epsilon. Balance the low bin count against R-590's geometric tail at A=N^(18/23).",
+        "36 exact checks including R-590 replay, shifted radial gap from both ends, orthogonality, conic coefficients and minors, budgets and finite matching examples. Nine Lean identities only. Three independent hostile reads. The n^2 minor and finite ball covering were clarified. Ten pages rendered and reviewed. No external review or formalization of the full analytic argument."
+      ],
+      "next_action": "Test uniformity on the remaining joint range N^(51/100)<|j|<=|k| with both original cuts. Require lossless summation or a divergent normalized family, not just shell degree. No automatic successor.",
+      "provenance": "contemporaneous",
+      "question": "Is the positive shifted trilinear test in R-590 section 8 bounded uniformly in N,q,lambda with all smaller modes together, or is there a divergent normalized multimode family?",
+      "recorded_at": "2026-12-13T11:41:42Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001870",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-13",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-054",
+      "title": "EXCH-021: simultaneous low range and smaller full loss on shifted slabs",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",

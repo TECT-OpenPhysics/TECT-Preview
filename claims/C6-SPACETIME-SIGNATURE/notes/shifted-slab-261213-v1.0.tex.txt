@@ -1,0 +1,362 @@
+% Title: Shifted EXCH slabs across smaller input scales
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-591; partial estimate only, full uniform bound open
+
+\section{Purpose and scope}
+
+Use exactly R-590 section 8, the sufficient positive test, not
+the signed nonlinear integral itself. On the side-16 periodic
+three-torus let $j,k,\ell,q\in\mathbb Z^3$,
+$\ell=j+k-q$, and set
+\[
+ P(b)=Y(\pi/8)^4 b^2+Z(\pi/8)^2 b,\quad
+ \omega_p=P(|p|^2),\qquad \Phi=\omega_j+\omega_k-\omega_\ell .
+\]
+Here $Y=1$, $Z=-0.9252754126$ from the P1 manifest.
+Fix dyadic $N\ge1$, $|q|\le N^{2/5}$ and any real $\lambda$.
+Sum $f_jg_k h_\ell$ over
+\[
+ \sqrt N<|j|\le |k|,\quad N\le|k|<2N,\quad
+ N/32\le|\ell|\le128N,\qquad
+ |\Phi|\le N^{7/3},\quad |\Phi-\lambda|\le N^2 .
+\]
+Write $T(A)$ for this sum with $|j|\le A$ on nonnegative
+arrays and $F=\|f\|_2\|g\|_2\|h\|_2$ (counting measure).
+There is no summation in $q$ or $\lambda$.
+
+\begin{theorem}
+Uniformly in these parameters, for every $\epsilon>0$,
+\[
+ T(N^{51/100})\lesssim F,\qquad
+ T(N^{3/4})\lesssim_\epsilon N^\epsilon F,\qquad
+ T(2N)\lesssim_\epsilon N^{3/46+\epsilon} F .
+\]
+\end{theorem}
+
+The first estimate treats a growing ratio of input lengths at
+once, without a logarithm. The last two have losses. Neither
+the uniform full estimate nor a divergent normalized example
+is obtained. Bounded $N$ costs a fixed constant by finite
+counting. Assume large $N$ and a nonempty set, so
+$|\lambda|\le 2N^{7/3}$. All decimals in exponents below are exact.
+
+\newpage
+\section{A simultaneous radial partition}
+
+In sections 2--5 set $M=N^{0.51}$, $U=M^4/N^2=N^{0.04}$,
+$S=N^{0.06}$ and restrict to $|j|\le M$. Write $a=j-q$,
+$p=k$, $b=|p|^2$ and
+$d=|p+a|^2-b$. Then $\sqrt N/2<|a|\le 2M$.
+Since $P'\asymp N^2$ on the high squared radii,
+\[
+ |d|\lesssim N^{1/3},\qquad
+ d=\frac{\omega_j-\lambda}{P'(b)}+O(1).
+\]
+The Taylor remainder divided by $P'(b)$ costs $O(d^2/N^2)$.
+
+Partition both high roles into cubes of side $M$ and squared
+radius bins of width $U$. Each spatial cube sees boundedly
+many opposite cubes. Within a bin centered at $b_0$ replace
+$P'(b)$ by $P'(b_0)$ at extra cost $O(N^{1/3}U/N^2)$.
+As $\omega_j=O(M^4)$, only boundedly many output bins occur.
+The converse follows by expanding at $b+d$ instead.
+Thus the pairs of high cells form a bounded-degree graph.
+It suffices to prove the norm estimate for one such pair:
+sum over the pairs by Cauchy with the entire $f$ norm.
+
+For a fixed pair, at each $a$ split the possible integers $d$
+in increasing order into a bounded number of choices. Within
+one choice $d$ is fixed for that $a$, independently of $p$.
+Cauchy in $f$ leaves the square sum in $a$ of the inner
+convolution. On expansion take two permitted bases $p,p+t$.
+We need to bound the sum of
+\[
+ g_p h_{p+a}g_{p+t}h_{p+t+a},\qquad a\cdot t=0,
+\]
+by $O(\|g\|_2^2\|h\|_2^2)$. Orthogonality is exact by equality
+of the two $d$ values. The $t=0$ terms cost this immediately.
+All vertices are within $O(M)$ of a fixed point of length
+comparable to $N$; let $e$ denote its unit direction.
+
+\newpage
+\section{Charging edges and diagonals}
+
+Both nonzero edges have unit projection on $e$ of size
+$O(M/N)$: use $2p\cdot a=d-|a|^2$ and
+$2p\cdot t=O(U)-|t|^2$, and $|t|\ge1$.
+If $0<|t|\le S$, fix the diagonal $p,p+a+t$, writing $r=a+t$.
+Then $|r|\gtrsim\sqrt N$, $r\cdot t=|t|^2$. All candidate $t$
+are within angle $O(M/N+S/\sqrt N)$ of the line $e\times r$.
+Two such vectors have cross product of length at most
+$O(S^2(M/N+S/\sqrt N))=o(1)$. Hence there is just one line
+by integrality, and the dot equation gives just one nonzero
+$t$. The opposite diagonal uses $-t$ instead. Charge by the
+mean of the squared products on the two diagonals. Summing
+those squares gives the desired cost, since each is a $g,h$
+pair of bounded multiplicity.
+
+Now $|t|>S$. To charge parallel edges use Cauchy on the two
+sides of the rectangle. For fixed $a$ edges the products are
+$g_p h_{p+a}$ and $g_{p+t} h_{p+t+a}$. For fixed $t$ edges
+they are $g_p g_{p+t}$ and $h_{p+a}h_{p+a+t}$.
+It is enough that each of the two parallel placements has
+boundedly many completions in the class being charged.
+
+For either edge fixed, once the other edge line is specified
+there are boundedly many completions. Indeed the sought vector
+$x$ satisfies, from the fixed vertex $z$,
+\[
+ 2z\cdot x+|x|^2=d_*+O(U).
+\]
+Here $d_*=0$ for the $t$ role, and $|d_*|\lesssim N^{1/3}$
+for the $a$ role, by the fixed bin centers (negate when needed).
+On a unit line with signed coordinate $s$, the derivative
+at a candidate is $s+(d_*+O(U))/s$, of magnitude
+$\gtrsim |s|\gg U$. Split at the minimum of the quadratic;
+on each monotone branch the slope between two candidates
+is bounded below by the smaller endpoint magnitude of the
+derivative. Integer points have spacing at least one.
+
+\newpage
+\section{Large primitive directions}
+
+Call an edge large when the length $D$ of its primitive integer
+vector is at least $N^{0.489}$. Call its direction special when
+its perpendicular plane contains a nonzero integer vector of length
+$\lesssim N^{0.061}$ within angle $\lesssim N^{-0.162}$ of
+the unoriented radial line $e$. Fix sufficiently large constants
+in this definition as in section 5. This test depends only on the
+line and the cell pair.
+
+If one edge is not large, fix the edge with longer primitive
+vector $v$ (resolve ties by role). The other primitive directions
+lie in $v^\perp$, within angle $O(M/N)$ of the line $e\times v$.
+Two have cross product of length at most
+$O(|v|N^{0.489}M/N)=o(|v|)$. A nonzero integer vector parallel
+to $v$ is an integer multiple of $v$. Thus the other line is
+unique, as needed in section 3.
+
+If both are large and special, any two witnessing vectors have
+cross product $O(N^{2(0.061)-0.162})=o(1)$ and hence the same
+line. Both edges are perpendicular to that one line. Fixing
+the $a$ edge therefore determines the $t$ line.
+
+It remains to show that a fixed large edge which is not special
+has at most four completions. This suffices also from the
+opposite edge since the special test is unchanged. Use such an
+edge whenever possible, preferring the $a$ role in ties.
+The decision rules are invariant under the needed reversals.
+
+Suppose there are five distinct completions $x$ in
+$\Pi=v^\perp$ at $z$, as in the preceding section. No three
+can be collinear. Otherwise the second divided difference of
+the line quadratic, equal to one, forces two of the three to
+have separation $O(U)$ (use the nearest gap). Their difference
+$w$ satisfies $|z\cdot w|\lesssim M|w|+U$. Consequently
+$|w\times x|\lesssim U M^2/N=o(D)$ for one of these points:
+both vectors lie in $\Pi$ and are nearly tangent.
+So the line goes through zero by integrality. The slope argument
+in section 3 permits at most two such points.
+
+\newpage
+\section{Five points force a short common axis}
+
+Translate the five points by the first and add that first
+point to $z$, calling the new vertex $z_0$. For the translated
+vectors $x'$,
+\[
+ |x'|\lesssim M,\qquad 2z_0\cdot x'+|x'|^2=O(U).
+\]
+Use orthonormal coordinates $X,Y$ in $\Pi$, with $Y$ along
+the projection of $z_0$, of length $R\asymp N$ by tangency of
+the fixed edge. Thus $|Y|\lesssim M^2/N$ and
+$X^2+2RY=O(U)$ since $M^4/N^2=U$.
+All determinants on the five rows with columns $1,X,Y$ and
+any two of $X^2,XY,Y^2$ cost
+\[
+ O(M(M^2/N)(M^3/N) U)=O(M^{10}/N^4).
+\]
+Indeed subtract the linear column from $X^2$ with the indicated
+coefficient before bounding the determinant.
+
+Choose a shortest nonzero lattice vector $v_1$ in $\Pi$ of
+length $L$, completed to a basis $v_1,v_2$ of the plane lattice
+with $|v_2|\lesssim D/L$, $L^2\lesssim D$. To see this, primitive
+$v$ defines a surjection by integer dot product onto $\mathbb Z$.
+A kernel basis completed by a preimage of one has determinant
+one in absolute value, so the plane covolume is $D$. A shortest
+vector is primitive and extends by Bezout in this basis. Reduce
+the other vector's parallel projection to length at most $L/2$;
+its perpendicular projection has length $D/L$. Minimality gives
+both assertions.
+
+Write $x'=p'v_1+nv_2$. The two coordinate functionals have
+norms $O(1/L),O(L/D)$ and joint determinant $1/D$ in absolute
+value. The five rows on
+$1,p',n,(p')^2,p'n,n^2$ have rank five: for each point a
+product of two lines through the other four separates it.
+
+\newpage
+Put $B=M^{10}/N^4=N^{1.10}$. By multilinearity the minors
+omitting $(p')^2$ or $p'n$ are bounded respectively by
+\[
+ O(B L^2/D^4),\qquad O(B/D^3).
+\]
+Use the joint determinant for the two linear columns and the
+products of the functional norms for the quadratics. Both are
+$o(1)$ and vanish by integrality. Thus the null relation has
+only $1,p',n,n^2$ terms. It must involve $p'$ since there are
+at least three distinct $n$ by noncollinearity. It must also
+involve $n^2$, or all five points would lie on a line. Thus
+the minor omitting $n^2$, with columns $1,p',n,(p')^2,p'n$,
+is nonzero and costs $O(B/(D^2L^2))$, so $L\lesssim N^{0.061}$.
+The relation gives $p'$ as a quadratic polynomial in $n$
+with zero constant term. All five $n$ are therefore distinct.
+
+Take unit vectors $u=v_1/L$ and $u'$ along the perpendicular
+component of $v_2$ in the plane. Set $H=D/L\gtrsim N^{0.428}$.
+Then $x'=nH u'+(\alpha n^2+\beta n)u$, $|n|\lesssim N^{0.082}$.
+With $a_0=z_0\cdot u$, $b_0=z_0\cdot u'$, we have at these nodes
+\[
+ \alpha^2 n^4+2\alpha\beta n^3+
+ (\beta^2+H^2+2a_0\alpha)n^2+2(a_0\beta+b_0 H)n=O(U).
+\]
+Each coefficient of degree $i$ is $O(U N^{(4-i)0.082})$ by
+Lagrange interpolation at distinct integers. The quadratic bound
+is $o(H^2)$, so $|\alpha|\gtrsim H^2/N\gtrsim N^{-0.144}$.
+The cubic bound gives $|\beta|\lesssim N^{0.266}$, then
+$|b_0|/N\lesssim N^{-0.162}$ by the linear bound.
+The component of $z_0$ normal to $\Pi$ costs $O(M)$ by edge
+tangency. This proves the special direction assertion with
+witness $v_1$, finishing the uniform part.
+
+\newpage
+\section{A smaller loss on the full sum}
+
+For $\sqrt N\le A\le2N$ we first show
+\[
+ T(A)\lesssim_\epsilon
+ N^\epsilon(1+A^4/N^3)^{1/2} F .
+\]
+Partition each of the three roles by its \emph{original} value
+of $\omega$ into bins of length $N^3$. There are
+$O(1+A^4/N^3)$ occupied bins for $j$. For each such bin,
+the two high bins match with bounded degree in either direction
+by the shifted phase condition. Thus it suffices to bound the
+sum on a triple of bins by $O_\epsilon(N^\epsilon)$ times the
+product of restricted norms: sum the high norms by Cauchy,
+then sum the low norms by Cauchy with the displayed loss.
+
+Each high bin lies in a squared radius interval of length $O(N)$
+by the mean value theorem. Split further into boundedly many
+pieces of radial width at most one. For one such piece and
+$b_0$ a squared radius in it, write exactly
+\[
+ \frac{P(b)}{N^2}=\frac{P(b_0)}{N^2}
+ +\frac{P'(b_0)}{N^2}(b-b_0)
+ +Y(\pi/8)^4\frac{(b-b_0)^2}{N^2}.
+\]
+The last term is bounded and the middle slope is comparable
+to one. For a spatial exponential sum with extra characters
+$\exp(\pm i\tau P(b)/N^2)$, its normalized space-time $L^4$
+on any unit $\tau$ interval therefore costs
+$C_\epsilon N^\epsilon$ times its data norm.
+
+Indeed, absorb the value of the last phase at the interval
+center into the data and expand its remaining exponential in
+an absolutely summable Taylor series, with costs $C^r/r!$.
+For the linear term apply Kinoshita, Nakamura and Sanwal,
+\emph{Decoupling inequality for paraboloid under shell type
+restriction and its application to the periodic Zakharov system},
+\url{https://arxiv.org/pdf/2212.01805}, Theorem 1.7,
+(1.12)--(1.13), p.~7.
+
+\newpage
+Use dimension three, endpoint four and equal dyadic parameters
+$N_1=N_2$ with $N_1\le c_*<2N_1$ for shell center $c_*$.
+Cover the shell by boundedly many balls of radius $N_2$. The
+spatial variable is the angle variable of the lattice. A bounded
+number of time periods covers the image of a unit interval under
+the linear slope, with bounded Jacobian. Only the auxiliary
+Fourier integral uses this substitution, not the model time.
+
+To see the transfer, first dominate the shifted indicator by
+$\exp(1-(\Phi-\lambda)^2/N^4)$ and drop the other deletions
+on the positive sum in the selected bins. Fourier inversion and
+spatial character orthogonality give a product of three waves
+with Gaussian weight in $\tau$; the shifts $q,\lambda$ contribute
+unit characters. Take absolute values now. Use the two $L^4$
+bounds and spatial Parseval on the low wave, sum unit intervals
+against the Gaussian and divide the epsilon budget among the
+two waves. This proves the bin estimate and the second theorem
+bound.
+
+For $|j|>A$ use the other estimate, from R-590 sections 5--6,
+with the same Gaussian transfer. On $|j|\asymp K$ the two high
+waves cost $O_\epsilon(N^\epsilon)$ each in $10/3$.
+The low wave in $5/2$ costs
+$O_\epsilon(N^\epsilon(N/K)^{3/10})$ by restricting its
+natural window and interpolating with Parseval. Sum the
+geometric tail and again share the epsilon budget. Taking
+$A=N^{18/23}$ balances
+\[
+ A^2/N^{3/2}=(N/A)^{3/10}=N^{3/46}.
+\]
+This is the third estimate. It does not give an absolute
+constant. In particular the shell theorem was not used with
+$\epsilon=0$, nor was a result about Zakharov solutions used.
+
+\newpage
+\section{Devil's-advocate review}
+
+\begin{itemize}
+\item \textbf{Does large multiplicity refute the bound?} No.
+Let $L=5^r$, $N$ the largest dyadic not exceeding $L$,
+$u=\lceil3\sqrt N/4\rceil$, $q=0$, $\lambda=0$,
+$j=(2u,0,0)$. Take $k=(-u,b,c)$,
+$\ell=(u,b,c)$ for $b^2+c^2=L^2$. For large $r$, $L\le2N-1$,
+$u^2<N$, and $\Phi/N^2\to(\pi/8)^4(3/2)^4<1$.
+There are unboundedly many choices: the Gaussian integers
+$(2+i)^s(2-i)^{2r-s}$, $0\le s\le2r$, are distinct
+by their different divisibility by $2+i$ (reduce modulo
+$2+i$ into the field of five elements). Yet one $j$ gives one
+matching. Equal normalized weights on the matching attain
+ratio one, not divergence.
+\item \textbf{Why not use the uniform proof at larger powers?}
+It uses a short radial axis common to both large directions.
+The margin $2(0.061)-0.162<0$ and the small-direction margin
+$0.489+0.51-1<0$ are specific to the range tested. No sharp
+threshold or obstruction for other proofs is asserted.
+\item \textbf{Do shifted bins or subpower bounds imply
+absorption?} No. No independent signs or free time law have
+been added. A growing positive bound is insufficient. Even a
+divergent positive family would not by itself exhibit two actual
+nonlinear paths violating the signed comparison.
+\item \textbf{What can be replayed?} Algebra, exponent budgets
+and finite lattice tests only. Review of the simultaneous bin
+matching, conic rigidity and application of the shell theorem
+is invited. The estimates are not formalized in Lean.
+\end{itemize}
+
+\newpage
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-591 (C6-SPACETIME-SIGNATURE); EXCH-021.
+Precise statement: three estimates in section 1;
+  full uniform shifted slab question remains open.
+Scope: positive lattice test, three periodic dimensions;
+  original P1 dispersion, all fixed shifts and all centers.
+Dependencies: R-590, Kinoshita-Nakamura-Sanwal Theorem 1.7.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/exch021_slab.py
+Expected output: EXCH021: PASS (partial checks).
+Falsification gate: unmatched radial partition, failed
+  charge or conic rigidity, or invalid shell transfer.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no uniform full bound, no divergent
+  counterexample, no uniqueness or physical conclusion.
+Next required action: decide the uniform bound on the
+  remaining joint range |j| > N^(51/100).
+\end{verbatim}

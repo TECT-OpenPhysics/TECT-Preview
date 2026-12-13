@@ -504,3 +504,29 @@ Neither a uniform shifted slab bound nor nonlinear uniqueness
 follows from this import. Onodera [arXiv:2607.06301](https://arxiv.org/abs/2607.06301)
 is not used: one spatial dimension and higher regularity do not
 match the present three-dimensional H2 weak class.
+
+### EXCH-021
+
+Target: R-590 section 8 with all smaller frequencies together.
+Bounded search: subcritical discrete restriction, lattice cap
+energies and periodic shell decoupling. The legacy IR-bound
+decoupling references are not a shifted-slab input. R-588's
+unshifted, narrower tolerance is not a license to replace this
+test. No prior result identified here supplies its uniform bound.
+
+APPLIES to the intermediate upper estimate only:
+Kinoshita, Nakamura and Sanwal, [arXiv:2212.01805](https://arxiv.org/pdf/2212.01805),
+Theorem 1.7, (1.12)-(1.13), p. 7. SATISFIED: ordinary integer
+angle torus, d=3, p=4, unit radial shells with center comparable
+to the larger dyadic size and finite ball covering at that same
+size. The exact Taylor remainder in R-591 section 6 is bounded
+on each bin after division by N^2. Recenter each auxiliary unit
+interval before expansion. The quadratic phase slope is comparable
+to one; no physical time change. The import is an L4 bound with
+epsilon loss, not a quartic PDE theorem. R-590 sections 5-6
+apply to the larger-input tail with the original symbols and
+Gaussian majorant; neither proof removes epsilon. Independent
+checks addressed the minus sign and arbitrary shifts, ball
+covering, low bin summation and finite scale versus uniform
+limit. The simultaneous lossless smaller-input range in sections
+2-5 is proved directly. No sharpness or novelty inference.

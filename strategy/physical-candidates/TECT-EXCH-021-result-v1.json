@@ -1,0 +1,37 @@
+{
+  "id": "TECT-EXCH-021-RESULT-v1",
+  "date": "2026-12-13",
+  "classification": "auxiliary_support",
+  "result_id": "R-591",
+  "exploration_id": "EXP-001871",
+  "overall_verdict": "HOLD_FOR_EVIDENCE",
+  "partial_result": "UNIFORM_GROWING_LOW_RANGE_AND_REDUCED_FULL_LOSS",
+  "question": "Is the positive shifted trilinear test in R-590 section 8 bounded uniformly in N,q,lambda with all smaller modes together, or is there a divergent normalized multimode family?",
+  "scope": "Integer lattice in three dimensions, original side-16 P1 symbols omega(p) = Y(pi/8)^4 |p|^4 + Z(pi/8)^2 |p|^2. Fixed dyadic N, |q|<=N^(2/5), arbitrary real lambda, ell=j+k-q, sqrt(N)<|j|<=|k|, N<=|k|<2N, N/32<=|ell|<=128N. Keep |Phi|<=N^(7/3), |Phi-lambda|<=N^2 for Phi=omega(j)+omega(k)-omega(ell). Nonnegative arrays in counting l2. No sum over q or lambda.",
+  "statement": "Relative to the product of the three l2 norms, the partial sum up to N^(51/100) costs O(1) across all its scales. Up to N^(3/4) the cost is O_epsilon(N^epsilon); on the entire set O_epsilon(N^(3/46+epsilon)), every epsilon>0. Neither a uniform full bound nor a divergent example.",
+  "method": "One common spatial and radial partition on the growing low range. Match squared-radius bins, split exact integer gaps per shifted difference and expand orthogonal rectangles. Charge short edges to diagonals and long ones to parallel pairs. Five completions perpendicular to a long primitive vector force a special short radial axis by integer conic minors and interpolation. Two special directions share the axis.",
+  "full_range": "Bin the three original energies at width N^3. Match the high bins at fixed low bin. Linearize with the exact bounded quartic remainder inside unit radial shells in the auxiliary Gaussian integral. Kinoshita, Nakamura and Sanwal arXiv:2212.01805 Theorem 1.7, p.7 with d=3 p=4, retains epsilon. Balance the low bin count against R-590's geometric tail at A=N^(18/23).",
+  "counterexample_test": "Section 7: many global representations for fixed j and both radii via Gaussian integers. Matching ratio exactly one, not divergent. A positive bound is only sufficient for signed absorption and a counterexample to that bound would not imply nonlinear nonuniqueness.",
+  "evidence_grade": [
+    "ANALYTIC",
+    "INHERITED",
+    "EXACT",
+    "EXECUTED"
+  ],
+  "evidence_sha256": {
+    "claims/C6-SPACETIME-SIGNATURE/notes/shifted-slab-261213-v1.0.tex.txt": "025711a3e76fec859c6dbbe856c13c233ab4ae0d69f858fe147e345db550a919",
+    "claims/C6-SPACETIME-SIGNATURE/notes/shifted-slab-261213-v1.0.pdf": "dbfdf0334e52c3958f3bde3fc99a44e14d2aa3faaf08a0f4b4200f5ab1f7b44a",
+    "verification/scripts/exch021_slab.py": "f96cf8b9a19252be4b49562c9c155413c0a53c7d51ea3002c89b11cfd0e0c883",
+    "verification/lean/Tect/ExchangeSlab.lean": "99baa7dfb319b264d6cc78c25c37d9fb5e93e6d110ba70d90c5e331d9aead0ab",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch021.json": "e639172f59e9c81f9688d2b07c2a8c97eb56e6cb93fef43495aaec16de43ee9e",
+    "strategy/physical-candidates/TECT-EXCH-020-result-v1.json": "40a9849e4c739b6ed8f80627243def8e4c7d03860a9c742e3018b08c6c9c16a7",
+    "claims/C6-SPACETIME-SIGNATURE/notes/one-carrier-261213-v1.0.tex.txt": "f0685adbcb545f461e3ac18d850e280e1f425d094ce80ae51e35bbcd6c46b914"
+  },
+  "verification": "36 exact checks including R-590 replay, shifted radial gap from both ends, orthogonality, conic coefficients and minors, budgets and finite matching examples. Nine Lean identities only. Three independent hostile reads. The n^2 minor and finite ball covering were clarified. Ten pages rendered and reviewed. No external review or formalization of the full analytic argument.",
+  "reproduce": "python -B -X utf8 verification/scripts/exch021_slab.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/exch021_slab.py --lean-cache verification/lean/.lake/packages",
+  "expected": "EXCH021: PASS",
+  "falsifier": "A failure of bin matching, either parallel-edge charge, conic minor or interpolation bounds, shell hypotheses, or an admissible normalized family violating a section 1 estimate.",
+  "next_action": "Test uniformity on the remaining joint range N^(51/100)<|j|<=|k| with both original cuts. Require lossless summation or a divergent normalized family, not just shell degree. No automatic successor.",
+  "non_claims": "No full uniform slab verdict, sharp exponent, signed absorption, weak uniqueness or nonuniqueness, new dynamics, physical Pre-A, spacetime, QFT, gravity, continuum or TOE. C6 T1 and T-054 unchanged."
+}

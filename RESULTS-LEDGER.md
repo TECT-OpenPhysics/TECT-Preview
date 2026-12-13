@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-591](#r-591) | Shifted EXCH slabs | Joint lower range uniform through N^(51/100); full bound loses N^(3/46+epsilon). |
 | [R-590](#r-590) | Actual EXCH coefficient phases | One high order mode remains. Power 23/24 of supremum energy does not give signed absorption. |
 | [R-589](#r-589) | Full Class-II signed reduction | Actual R-585 difference energy reduced to one time-band estimate. All jets controlled on the R-588 mask. Not uniqueness. |
 | [R-588](#r-588) | Joint mixed Class-II variation | R-585 paths, R-586 mask, R-587 product: cutoff-independent quadratic L2 bound with interval-length gain. Not uniqueness. |
@@ -20856,6 +20857,16 @@ The remainder itself costs at most delta E + C(B,delta)|I| E^(23/24).
 The [proof](claims/C6-SPACETIME-SIGNATURE/notes/one-carrier-261213-v1.0.tex.txt)
 and [certificate](strategy/physical-candidates/TECT-EXCH-020-result-v1.json)
 leave signed absorption open. No uniqueness or C6/T-054 promotion.
+
+### R-591 -- Shifted EXCH slabs across smaller inputs
+
+On the positive R-590 section 8 test, with all smaller inputs
+summed, the normalized bound through N^(51/100) is constant,
+through N^(3/4) it is O_epsilon(N^epsilon), and on the full set
+it is O_epsilon(N^(3/46+epsilon)). The [proof](claims/C6-SPACETIME-SIGNATURE/notes/shifted-slab-261213-v1.0.tex.txt)
+and [certificate](strategy/physical-candidates/TECT-EXCH-021-result-v1.json)
+do not resolve full uniformity, signed absorption or uniqueness.
+No tier or T-054 change.
 
 ## Notes on status
 
