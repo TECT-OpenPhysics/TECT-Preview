@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-599](#r-599) | T-055-GEO-008 | Shell eight generated from zero; two primary maxima throughout small growth. |
 | [R-598](#r-598) | T-055-GEO-007 | Recurrence survives small symmetry breaking; paired timing and universality fail. |
 | [R-597](#r-597) | T-055-GEO-006 | Three complete secondary-peak episodes and one still active; positive relative saddle drops. |
 | [R-596](#r-596) | T-055-GEO-005 | Full-density BCC incidence persists locally; an exact trajectory changes from two peaks to four. |
@@ -20960,6 +20961,19 @@ recurrence. See [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo007-asymmetry-261
 [certificate](strategy/physical-candidates/T-055-GEO-007-result-v1.json) and
 [boundary](negative-results/registry.md#ng-2026-12-13-geo007-paired-universality).
 C6 T1 unchanged; no universal, physical or mainline inference.
+
+<a id="r-599"></a>
+### R-599 -- Generation without the seeded peak episodes
+
+On the matched no-input R-596 shapes at fixed K >= 2, the
+full shell-eight field is initially zero. Quadratic transfer
+excites the earlier frequency with a different phase. The
+old initial benchmark is reached but only two maxima exist
+through small growth, also locally for matched perturbations
+as regards the count. See [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo008-generation-261213-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-GEO-008-result-v1.json) and
+[boundary](negative-results/registry.md#ng-2026-12-13-geo008-seed-equivalence).
+C6 T1 unchanged; no physical or mainline inference.
 
 ## Notes on status
 

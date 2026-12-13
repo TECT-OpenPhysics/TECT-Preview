@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-08-02-a13-r146-output-projection-omission",
+      "branch": "omit the registered R-145 orthogonal output projection from the draft R-146 anisotropic endpoint trace",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "R-146 Eq. (3.2) now includes both copies of `P`, and the integrated verifier pins the corrected formula token. Orthogonal projection only decreases the positive trace, so the registered `(1/100)Y6+24` payment, zero source loss, remaining `13/50` sextic window, and all scope boundaries are unchanged. The defective draft was never committed or released.",
+        "evidence": "R-145 Eq. (5.3) defines the registered owner with `Tr(P C6(W) Gamma_R C6(W)^* P)`. Hostile review found that draft R-146 Eq. (3.2) instead displayed the unprojected trace. Because R-146 invokes the R-145 payment without redefining `C6`, the two formulas were not literally the same owner.",
+        "failure_mode": "Omit the R-145 orthogonal output projection `P` when restating the anisotropic terminal trace in the pre-release R-146 note."
+      },
+      "detail_title": "restore the registered endpoint owner",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "audit",
+      "summary": "hostile pre-release review found that draft Eq. (3.2) displayed `Tr(C6 Gamma_R C6*)` instead of the exact registered owner `Tr(P C6 Gamma_R C6* P)`; the note and verifier were repaired before release, with constants and theorem scope unchanged",
+      "tag": "AUDIT-2026-08-02-A13-R146-OUTPUT-PROJECTION-OMISSION"
+    },
+    {
       "anchor": "audit-2026-08-02-a13-r144-sextic-threshold-correction",
       "branch": "require a separate sextic reserve after proving a positive source Hessian gap",
       "claim_ref_basis": {
@@ -2236,28 +2258,6 @@
       "kind": "no_go",
       "summary": "the exact moving-prefix identity leaves low, present-prefix, and present--future cross terms with no sign; a centered scalar root gives defect `-1/4`, while fractional matrix-perspective positivity requires the new condition `2R >= theta B`, which no fixed production-independent reserve satisfies globally",
       "tag": "NG-2026-07-27-A13-FRACTIONAL-FEEDBACK-GLOBAL-SQUARE-IDENTIFICATION"
-    },
-    {
-      "anchor": "ng-2026-07-27-a13-fixed-source-chart-gibbs-attainment",
-      "branch": "equality of a fixed finite strict-triangular source chart with the Gibbs/CORE infimum",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "Interpret the R-092 source inequality over that directed union. A fixed chart remains a useful sufficient subclass but is not variationally complete.",
-        "evidence": "For one standard source block and `G(x)=x^2/2`, strict triangular controls are constants and their action infimum is `1/2`. At `q=10/9`, the Gibbs free energy is `(9/20)log(19/9)<1/2`. R-081 plus R-087 recover equality only after taking the directed union of temporally faithful refinements which retain all past Brownian coordinates used by the controller.",
-        "failure_mode": "Claim that every fixed finite covariance decomposition and strict-triangular source class attains the full Gibbs variational infimum."
-      },
-      "detail_title": "temporal refinement is essential",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "with one source block and `G(x)=x^2/2`, translations have infimum `1/2`, strictly above `(9/20)log(19/9)`; equality holds only over the directed union of temporally faithful refinements retaining past Gaussian information",
-      "tag": "NG-2026-07-27-A13-FIXED-SOURCE-CHART-GIBBS-ATTAINMENT"
     }
   ],
   "kind": "negative_records",

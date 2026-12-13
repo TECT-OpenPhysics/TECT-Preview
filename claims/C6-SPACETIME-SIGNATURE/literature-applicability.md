@@ -646,3 +646,15 @@ corrections and R-593 for the shell blocks. Prove the local
 pass deformation, full-field control and asymmetric witnesses
 directly. Audit the signed Fourier invariant and cutoff order.
 No physical selection or originality claim.
+
+### 2026-12-13 -- T-055-GEO-008 / R-599: generated response
+
+[Teschl, Ordinary Differential Equations and Dynamical Systems](https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode.pdf#page=59),
+regular perturbation around (2.55): finite smooth dependence
+is applicable locally at fixed cutoff with the positive floors.
+NOT IMPORTED for the logarithmic interval, shell coefficient
+or exact levels. The bounded legacy search on shell eight,
+quadratic mode coupling and harmonic generation supplied none.
+Use R-593 to R-598 for the native blocks and comparison only.
+Compute the projected cubic variation directly and bound the
+growing-time error and full density geometry separately.

@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-13-GEO008-SEED-EQUIVALENCE](#ng-2026-12-13-geo008-seed-equivalence) | T-055-GEO-008 matched control | Nonlinear generation and matching the initial benchmark do not imply secondary peaks. |
 | [NG-2026-12-13-GEO007-PAIRED-UNIVERSALITY](#ng-2026-12-13-geo007-paired-universality) | T-055-GEO-007 asymmetric data | Three peaks near transitions exclude mandatory pairing. Other matched asymmetric states do not recur. |
 | [NG-2026-12-13-GEO006-UNBROKEN-PEAKS](#ng-2026-12-13-geo006-unbroken-peaks) | T-055-GEO-006 on R-596 | The new pair disappears three times. Absolute prominence has no positive seed-independent floor. |
 | [NG-2026-12-13-GEO005-PEAK-PRESERVATION](#ng-2026-12-13-geo005-peak-preservation) | T-055-GEO-005 over one doubling | Full-density local peaks and periodic incidence can change on a single trajectory. |
@@ -11418,3 +11419,21 @@ the shell-8 input there is a fully asymmetric nonrecurrent family.
 
 **Consequence.** Preserve relative open recurrence near R-597;
 do not infer synchronized timing, typicality or persistent cells.
+
+### NG-2026-12-13-GEO008-SEED-EQUIVALENCE -- Matching the old initial size does not reproduce the peak episodes
+
+**Branch / claim.** T-055-GEO-008, C6-SPACETIME-SIGNATURE;
+R-596 comparison shapes with exact zero shell-eight fields.
+
+**Failure mode.** At fixed K and sufficiently small initial RMS
+the longitudinal channel reaches the former initial seed size
+inside the small-growth window. But the forced response has a
+different phase and is still small relative to current contrast.
+There are only two maxima throughout, including that crossing.
+
+**Evidence.** [R-599](../claims/C6-SPACETIME-SIGNATURE/notes/geo008-generation-261213-v1.0.tex.txt) sections 4-7,
+[contract](../strategy/physical-candidates/T-055-GEO-008-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo008.json).
+
+**Consequence.** Neither the density square nor a generated
+Fourier mode certifies new peaks. No extrapolation to finite
+contrast, other prepared shapes, or an impossibility theorem.

@@ -5348,6 +5348,62 @@
       "task_id": "T-116",
       "title": "T-055-GEO-007: recurrence without spatial symmetry and a split-pair counterexample",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "Order bound for all O_K(delta) zero-shell-8 states, not a universal nonzero coefficient. Phase and crossing are for the specified family. Peak exclusion uses a relative neighborhood. No late-time or finite-contrast conclusion beyond the small-growth interval. No contradiction with R-597 or R-598 on seeded data. No modified seed law, source, dissipation, time or carrier. No universality for arbitrary data, nonlinear saturation, cutoff-uniform radius, physical cells or defects, Kelvin/A15 selection, Pre-A, QFT, gravity, continuum or mainline promotion.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "Parallel and orthogonal pairs give distinct quadratic sources. The zero condition subtracts the homogeneous response, fixing its phase. The old size does not compete with growing contrast; the limiting angular profile retains positive curvature off the two primary peak balls at all other critical points.",
+      "evidence_refs": [
+        "strategy/physical-candidates/T-055-GEO-008-result-v1.json#statement",
+        "strategy/physical-candidates/T-055-GEO-008-contract-v1.json#tests",
+        "claims/C6-SPACETIME-SIGNATURE/notes/geo008-generation-261213-v1.0.tex.txt#Peak-exclusion-through-the-whole-window",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo008.json#checks",
+        "verification/lean/Tect/GeometryGeneration.lean#fast_gradient",
+        "strategy/research-idea-bank-v1.json#IDEA-012"
+      ],
+      "finding": "For the exact matched no-shell-8 preparation, native flow generates the field at order delta^2 through the 2+2 and 4+4 shell pairs, including the old dominant frequency with a different phase. With R=delta exp(g2 tau), the full shell is O_K(R^2), and the retarded coefficient has O_K(R^3) error. Only the two primary density maxima exist throughout R<=epsilon_K, also for sufficiently small relative matched full-field perturbations with zero shell 8. The G cosine-product coefficient of the initial density square is already between 49268 and 49269 in leading delta^2 units. The generated real projection starts with slope in (16.32,16.33) but is in (-19480,-19479) at one doubling in the same units. At frequency (0.42617,0.42619) its cosine and sine coefficients are in (4792,4793) and (1280,1281). The first absolute imaginary longitudinal hit of eta delta is log(eta/(C delta))/(2g2)+o_K(1), 3052<C<3053, eta=1/200. Growing forced response, not the free oscillation, accounts for that hit.",
+      "formal_refs": {
+        "events": [
+          "20261213-r-599-t-055-geo-008-nonlinear-generation-withou"
+        ],
+        "negatives": [
+          "NG-2026-12-13-GEO008-SEED-EQUIVALENCE"
+        ],
+        "results": [
+          "R-599"
+        ]
+      },
+      "gate_ids": [
+        "C6-BCC-PREMISE-BLOCKED"
+      ],
+      "id": "EXP-001879",
+      "method": [
+        "IDEA-008, IDEA-009, IDEA-012: use native exchange and the all-peak test after removing the entire initial shell-eight field. Compare with the inherited linear density square. Defer material defects pending persistent sites. No legacy or external coefficient imported.",
+        "Original H, tau, real pairing, positive floors and Class-II. Three-dimensional periodic side 16, V=4096, normalized spatial averages for reporting. Each fixed K>=2, rectangular K/2K, Q=11008/27, no limits or dissipation. H/V=E_h exactly. The two-growing-shell test is for each fixed K>=2 (N=4 is absent at K=1); no uniform radius requested.",
+        "Use R-596 f,s, equal shares and no off-shell seed. Set both order and reservoir fields on all N=8 vectors exactly to zero before restoring charge, energy, density projections and full RMS with the original radial variable. Growing N=2 and N=4 lifts at leading order. Test actual solutions, not just coefficient evolution. Also state what follows for arbitrary small full states with zero initial shell 8.",
+        "Retain all local maxima of rho=|Psi|^2 and the R-597 relative prominence test. Track all N=8 fields and the former cos(2 theta_y) cos(2 theta_z) channel by its real and imaginary order projections on the reference, spatial phase, and oscillatory terms. Distinguish nonlinear field transfer, the initial density square and the linearly propagated density square.",
+        "Original tau. First [0,log(2)/g2], then the bootstrap range delta exp(g2 tau)<=epsilon_K for sufficiently small fixed epsilon_K. No extrapolation through nonlinear saturation.",
+        "Exact constrained preparation supported initially on 0,2,4 only. Project the cubic energy variation, subtract the homogeneous response, compare to the same-data linear density and control the Duhamel remainder. Test angular C2 stability uniformly down to zero relative slow weight.",
+        "ANALYTIC, INHERITED, EXECUTED. 136 checks; independent 92-digit scalar-energy differentiation, augmented exponential and complex mode reconstruction. Hostile review of hidden seeds, pairing, signs, old benchmark, evolving contrast, limiting slow weight and actual peak count. Nine Lean identities only. Eight PDF pages rendered and reviewed. Not external peer review."
+      ],
+      "next_action": "Only with separate authorization, enclose the first departure from two maxima at finite contrast for the same no-input family and a fixed cutoff. No automatic successor.",
+      "provenance": "contemporaneous",
+      "question": "With the entire shell-8 field exactly absent initially, does native nonlinear flow supply the R-596 oscillatory channel? What are its order, phase, time scale and ability to create or remove actual density peaks?",
+      "recorded_at": "2026-12-13T17:12:23Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001878",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-13",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-117",
+      "title": "T-055-GEO-008: zero-input shell-eight transfer without new peaks",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",

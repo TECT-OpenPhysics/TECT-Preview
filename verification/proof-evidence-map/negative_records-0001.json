@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-13-geo008-seed-equivalence",
+      "branch": "T-055-GEO-008 matched control",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-GEO-008, C6-SPACETIME-SIGNATURE; R-596 comparison shapes with exact zero shell-eight fields.",
+        "consequence": "Neither the density square nor a generated Fourier mode certifies new peaks. No extrapolation to finite contrast, other prepared shapes, or an impossibility theorem.",
+        "evidence": "[R-599](../claims/C6-SPACETIME-SIGNATURE/notes/geo008-generation-261213-v1.0.tex.txt) sections 4-7, [contract](../strategy/physical-candidates/T-055-GEO-008-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo008.json).",
+        "failure_mode": "At fixed K and sufficiently small initial RMS the longitudinal channel reaches the former initial seed size inside the small-growth window. But the forced response has a different phase and is still small relative to current contrast. There are only two maxima throughout, including that crossing."
+      },
+      "detail_title": "Matching the old initial size does not reproduce the peak episodes",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Nonlinear generation and matching the initial benchmark do not imply secondary peaks.",
+      "tag": "NG-2026-12-13-GEO008-SEED-EQUIVALENCE"
+    },
+    {
       "anchor": "ng-2026-12-13-geo007-paired-universality",
       "branch": "T-055-GEO-007 asymmetric data",
       "claim_ref_basis": {
@@ -1999,26 +2020,6 @@
       "kind": "no_go",
       "summary": "`[H,W_xi]` contains the unbounded multiplier `(hbar/chi)xi.p`; raw characters remain valid bounded orbit and Duhamel-form seeds, while temporal smears supply the bounded smooth core",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-RAW-CONFIGURATION-CHARACTER-BOUNDED-GENERATOR-CORE"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-raw-absolute-connected-history-animal-majorant",
-      "branch": "prove real-time locality by multiplying a uniform prescribed-word heat bound by the number of raw connected growth histories",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-exp-000796-r-167-v1-1-weighted-cubic-graph-and"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "The history-count times uniform per-word heat-bound majorant has zero radius. This is not a lower bound on the exact signed or operator series and does not refute exact dynamics. The successor must group all branches and repeated edges sharing a first-passage backbone before taking norms.",
-        "evidence": "A length-`m` backbone with four transverse leaves at each of `m` selected vertices has `5m` edges. After the backbone is grown, its `4m` leaves may be appended in every order while all prefixes remain connected. Thus one animal has at least `(4m)!` histories. The corresponding uniform per-word majorant is `M_m=(4m)!a^(5m)/Gamma(1+5m/2)`, and Stirling gives `log M_m=(3/2)m log m+O(m)` for every `a>0`.",
-        "failure_mode": "Bound each connected bond history separately by the exact prescribed-word heat-simplex coefficient, then sum the resulting positive majorant without first resumming branches or repeated edges."
-      },
-      "detail_title": "raw history counting destroys the heat denominator",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "one `5m`-edge backbone-with-leaves animal has at least `(4m)!` legal histories, so the resulting positive majorant `(4m)!a^(5m)/Gamma(1+5m/2)` has log growth `(3/2)m log m+O(m)` and zero radius. Resum branches and repeated edges before taking norms; no dynamics nonexistence is inferred",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-RAW-ABSOLUTE-CONNECTED-HISTORY-ANIMAL-MAJORANT"
     }
   ],
   "kind": "negative_records",

@@ -1,0 +1,367 @@
+% Title: Shell eight from zero: generation, phase and peak response
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-599; T-055-GEO-008, a nonlinear signal without secondary peaks
+
+\section{Purpose and scope}
+
+Does the R-596 oscillatory channel arise without an initial
+shell-eight field? \textbf{Yes, at second order.} Does this
+suffice for the R-597 episodes on the matched no-input data?
+\textbf{No.} Only the two primary maxima occur, even through
+a logarithmically long small-growth window. The generated
+field can reach the size of the earlier \emph{initial} seed
+without ever becoming competitive with the growing contrast
+in this window.
+
+Keep the P1 and EXCH Hamiltonian, exact integration, paired
+real coordinates, both floors and Class-II terms. Three
+dimensions, periodic side 16, $V=4096$, rectangular $K/2K$,
+each fixed integer $K\ge2$. Fix $Q=11008/27$, $H/V=E_h$,
+initial order-density RMS $\delta$ as in R-595. Take $\delta$
+sufficiently small at that cutoff. No change of time, damping,
+forcing or projection of the evolving solution. Use
+$\theta_j=2\pi x_j/16$ and $P_n$ for all modes of squared
+integer length $n$.
+
+\paragraph{Three distinct quantities.}
+Write $z$ for the full displacement in the rotating real
+frame, $U$ for the real reference order field and
+$L_R z=2U\cdot{\rm Re}\,z_\Psi$, $L_I z=2U\cdot{\rm Im}\,z_\Psi$.
+Then
+\[
+ P_8\rho=L_R P_8 z+P_8|z_\Psi|^2,\qquad \rho=|\Psi|^2 .
+\]
+We impose $P_8 z(0)=0$ in all order and reservoir components.
+This forces neither the second summand nor its evolution to
+vanish. The imaginary readout has value one on the R-596
+direction $V_8=iU/(2|U|^2)$, zero reservoir. It measures its
+longitudinal coefficient, not a normal-mode coordinate.
+Quote the coefficient of $G=\cos2\theta_2\cos2\theta_3$,
+namely $4\langle G,\cdot\rangle$ in normalized spatial average.
+
+\newpage
+\section{Exact preparation, not a hidden chart harmonic}
+
+As in R-596 let $X,Y,Z$ be the three cosines, $c=\sqrt{3/8}$,
+$d=1/2$, $\beta=39/1000$, $\alpha=\sqrt{1-2\beta^2}$ and
+$a=b=1/\sqrt2$. Fix
+\[
+ f=2[cX(Y+Z)+dYZ],\qquad
+ s=\sqrt2[\alpha\cos2\theta_1+
+             \beta(\cos2\theta_2+\cos2\theta_3)].
+\]
+Use the growing lifts $W_i$ of R-595 with $L_R W_i=1$,
+rates $g=g_2>k=g_4>0$, and the reversed lift $W_4^-$.
+Simply omitting the explicit $V_8$ input from an invariant
+chart is not an exact zero test: the chart has its own
+quadratic coefficients. Instead use only modes $0,2,4$ at
+preparation:
+\[
+ z(0)=W_2 h_2+W_4 h_4+
+ t r (W_4^- - W_4)s+\lambda n_Q .
+\]
+Here $h_i$ are real functions on shell $i$, $n_Q$ is the
+constant charge normal, and $t$ is a radial variable, not time.
+Solve $P_2\rho=ta f$, $P_4\rho=tb s$ and charge exactly.
+At zero the derivative in $h_2,h_4,\lambda$ is identity on
+the two projected densities and nonzero on charge, with zero
+cross terms. The reversal has zero density differential.
+Thus $h_2=ta f+O_K(t^2)$, $h_4=tb s+O_K(t^2)$ and
+$\lambda=O_K(t^2)$ for bounded small $r$.
+
+Divide the energy difference per volume by $t^2$, subtracting
+the charge multiple first. At zero its analytic extension is
+$p_4r(b-r)$ by shell orthogonality and nullity of growing
+and reversed eigenvectors. R-595 gives $-1295<p_4<-1294$.
+The simple root at zero gives $r=O_K(t)$ and exact energy.
+The remaining density harmonics are $O_K(t^2)$, so the
+RMS divided by $t$ extends as $1+O_K(t^2)$; solve
+$t=\delta+O_K(\delta^3)$. Hence
+$z(0)=\delta(aW_2 f+bW_4 s)+O_K(\delta^2)$, with
+\emph{no} shell eight at any order. Reflections and the
+common half-period shift persist by local uniqueness.
+
+\newpage
+\section{Which interactions reach the target?}
+
+For $i=2,4$ let $f_2=f$, $f_4=s$, $a_2=a$, $a_4=b$ and
+$D_i=a_i^2P_8(f_i^2)$. At an output $(0,2,2)$ the fast input
+is the self-pair $(0,1,1)$ and the slow inputs are the two
+orders of $(0,2,0),(0,0,2)$. All other outputs follow by
+signed permutations. There is no mixed pair: the scalar
+product of a shell-2 and shell-4 vector is even, whereas
+output 8 requires one. The $G$ coefficients in $D_i$ are
+\[
+ d_2=a^2d^2=1/8,\qquad
+ d_4=4b^2\beta^2=1521/500000 .
+\]
+Each individual complex Fourier coefficient is one quarter
+of the cosine-product coefficient. These are real spatial
+phases inherited from the preparation. They are not random
+directions chosen by the evolution.
+
+For clarity define $\ell_i=i(\pi/8)^2$, the current metric
+$M$ and the derivative-free rotating energy density $V_0$
+as in R-595 section 3. With $J(x,y)=(y,-x)$, let
+\[
+\begin{aligned}
+ C_i&=(W_i^T M'[e_j]W_i)_j,\\
+ B_i&=J\left[
+ \tfrac12 D^3V_0[W_i,W_i,\cdot]^\sharp
+ +\tfrac{\ell_8}{2}M'[W_i]W_i+
+       \tfrac{2\ell_i-\ell_8}{4} C_i\right],\\
+ Z_i&=(2g_i I-A_8)^{-1}B_i .
+\end{aligned}
+\]
+Indeed in the cubic current energy
+$\frac12\sum_j(\partial_j z)^T M'[z]\partial_j z$,
+testing one derivative slot gives $\ell_8/2$ by periodic
+integration by parts; testing the undifferentiated slot
+gives $(2\ell_i-\ell_8)/4$. The latter is negative for
+the parallel fast pair and zero for the orthogonal slow pair.
+Both floors and the derivative of the density denominator
+are retained. Dispersion is linear. For all stated cutoffs
+the required inputs and outputs are retained without aliasing.
+The inverse exists since $A_8$ is oscillatory (R-596).
+
+\newpage
+\section{Retarded transfer and the density control}
+
+Put $R=\delta e^{g\tau}$ and let
+$z_1=\delta\sum_i a_i e^{g_i\tau}W_i f_i$.
+Uniformly while $R\le\epsilon_K$ for a sufficiently small
+constant, one has
+\[
+ P_8z=\delta^2\sum_{i=2,4}
+ D_i\big(e^{2g_i\tau}I-e^{A_8\tau}\big)Z_i+O_K(R^3).
+\]
+The subtraction enforces the exact zero field initially.
+The vector in parentheses acting on $Z_i$ solves the
+inhomogeneous linear equation with source $e^{2g_i\tau}B_i$.
+
+\paragraph{Uniform proof in the original time.}
+By R-593 and R-595 the full propagator is bounded by
+$C_K e^{g\tau}$: the maximal growing block is semisimple
+and all slower Jordan factors fit the strict spectral gap.
+The shell-8 propagator is bounded for all time by its
+positive energy form. Bootstrap $\|z\|\le C R$ in any fixed
+finite field norm. The analytic nonlinear part is quadratic
+near zero. Duhamel bounds its contribution by a constant
+times
+$\int_0^\tau e^{g(\tau-u)}R(u)^2\,du\le R^2/g$.
+The initial error is $O_K(\delta R)$, so choosing $C$ large
+and then $\epsilon_K$ small closes by continuity and yields
+$z=z_1+O_K(R^2)$. The quadratic source evaluated on $z_1$
+therefore differs from the exact nonlinear source by
+$O_K(R^3)$. Projecting and integrating with the bounded
+shell-8 propagator proves the formula. The projected equation
+also bounds the time derivative of this remainder by
+$O_K(R^3)$. All fixed spatial derivatives are controlled
+at fixed cutoff.
+
+\paragraph{Same-data linear control.}
+The linearized state from that very initial datum stays
+shell-eight-free. Its \emph{density} need not. With
+$S_i=|(W_i)_\Psi|^2$ including both quadratures,
+\[
+ P_8\rho_{\rm lin}=\delta^2\sum_i D_i e^{2g_i\tau} S_i
+       +O_K(R^3),\qquad
+ P_8(\rho-\rho_{\rm lin})=L_RP_8z+O_K(R^3).
+\]
+This separates a growing square already visible without
+nonlinear transfer. For any $O_K(\delta)$ preparation with
+$P_8z(0)=0$, the same bootstrap gives $P_8 z=O_K(R^2)$;
+its coefficient and geometry need not be those above.
+
+\newpage
+\section{Signed phase and the previously seeded frequency}
+
+The following entries concern the $G$ coefficient. Each
+number bounds a leading coefficient in units of $\delta^2$;
+$T=(\log2)/g$ and the prime is an original-time derivative.
+\begin{center}
+\begin{tabular}{l|r}
+Readout & Open enclosure\\ \hline
+$(L_R P_8 z)'(0)$ & $(16.32,16.33)$\\
+$(L_I P_8 z)'(0)$ & $(-2082,-2081)$\\
+$L_R P_8z(T)$ & $(-19480,-19479)$\\
+$L_I P_8z(T)$ & $(8355,8356)$\\
+$P_8\rho(0)$ & $(49268,49269)$\\
+$P_8\rho_{\rm lin}(T)$ & $(197047,197048)$\\
+$P_8\rho(T)$ & $(177568,177569)$
+\end{tabular}
+\end{center}
+Thus genuine transfer starts immediately. Both longitudinal
+components change sign inside the window. The nonlinear
+readout at $T$ \emph{reduces} the square-only signal. Large
+coefficients do not change the power of $\delta$.
+
+
+Put $Z_*=d_2 Z_2+d_4 Z_4$. Let $\Pi_j$ be the spectral
+projectors of $-A_8^2$ for the four distinct squared
+frequencies in increasing order, on both quadratures.
+The oscillatory part is $-e^{A_8\tau}Z_*$, so the cosine
+and sine vectors at each frequency are
+\[
+ -\Pi_j Z_*,\qquad -A_8\Pi_j Z_*/\omega_j.
+\]
+The old $L_R e^{A_8\tau}V_8$ had only sines; the largest
+coefficient was in $(0.9567,0.9568)$ at
+$0.42617<\omega_2<0.42619$. Now at that same frequency
+the signed cosine and sine coefficients satisfy
+\[
+\begin{array}{c|cc}
+ &\cos&\sin\\ \hline
+ L_R&(4792,4793)&(1280,1281)\\
+ L_I&(1304,1305)&(-4883,-4882)
+\end{array}
+\]
+This is not a rescaled free seed. The phase is fixed by
+the zero initial condition and the forcing. In particular
+one must add the growing terms on page 4. The oscillatory
+coefficients resolve the second variation, not necessarily
+a small residual of the exact trajectory once $R^3$ exceeds
+$\delta^2$.
+
+\newpage
+\section{When is the old initial size reached?}
+
+Let $m$ be the actual $G$ coefficient of $L_I P_8 z$.
+Use $\eta=1/200$ only as the old benchmark, with
+$C=d_2 L_I Z_2$ satisfying $3052<C<3053$. Then
+\[
+\begin{aligned}
+ m/R^2 &= C+O_K(e^{-2(g-k)\tau}+e^{-2g\tau}+R),\\
+ m'/R^2 &= 2g C+O_K(e^{-2(g-k)\tau}+e^{-2g\tau}+R).
+\end{aligned}
+\]
+The estimates follow from the retarded response and the
+projected differential equation, respectively. The first
+decaying term comes from the slower input, the second from
+bounded oscillations. Retaining both matters on short windows.
+
+Choose a sufficiently large fixed $\tau_0$, then shrink
+$\epsilon_K$ so that both ratios are positive beyond
+$\tau_0$ in our window. Before $\tau_0$ the magnitude is
+$O_K(\delta^2)$, too small to hit $\eta\delta$ for small
+enough $\delta$. Define
+\[
+ \tau_*=\frac{1}{2g}\log\frac{\eta}{C\delta}.
+\]
+For any fixed $s>0$, at $\tau_* \pm s$ we have
+$R=\sqrt{\eta\delta/C}\,e^{\pm gs}$, so both times are
+in the window eventually and
+$m/(\eta\delta)\to e^{\pm2gs}$. By continuity and the
+slope sign the first hit of $|m|=\eta\delta$ is unique
+in this window and
+\[
+ \tau_{\rm hit}=\tau_*+o_K(1)\qquad(\delta\downarrow0).
+\]
+It comes after the first doubling for sufficiently small
+$\delta$. This is a hit of a \emph{fixed initial yardstick},
+driven by the growing particular response, not amplification
+of the free oscillation to first order. In fact
+$|m|/R\sim\sqrt{\eta C\delta}$ there. The whole shell is
+$O_K(R^2)$, versus a leading density contrast of order $R$.
+At fixed small exit size the relative error bound is only
+$O_K(\epsilon_K)$ in the leading large-time coefficient.
+No extrapolation past small growth is used.
+
+\newpage
+\section{Peak exclusion through the whole window}
+
+Subtract a spatial constant and divide $\rho$ by $2aR$.
+The exact result differs in angular $C^2$ by $O_K(R)$ from
+\[
+ F_q=cX(Y+Z)+dYZ+q[\alpha X^2+\beta(Y^2+Z^2)],
+ \qquad q=\sqrt2 e^{-(g-k)\tau}.
+\]
+We need the closed interval $0\le q\le\sqrt2$, not just
+one doubling. The only maxima are the two aligned corners
+$X=Y=Z=\pm1$, uniformly strictly concave in angles. Here
+are the exclusions for every other critical point.
+
+\begin{itemize}
+\item If any cosine lies strictly between its endpoints,
+the corresponding angular second derivative at criticality
+is $2q$ times its positive weight times the sine squared.
+This excludes a maximum when $q>0$.
+\item At $q=0$ with two or more interior cosines, a two-axis
+block has zero diagonal and nonzero off-diagonal entry,
+hence positive curvature in some direction. With just one
+interior cosine, only $X$ is possible since $c\ne d$.
+Then $Y=-Z$ and one of the other curvatures $d\pm cX$
+is at least $d$.
+\item At mixed corners with $Y=-Z$, the axis opposite $X$
+among $Y,Z$ has curvature $c+d-2q\beta$. If $Y=Z=-X$,
+the corresponding curvature is $c-d-2q\beta>0.002$.
+\end{itemize}
+
+Take small disjoint angular balls around the aligned
+corners with uniform negative Hessian and boundary drop.
+On their compact complement including the parameter,
+the maximum of gradient norm and largest angular Hessian
+eigenvalue has positive minimum. Thus the actual density
+has exactly one maximum per ball and none elsewhere after
+shrinking $\epsilon_K$. Symmetry fixes these two sites.
+There is no secondary peak to which R-597 prominence or
+lifetime can be assigned.
+
+Even a matched relative ball of radius $b_K\delta$ in full
+field norm with zero shell eight has the same count for small
+$b_K$: the difference divided by $e^{g\tau}$ obeys Gronwall
+with kernel bounded by a constant times $R$ and
+$\int R\le\epsilon_K/g$. The normalized density error
+increases by $O_K(b_K)$. Sites may move; the phase and
+clock constants are for the specified preparation only.
+
+\newpage
+\section{Devil's-advocate review and verification}
+
+\paragraph{Hidden input? Dismissed for this preparation.}
+Zero applies to the full fields, not merely the first-order
+jet. The square-only density is nonzero already. Calling
+this inherited harmonic evidence of transfer would give
+a false positive even under the linear control.
+
+\paragraph{Sign or factor error? Tested.}
+Check both orders of the slow pair, a single fast pair,
+the rotating real pairing, original time and both current
+slots. The primary interval calculation uses spectral
+projectors. The independent 92-digit check differentiates
+the scalar cubic energy, samples spatial products, evolves
+an augmented ten-dimensional system by a matrix exponential
+and uses complex eigenvectors for the phase. It checks the
+numbers, not the analytic uniform estimate.
+
+\paragraph{Old size implies old peaks? Rejected.}
+The free phase is different and the background grows.
+A sign change in a Fourier coefficient does not count
+maxima. The full angular test includes the limiting slow
+weight. The argument does not exclude another preparation
+or a transition at finite contrast outside the window.
+
+The nine Lean identities cover algebra only. The exact
+constraint restoration, growing-time estimates and geometry
+remain analytic. Independent external review is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-599 (C6-SPACETIME-SIGNATURE); T-055-GEO-008.
+Precise statement: sections 2-5 nonlinear shell-eight field,
+  6 initial-size crossing, 7 two actual density maxima.
+Scope: each K >= 2, small matched RMS, original growth time.
+Dependencies: P1, EXCH, R-593, R-595, R-596, R-597, R-598.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/geo008_generation.py
+Expected output: GEO008: PASS (136 checks).
+Falsification gate: hidden field seed, incorrect phase,
+  invalid remainder or extra peak in the protected window.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no universal selection, physical
+  cell, spacetime, Pre-A, QFT, gravity or continuum.
+Next required action: only if separately authorized, bound
+  the first finite-contrast departure on zero-input data.
+\end{verbatim}

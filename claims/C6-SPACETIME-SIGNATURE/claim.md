@@ -556,3 +556,15 @@ near transitions; a different asymmetric family keeps only
 the two primaries. See the [proof](notes/geo007-asymmetry-261213-v1.0.tex.txt)
 and [certificate](../../strategy/physical-candidates/T-055-GEO-007-result-v1.json).
 No inference of a generic basin, physical cells or tier change.
+
+### R-599 / T-055-GEO-008: nonlinear generation from zero
+
+For fixed K >= 2 on the matched R-596 control shapes, start
+both fields with shell eight exactly zero at every order.
+A quadratic signal at the old frequency appears with a
+different phase. The old initial size is reached by the
+growing response but only two actual maxima exist during
+small growth. The density square alone was already nonzero.
+See the [proof](notes/geo008-generation-261213-v1.0.tex.txt) and
+[certificate](../../strategy/physical-candidates/T-055-GEO-008-result-v1.json).
+No physical, uniform-cutoff or C6 tier inference.

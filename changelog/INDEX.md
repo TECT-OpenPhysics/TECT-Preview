@@ -5,7 +5,7 @@ Compact generated reader surface. The append-only authority is
 record 568 / commit `4db22f4e` and no longer grows.
 Post-cutover full bodies live exactly once in bounded pages under `pages/`.
 
-**1158 accepted events** · latest 25 shown below · machine locator: `index.json`
+**1159 accepted events** · latest 25 shown below · machine locator: `index.json`
 
 Search the complete authority without loading every page:
 
@@ -17,6 +17,7 @@ python verification/scripts/changelog.py search --text <phrase>
 
 | Date | Event | Claims | Full entry |
 |---|---|---|---|
+| 2026-12-13 | `20261213-r-599-t-055-geo-008-nonlinear-generation-withou` — [R-599 / T-055-GEO-008: nonlinear generation without seeded peak episodes] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-599-t-055-geo-008-nonlinear-generation-withou) |
 | 2026-12-13 | `20261213-r-598-t-055-geo-007-asymmetric-peak-recurrence` — [R-598 / T-055-GEO-007: asymmetric peak recurrence and split timing] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-598-t-055-geo-007-asymmetric-peak-recurrence) |
 | 2026-12-13 | `20261213-r-597-t-055-geo-006-saddle-prominence-and-recur` — [R-597 / T-055-GEO-006: saddle prominence and recurrent finite episodes] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-597-t-055-geo-006-saddle-prominence-and-recur) |
 | 2026-12-13 | `20261213-r-596-t-055-geo-005-periodic-peak-geometry-and` — [R-596 / T-055-GEO-005: periodic peak geometry and a same-trajectory change] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-596-t-055-geo-005-periodic-peak-geometry-and) |
@@ -41,7 +42,6 @@ python verification/scripts/changelog.py search --text <phrase>
 | 2026-11-21 | `20261121-r-584-reservoir-tail-control-for-common-exch-da` — [R-584: reservoir tail control for common EXCH data] - 2026-11-21 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261121-r-584-reservoir-tail-control-for-common-exch-da) |
 | 2026-11-20 | `20261120-r-583-uniform-low-energy-charge-shares-in-the-o` — [R-583: uniform low-energy charge shares in the original finite EXCH] - 2026-11-20 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261120-r-583-uniform-low-energy-charge-shares-in-the-o) |
 | 2026-11-15 | `20261115-c6-r582-matched-reservoir-spectra-universal-she` — [C6 R582: matched reservoir spectra, universal shear and finite-time linear bound] - 2026-11-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261115-c6-r582-matched-reservoir-spectra-universal-she) |
-| 2026-11-15 | `20261115-c6-r581-exact-augmented-exchange-observable-non` — [C6 R581: exact augmented exchange observable nonclosure] - 2026-11-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261115-c6-r581-exact-augmented-exchange-observable-non) |
 
 ## Post-cutover pages
 
@@ -49,7 +49,7 @@ Each full event body after the cutover occurs in exactly one page.
 
 | Ordinals | Events | Page |
 |---|---:|---|
-| 1119–1158 | 40 | [001119-001168.md](pages/001119-001168.md) |
+| 1119–1159 | 41 | [001119-001168.md](pages/001119-001168.md) |
 | 1069–1118 | 50 | [001069-001118.md](pages/001069-001118.md) |
 | 1019–1068 | 50 | [001019-001068.md](pages/001019-001068.md) |
 | 969–1018 | 50 | [000969-001018.md](pages/000969-001018.md) |
