@@ -534,3 +534,14 @@ See the [proof](notes/geo005-topology-261213-v1.0.tex.txt) and
 [certificate](../../strategy/physical-candidates/T-055-GEO-005-result-v1.json).
 Diagnostic geometry, not selected foam, physical space or a C6
 or T-054 promotion.
+
+### R-597 / T-055-GEO-006: relative prominence and interrupted survival
+
+At fixed K >= 2 on the R-596 example the secondary pair appears
+four times and disappears three times over one doubling. Each
+episode contains a positive-duration interval with a saddle
+drop bounded below relative to initial RMS. Absolute prominence
+vanishes with the seed. No inference beyond the right endpoint.
+See the [proof](notes/geo006-persistence-261213-v1.0.tex.txt)
+and [certificate](../../strategy/physical-candidates/T-055-GEO-006-result-v1.json).
+No physical interpretation or C6 or T-054 promotion.

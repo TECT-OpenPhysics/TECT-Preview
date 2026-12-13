@@ -1,0 +1,316 @@
+% Title: How long do the secondary density peaks survive?
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-597; T-055-GEO-006, finite episodes on the R-596 trajectory
+
+\section{Purpose and scope}
+
+Two additional density peaks at the end of a time interval need
+not have survived from their first appearance. On the exact
+R-596 example there are \textbf{three complete episodes and a
+fourth still in progress} at the right endpoint. In each there
+is a time interval of length greater than two in the original
+clock on which the drop to a connecting saddle exceeds
+$0.000019$ times the initial density RMS. This is a
+small, nonzero relative signal, not an absolute density floor.
+
+\paragraph{Fixed experiment.}
+Use R-596 sections 2, 6--8, not a search over new states.
+Three-dimensional periodic side 16, volume 4096, exact
+$Q=11008/27$ and $H/V=E_h$; P1 and EXCH with both floors,
+Class-II, real pairing and rectangular $K/2K$ projections
+unchanged. For each fixed integer $K\ge2$, take sufficiently
+small positive initial RMS $\delta$. All times are original
+$\tau\in[0,T]$, $T=(\log 2)/g_2$. Neither a common amplitude
+radius for all cutoffs nor a long-time limit is used.
+
+\paragraph{What would count as persistence?}
+For a secondary local maximum $p$ of $\rho=|\Psi|^2$ let
+\[
+ b(p)=\sup_{\gamma}\min_{0\le u\le1}\rho(\gamma(u)),
+ \qquad P(p)=\rho(p)-b(p).
+\]
+The paths are continuous on the angular torus, from $p$ to
+either strictly higher primary. Equivalently here one may
+stop at any higher point (section 3). Both secondary peaks
+are tracked; no smoothing, height threshold or merger rule.
+Test positive lower limit of $\min P/\delta$ on some closed
+interval of positive length independent of $\delta$, and
+separately a positive absolute lower limit. Count connected
+times of strict existence, not the span from first to last.
+The contract precedes the numerical tests. The constants
+below bound the output, not a definition of detectability.
+
+\newpage
+\section{The exact field and the test at a corner}
+
+Write $X,Y,Z=\cos\theta_1,\cos\theta_2,\cos\theta_3$,
+$\theta_i=2\pi x_i/16$. Put $a=b=1/\sqrt2$, $g=g_2$, $k=g_4$,
+$c=\sqrt{3/8}$, $d=1/2$, $\beta=39/1000$,
+$\alpha=\sqrt{1-2\beta^2}$, $\eta=1/200$.
+Let $\epsilon$ denote the radial chart variable of R-596
+(not time or the EXCH coupling), $\epsilon/\delta\to1$.
+Up to a spatial constant the exact density equals
+$2a\epsilon e^{g\tau}F_\epsilon$, where
+\[
+\begin{aligned}
+ F_\epsilon &= F+O_K(\epsilon),\\
+ F&=cX(Y+Z)+dYZ+q[\alpha X^2+\beta(Y^2+Z^2)]\\
+  &\quad +m(2Y^2-1)(2Z^2-1),\\
+ q&=\sqrt2 e^{-g\tau}[(1-z)e^{k\tau}+z e^{-k\tau}],\\
+ m&=\eta e^{-g\tau}R(\tau)/(2a),\quad z=r_0/a.
+\end{aligned}
+\]
+Here $R=L e^{A_8\tau}V_8$ and $r_0$ is the small solution of
+$p_4 r_0(a-r_0)+E\eta^2=0$ from R-596. The imaginary input
+is invisible to the initial density differential, not to the
+energy. The correction cannot be dropped.
+
+The estimate is uniform in $C^1$ in time with values in
+$C^3$ on the closed cosine cube. Indeed the implicit preparation
+and finite mode flow are smooth near the reference on this
+compact interval, also after time differentiation. The exact
+charge, energy and projection corrections preserve separate
+reflections, interchange of axes 2 and 3 and simultaneous
+half-period translation by equivariance and local uniqueness.
+Each even trigonometric polynomial is a cosine polynomial;
+conversion of finitely many coefficients controls these norms
+at fixed $K$. Angular differentiability alone would not suffice.
+
+By R-596 strict coordinate convexity restricts maxima to corners.
+The aligned pair is highest. Only $(1,-1,-1)$ and its negative
+can also qualify. Put $h_\epsilon(s)=F_\epsilon(1,s,s)$.
+The two equal transverse negative angular curvatures there are
+\[
+ M_\epsilon=-h_\epsilon'(-1)/2=M+O_K(\epsilon),
+ \qquad M=d-c+2q\beta+4m .
+\]
+The axial test is strictly positive. The secondary pair exists
+precisely when $M_\epsilon>0$; equality fails by strict
+convexity, even though the angular Hessian then has zero modes.
+
+\newpage
+\section{The global connecting saddle}
+
+Use $s=(Y+Z)/2$, $v=(Y-Z)/2$, $|s|+|v|\le1$. The
+change from $v=0$ at fixed $X,s$ in the leading polynomial is
+\[
+ v^2[2q\beta-d-4m(2s^2+1)+4mv^2].
+\]
+In fact $F_{vv}\le-2d+4q\beta+40|m|<-.6$.
+Write $h(s)=F(1,s,s)$. Then
+\[
+ h''(s)=2d+4q\beta+m(48s^2-8),\qquad 1<h''<1.38.
+\]
+These strict margins follow from $1.39<q\le\sqrt2$ and
+$|m|<.0036$ (R-596, replayed). Crucially, the plane $X=0$
+lies below every point on the diagonal:
+\[
+ \max_{Y,Z}F(0,Y,Z)\le d+2q\beta+|m|<.615 ,
+ \qquad
+ h(s)\ge q\alpha-\frac{c^2}{d+2q\beta}-|m|>.74 .
+\]
+All strict inequalities persist for the exact normalized
+field, with the same open bounds by compactness. Symmetry
+makes $v=0$ its maximizing slice. For $0\le X\le1$,
+convexity in $X$ and the plane bound give
+$F_\epsilon(X,Y,Z)\le h_\epsilon(s)$.
+
+If $M_\epsilon>0$, then $h_\epsilon$ has a unique minimum
+$s_* \in(-1,0)$ since $h'(0)=2c>0$. From $(1,-1,-1)$ a
+path reaching a higher point must cross $X=0$ or pass
+through $s=s_*$ while $X\ge0$: before that slice
+$h_\epsilon(s)\le h_\epsilon(-1)$. Thus the highest attainable
+minimum is at most $h_\epsilon(s_*)$ in normalized units.
+Equality is attained along $X=1,Y=Z=s$ from $-1$ to $1$,
+lifted by continuous angles. Torus wraps do not bypass the
+bound. A path required to end at the negative primary would
+cross the lower plane; that is a different test.
+
+At the pass the two interior cosine coordinates have opposite
+curvature signs along $s,v$; their angular coordinate changes
+are nonsingular. The axial angular curvature is negative by
+$2(q\alpha+c s_*)>0$ and the strict margin. This is a genuine
+index-two saddle, with four angle lifts per secondary. The
+other secondary follows by the simultaneous translation.
+
+\newpage
+\section{How far above the saddle?}
+
+Write $P=2a\epsilon e^{g\tau}\Delta_\epsilon$ at positive
+curvature. For $M_\epsilon>0$ one has
+\[
+ \Delta_\epsilon=h_\epsilon(-1)-h_\epsilon(s_*),\qquad
+ \frac{M_\epsilon^2}{.69}\le\Delta_\epsilon\le 2M_\epsilon^2 .
+\]
+Indeed the change at $-1+r$ is between
+$-2M_\epsilon r+r^2/2$ and $-2M_\epsilon r+.69r^2$.
+Minimize the lower quadratic, and for the upper one test
+$r=M_\epsilon/.69$ (inside the interval since
+$M_\epsilon<.1$). This argument is uniform even as the
+saddle coalesces with the secondary. At $M_\epsilon=0$
+the increasing diagonal is a quartic escape in angles.
+There is no positive drop or local peak there.
+
+For leading $M>0$ set $C=d+2q\beta+20m$. Solving for
+$r=1+s_*$ in the leading field only gives
+\[
+ M=r(C-24mr+8mr^2),\qquad
+ \Delta=r^2(C-32mr+12mr^2).
+\]
+Indeed the diagonal increment is
+$-2Mr+Cr^2-16mr^3+4mr^4$. At a fixed time with $M>0$,
+$P/\delta\to2a e^{g\tau}\Delta$. In particular, at $T$,
+\[
+ .00002996 < \lim_{\delta\to0+}P(T)/\delta < .00002997 .
+\]
+Using one transverse coordinate alone would give a different
+barrier: its increment is $-Mr+(q\beta+2m)r^2$ with the
+other coordinate unchanged. The associated drop at $T$ exceeds
+the true one. The straight line test in one coordinate cannot
+certify the global path value.
+
+The actual normalized peak minus saddle is bounded throughout,
+so the unscaled prominence is uniformly $O_K(\delta)$ whenever
+defined. No absolute contrast floor independent of seed size
+survives. On the no-input control of R-596, $r_0=m=0$ and
+$d-c+2\sqrt2\beta<0$: no such peak is present at any time.
+
+\newpage
+\section{A clock calculation that cannot skip a crossing}
+
+Let $X_8,Y_8$ be the positive real and imaginary Hessian
+blocks of R-596, $B_8=Y_8X_8$ and $u$ the unit order vector
+with a zero reservoir entry. For the initial imaginary
+displacement the real component starts at zero with velocity
+$Y_8u/(2\sqrt p)$, where $p$ is the homogeneous order density.
+Its acceleration is $-B_8$ times that component. The readout
+$2\sqrt p\,u^T$ cancels the initial factor. Thus
+\[
+ R(\tau)=\sum_j a_j\sin(\omega_j\tau),\qquad
+ a_j=\frac{u^TP_jY_8u}{\omega_j},\qquad
+ P_j=\prod_{i\ne j}\frac{B_8-\lambda_i I}{\lambda_j-\lambda_i},
+ \quad \omega_j=\sqrt{\lambda_j}.
+\]
+The four disjoint sign brackets for $\det(B_8-\lambda I)$
+are $(.009,.010),(.1815,.182),(.290,.291),(.330,.331)$.
+Degree four exhausts the spectrum. The second frequency
+$\omega$ and its coefficient $A_*$ satisfy
+\[
+ .426<\omega<.427,\quad .95<A_*<.96,\quad
+ \sum_{j\ne 2}|a_j|<.024,\quad
+ \sum_{j\ne 2}|a_j\omega_j|<.004 .
+\]
+All coefficients are checked positive. This is a calculation
+on the initial variation, not an assumption of free nonlinear waves.
+
+Set $\sigma=2\eta/a$, $A=(c-d)/\sigma$,
+$B=2\sqrt2\beta/\sigma$. The sign is that of
+\[
+ e^{g\tau}M/\sigma=R-b_0,\quad
+ b_0=A e^{g\tau}-B[(1-z)e^{k\tau}+z e^{-k\tau}].
+\]
+Initially $A-B>.145$; the identity
+$b_0'=(g-k)A e^{g\tau}+k b_0+2Bkz e^{-k\tau}$
+keeps it positive and increasing. Using $b_0(T)<.48$ gives
+$0<b_0'<.011$. Thus $R-b_0<0$ if $\sin(\omega\tau)\le0$,
+and $R-b_0>0$ if $\sin(\omega\tau)\ge.6$. On the intervening
+arcs its derivative has the sign of the cosine and magnitude
+above $.30$, since $|\cos(\omega\tau)|\ge.8$.
+
+\newpage
+\section{Episodes, returns and the right endpoint}
+
+The terminal phase is $6\pi+\xi$ with $1.9<\xi<2\pi/3$.
+There are three complete positive sine lobes and a partial
+fourth ending inside the positive core. Thus there are exactly
+seven simple zeros. The scaled exact test
+$e^{g\tau}M_\epsilon/\sigma$ differs by $O_K(\epsilon)$ in
+$C^1$ in time. Strict inequalities on the signed regions
+and the derivative bounds on transition arcs persist. Each
+zero shifts by $O_K(\epsilon)$, with no extra crossings.
+The secondary pair is absent at the zeros themselves.
+
+\begin{center}
+\begin{tabular}{c|rrr}
+Episode & Start & End in window & Observed duration\\ \hline
+1 & 0.36089 & 6.97366 & 6.61277\\
+2 & 15.22108 & 21.53979 & 6.31871\\
+3 & 30.24426 & 35.95438 & 5.71013\\
+4 & 45.39715 & 48.96863 & 3.57148
+\end{tabular}
+\end{center}
+These are rounded limits as $\delta\to0+$, not exact times at
+finite seed. The first three intervals are open, and the fourth
+includes $T$ with its future end unknown. The observed fraction
+of time with secondary peaks tends to about $0.45362$.
+The two highest peaks remain throughout. The extra pair is
+neither present continuously from its first appearance nor a
+set of isolated instants.
+
+\paragraph{A lower bound away from the births and losses.}
+In each lobe use the phase interval $[\pi/3,2\pi/3]$ modulo
+$2\pi$, intersected with the time window. Each has length
+greater than two, including the clipped last one. These are
+subintervals for a bound, not thresholds used to count peaks.
+There $R-b_0\ge J=A_*\sqrt3/2-\sum_{j\ne2}|a_j|-b_0(T)>0$.
+By section 4, uniformly on each such interval $I$,
+\[
+ \liminf_{\delta\to0+}\min_{\tau\in I}\frac{P(\tau)}{\delta}
+ \ \ge\ \frac{a(\sigma J)^2}{.69}>.000019
+\]
+since $e^{g\tau}\le2$. The strict lower bound therefore
+applies for every sufficiently small seed at each fixed cutoff.
+It is not a statement about experimental sensitivity.
+
+\newpage
+\section{Devil's-advocate review and verification}
+
+The primary calculation uses R-593 real blocks, outward rational
+arithmetic and the R-596 energy correction. It checks the signs
+at disjoint eigenvalue endpoints and at both sides of each
+proposed crossing bracket of width $10^{-9}$. For exponential
+and sine evaluations divide the argument by 64, verify absolute
+value at most one, enclose degree-30 Taylor error by $3/31!$,
+then double six times. The analytic sign cover, not a grid,
+excludes missing crossings.
+
+An independent implementation differentiates the scalar energy
+at 92-digit working precision and uses the full generator in a
+complex eigenbasis, also checking its final response against
+the matrix exponential. Angular curvature zeros propose brackets
+only. Direct angular saddle differentiation checks the three
+signs and final drop. Six Lean identities cover polynomial
+algebra only. No claim of full formalization or outside review.
+
+\textbf{Could an alternative route remove the drop?} The plane
+and slice bounds include wraps, opposite-primary paths and
+simultaneous escape. Exact interchange symmetry is essential.
+\textbf{Could tiny errors insert short pulses?} A value bound
+alone is insufficient. Uniform time derivative control on the
+transition arcs prevents it.
+\textbf{A permanent structure?} Three disappearances exclude
+uninterrupted persistence on this trajectory. The effect is
+visible in the full initial variation. Nothing here shows
+spontaneous creation of its initial oscillatory component,
+long-time decay or a persistent physical defect.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-597 (C6-SPACETIME-SIGNATURE); T-055-GEO-006.
+Precise statement: sections 3-6, two secondary peaks in
+  four episodes, relative prominence and no absolute floor.
+Scope: R-596 sections 6-8, each K >= 2, small RMS, one doubling.
+Dependencies: R-593 through R-596 and unchanged P1 and EXCH.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/geo006_persistence.py
+Expected output: GEO006: PASS (102 checks).
+Falsification gate: unexamined path, wrong normalization,
+  invalid root enclosure, symmetry or transfer failure.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no physical cells, defects, Pre-A,
+  spacetime, QFT, gravity, continuum or asymptotic selection.
+Next required action: only on separate authorization,
+  test robustness of recurrent episodes without exact symmetry.
+\end{verbatim}

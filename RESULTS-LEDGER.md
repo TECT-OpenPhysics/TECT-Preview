@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-597](#r-597) | T-055-GEO-006 | Three complete secondary-peak episodes and one still active; positive relative saddle drops. |
 | [R-596](#r-596) | T-055-GEO-005 | Full-density BCC incidence persists locally; an exact trajectory changes from two peaks to four. |
 | [R-595](#r-595) | T-055-GEO-004 | Matched slow anisotropy breaks the exact BCC winner; a strict counterexample survives oscillatory modes. |
 | [R-594](#r-594) | T-055-GEO-003 | Body-centered density gain and local steering on the fastest family without universal shape selection. |
@@ -20929,6 +20930,21 @@ that solution remain unchanged. See the [proof](claims/C6-SPACETIME-SIGNATURE/no
 [obstruction](negative-results/registry.md#ng-2026-12-13-geo005-peak-preservation).
 No inference of physical foam, persistence beyond the window or
 mainline promotion.
+
+<a id="r-597"></a>
+### R-597 -- Relative prominence and intermittent secondary density peaks
+
+**Claim.** C6-SPACETIME-SIGNATURE, T1 unchanged. On the actual
+R-596 trajectory, at each fixed K >= 2 and sufficiently small
+initial density RMS, the joint escape gives the highest pass.
+Seven simple sign changes give three completed episodes and a
+fourth still present at T. Each contains a subinterval longer
+than two original time units with prominence above 0.000019
+times initial RMS. No seed-independent absolute floor or
+uninterrupted survival. See [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo006-persistence-261213-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-GEO-006-result-v1.json) and
+[obstruction](negative-results/registry.md#ng-2026-12-13-geo006-unbroken-peaks).
+No change to the model or mainline.
 
 ## Notes on status
 

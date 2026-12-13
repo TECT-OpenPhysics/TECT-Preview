@@ -5,12 +5,13 @@
 
 Authorities: `negative-results/registry.md`.
 
-**408 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 332 · retraction: 5
+**409 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 333 · retraction: 5
 
 Latest 25 records:
 
 | ID | Type | Tested route |
 |---|---|---|
+| [`NG-2026-12-13-GEO006-UNBROKEN-PEAKS`](registry.md#ng-2026-12-13-geo006-unbroken-peaks) | no_go | T-055-GEO-006 on R-596 |
 | [`NG-2026-12-13-GEO005-PEAK-PRESERVATION`](registry.md#ng-2026-12-13-geo005-peak-preservation) | no_go | T-055-GEO-005 over one doubling |
 | [`NG-2026-12-13-GEO004-EXACT-BCC`](registry.md#ng-2026-12-13-geo004-exact-bcc) | no_go | T-055-GEO-004 at matched initial contrast |
 | [`NG-2026-12-13-GEO003-SEED-ERASURE`](registry.md#ng-2026-12-13-geo003-seed-erasure) | no_go | T-055-GEO-003 at small exit |
@@ -35,7 +36,6 @@ Latest 25 records:
 | [`NG-2026-09-08-PAH-OMC-022-SOURCE-LEVEL-SEMIGROUP-WELLPOSEDNESS`](registry.md#ng-2026-09-08-pah-omc-022-source-level-semigroup-wellposedness) | no_go | original immutable PAH-001 stationary-semigroup proposition |
 | [`NG-2026-09-08-PAH-OMC-020-FINITE-SECOND-ORDER-SEMIGROUP-DEFECT`](registry.md#ng-2026-09-08-pah-omc-020-finite-second-order-semigroup-defect) | no_go | exponentiate the R-493 support-dependent first-order identity into the fixed-pair finite semigroup lift |
 | [`NG-2026-09-06-PAH-OMC-018-UNACCELERATED-RADIAL-NULLSPACE`](registry.md#ng-2026-09-06-pah-omc-018-unaccelerated-radial-nullspace) | no_go | infer surviving radial kinetics from the resolved counting state's static nondegeneracy at unchanged time scale |
-| [`NG-2026-09-05-PAH-OMC-015-COUNTING-CUTOFF-DEGENERACY`](registry.md#ng-2026-09-05-pah-omc-015-counting-cutoff-degeneracy) | no_go | require all four R-488 squared norms to survive the full-Q counting ensemble's restricted cutoff-before-volume limit |
 
 Search without loading the full registry:
 

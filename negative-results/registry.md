@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-13-GEO006-UNBROKEN-PEAKS](#ng-2026-12-13-geo006-unbroken-peaks) | T-055-GEO-006 on R-596 | The new pair disappears three times. Absolute prominence has no positive seed-independent floor. |
 | [NG-2026-12-13-GEO005-PEAK-PRESERVATION](#ng-2026-12-13-geo005-peak-preservation) | T-055-GEO-005 over one doubling | Full-density local peaks and periodic incidence can change on a single trajectory. |
 | [NG-2026-12-13-GEO004-EXACT-BCC](#ng-2026-12-13-geo004-exact-bcc) | T-055-GEO-004 at matched initial contrast | Slow anisotropy breaks exact BCC optimality even with the same leading linear gain. |
 | [NG-2026-12-13-GEO003-SEED-ERASURE](#ng-2026-12-13-geo003-seed-erasure) | T-055-GEO-003 at small exit | Direction survives vanishing seed amplitude. No universal pattern. |
@@ -11380,3 +11381,21 @@ the original witness the eight-way distance tie is not protected.
 **Consequence.** Keep the local preservation theorem. Require
 an explicit prominence or lifetime criterion before inferring
 durable cells. No inference of selection or material defects.
+
+### NG-2026-12-13-GEO006-UNBROKEN-PEAKS -- no uninterrupted secondary pair
+
+**Branch / claim.** The R-596 secondary pair observed at T has
+survived continuously since its first appearance, or has a
+positive saddle drop independent of the initial seed size.
+
+**Failure mode.** Seven simple crossings force three losses and
+four births. The global saddle drop scales at most linearly with
+the initial RMS, even on finite intervals of positive relative
+prominence. The two highest peaks persist.
+
+**Evidence.** [R-597](../claims/C6-SPACETIME-SIGNATURE/notes/geo006-persistence-261213-v1.0.tex.txt) sections 3-6,
+[contract](../strategy/physical-candidates/T-055-GEO-006-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo006.json).
+
+**Consequence.** Track separate episodes and retain the censored
+last interval. Do not infer asymptotic decay, permanent cells
+or a physical detection threshold from this finite trajectory.

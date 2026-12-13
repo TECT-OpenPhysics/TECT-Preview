@@ -616,3 +616,18 @@ dynamics; no archived claim supplies the transport. R-595 sections
 proof uses cosine-coordinate curvature, a shell-8 propagator and
 an exact two-coset distance test. Geometric and dynamical checks
 are separate. No external selection law or priority claim.
+
+### 2026-12-13 -- T-055-GEO-006 / R-597: saddle drop and lifetime
+
+Bounded search: peak prominence, mountain pass, merge tree and
+diagram stability. [Cohen-Steiner, Edelsbrunner and Harer, Main
+Theorem](https://doi.org/10.1007/s00454-006-1276-5) controls
+diagram distance for continuous tame functions on triangulable
+spaces. Continuous torus data: satisfied; tameness: unassessed
+and not used. NOT IMPORTED: neither a labeled saddle nor a
+time derivative or lifetime follows from that bound. No archived
+legacy argument supplies these. Apply R-596 sections 2 and 6-8
+only to the same exact preparation and time window. Prove the
+global pass and time cover directly; independently reconstruct
+the angular Hessian, test alternate paths and the vanishing
+seed limit. No external theorem or priority claim.

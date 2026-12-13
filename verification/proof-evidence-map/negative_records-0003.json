@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-08-02-a13-r144-fibre-schur-coefficient-correction",
+      "branch": "identify the draft q567 tensor fixture with the registered R-142 active fibre after setting `c0=a`",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "The q567 phase-cycle non-identifiability theorem and its negative-result verdict survive, but only the corrected certificates may call their tensor factor the registered R-142 fibre. This was caught before release; no earlier registered theorem is changed.",
+        "evidence": "Direct substitution of the A1 production manifest gives `c0=3/(250P)`, not `9/(500P)`. Both corrected R-144 certificates derive the Schur complement from the upstream coefficients and assert that exact value. The corrected fibre remains positive with rank four; tensoring with the two three-layer completions therefore still gives inertias `(12+,0-)` and `(8+,4-)`.",
+        "failure_mode": "The pre-registration R-144 certificates initially set the active-fibre coefficient `c0=a`, where `a=cJJ alpha_X^2/P`. R-142 and R-143 instead define the completed radial coefficient `c0=a-b^2/c`, with `b=cJK alpha_X beta_X/P` and `c=cKK beta_X^2/P`."
+      },
+      "detail_title": "the draft fibre reconstruction omitted the Schur term",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "audit",
+      "summary": "R-142 requires the Schur-completed coefficient `c0=a-b^2/c=3/(250P)`; the corrected fibre stays positive rank four, so the opposite tensor inertias are unchanged",
+      "tag": "AUDIT-2026-08-02-A13-R144-FIBRE-SCHUR-COEFFICIENT-CORRECTION"
+    },
+    {
       "anchor": "audit-2026-08-02-a13-r142-q567-physical-output-factor-two",
       "branch": "use the R-142 integer collision `(17,33,65)` as a `q=5,6,7` common-output witness",
       "claim_ref_basis": {
@@ -2236,28 +2258,6 @@
       "kind": "no_go",
       "summary": "the exact Gibbs-gap identity gives `A-F*=(9/10)(H(nu|nu*)+Phi)` and source-union near minimisers force both nonnegative gaps, including `Phi`, to zero; coupled use of the actual fibre term is not excluded",
       "tag": "NG-2026-07-27-A13-FIBRE-ENTROPY-UNIFORM-RESERVE"
-    },
-    {
-      "anchor": "ng-2026-07-27-a13-complete-owner-cross-row-schur-reserve",
-      "branch": "use R-098 posterior superadditivity as an additional positive reserve after restoring the complete R-099 Schur square and matching payment owner",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "R-098 posterior superadditivity remains a valid and useful theorem for the bracket-only target. It cannot be counted again as positivity after the full square and matching payment have been restored. The successor may split the physical production rows losslessly, but must prove a rowwise scale-weighted signed Wick/covariance estimate rather than seek a cross-row Schur bonus. This does not refute rational (6.5), complete `H_N`, REG, `OVERLAP_src`, Nelson, or Sector A.",
-        "evidence": "On one conditional fibre, let `A_a=E_F B_a+2R_a`, `q_a=E_F(B_a G)`, and `D_row=sum_a q_a^T A_a^(-1)q_a-q^T A^(-1)q>=0`. R-098 gives `C_post(B;R)-sum_a C_post(B_a;R_a)=D_row`. Direct expansion of the matching Schur squares gives the equal and opposite identity `S_R(B)-sum_a S_(R_a)(B_a)=-D_row/2`. The payment and baseline are additive, so the complete owner `S_R+C_post/2-P_R-W_0` is exactly row-additive. In the exact equiprobable four-atom fixture recorded by R-100, the posterior gap is `320/3927`, the square gap is `-160/3927`, and the complete-owner gap is zero. Random noncommuting positive-matrix fixtures and a standard-library rational implementation independently reproduce the cancellation. R-100 proof note, Theorems 2.1 and 3.1; primary `167/167` and standard-library independent `84/84` pre-integration certificates.",
-        "failure_mode": "Use the R-098 matching-payment posterior superadditivity gap as an extra positive reserve after retaining the complete R-099 Schur square, posterior bracket, actual payment, and baseline subtraction."
-      },
-      "detail_title": "the bracket gap cancels in the complete owner",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "for `B=sum B_a`, `R=sum R_a`, the posterior gap is `D_row>=0` but the complete-square gap is exactly `-D_row/2`; since the bracket enters with weight `1/2`, the two gaps cancel and the physical owner is exactly row-additive. R-098 bracket-only superadditivity remains valid, but counting it again in the complete owner duplicates ownership",
-      "tag": "NG-2026-07-27-A13-COMPLETE-OWNER-CROSS-ROW-SCHUR-RESERVE"
     }
   ],
   "kind": "negative_records",

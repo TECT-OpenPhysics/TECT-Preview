@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-pointwise-os-gram-naive-label-embedding",
+      "branch": "turn pointwise convergence of OS Gram forms into the literal quotient-label map `[F]_n -> [F]_0` or an injective complete-GNS embedding",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-r-167-v1-5-identifies-the-selected-hamiltonian"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "consequence": "Use a frozen independent limiting pivot rule and the exact finite-block congruence `M_(n,k)=G_0^(-1/2)G_n^(1/2)`, discarding vanishing directions. This yields the scoped pointed finite-core Fell/GNS transport in `R-167 v1.5`; it does not give a canonical label-preserving complete-GNS embedding or common-Hilbert operator strong-star limit.",
+        "evidence": "On `C^2`, let unit vectors `v_n` tend to `e_1` without ever being parallel to it and put `q_n(x)=|<v_n,x>|^2`. Then `q_n(x)->|x_1|^2` pointwise, but `N_n=v_n^perp` is not contained in `N_0=e_1^perp`, so the displayed quotient-label map is not well-defined. Independently, faithful diagonal states tending to a rank-one state have two-dimensional finite GNS supports and a one-dimensional limiting support. The primary and non-importing v1.5 verifiers reconstruct both fixtures.",
+        "failure_mode": "Define the literal map `[F]_n -> [F]_0`, or an injective embedding of each complete finite GNS space into the limiting GNS space, from pointwise convergence of all finite OS Gram entries alone."
+      },
+      "detail_title": "pointwise Gram convergence does not preserve quotient labels",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "rotating rank-one forms converge pointwise while their null spaces are not nested, and a faithful-to-rank-one state limit collapses GNS dimension. Retain independent limiting pivots and explicit finite-block polar transports",
+      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-POINTWISE-OS-GRAM-NAIVE-LABEL-EMBEDDING"
+    },
+    {
       "anchor": "ng-2026-08-10-pre-a-st8-q3lock-full-gibbs-half-modular-local-separating-class",
       "branch": "build a nontrivial bounded finite-support separating class whose two full-Gibbs half-modular endpoint conjugates are bounded",
       "claim_ref_basis": {
@@ -2163,28 +2183,6 @@
       "kind": "audit",
       "summary": "the pre-registration R-144 draft compared `epsilon_6=3/20` with the stabilizer coefficient `3/20`, but the canonical T-050 threshold is `gamma/6=27/100`; the retained coefficient already has strict margin `3/25`",
       "tag": "AUDIT-2026-08-02-A13-R144-SEXTIC-THRESHOLD-CORRECTION"
-    },
-    {
-      "anchor": "audit-2026-08-02-a13-r144-fibre-schur-coefficient-correction",
-      "branch": "identify the draft q567 tensor fixture with the registered R-142 active fibre after setting `c0=a`",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "The q567 phase-cycle non-identifiability theorem and its negative-result verdict survive, but only the corrected certificates may call their tensor factor the registered R-142 fibre. This was caught before release; no earlier registered theorem is changed.",
-        "evidence": "Direct substitution of the A1 production manifest gives `c0=3/(250P)`, not `9/(500P)`. Both corrected R-144 certificates derive the Schur complement from the upstream coefficients and assert that exact value. The corrected fibre remains positive with rank four; tensoring with the two three-layer completions therefore still gives inertias `(12+,0-)` and `(8+,4-)`.",
-        "failure_mode": "The pre-registration R-144 certificates initially set the active-fibre coefficient `c0=a`, where `a=cJJ alpha_X^2/P`. R-142 and R-143 instead define the completed radial coefficient `c0=a-b^2/c`, with `b=cJK alpha_X beta_X/P` and `c=cKK beta_X^2/P`."
-      },
-      "detail_title": "the draft fibre reconstruction omitted the Schur term",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "audit",
-      "summary": "R-142 requires the Schur-completed coefficient `c0=a-b^2/c=3/(250P)`; the corrected fibre stays positive rank four, so the opposite tensor inertias are unchanged",
-      "tag": "AUDIT-2026-08-02-A13-R144-FIBRE-SCHUR-COEFFICIENT-CORRECTION"
     }
   ],
   "kind": "negative_records",

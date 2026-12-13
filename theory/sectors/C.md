@@ -91,6 +91,7 @@ Tier profile: T6x4 T5x1 T1x1
 | NG-2026-12-13-GEO003-SEED-ERASURE | no seed erasure at common small exit | The limiting map of fastest directions is an |
 | NG-2026-12-13-GEO004-EXACT-BCC | exact BCC does not survive all backgrounds | Slow sqrt(2) cos(2 theta_1), equal fast and slow amplitudes. Replace balanced opposite-plane powers (1/3,1/3,1/3) by (1/4,3/8,3/8) in the… |
 | NG-2026-12-13-GEO005-PEAK-PRESERVATION | no universal peak or cell invariance | One admissible nonlinear trajectory changes from two to four local maxima over one doubling, with exactly closest neighbors 8 to 2,… |
+| NG-2026-12-13-GEO006-UNBROKEN-PEAKS | no uninterrupted secondary pair | Seven simple crossings force three losses and |
 
 ---
 

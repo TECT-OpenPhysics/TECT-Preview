@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 95
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 96
 
 ## In progress
 
@@ -342,4 +342,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-13_
 - **T-114** T-055-GEO-005: periodic peak count, nearest neighbors and Voronoi incidence after loss of exact BCC preference  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-596 / EXP-001876: local retention and universal failure for peak topology. Separate primary sites, distance ties and face labels. No mainline promotion. Revisit only with explicit prominence and lifetime test or proof error.
+  - _updated 2026-12-13_
+- **T-115** T-055-GEO-006: prominence and lifetime of the R-596 secondary peaks  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - Authorized parallel T-055 test; retain the exact R-596 trajectory. Resolve the full torus pass, scaling and duration in original time; no threshold or model change.
   - _updated 2026-12-13_
