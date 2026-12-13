@@ -437,3 +437,20 @@ slots and limiting paths reviewed separately. Residual proposition:
 derive the three profile bounds and exhibit or exclude a uniform
 L2-quadratic estimate for a separated derivative slot. A signed
 joint quadratic estimate requires an additional argument.
+
+### EXCH-018: joint variation, comparable-radii submask only
+
+R-587 section 1 supplies the common-time product identity; section 3
+allows passage on joint R-585 subsequences. No separated derivative
+bound or extra phase law is imported. R-586 section 5 is used only
+for the decreasing-rank argument and its source: Tidor and Yu,
+arXiv:2407.20221v3, Theorem 5.2 p.16, https://arxiv.org/pdf/2407.20221v3.
+SATISFIED on the fixed-ratio submask: finite tagged point sets in
+dimension three and fixed-degree polynomial tests without the missing
+amplitude support. EXCH-018 derives the new constant-size forbidden
+rectangle hypothesis by divided differences and integer volumes.
+The Ramsey extraction is explained in the proof. No other external
+or legacy input. NOT ESTABLISHED uniformly as the small-to-output
+squared-radius ratio tends to zero. Independent algebra reconstruction
+and hostile review covered the compact regime only. No PDE uniqueness
+or claim upgrade.

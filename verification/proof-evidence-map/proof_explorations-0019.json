@@ -4720,6 +4720,53 @@
       "task_id": "T-054",
       "title": "R-587 EXCH-017: actual profile bounds and a separated derivative obstruction",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "No full-mask conclusion, uniqueness or nonuniqueness, full nonlinear Hessian estimate, physical interpretation, continuum, Pre-A, QFT, gravity or TOE. C6 T1 and T-054 unchanged. Full joint endpoint HOLD_FOR_EVIDENCE.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "At a/c tending to zero the compact normalization and the high-line cubic exclusion for a fixed low input lose uniformity. A single high line estimate does not account for an unbounded collection. Failure of that sufficient method is not a contradiction to the signed joint bound.",
+      "evidence_refs": [
+        "strategy/physical-candidates/TECT-EXCH-018-joint-v1.json#finding",
+        "strategy/physical-candidates/TECT-EXCH-018-compact-proof-v1.md#Last-compatibility-test",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch018.json#checks",
+        "claims/C6-SPACETIME-SIGNATURE/literature-applicability.md#EXCH-018",
+        "strategy/research-idea-bank-v1.json#IDEA-008"
+      ],
+      "finding": "For every fixed delta>0, on a>=delta R the joint variation is at most C(B,delta)|I| sup_I d_0^2, also after fixed deletions. This includes the high-frequency R-587 selected triple (a/c tends to 3/5). On the full mask a bounded number of high lines per output block also suffices. There is neither a bound uniform as delta tends to zero nor an actual multimode counterexample here.",
+      "formal_refs": {
+        "events": [
+          "20261213-exch-018-joint-variation-on-comparable-radii-lo"
+        ],
+        "negatives": [],
+        "results": []
+      },
+      "gate_ids": [
+        "PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE"
+      ],
+      "id": "EXP-001867",
+      "method": [
+        "IDEA-008: retain the original normalized Hamiltonian comparison, now test the common product rather than individual phase controls. No new state, physical or time input; defer any physical claim until separately admitted.",
+        "Integrate the full product derivative once, preserving P_r-P_s. On comparable shells all three pair graphs exclude rectangles of unbounded size at full tolerance. Discrete first and second differences, integer minor and volume tests and third-order planar compatibility cover both projection signs. Tidor-Yu Theorem 5.2 and the R-586 rank sum then give a spatial estimate before taking the time integral. No free evolution substitution.",
+        "40 exact checks including R-587 replay, differentiated mixed jets, speed, determinant and resultant zero-root counts, H=0 exceptions. Independent rational reconstructions and three hostile reviews of the discrete estimates, projections and endpoint scope. These check the compact argument, not the unresolved estimate. No new Lean or PDE formalization, no new R-ID or intermediate PDF."
+      ],
+      "next_action": "For one fixed delta (e.g. 1/4), settle the same signed joint estimate on R^(3/4)<a<delta R uniformly through a/c -> 0. Test weighted summation over many high lines with actual m=j+k support or give an actual R-585 family with unbounded joint ratio. No automatic successor.",
+      "provenance": "contemporaneous",
+      "question": "On the original R-586 near-resonance mask and actual R-585 paths, does the R-587 joint signed Duhamel variation satisfy |V| <= C_B sup_I d_0^2 without extra regularity, or do actual paths refute it?",
+      "recorded_at": "2026-12-13T05:53:51Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001866",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-13",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-054",
+      "title": "EXCH-018: signed joint quadratic estimate at fixed comparable radii",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",

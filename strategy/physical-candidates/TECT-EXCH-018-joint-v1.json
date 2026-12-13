@@ -1,0 +1,26 @@
+{
+  "id": "TECT-EXCH-018-AUDIT-v1",
+  "classification": "auxiliary_support",
+  "date": "2026-12-13",
+  "exploration_id": "EXP-001867",
+  "joint_endpoint_verdict": "HOLD_FOR_EVIDENCE",
+  "uniqueness_verdict": "HOLD_FOR_EVIDENCE",
+  "question": "On the original R-586 near-resonance mask and actual R-585 paths, does the R-587 joint signed Duhamel variation satisfy |V| <= C_B sup_I d_0^2 without extra regularity, or do actual paths refute it?",
+  "scope": "Same full vector paths or same-K Galerkin pairs, side-16 periodic three-torus, normalized pairing, fixed canonical time window, original K and 2K projections, coefficients and floors, H2 order and L4 reservoir bounds, fixed A>0. Original scalar mixed diagnostic: a=|j|^2<=b=|k|^2, c=|j+k|^2, R=1+c, a>R^(3/4), |E|<R^(5/12), also exchange. No change to the initial free term, phase, state, time or dynamics.",
+  "finding": "For every fixed delta>0, on a>=delta R the joint variation is at most C(B,delta)|I| sup_I d_0^2, also after fixed deletions. This includes the high-frequency R-587 selected triple (a/c tends to 3/5). On the full mask a bounded number of high lines per output block also suffices. There is neither a bound uniform as delta tends to zero nor an actual multimode counterexample here.",
+  "method": "Integrate the full product derivative once, preserving P_r-P_s. On comparable shells all three pair graphs exclude rectangles of unbounded size at full tolerance. Discrete first and second differences, integer minor and volume tests and third-order planar compatibility cover both projection signs. Tidor-Yu Theorem 5.2 and the R-586 rank sum then give a spatial estimate before taking the time integral. No free evolution substitution.",
+  "failure_boundary": "At a/c tending to zero the compact normalization and the high-line cubic exclusion for a fixed low input lose uniformity. A single high line estimate does not account for an unbounded collection. Failure of that sufficient method is not a contradiction to the signed joint bound.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/TECT-EXCH-018-compact-proof-v1.md": "2fc0525db25e735ad09cba5c74c04efbb3fc6f2a902e689caf91f76b87890557",
+    "verification/scripts/exch018_joint.py": "1a8e034a247f7d81de115f3f82b4111ff84e12e796421c57e49e0aa8332b7361",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch018.json": "e5b7dfd27390a64decb047b22a287bfd8e1531f5c4cd4818461bb3e447d9c8f5",
+    "strategy/physical-candidates/TECT-EXCH-017-result-v1.json": "374c3c6ef411e253f37ea0ba1fd802b6cf5ebd184d1852b9ef7209c57af55f8a",
+    "verification/scripts/exch017_profiles.py": "9a1d768d3c0529417c400ea7d7896309efc368466505fab64f0dd14bac39b6c1",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch017.json": "398614e8bbda41e5bacfcaf0f7a159af26794aa2e8befb924ee33cdf15aad079"
+  },
+  "verification": "40 exact checks including R-587 replay, differentiated mixed jets, speed, determinant and resultant zero-root counts, H=0 exceptions. Independent rational reconstructions and three hostile reviews of the discrete estimates, projections and endpoint scope. These check the compact argument, not the unresolved estimate. No new Lean or PDE formalization, no new R-ID or intermediate PDF.",
+  "reproduce": "python -B -X utf8 verification/scripts/exch018_joint.py",
+  "expected": "EXCH018: PASS (40 exact checks; compact algebra only)",
+  "reentry": "For one fixed delta (e.g. 1/4), settle the same signed joint estimate on R^(3/4)<a<delta R uniformly through a/c -> 0. Test weighted summation over many high lines with actual m=j+k support or give an actual R-585 family with unbounded joint ratio. No automatic successor.",
+  "non_claims": "No full-mask conclusion, uniqueness or nonuniqueness, full nonlinear Hessian estimate, physical interpretation, continuum, Pre-A, QFT, gravity or TOE. C6 T1 and T-054 unchanged."
+}
