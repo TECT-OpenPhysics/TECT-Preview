@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**411 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**412 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-587`](../RESULTS-LEDGER.md#r-587) | Duhamel variation on actual weak paths | See authority |
 | [`R-586`](../RESULTS-LEDGER.md#r-586) | integrated free mixed Class-II endpoint | See authority |
 | [`R-585`](../RESULTS-LEDGER.md#r-585) | original Class-II variation in the EXCH weak limit | See authority |
 | [`R-584`](../RESULTS-LEDGER.md#r-584) | common-data finite-window reservoir tails | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-565`](../RESULTS-LEDGER.md#r-565) | PAH-OMC-025 route-independent minimal owner cut-set | See authority |
 | [`R-564`](../RESULTS-LEDGER.md#r-564) | PAH-OMC-024 anchored-n persistence audit | See authority |
 | [`R-563`](../RESULTS-LEDGER.md#r-563) | PAH-OMC-020 diagonal obstruction to fixed-volume all-power locality | See authority |
-| [`R-562`](../RESULTS-LEDGER.md#r-562) | PAH-OMC-020 universal finite-cylinder locality envelope | See authority |
 
 Search without loading the full ledger:
 

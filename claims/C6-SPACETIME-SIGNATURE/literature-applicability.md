@@ -404,3 +404,36 @@ sum the weighted dyadic incidence bound, and then the time kernel.
 Search scope: shifted-square restriction and sharp semialgebraic
 Zarankiewicz estimates. No unshifted restriction estimate or novelty
 claim is imported.
+
+## EXCH-017 / R-587: actual interaction profiles (2026-12-13)
+
+**APPLIES, INHERITED.** R-586, mixed-endpoint-261213-v1.0, sections
+2-5: use the positive fixed-C,D count D^(5/8) before multiplication
+by the time kernel, not the free-input conclusion on moving waves.
+The Tidor-Yu graph input remains exactly the one audited above.
+R-585, classii-weak-limit-261121-v1.0, sections 1-4 and R-584:
+bounded H2 order and L4 reservoir with convergence along the selected
+K/2K subsequences. EXCH-013 is used as a guide to force duality,
+rederived here. EXCH-011 supplies no nonlinear stability theorem.
+
+- SATISFIED: same original real variational gradient, positive floors,
+  zero shell bias, P1 parameters, EXCH-001 exchange and physical box;
+  normalized pairing and Fourier basis on the side-16 torus.
+- SATISFIED: exactly the R-586 scalar mixed coefficient and mask for
+  its spatial counting bound. The fields themselves solve the full
+  vector system; no invariant scalar plane is assumed.
+- SATISFIED: fixed finite canonical time, only rectangular Fourier
+  cutoff removal at fixed volume. In the obstruction each smooth
+  preparation is fixed before taking an R-585 subsequence. No exchange
+  of limits, equilibrium or legacy input. No collision count inferred
+  from a derivative bound or a finite sweep.
+- DOES-NOT-APPLY: high-regularity one-dimensional local well-posedness
+  in Onodera, arXiv:2411.00452v1, Theorem 1.1, does not give this
+  three-dimensional energy-class transfer. No such import.
+
+Independent checks: source replay for R-585, EXCH-013, R-586;
+real-generator and complex-mode calculations, signed versus absolute
+slots and limiting paths reviewed separately. Residual proposition:
+derive the three profile bounds and exhibit or exclude a uniform
+L2-quadratic estimate for a separated derivative slot. A signed
+joint quadratic estimate requires an additional argument.

@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-13-exch017-split-profile",
+      "branch": "EXCH-017 separated midpoint Duhamel derivative on R-585 pairs",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "C6 auxiliary EXCH-017, R-586 mixed mask at A=1/2: bound the signed midpoint derivative slot alone by a constant times the squared supremum L2 difference on every bounded subinterval.",
+        "consequence": "The absolute slot sum cannot give this quadratic estimate either. Do not split the common-time derivative to decide the signed joint estimate. This does not refute same-data uniqueness.",
+        "evidence": "[Proof, sections 4-9](../claims/C6-SPACETIME-SIGNATURE/notes/profile-variation-261213-v1.0.tex.txt), [certificate](../strategy/physical-candidates/TECT-EXCH-017-result-v1.json), [algebra replay](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch017.json).",
+        "failure_mode": "Actual R-585 preparations and their spatial translates have the same initial energy and charge but different data. At length S^(-4/5) the selected contribution has size comparable to S^(-19/5); all other triples and rotation errors are smaller. The ratio to the squared difference grows at least as S^(1/5). Take the joint weak limit for each preparation before sending S to infinity."
+      },
+      "detail_title": "separated profile obstruction",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Translated solutions violate quadratic L2 control uniformly on subintervals. No statement against joint cancellation or uniqueness.",
+      "tag": "NG-2026-12-13-EXCH017-SPLIT-PROFILE"
+    },
+    {
       "anchor": "ng-2026-12-13-exch015-global-two-high-tail",
       "branch": "extend EXCH-014 two-high-input tail decay to the full signed mixed free form",
       "claim_ref_basis": {
@@ -1992,26 +2013,6 @@
       "kind": "no_go",
       "summary": "two exact stochastically positive `M_2` Gibbs systems at different beta require nonscalar-different generators. Construct one beta-independent algebra and derivation before any cross-beta or ground-state passage",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FIXED-BETA-ENVELOPE-AUTOMATIC-CROSS-BETA-GLUING"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-first-moment-automatic-power-upgrade",
-      "branch": "square the first weighted-energy form cone to obtain higher weighted-energy moments",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-exp-000794-r-167-exact-second-weighted-energy-m"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "The first weighted-energy cone is not a higher-moment theorem. Retain the separately proved second-moment and three-half-moment results, and require a new all-rung commutator/Gevrey estimate before claiming the complete spatial Lieb--Robinson hierarchy.",
-        "evidence": "Take `E=diag(1,3)`, `U=[[3,-4],[4,3]]/5`, `A1=U^*EU`, and `c0=5/2`. Exact rational arithmetic gives `c0 E-A1>0`: its first principal minor is `11/50` and its determinant is `7/20`. Nevertheless `det(c0^2 E^2-A1^2)=-127/16`, so the squared order is false. For the exact ST8/Q3LOCK current, a separate weighted Cauchy estimate and Schroedinger cross identity do prove boundedness of `B_f A^-1` and `A^-1 B_f`; that model-specific repair, not automatic squaring, closes the second moment.",
-        "failure_mode": "Infer propagation of `A^2`, or of every higher weighted-energy moment, by squaring the already proved first-moment form inequality `U^*AU<=c0 A`."
-      },
-      "detail_title": "positive form order cannot be squared",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "an exact two-dimensional positive-operator fixture has `c0 E-A1>0` but `c0^2 E^2-A1^2` indefinite. Operator order cannot be squared; the exact ST8/Q3LOCK cross identity instead closes the second moment without that invalid inference",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FIRST-MOMENT-AUTOMATIC-POWER-UPGRADE"
     }
   ],
   "kind": "negative_records",

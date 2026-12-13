@@ -1,0 +1,35 @@
+{
+  "id": "TECT-EXCH-017-RESULT-v1",
+  "date": "2026-12-13",
+  "classification": "auxiliary_support",
+  "result_id": "R-587",
+  "exploration_id": "EXP-001866",
+  "negative_id": "NG-2026-12-13-EXCH017-SPLIT-PROFILE",
+  "overall_verdict": "PROVED_CUTOFF_INDEPENDENT_VARIATION",
+  "statement": "On R-585 paths or original same-cutoff pairs, put d_s=||w||_{H^s}+||eta||_2 for the full order and reservoir differences. For the R-586 mixed mask the absolute three-slot variation is bounded by C_B L^(3/8) times either integral d_(8/7)^2 or integral d_0. The joint signed variation is bounded by C_B L times either sup d_(25/84)^2 or (sup d_0)^(167/96). All slot integrals pass without defect on joint R-585 subsequences. These estimates require no extra regularity.",
+  "scope": "Original EXCH-001, P1 proposed functional, dimensionless canonical time, fixed side-16 torus in three dimensions, volume-normalized pairing, rectangular K and 2K projections, common projection sequence per datum. Uniform on bounded time windows and bounded order H2, reservoir L4 balls; constants may depend on Taylor base A>0. Use only the first-component mixed scalar diagnostic of R-586, with both orderings. No invariant scalar subspace assumed.",
+  "definition": "For I=[s,t], L=t-s, Z,W the free-rotated midpoint and difference, P_r=Z_m(r) conjugate(W_j(r)W_k(r)), K_r=integral_r^t exp(i lambda E x) dx. V=sum M integral K_r P'_r dr, with M,E,lambda and all mode restrictions unchanged from R-586. V_Z differentiates just Z at the same inner time. Absolute variation takes moduli of the three products before integrating and summing.",
+  "negative": "DISPROVED for a uniform |V_Z| <= C_B sup_I d_0^2 on subintervals, hence also for the absolute sum. A=1/2, translated different data, original full vector solutions, weak limit first per preparation; L=S^(-4/5), leading magnitude comparable to S^(-19/5), derivative error O(S^(-4)), other triples O(S^(-39/10)), sup d_0^2=O(S^(-4)).",
+  "remaining": "HOLD_FOR_EVIDENCE for the joint signed quadratic L2 estimate. The large separated rotations may cancel.",
+  "method": "Expand the actual spatial force after removing only the kinetic phase. Real Hessian duality and interpolation bound the difference derivative. Apply the positive pre-kernel R-586 dyadic count at each inner time and sum with bounded overlap. Test sharpness of separated quadratic control with a Pell construction, mean-dependent unitary rotations and one-sided energy passage controlling all unseeded triples.",
+  "evidence_grade": [
+    "ANALYTIC",
+    "INHERITED",
+    "EXACT",
+    "EXECUTED"
+  ],
+  "evidence_sha256": {
+    "claims/C6-SPACETIME-SIGNATURE/notes/profile-variation-261213-v1.0.tex.txt": "e8d024cae960438e2abcdb1f930e5d262c408c6e5a5b12b4ff073e3abbd0ed65",
+    "claims/C6-SPACETIME-SIGNATURE/notes/profile-variation-261213-v1.0.pdf": "46869356fc9545ca3596bcf7c9f164fac0ed4b205060d460d3639cd4f853d5ce",
+    "verification/scripts/exch017_profiles.py": "9a1d768d3c0529417c400ea7d7896309efc368466505fab64f0dd14bac39b6c1",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch017.json": "398614e8bbda41e5bacfcaf0f7a159af26794aa2e8befb924ee33cdf15aad079",
+    "verification/lean/Tect/ExchangeProfile.lean": "dd42b52a11fc8469dab7cca51eebe33d6f1c378a3a9b2e867d3834fd80190da4"
+  },
+  "verification": "31 exact checks, including the inherited R-586 replay, direct integer-vector phase, Pauli signs, floors and asymptotic powers. Eight partial Lean lemmas. Three independent and hostile reviews covered the force and interpolation, lattice tuning, negative-frequency conjugate term, tail passage and signed lower bound. Nine PDF pages reviewed. Not an external referee report or mechanized PDE proof.",
+  "reproduce": "python -B -X utf8 verification/scripts/exch017_profiles.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/exch017_profiles.py --lean-cache verification/lean/.lake/packages",
+  "expected": "EXCH017: PASS",
+  "falsifier": "Loss in the inherited spatial estimate, a derivative not bounded on these balls, a projection defect, invalid mean splitting, or a competing translated triple at leading order.",
+  "next_action": "Only test cancellation in the joint signed P' product at quadratic L2 scale; do not infer a failure from V_Z. No automatic successor.",
+  "non_claims": "No full nonlinear Hessian bound, uniqueness or nonuniqueness, energy equality, whole-sequence limit, physical Pre-A, spacetime, QFT, gravity, continuum or TOE. No C6 T1 or T-054 gate change."
+}

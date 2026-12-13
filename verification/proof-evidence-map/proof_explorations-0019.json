@@ -4668,6 +4668,58 @@
       "task_id": "T-054",
       "title": "R-586 EXCH-016: integer rank descent and three weighted projections",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "HOLD_FOR_EVIDENCE for the joint signed quadratic L2 estimate. The large separated rotations may cancel. No full nonlinear Hessian bound, uniqueness or nonuniqueness, energy equality, whole-sequence limit, physical Pre-A, spacetime, QFT, gravity, continuum or TOE. No C6 T1 or T-054 gate change.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "Undoing the common kinetic rotation gives bounded L2 forces. The spatial count and the genuine inner kernel allow summation. Signed separated effects need not cancel individually, even on actual solutions.",
+      "evidence_refs": [
+        "strategy/physical-candidates/TECT-EXCH-017-result-v1.json#statement",
+        "claims/C6-SPACETIME-SIGNATURE/notes/profile-variation-261213-v1.0.tex.txt#Theorem-1",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch017.json#checks",
+        "verification/lean/Tect/ExchangeProfile.lean#phase_reduction",
+        "claims/C6-SPACETIME-SIGNATURE/literature-applicability.md#EXCH-017",
+        "strategy/research-idea-bank-v1.json#IDEA-008"
+      ],
+      "finding": "On R-585 paths or original same-cutoff pairs, put d_s=||w||_{H^s}+||eta||_2 for the full order and reservoir differences. For the R-586 mixed mask the absolute three-slot variation is bounded by C_B L^(3/8) times either integral d_(8/7)^2 or integral d_0. The joint signed variation is bounded by C_B L times either sup d_(25/84)^2 or (sup d_0)^(167/96). All slot integrals pass without defect on joint R-585 subsequences. These estimates require no extra regularity. DISPROVED for a uniform |V_Z| <= C_B sup_I d_0^2 on subintervals, hence also for the absolute sum. A=1/2, translated different data, original full vector solutions, weak limit first per preparation; L=S^(-4/5), leading magnitude comparable to S^(-19/5), derivative error O(S^(-4)), other triples O(S^(-39/10)), sup d_0^2=O(S^(-4)).",
+      "formal_refs": {
+        "events": [
+          "20261213-r-587-exch-017-actual-duhamel-variation-and-sep"
+        ],
+        "negatives": [
+          "NG-2026-12-13-EXCH017-SPLIT-PROFILE"
+        ],
+        "results": [
+          "R-587"
+        ]
+      },
+      "gate_ids": [
+        "PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE"
+      ],
+      "id": "EXP-001866",
+      "method": [
+        "IDEA-008: no new physical input. Test the original normalized pairing and canonical time only. Defer physical interpretation until an independent coupling is available.",
+        "Expand the actual spatial force after removing only the kinetic phase. Real Hessian duality and interpolation bound the difference derivative. Apply the positive pre-kernel R-586 dyadic count at each inner time and sum with bounded overlap. Test sharpness of separated quadratic control with a Pell construction, mean-dependent unitary rotations and one-sided energy passage controlling all unseeded triples.",
+        "31 exact checks, including the inherited R-586 replay, direct integer-vector phase, Pauli signs, floors and asymptotic powers. Eight partial Lean lemmas. Three independent and hostile reviews covered the force and interpolation, lattice tuning, negative-frequency conjugate term, tail passage and signed lower bound. Nine PDF pages reviewed. Not an external referee report or mechanized PDE proof."
+      ],
+      "next_action": "Only test cancellation in the joint signed P' product at quadratic L2 scale; do not infer a failure from V_Z. No automatic successor.",
+      "provenance": "contemporaneous",
+      "question": "Can Duhamel profile variations be controlled on the R-586 mask for actual R-585 paths without extra regularity, and does quadratic L2 control survive splitting?",
+      "recorded_at": "2026-12-13T05:10:59Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001865",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-13",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-054",
+      "title": "R-587 EXCH-017: actual profile bounds and a separated derivative obstruction",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",

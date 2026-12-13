@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-07-27-a13-absolute-revisit-secant-sum",
+      "branch": "extension of the regular centered-secant proof by absolute per-revisit sixth-moment summation",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "This refutes only absolute per-revisit secant summation; it is not a counterexample to the complete action because the outgoing and return increments cancel in the signed endpoint. Arbitrary progressive revisits remain inside the exact `H_A`/`OVERLAP_src` assembly gate.",
+        "evidence": "If `P(E)=p`, choose a unit source mode `e_H` with nonzero image `phi=K e_H` for the revisited smoothing range. Take `h_1=p^(-1/2)1_E e_H`, `h_2=-h_1`, and `a_i=K h_i`, using smooth bounded approximations if required. The source cost `q_1+q_2` is exactly `2`, the terminal displacement is zero, but the summed increment sixth moments equal `2||phi||_6^6 p^(-2)` and diverge as `p` tends to zero. Both R-094 executables reproduce the source/image distinction on finite rare-event arrays.",
+        "failure_mode": "The regular one-shot centered Gram-secant theorem was extended to arbitrary temporal revisits by applying its Littlewood--Paley sixth-moment estimate separately to every revisit increment and summing absolute values."
+      },
+      "detail_title": "terminal cancellation does not control per-increment sixth moments",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "two equal and opposite same-range controls have bounded source cost and zero terminal shift while their smoothed increments have summed sixth moments proportional to `p^(-2)`; arbitrary revisits require complete signed endpoint assembly",
+      "tag": "NG-2026-07-27-A13-ABSOLUTE-REVISIT-SECANT-SUM"
+    },
+    {
       "anchor": "ng-2026-07-27-a13-absolute-last-root-frame-transfer",
       "branch": "close the nonlinear frame by same-level mean shifts or by squaring the R-098 secant before its signed cross pairing",
       "claim_ref_basis": {
@@ -2205,26 +2227,6 @@
       "kind": "retraction",
       "summary": "controlled error bound missing",
       "tag": "R-2026-legacy-rh-overclaim"
-    },
-    {
-      "anchor": "r-2026-legacy-newtong-label",
-      "branch": "Newton $G$ \"independently predicted / T7\" label",
-      "claim_ref_basis": {
-        "C5-NEWTON-G": "structured_exact"
-      },
-      "claim_refs": [
-        "C5-NEWTON-G"
-      ],
-      "detail": {
-        "consequence": "downgraded to RELATION DERIVED / VALUE MATCHED; managed as T6/T7-SPLIT (C5-NEWTON-G)",
-        "evidence": "legacy: governance audit",
-        "failure_mode": "independent prediction missing ($a_{\\rm BCC}$ fixed by $G_{\\rm obs}$)"
-      },
-      "detail_title": "Newton $G$ \"independently predicted / T7\" label",
-      "family_refs": [],
-      "kind": "retraction",
-      "summary": "independent prediction missing …",
-      "tag": "R-2026-legacy-newtonG-label"
     }
   ],
   "kind": "negative_records",

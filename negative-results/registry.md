@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-13-EXCH017-SPLIT-PROFILE](#ng-2026-12-13-exch017-split-profile) | EXCH-017 separated midpoint Duhamel derivative on R-585 pairs | Translated solutions violate quadratic L2 control uniformly on subintervals. No statement against joint cancellation or uniqueness. |
 | [NG-2026-12-13-EXCH015-GLOBAL-TWO-HIGH-TAIL](#ng-2026-12-13-exch015-global-two-high-tail) | extend EXCH-014 two-high-input tail decay to the full signed mixed free form | Exact displaced bounded-phase triads have nonvanishing normalized finite-time response. Uniform boundedness and nonlinear uniqueness are not refuted. |
 | [NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE](#ng-2026-11-24-exch012-joint-correction-slope) | full instantaneous difference bound for the EXCH-011 local sandwich correction | Coefficient-time plus commutator cancels the homogeneous contribution but leaves a positive, growing low-high term at the original floor. No uniqueness refutation. |
 | [NG-2026-11-21-EXCH011-BARE-DIFFERENCE-STABILITY](#ng-2026-11-21-exch011-bare-difference-stability) | uniform bare instantaneous energy bounds on R-585 pairs; separately bounding one correction's time term | Same initial H and Q but distinct preparations violate the bare slope estimate; a localized coefficient-time form also diverges. Same-data uniqueness remains open. |
@@ -11282,3 +11283,24 @@ One fixed short interval retains a nonvanishing response.
 **Consequence.** Do not impose global operator-tail decay. The witness
 lies inside a bounded low-high sector; it gives neither unboundedness
 of the full form nor nonuniqueness of weak solutions. EXCH-014 stands.
+
+### NG-2026-12-13-EXCH017-SPLIT-PROFILE -- separated profile obstruction
+
+**Branch / claim.** C6 auxiliary EXCH-017, R-586 mixed mask at A=1/2:
+bound the signed midpoint derivative slot alone by a constant times
+the squared supremum L2 difference on every bounded subinterval.
+
+**Failure mode.** Actual R-585 preparations and their spatial translates
+have the same initial energy and charge but different data. At length
+S^(-4/5) the selected contribution has size comparable to S^(-19/5);
+all other triples and rotation errors are smaller. The ratio to the
+squared difference grows at least as S^(1/5). Take the joint weak
+limit for each preparation before sending S to infinity.
+
+**Evidence.** [Proof, sections 4-9](../claims/C6-SPACETIME-SIGNATURE/notes/profile-variation-261213-v1.0.tex.txt),
+[certificate](../strategy/physical-candidates/TECT-EXCH-017-result-v1.json),
+[algebra replay](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch017.json).
+
+**Consequence.** The absolute slot sum cannot give this quadratic
+estimate either. Do not split the common-time derivative to decide
+the signed joint estimate. This does not refute same-data uniqueness.

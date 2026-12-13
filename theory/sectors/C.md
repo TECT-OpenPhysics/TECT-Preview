@@ -86,6 +86,7 @@ Tier profile: T6x4 T5x1 T1x1
 | NG-2026-11-21-EXCH011-BARE-DIFFERENCE-STABILITY | two stability routes fail | Translation-matched order preparations have equal |
 | NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE | partial cancellation leaves an unbounded slope | The homogeneous amplitude piece cancels. In the |
 | NG-2026-12-13-EXCH015-GLOBAL-TWO-HIGH-TAIL | global two-high tail does not vanish | An integer near-approximation sequence with fixed |
+| NG-2026-12-13-EXCH017-SPLIT-PROFILE | separated profile obstruction | Actual R-585 preparations and their spatial translates |
 
 ---
 

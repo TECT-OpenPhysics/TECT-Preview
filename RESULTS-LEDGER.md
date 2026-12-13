@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-587](#r-587) | Actual mixed Class-II profile variation | R-585 regularity suffices for cutoff-independent variation on the R-586 mask. No separated midpoint quadratic L2 bound; joint quadratic control open. |
 | [R-586](#r-586) | Free mixed Class-II endpoint | Three-projection estimate on the EXCH-016 mask, fixed volume and finite time; uniform H2 x L2 x L2, no nonlinear uniqueness. |
 | [R-585](#r-585) | Original Class-II variation in the EXCH weak limit | For R-584 common projected data, a common subsequence gives the original Class-II variation in C(time; H^{-1}) and the coupled weak equations without a defect. No uniqueness or energy equality. |
 | [R-584](#r-584) | Common-data finite-window reservoir tails | Under the original K/2K projections of one H2 order and bounded reservoir datum, original EXCH reservoirs have uniformly vanishing L2 Fourier tails on each finite canonical time window. Fixed volume, no full coupled or physical limit. |
@@ -20808,6 +20809,18 @@ Theorem 5.2 in dimension three. See the
 [certificate](strategy/physical-candidates/TECT-EXCH-016-result-v1.json).
 This closes the remaining free mixed mask, not the R-585 nonlinear
 uniqueness question. No C6 tier or T-054 gate change.
+
+### R-587 -- Duhamel variation on actual weak paths
+
+On the R-586 mixed mask, with d_s the order H^s plus reservoir L2
+difference, the absolute variation costs O_B(L^(3/8) integral d_(8/7)^2)
+and the signed total costs O_B(L (sup d_0)^(167/96)). The original
+finite flows and joint R-585 limits need no additional regularity.
+The [proof](claims/C6-SPACETIME-SIGNATURE/notes/profile-variation-261213-v1.0.tex.txt)
+also excludes a separated midpoint quadratic estimate on subintervals
+using actual translated paths. See the [certificate](strategy/physical-candidates/TECT-EXCH-017-result-v1.json)
+for assumptions and replay. The joint quadratic estimate and uniqueness
+remain open. C6 T1 and T-054 are unchanged.
 
 ## Notes on status
 

@@ -1,6 +1,29 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-07-31-a13-tail-only-shifted-douglas-headroom",
+      "branch": "infer a strict shifted-Douglas or production-graph gap from an arbitrarily small collar tail alone",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "This is logical non-identifiability from tail data, not a counterexample to the production operator. Tail decay can preserve a previously proved strict complement but cannot manufacture it. Production must establish either the exact robust reduced-Schur inequality or its weaker pullback on the actual tangent graph, including the low block.",
+        "evidence": "R-139 proof-note Sections 8--10; exact determinant and kernel checks in two independently implemented executables.",
+        "failure_mode": "Deduce a strictly positive shifted-Douglas or production-graph margin solely from a collar estimate `||T_C||<=tau_C` with `tau_C` arbitrarily small. In one dimension take positive diagonal blocks `E=e`, `F=f`, `D=d`, set the low couplings to zero, choose `A0=2sqrt(ef)`, and take `T_C=0`. Every positive tail bound is satisfied, but the balanced two-channel block has kernel vector `(sqrt(f),sqrt(e))`. Taking `A0>2sqrt(ef)` even destroys positive semidefiniteness. Separately, `E=F=D=1`, `A0=T_C=C=0`, and `B=1` leaves a low-coupled kernel, so balanced headroom without low transversality is also insufficient.",
+        "revisit_condition": "Revisit collar acceptance after a uniform positive non-tail production-graph margin and the complete low/matching/anchor data are proved independently of the decaying tail."
+      },
+      "detail_title": "a vanishing collar tail does not create a strict gap",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "with `A0=2sqrt(ef)`, zero tail, and zero low coupling, the balanced two-channel block has an exact kernel for every tail bound; an independent low-coupled fixture shows that balanced headroom alone also does not force a gap",
+      "tag": "NG-2026-07-31-A13-TAIL-ONLY-SHIFTED-DOUGLAS-HEADROOM"
+    },
+    {
       "anchor": "ng-2026-07-31-a13-separate-floor-weighted-current-energy-absorption",
       "branch": "pay the zero-floor weighted current energy and floor remainder separately by cutoff-uniform source and terminal-sextic budgets",
       "claim_ref_basis": {
@@ -2233,28 +2256,6 @@
       "kind": "no_go",
       "summary": "a centred three-atom family has `B=Z^2`, `X=E Z^2=N^-4`, `Y=E Z^6=1`, `q=0`, but complete owner `-N^2/2+N^-4/2`. This is an abstract non-Gaussian method no-go, not a production counterexample; the missing theorem must use production scale-weighted spatial/root covariance coupling or an equivalent signed Wick/forest estimate",
       "tag": "NG-2026-07-27-A13-ABSTRACT-FIBRE-XY-COVARIANCE-DEBT"
-    },
-    {
-      "anchor": "ng-2026-07-27-a13-absolute-revisit-secant-sum",
-      "branch": "extension of the regular centered-secant proof by absolute per-revisit sixth-moment summation",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "This refutes only absolute per-revisit secant summation; it is not a counterexample to the complete action because the outgoing and return increments cancel in the signed endpoint. Arbitrary progressive revisits remain inside the exact `H_A`/`OVERLAP_src` assembly gate.",
-        "evidence": "If `P(E)=p`, choose a unit source mode `e_H` with nonzero image `phi=K e_H` for the revisited smoothing range. Take `h_1=p^(-1/2)1_E e_H`, `h_2=-h_1`, and `a_i=K h_i`, using smooth bounded approximations if required. The source cost `q_1+q_2` is exactly `2`, the terminal displacement is zero, but the summed increment sixth moments equal `2||phi||_6^6 p^(-2)` and diverge as `p` tends to zero. Both R-094 executables reproduce the source/image distinction on finite rare-event arrays.",
-        "failure_mode": "The regular one-shot centered Gram-secant theorem was extended to arbitrary temporal revisits by applying its Littlewood--Paley sixth-moment estimate separately to every revisit increment and summing absolute values."
-      },
-      "detail_title": "terminal cancellation does not control per-increment sixth moments",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "two equal and opposite same-range controls have bounded source cost and zero terminal shift while their smoothed increments have summed sixth moments proportional to `p^(-2)`; arbitrary revisits require complete signed endpoint assembly",
-      "tag": "NG-2026-07-27-A13-ABSOLUTE-REVISIT-SECANT-SUM"
     }
   ],
   "kind": "negative_records",

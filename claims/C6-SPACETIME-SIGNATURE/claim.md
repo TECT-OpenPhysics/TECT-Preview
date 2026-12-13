@@ -418,3 +418,15 @@ original assumptions, inherited graph theorem, mixed-rank argument,
 falsifier, checks and reproduction. Only free inputs are covered.
 Nonlinear profile control and uniqueness remain open. C6 T1 and
 T-054 do not change.
+
+### R-587: actual Duhamel profile variation on the R-586 mask
+
+At the R-585 regularity the three derivative slots have an absolute
+cutoff-independent estimate and pass on joint weak-limit subsequences.
+The signed variation costs at most a constant times interval length
+times the supremum L2 difference to power 167/96. A quadratic bound
+on the separated midpoint slot fails for translated solutions with
+distinct data. The combined quadratic bound remains open. See the
+[certificate](../../strategy/physical-candidates/TECT-EXCH-017-result-v1.json) and
+[proof](notes/profile-variation-261213-v1.0.tex.txt). Neither weak
+uniqueness nor its failure follows. No C6 tier or T-054 gate change.

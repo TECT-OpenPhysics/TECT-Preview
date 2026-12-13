@@ -1,0 +1,407 @@
+% Title: Duhamel variation on the mixed Class-II mask
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-587; actual weak paths and a separated-slot obstruction
+
+\section{Purpose and scope}
+Use two R-585 paths $(\Psi^\pm,\chi^\pm)$, or their two original
+Galerkin flows at the same cutoff, on a fixed bounded time window.
+Keep the side-16 torus, volume-normalized norms, rectangular $K,2K$
+projections and canonical dimensionless time. Constants may depend
+on the window, the fixed coefficients and a common bound $B$ on
+the order $H^2$ and reservoir $L^4$ norms, not on the cutoff.
+Write $z=(\Psi^++\Psi^-)/2$, $w=\Psi^+-\Psi^-$,
+$\eta=\chi^+-\chi^-$, $d_s=\|w\|_{H^s}+\|\eta\|_2$.
+At $h=2\pi/16$, $\omega_p=Yh^4 |p|^4+Zh^2|p|^2$, denote by
+$Z_p,W_p$ the first components of the Fourier coefficients of $z,w$
+times $e^{i\omega_p t}$. The parameter $Z$ without an index is the
+original quadratic coefficient. No scalar invariant subspace is assumed.
+
+Keep the R-586 diagnostic, not the whole nonlinear Hessian. For
+$m=j+k$, put $a=|j|^2\le b=|k|^2$, $c=|m|^2$, $R=1+c$ and
+\[
+ E=a^2+b^2-c^2-\gamma(a+b-c),\quad
+ \gamma=-Z/(Yh^2),\quad \lambda=Yh^4,\quad
+ a>R^{3/4},\quad |E|<R^{5/12}.
+\]
+Exchange the inputs for the other order. As before, suppress fixed
+pairing factors. At fixed Taylor base $A>0$ the coefficient is
+$M=A F(A^2)(a+b)+A^3F'(A^2)(c-j\cdot k)$, with the original floors.
+
+For $I=[s,t]$, $L=t-s$, write $P_r=Z_m(r)\overline{W_j(r)W_k(r)}$
+and $K_r=\int_r^t e^{i\lambda E x}\,dx$ per triple.
+The exact variation of the trilinear integral from its initial
+free term is
+\[
+ V=\sum M\int_s^t K_r P'_r\,dr
+  =\sum M\int_s^t e^{i\lambda E r}(P_r-P_s)\,dr.
+\]
+Write $V_Z,V_j,V_k$ for the three Leibniz terms on the left,
+all at the same inner time $r$. Denote by $\mathcal A$ their sum
+with absolute values inside both sum and integral.
+
+\begin{theorem}
+For these actual paths, with the original regularity,
+\[
+ \mathcal A\lesssim_B L^{3/8}\int_I d_{8/7}^2\,dr,\qquad
+ |V|\lesssim_B L\sup_I d_{25/84}^2,\qquad
+ |V|\lesssim_B L(\sup_I d_0)^{167/96}.
+\]
+Also $\mathcal A\lesssim_B L^{3/8}\int_I d_0\,dr$.
+But even $|V_Z|\lesssim_B\sup_I d_0^2$ uniformly on subintervals
+is false. The result does not decide that last bound for $V$.
+\end{theorem}
+
+\newpage
+\section{The force after undoing only the free rotation}
+Use the real gradient in the R-585 equations. The nonlinear remainder
+$N$ in the order equation includes the bounded internal linear terms,
+the local potential, the Class-II variation and
+$-2\epsilon\chi\overline\Psi$. With realified order $u$, its
+Class-II part has components given by
+\[
+ -\operatorname{div}(B_0(u)\nabla u)+
+ \tfrac12\sum_i(\partial_i u)^T D B_0(u)[\,\cdot\,]\partial_i u
+\]
+where $B_0$ is the original real matrix in R-585, section 2. On
+the bounded amplitude ball all needed coefficient derivatives are
+bounded. As $H^2$ embeds into $L^\infty$ and $W^{1,4}$, the expanded
+expression is in $L^2$ with uniform bound. This is not a statement
+about the time derivative before removing the fourth-order part.
+
+For fixed reservoir, the derivative of this force in order direction
+$y$ maps $H^2$ boundedly to $L^2$, uniformly on the ball. Indeed
+the terms are bounded coefficients times $\nabla^2 y$,
+$\nabla u\nabla y$, $y\nabla^2u$, $y(\nabla u)^2$, or lower terms
+including $\chi\bar y$. By real Hessian symmetry it also maps
+$L^2$ to $H^{-2}$, defined by duality. Equivalently, integrate the
+two derivatives off $y$ onto an $H^2$ test and the same coefficients.
+Interpolation gives $H^\sigma\to H^{\sigma-2}$ for $0\le\sigma\le2$:
+on finite Fourier sections complexify the real map $D$ and use
+the three-lines inequality on matrix elements of
+$\Lambda^{2z-2}D\Lambda^{-2z}$, $\Lambda=(1-\Delta)^{1/2}$.
+Imaginary powers are unitary; pass by density. Integrate along
+the segment of orders and put the reservoir change into the
+$L^2$ force $-2\epsilon\eta\overline{\Psi^-}$. Projections are
+contractions. Consequently, for the profiles,
+\[
+ \|Z'\|_2+\|W'\|_2\lesssim_B 1,\qquad
+ \|W'\|_{H^{\sigma-2}}\lesssim_B d_\sigma .
+\]
+These hold a.e. on weak paths as well: apply the scalar integrating
+factor to each distributional Fourier equation. The uniform $L^2$
+force gives an absolutely continuous profile in $L^2$ by summing its
+Bochner integral. No strong $H^2$ time continuity is used.
+
+\section{Summing the actual variations}
+Take dyadic $C\le c<2C$, $D\le1+|E|<2D$. We have $b\asymp C$,
+$|M|\lesssim_A C$ at large $C$; the remaining modes are finite.
+By R-586 sections 2--5, \emph{before} applying its time kernel,
+the positive triple sum with arbitrary nonnegative inputs costs
+$O(D^{5/8})$ times their three $\ell^2$ norms. This is a spatial
+estimate at each time, not a free evolution assumption.
+Localize only the $m,k$ norms at scales comparable to $C$.
+Since $|K_r|\lesssim\min(L,D^{-1})$, the dyadic $D$ sum with this
+kernel costs $O(L^{3/8})$ by splitting at $1/L$.
+
+\newpage
+For the $Z'$ slot the two $W$ weights at $\sigma=8/7$ pay for $C$:
+$(1+a)^{\sigma/2}(1+b)^{\sigma/2}\gtrsim C^{7\sigma/8}$.
+For either $W'$ slot put $C$ on $Z$. The worse cost of replacing
+the differentiated input by its $H^{\sigma-2}$ norm and the other
+by its $H^\sigma$ norm is at most $O(C^{1-7\sigma/8})$.
+Sum $C$ by Cauchy on the two localized norms, with bounded overlap.
+This proves the first bound, with absolute convergence. For the
+linear bound in $d_0$, use the uniform $L^2$ bound for each derivative,
+put $C$ on $W_k$ for $Z'$ and on $Z$ otherwise, and use the
+remaining $W$ in $L^2$. Thus even the absolute estimate needs no
+extra regularity. The same argument allows other submasks.
+
+For the signed sum use the second expression for $V$. Without a
+kernel the $D$ sum costs $O(C^{25/96})$ since $D\lesssim C^{5/12}$.
+After putting $C$ on $Z$, the two $W$ weights with
+$\sigma=25/84$ pay that cost since $7\sigma/8=25/96$. This
+works separately on $P_r$ and $P_s$. Alternatively, set
+$\delta=\sup_I d_0$. The localized $W_k$ norm is at most
+$\min(\delta,O_B(1/C))$. The sum over $C$ costs at most
+\[
+ O_B(L\delta)\sum_C C^{25/96}\min(\delta,C^{-1})
+ \lesssim_B L\delta^{2-25/96}
+\]
+by splitting at $1/\delta$, with zero difference trivial.
+The undifferentiated initial free term itself costs
+$O_B(L^{3/8}d_0(s)^2)$ by R-586.
+
+There is also no defect in these slot integrals on joint R-585
+subsequences. In the first proof take instead $\sigma=3/2$:
+the unused factor $C^{-5/16}$ gives uniformly small high tails
+for $\mathcal A$. On each fixed set of modes, profiles converge
+uniformly and the forces converge coefficientwise uniformly by
+R-585, including the reservoir product. This suffices also with
+absolute values and uniformly over subintervals. It is not operator
+tail decay at the $L^2$ difference endpoint.
+
+\section{A near-resonant sequence inside the original mask}
+We now test the stronger, purely $L^2$-quadratic estimate on the
+separated midpoint derivative. For each preparation take the weak
+limit first. The following changing preparations test a uniform
+bound, not nonuniqueness for one datum.
+
+\newpage
+Put $J=(2,1,1)$, $K_0=(-2,2,0)$, $n=(-1,-1,3)$, so $n$ is
+normal to both and $|n|^2=11$. For integers $u,v$ set
+$S^2=u^2+11v^2$ and $\mathcal R x=ux+v(n\times x)$, a scaled
+isometry on the plane. Use the unbounded positive solutions
+$x+\ell\sqrt{23}=(24+5\sqrt{23})^r$ for integers $r\to\infty$
+of $x^2-23\ell^2=1$. Set $d=x-5\ell$,
+$j=\mathcal R J+\ell n$, $k=\mathcal R K_0+d n$, $m=j+k$. Thus
+\[
+ a=6S^2+11\ell^2,\quad b=8S^2+11d^2,\quad
+ c=10S^2+11(\ell+d)^2 .
+\]
+Since $6\ell^2+8d^2-10(\ell+d)^2=-2$, we have
+\[
+ E=-(44+4\gamma)S^2+
+ 121[\ell^4+d^4-(\ell+d)^4]+22\gamma\ell d .
+\]
+Let $Q$ be the last two terms divided by $44+4\gamma$.
+Then $Q\asymp\ell^4$ eventually since $d/\ell\to\sqrt{23}-5\in(-1,0)$.
+Take $u=\lfloor\sqrt Q\rfloor$ and $v$ nearest to
+$\sqrt{(Q-u^2)/11}$. The rounding error in $S^2$ is $O(\ell)$,
+so $S\asymp\ell^2$, $|E|=O(S^{1/2})$ and all mask conditions
+hold eventually. Also
+\[
+ a+3b-3c=-22\ell(\ell+3d)\asymp -S
+\]
+in signed size since $3\sqrt{23}>14$. The span over the integers
+of $j,k$ is a lattice $\Gamma$ with
+$|p j+q k|\gtrsim S\sqrt{p^2+q^2}$ by plane projection.
+
+\section{Preparing actual branches}
+Write $F(\rho)=f_0+2f_1 y+f_2 y^2$,
+$y=d_\rho/(\rho+d_\rho)$ with $(f_0,f_1,f_2)$ the R-585
+current coefficients including the mass floor. Set the datum
+amplitude $A_0>0$ by $F(A_0^2)=2F(0)/3$. It exists uniquely:
+$F$ decreases from $F(0)$ to $f_0<2F(0)/3$ by the pinned
+coefficients. This chooses data only. In the diagnostic keep $A=1/2$;
+$M/S^2\to14AF(A^2)+12A^3F'(A^2)>0$ since
+$F+\rho F'=f_0+2f_1y^2+f_2y^2(2y-1)>0$.
+
+\newpage
+Let $e=(1,1,0)/\sqrt2$, $f=(1,-1,0)/\sqrt2$. Start from mean
+$A_0 e$, zero reservoir, and only three further order coefficients
+\[
+ S^{-2}e\text{ at }j,\qquad S^{-2} f\text{ at }k,\qquad
+ i S^{-2} f\text{ at }m.
+\]
+They give uniformly bounded initial $H^2$, energy and charge.
+R-584 coercivity gives the same uniform solution bounds on fixed
+windows. Exact projected equations preserve support in $\Gamma$:
+translations annihilating $\Gamma$ fix the data, commute with the
+equations and projections and hence fix the unique finite solutions.
+The invariant frequencies are precisely $\Gamma$ (extend $j,k$
+to a real basis and test all dual translations). This passes to the
+selected limits. Translate this branch by a vector giving both $j,k$
+phase $\pi$ to obtain the second branch; it has identical energy and
+charge at preparation. Thus $w$ doubles the $j,k$ modes and $z$
+retains $m$. The full vector law is retained, including the lock.
+
+Write the first solution as $\mu(t)+v(t)$, with spatial mean $\mu$.
+The lattice bound, Cauchy and $\sum_{\mathbb Z^2\setminus0}|p|^{-4}<\infty$
+give $\|v\|_\infty+\|v\|_2\lesssim S^{-2}$ and
+$\|\nabla v\|_2\lesssim S^{-1}$.
+On the limiting branch the reservoir is bounded pointwise:
+its time-integral equation holds a.e. in space by Fubini and
+the real radial self term is a rotation, so
+$|\chi(t)|\le\epsilon\int_0^t|\Psi|^2\,dr$ for $t\ge0$.
+Subtract the spatially constant reservoir equation driven by $\mu$
+with the same zero data. Lipschitz continuity on this bounded ball
+and Gronwall give a difference $O(tS^{-2})$ in supremum norm on
+$[0,1]$. Consequently $\sup d_0\lesssim S^{-2}$ for the translates.
+We do not assume any uniform pointwise Galerkin reservoir bound.
+
+The mean equation gives
+$\mu(t)=A_0e-it\,g+O(t^2+t S^{-2})$, $|\mu'|\lesssim 1$, with $g$
+the real bulk gradient at $A_0e$. Indeed the divergence averages to
+zero, the quadratic gradients cost $O(S^{-2})$, the local order
+terms are smooth with real matrices, and $\chi=O(t)$.
+In nonzero modes, after removing the kinetic part, the leading
+force is $-B_0(\mu)\Delta v$ with residual $O(S^{-2})$ in $L^2$.
+The varying coefficient times $\Delta v$ has this size; so do
+quadratic gradients since integration by parts in
+$\int|\nabla v|^4$ gives
+$\|\nabla v\|_4^2\lesssim\|v\|_\infty\|\nabla^2v\|_2$
+by density and Cauchy. The other nonconstant terms obey the same
+bound by the reservoir comparison and local smoothness.
+
+\newpage
+\section{Uniform rotation estimates from the actual equations}
+Write $B_0(\mu)y=C(\mu)y+D(\mu)\bar y$ with $C$ Hermitian.
+At $A_0 e$, the three Pauli generators send $e$ to $e,-if,f$.
+In the real form in R-585, the radial coefficient is
+$4A_0^2F(A_0^2)$ on the real $e$ direction only, and both real
+$f$ directions have coefficient $4A_0^2 F(0)$. Thus in the real
+basis $e,f,e_3$ the complex-linear part starts at
+\[
+ C_*=\operatorname{diag}(\beta,3\beta,0),\quad
+ \beta=2A_0^2F(A_0^2)>0.
+\]
+Complex conjugation changes the sign of the second generator under
+conjugation, leaving its quadratic contribution covariant.
+Hence $C(\bar\mu)=\overline{C(\mu)}$. The mean expansion yields
+$C(\mu)=C_*+tG+O(t^2+tS^{-2})$ with $G$ Hermitian of zero diagonal.
+
+For all nonzero $p\in\Gamma$ let
+$X_p=e^{i\omega_p t}\widehat\Psi_p$, $\alpha_p=h^2|p|^2$.
+These are the unscaled vector coefficients of the first solution.
+Almost everywhere,
+\[
+ iX'_p=\alpha_p(CX_p+e^{2i\omega_p t}D\overline{X_{-p}})+r_p,
+ \qquad \|r\|_{\ell^2}\lesssim S^{-2}.
+\]
+Here $\|X\|_2\lesssim S^{-2}$, $\|X'\|_2\lesssim1$,
+$C,D$ are Lipschitz in time. Compare with the unitary propagator
+$U_p$ generated by $\alpha_p C$. Integrate the conjugate term
+against $U_p(t,r)$ by parts in $e^{2i\omega_p r}$. Since
+$\alpha_p/|\omega_p|\lesssim S^{-2}$,
+$\alpha_p^2/|\omega_p|\lesssim1$, and
+$\|\partial_r U_p\|\lesssim\alpha_p$, its endpoints cost $O(S^{-4})$
+in $\ell^2$. Derivatives of $U_p,D,X_{-p}$ together cost
+$O(tS^{-2})$. This calculation is coefficientwise, then summed
+by the displayed bounds. The residual gives the same integral cost.
+Therefore
+\[
+ \|X_p(t)-U_p(t,0)X_p(0)\|_{\ell^2_p}
+ \lesssim S^{-2}(t+S^{-2}).
+\]
+In particular this controls the whole unseeded tail, not just one mode.
+
+\newpage
+For each seeded $p$, set $H_{ii}=0$ and
+$H_{ij}=-G_{ij}/((C_*)_{ii}-(C_*)_{jj})$ off diagonal.
+The matrix is skew-Hermitian. In the frame $\exp(tH)$,
+$G+[C_*,H]=0$ removes the linear drift. The frame derivative
+is bounded and the remaining generator error is
+$O(1+S^2t^2+t)$. By unitary comparison and undoing the frame,
+for $0\le t\le L=S^{-4/5}$ we obtain
+\[
+ S^2 X_p(t)=e^{-i\alpha_p b_p t}S^2 X_p(0)+O(S^{-2/5}),
+ \qquad (b_j,b_k,b_m)=(\beta,3\beta,3\beta).
+\]
+Indeed the error is $O(S^{-2}+t+S^2t^3)$. The opposite modes
+are unseeded, so the equation also gives this derivative formula:
+$S^2 X'_p=-i\alpha_p b_p e^{-i\alpha_p b_p t}S^2 X_p(0)
++O(S^2 S^{-2/5})$ a.e. No derivative of an uncontrolled error
+estimate has been taken. The frame is a calculation, not a new law.
+
+\section{A signed separated slot grows relative to the square}
+At $s=0$ the distinguished triple has
+$P_0=i\sqrt2\,S^{-6}$ for the translate pair. Put
+\[
+ \Omega=h^2\beta(a+3b-3c),\qquad |\Omega|\asymp S.
+\]
+For this triple $Z'_m\overline{W_jW_k}$ is
+$-i\,3\beta h^2 c\,P_0 e^{i\Omega r}+O(S^{-4-2/5})$.
+Also $|\lambda E|L=o(1)$ and $|\Omega|L\to\infty$. Thus
+\[
+ \int_0^L K_r e^{i\Omega r}\,dr
+ =-\frac{K_0}{i\Omega}
+  +\frac1{i\Omega}\int_0^L e^{i(\lambda E+\Omega)r}\,dr
+ =-\frac{L}{i\Omega}(1+o(1)),
+\]
+where $K_0$ here denotes the time kernel at zero.
+After multiplication by $M$, the leading imaginary contribution
+has size comparable to $S^{-3}L=S^{-19/5}$. The derivative error
+costs $O(S^{-2-2/5}L^2)=O(S^{-4})$. For a real-part convention
+replace the initial $i f$ at $m$ by $f$ throughout.
+
+\newpage
+\section{Other modes cannot cancel this separated term}
+We give the tail estimate explicitly; only one-sided energy passage
+is required. Along the selected R-585 subsequence the energy at each
+time is at most its initial value by weak lower semicontinuity of
+the positive fourth-order quadratic part. All other terms converge
+by the strong $H^{15/8},L^4$ convergence and the positive floors.
+Those lower terms change from time zero by $O(t+S^{-2})$: the mean
+moves by $O(t)$, the local and reservoir energies obey the same
+bound with the $O(S^{-2})$ fluctuations, and both gradient energies
+are $O(S^{-2})$. The full vector mass on each seed differs from its
+initial squared norm by $O(S^{-4}(t+S^{-2}))$ by the unitary
+comparison \emph{before} freezing. Each seed has fourth-order weight
+$O(S^4)$. Subtract their contributions to obtain
+\[
+ \|X_{\rm tail}\|_{H^2}^2\lesssim t+S^{-2}.
+\]
+The tail excludes the mean and the three seeds. For $|p|>B_1 S$
+with a sufficiently large constant $B_1$, both signs are unseeded.
+The actual equations thus give
+$\|X'_{|p|>B_1 S}\|_2\lesssim (t+S^{-2})^{1/2}$.
+
+Only $j,k$ are seeded in the difference. Their self pairs fail
+the mask since the output squared radius is four times that of the
+input. Every other triple has an unseeded difference factor.
+For $c\le B_2 S^2$ with $B_2$ fixed large, put the weight
+$1+c\lesssim S^2$ directly on the product. The difference norms
+cost $O(S^{-2})$ and $O(S^{-2}(L+S^{-2}))$, and $\|Z'\|_2$ is
+bounded. For $c>B_2 S^2$, both $|m|$ and the larger input exceed
+$B_1 S$. Put the weight on that input; its $H^2$ norm and the
+restricted $\|Z'\|_2$ each cost $O((L+S^{-2})^{1/2})$.
+The remaining difference has norm $O(S^{-2})$.
+Using the same spatial count and kernel sum as above, in total
+these terms cost
+\[
+ O_B\big(L^{11/8}S^{-2}(L+S^{-2})\big)=O_B(S^{-39/10}),
+\]
+strictly smaller than the leading term. Exchanging the ordered
+inputs doubles the distinguished contribution if both orders
+are included. Thus $|V_Z|/(\sup_I d_0)^2\gtrsim S^{1/5}\to\infty$
+for $I=[0,L]$ inside a fixed window.
+
+\newpage
+\section{Devil's-advocate checks}
+\begin{itemize}
+\item \textbf{Are these fabricated time profiles?} No. Each pair comes
+from translated smooth preparations and the original $K,2K$ flows,
+taking a joint R-585 limit for each fixed preparation before increasing
+the frequency scale. Derivative control uses the genuine vector
+equation, including the conjugate mode and the time-varying mean.
+The frequency correction is derived, not inserted.
+\item \textbf{Is the limit being used to hide a cutoff loss?}
+The positive estimates hold on the finite flows themselves, and
+the slot convergence shows a uniform quadratic separated bound
+on all those flows would pass to the tested limits. No such bound
+is possible. The comparison data are different; the result says
+nothing against uniqueness for identical data.
+\item \textbf{Is the joint signed term refuted?} No. On the
+distinguished triple alone the exact joint identity bounds the
+variation by $O(LS^{-4})$. The large separated rotations can cancel.
+Neither a bound on the signed sum by a constant times $\sup_I d_0^2$
+nor its failure is proved. The loss in the positive estimate is
+not a counterexample. This slot is a derivative at the common
+inner time, not a free choice of a Duhamel expansion.
+\item \textbf{What physical claim follows?} None. This is the mixed
+scalar Taylor diagnostic on full vector paths, not a theorem on the
+full nonlinear Hessian, a new microscopic law or a volume limit.
+\end{itemize}
+Independent and hostile review address the inherited R-586 count,
+the exact roots and the weak-path estimates. Symbolic and Lean
+checks are confined to the encoded algebra. External review of the
+energy tail and the signed slot separation is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-587 (C6-SPACETIME-SIGNATURE); EXCH-017.
+Precise statement: cutoff-independent profile variation bounds;
+  no uniform L2-quadratic separated midpoint derivative bound.
+Scope: R-586 mask on R-585 paths, fixed torus, finite intervals.
+Dependencies: R-584, R-585, R-586; original P1 and EXCH-001.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/exch017_profiles.py
+Expected output: EXCH017: PASS (algebra only).
+Falsification gate: a missing force, invalid rank weight,
+  incorrect rotating mode, loss in the unseeded tail.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no weak uniqueness or physical conclusion.
+Next required action: signed joint L2-quadratic test only.
+\end{verbatim}
