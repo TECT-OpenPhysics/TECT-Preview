@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-08-02-a13-r142-q567-physical-output-factor-two",
+      "branch": "use the R-142 integer collision `(17,33,65)` as a `q=5,6,7` common-output witness",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "The old collision remains valid only as a non-dyadic `q=6,7,8` arithmetic witness. Its `q=5,6,7` label and half-output statement, including the corresponding clause of `EXP-000583`, are superseded by R-143. This correction does not affect R-142's innovation compression, shared-probe trace construction, SU(2) fibre block, family-lock covariance split, coefficient-exact scalar-chart positivity, or the C8/C10 negative-band sign theorem, all of which are independent of the mislabeled collision. No tier or A13 gate changes.",
+        "evidence": "Direct integer and sharp-shell recomputation in R-143 gives `2nN=4229940`, root shells `(17,16,15)`, output shell `23`, and gaps `(6,7,8)`. Both the primary and non-importing independent R-143 certificates assert the factor two, harmonic membership, and shell gaps. They also certify the replacement dyadic family `(n,N)=((10,4M),(20,2M),(40,M))`, whose common physical output is `80M`, whose gaps are exactly `(5,6,7)`, and whose three rational coefficients have the same negative parity sign.",
+        "failure_mode": "R-142 used harmonics `(17,33,65)` and carriers `(124410,64090,32538)` as a coherent `q=5,6,7` witness, reporting common output `2114970`. Under R-142's own convention, the physical cosine output is `2nN`, not `nN`, and moved-layer membership is `2^(q-2)<n<=2^(q-1)`."
+      },
+      "detail_title": "R-142 coherence fixture used a half-output and the wrong moved layers",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "audit",
+      "summary": "the displayed `2114970` is `nN`, while the physical mode is `2nN=4229940`; sharp shell membership gives gaps `(6,7,8)`, so the witness is superseded only in its q567 label and replaced by the dyadic same-sign family `(10,20,40)` with carriers `(4M,2M,M)`",
+      "tag": "AUDIT-2026-08-02-A13-R142-Q567-PHYSICAL-OUTPUT-FACTOR-TWO"
+    },
+    {
       "anchor": "audit-2026-08-02-a13-r129-trace-excess-acceptance-window",
       "branch": "treat the R-129 positive-augmented-action window `eta<9/20`, `zeta<3/20` as the full direct T-050 trace-excess acceptance range",
       "claim_ref_basis": {
@@ -2236,28 +2258,6 @@
       "kind": "no_go",
       "summary": "for `B=sum B_a`, `R=sum R_a`, the posterior gap is `D_row>=0` but the complete-square gap is exactly `-D_row/2`; since the bracket enters with weight `1/2`, the two gaps cancel and the physical owner is exactly row-additive. R-098 bracket-only superadditivity remains valid, but counting it again in the complete owner duplicates ownership",
       "tag": "NG-2026-07-27-A13-COMPLETE-OWNER-CROSS-ROW-SCHUR-RESERVE"
-    },
-    {
-      "anchor": "ng-2026-07-27-a13-coefficient-reveal-free-conditioning",
-      "branch": "reuse of unconditional Gaussian entropy after conditioning on the same-root production coefficient",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "Coefficient-conditioned positivity is a diagnostic subcase, not a free module inside A9. Any viable proof must remain unconditioned or explicitly pay the information term. This does not refute `H_N`.",
-        "evidence": "Entropy disintegration identifies the missing term as `E_B H(Law(G|B)|gamma)=I(G;B)`. An `N`-bin equiprobable deterministic reveal has information exactly `log N` at zero Cameron--Martin cost. The smooth production reveal is a strictly monotone function of `G^2`; quantisation and data processing give `I(G;B)>=log N` for every `N`, hence infinity.",
-        "failure_mode": "Condition the fresh Gaussian on its same-root coefficient, apply the R-092 moment-matched positivity criterion, and then reuse the unconditional Gaussian entropy budget without a new term."
-      },
-      "detail_title": "the reveal entropy cannot be omitted",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "coefficient conditioning costs `I(G;B)`; equiprobable `N`-bin reveals cost `log N`, and the smooth non-atomic deterministic production reveal has infinite mutual information",
-      "tag": "NG-2026-07-27-A13-COEFFICIENT-REVEAL-FREE-CONDITIONING"
     }
   ],
   "kind": "negative_records",

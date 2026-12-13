@@ -1,0 +1,51 @@
+{
+  "id": "T-055-GEO-005-CONTRACT-v1",
+  "date": "2026-12-13",
+  "task_id": "T-114",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "base": "7c00abf572cd5c0db2aa1f392c3aff2a739b0177",
+  "source_sha256": {
+    "strategy/physical-candidates/T-055-GEO-004-result-v1.json": "87a203b7af09f7d92248a7017cc83a719b00a449253b6698ae5e961068ae7c76",
+    "strategy/physical-candidates/T-055-GEO-004-contract-v1.json": "58adf7466c8bd2c9f307061d32d4d44df03cdd7c3a9b286134656f72c37d0efc",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo004-robustness-261213-v1.0.tex.txt": "3031970c813c647401539ee34d152f2123aa5d7647987bfa45752b32d1c2bf85",
+    "verification/scripts/geo004_robustness.py": "34be965ca0ba519c275053821fffc4233ff97369f4367b2b3b3a07d7b772c6f0",
+    "verification/scripts/geo004_independent.py": "604f7e27450125cb1ddc7aa2a97120c717e748fe5381fe59c77e03e7562b1690",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo004.json": "3f4a29685c0f84ab37294c2cd69a3412eaa9187193ea3d4a0678db9808da3c1a",
+    "strategy/physical-candidates/T-055-GEO-003-result-v1.json": "edea91170574cfec78da8872dc6db809d1af2d800573597ca7a6ee4bb6657dac",
+    "strategy/physical-candidates/T-055-GEO-003-contract-v1.json": "f3ebf74713d33ef600e77ade0e63f0694612e355e2543ef5591ed679ec908d5f",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo003-competition-261213-v1.0.tex.txt": "2b983809f8785612532c838d1e80e56fd2b52d994eda452ee6d927761d278a10",
+    "verification/scripts/geo003_competition.py": "67c6c1528e535c8e2d35ae2a33a6fc06da609a9ab59993b712ec114f9b1f36cc",
+    "verification/scripts/geo003_independent.py": "861e056ae59f683918fb793f36ea82e152d38ec3768b94f9e695b0ed4d3edb50",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo003.json": "5342474af5eea0ff94d3a7b2377dc085535216f56baca01f4e618a3351047b0b",
+    "strategy/physical-candidates/T-055-GEO-002-result-v1.json": "0f6348bb580ccdad14957759ad8294582b2666eb6a0691ae01edd1afae56b6ec",
+    "strategy/physical-candidates/T-055-GEO-002-contract-v1.json": "a4e19c2a11574d574b2689b9ea084c4221c5d8ac3cb1c06b455b88b9ed3c3622",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo002-growth-261213-v1.0.tex.txt": "6efa9ea9b4e3ba81c1b92ed5822b30a13aa68c5a5969f596f713fe8b24ea89b3",
+    "verification/scripts/geo002_growth.py": "0500cdff9fb8f512e106f851eb059f67816abbdb94b3fb3972d13e34025191be",
+    "verification/scripts/geo002_independent.py": "8f6e1faa154823a059ef2b89ac25d7df30e7d661920bef9a3c598f967a4fdcb4",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo002.json": "b87a709c40034f0f59631a2102b840dc7d478b08e9e7c29342fb80ff0afaad49",
+    "codes/foundations/n001_variational_backend.py": "e2b55702d48198b933968f002e3d7e3781075927fe9b2684047d585ed56f70fc",
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "strategy/physical-candidates/TECT-EXCH-002-contract-v1.json": "5dad4605d24d338d0ff4a8c169607595d7c59f247c15a4388185fceee31d75cc",
+    "strategy/physical-candidates/TECT-EXCH-002-result-v1.json": "212f5e4d55613c83e856158ca485798afffd9b20301acc4b8533ac90d98e7ef5",
+    "claims/A1-PRODUCTION-FUNCTIONAL-REALISATION/production_functional_manifest.json": "88da7764302b20b0dde6e10902e94b1e26ec3c5274759c7fa51ca6302868b565"
+  },
+  "question": "Does the loss of exact BCC optimality in R-595 preserve the local density peaks, metric and ranked neighbors, and Voronoi face incidence? Distinguish the original witness, a neighborhood, general admissible data, and actual temporal change.",
+  "scope": "Original H, tau, real pairing, positive floors and Class-II. Three-dimensional periodic side 16, V=4096, normalized spatial averages for reporting. All fixed integers K>=1, rectangular K/2K, Q=11008/27, no limits or dissipation. H/V=E_h exactly. The two-growing-shell test is for each fixed K>=2 (N=4 is absent at K=1); no uniform radius requested.",
+  "clock": "Original tau throughout [0,T], T=log(2)/g2, including both endpoints. Fixed K, then sufficiently small positive full initial contrast. No continuum or late-time inference.",
+  "inputs": "Full fields O(delta) near the same mixed state modulo phase in R-593 X at each fixed cutoff. Fix exact H,Q and initial full order-density RMS delta. Rank by the normalized actual P2 density f. Allow all phases, all real unit f and s on N=2 and N=4; prescribe actual projections ta f, tb s with common fractions a,b>0, a^2+b^2=1, t set by full RMS. Fix s and the other preparation parameters across f. Vary b/a, including arbitrarily small fixed ratios. A counterexample in an admissible subclass suffices; seek strict gaps surviving added non-growing directions.",
+  "preparation": "Benchmark on the analytic unstable chart including both growing shells. Also superpose t times small independent field displacements including oscillatory nonconstant modes outside both shells. Restore Q with the uniform charge direction, H with the difference of growing and decaying modes on s, and projected density with the two chart inputs. Use the local branch through zero correction, no fitted evolution. Test arbitrary off-chart perturbations separately where linear leading outputs need not match.",
+  "observable": "All local maxima of rho=|Psi|^2 on the angular torus, including lower peaks. Record strictness and degeneracy. Separate global-only extraction. Lift sites periodically to R^3, normalize one period to 1. Compare minimal-distance ties, the eight closest images as a separated set, and all positive-area Voronoi face neighbors with full incidence. No post hoc height or merging threshold.",
+  "tests": [
+    "Use R-595 equal-share cosine witness (opposite plane powers 1/4,3/8,3/8), unit axial slow wave. Test small admissible perturbations and same-time full trajectory, not just the first Fourier approximation.",
+    "Use C^2 control for peak count and a dimensionless site tolerance of 1/100 in each coordinate of the relative two-site offset. Derive geometric margins; no tolerance in exact nearest ties. Test oscillatory displacements including N=1 and test the admissible class beyond the local neighborhood.",
+    "Vary slow axial weights on the R-595 family, in particular the family normalized from (alpha,beta,beta). Test transverse curvature crossings. For forward creation also allow a non-growing N=8 cosine pair cos(2 theta_2) cos(2 theta_3) in the imaginary order direction. Witness parameters may be found by solving inequalities: analytic existence test, not fitted data or a new law.",
+    "A strict local topology change on one solution suffices against universal preservation. Differentiate local from global counting, static leading shape from genuine evolution, and changes of incidence from metric splitting. Check an alternative phase or competitor if needed."
+  ],
+  "ideas": [
+    "IDEA-008",
+    "IDEA-009",
+    "IDEA-012"
+  ],
+  "non_claims": "No change to P1, EXCH, PAH, B3, C6 or T-054. No inferred foam walls, thermodynamic or continuum result, physical preparation, space, Pre-A, QFT or gravity. No model or time change, generic long-time selection or refutation of R-594 on its own family. No transfer of foam surface rules, space emergence, statistical selection or universal combinatorial classification."
+}

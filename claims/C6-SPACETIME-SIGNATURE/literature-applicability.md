@@ -601,3 +601,18 @@ spectra and observability; R-594 supplies the fastest comparison,
 not mixed coefficients. R-595 derives these from the original
 Hamiltonian and checks them against scalar energy polarization.
 No priority claim, equilibrium identification or legacy B3 premise.
+
+### 2026-12-13 -- T-055-GEO-005 / R-596: periodic peak stability
+
+Bounded search for protected Delaunay simplices, Voronoi incidence
+under perturbations and BCC cells. [Boissonnat, Dyer and Ghosh,
+The stability of Delaunay triangulations](https://arxiv.org/abs/1304.2947)
+give a related stability framework, not the extraction of sites
+from this Hamiltonian. NOT IMPORTED: genericity and protection
+are not assumed, and the number of generators itself may change.
+R-169 is a geometry fixture, not a source of peak positions or
+dynamics; no archived claim supplies the transport. R-595 sections
+2 and 7-8 apply to the stated fixed-cutoff preparations. The new
+proof uses cosine-coordinate curvature, a shell-8 propagator and
+an exact two-coset distance test. Geometric and dynamical checks
+are separate. No external selection law or priority claim.

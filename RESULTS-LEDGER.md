@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-596](#r-596) | T-055-GEO-005 | Full-density BCC incidence persists locally; an exact trajectory changes from two peaks to four. |
 | [R-595](#r-595) | T-055-GEO-004 | Matched slow anisotropy breaks the exact BCC winner; a strict counterexample survives oscillatory modes. |
 | [R-594](#r-594) | T-055-GEO-003 | Body-centered density gain and local steering on the fastest family without universal shape selection. |
 | [R-593](#r-593) | T-055-GEO-002 | Nonlinear density contrast growth from homogeneous mixed EXCH data with arbitrarily small spatial seeds. |
@@ -20915,6 +20916,19 @@ fastest projection. See the [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo004-r
 [certificate](strategy/physical-candidates/T-055-GEO-004-result-v1.json) and
 [boundary](negative-results/registry.md#ng-2026-12-13-geo004-exact-bcc).
 No statistical, persistent-cell, physical or mainline inference.
+
+### R-596 -- Peak stability, metric ties and periodic Voronoi incidence
+
+For the distorted R-595 witness and nearby data, two local maxima,
+the eight ranked images and all fourteen face neighbors persist
+over one doubling. The exact distance tie can split. At the same
+levels a separate solution changes from two to four local peaks,
+from truncated-octahedral to box cells. The two highest sites in
+that solution remain unchanged. See the [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo005-topology-261213-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-GEO-005-result-v1.json) and
+[obstruction](negative-results/registry.md#ng-2026-12-13-geo005-peak-preservation).
+No inference of physical foam, persistence beyond the window or
+mainline promotion.
 
 ## Notes on status
 

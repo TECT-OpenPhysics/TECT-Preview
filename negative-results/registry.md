@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-13-GEO005-PEAK-PRESERVATION](#ng-2026-12-13-geo005-peak-preservation) | T-055-GEO-005 over one doubling | Full-density local peaks and periodic incidence can change on a single trajectory. |
 | [NG-2026-12-13-GEO004-EXACT-BCC](#ng-2026-12-13-geo004-exact-bcc) | T-055-GEO-004 at matched initial contrast | Slow anisotropy breaks exact BCC optimality even with the same leading linear gain. |
 | [NG-2026-12-13-GEO003-SEED-ERASURE](#ng-2026-12-13-geo003-seed-erasure) | T-055-GEO-003 at small exit | Direction survives vanishing seed amplitude. No universal pattern. |
 | [NG-2026-12-13-GEO001-INVARIANT-ORDER](#ng-2026-12-13-geo001-invariant-order) | T-055-GEO-001 at R-579 minima | Locked planes only. No invariant cells at this charge and volume. |
@@ -11360,3 +11361,22 @@ restoration. This tests a shared background, not a reoptimized one.
 **Consequence.** Retain R-594 on its own family. An exact winner
 is not the same as approximate morphology or persistence. Reopen
 for a precise error or a separately specified robustness target.
+
+### NG-2026-12-13-GEO005-PEAK-PRESERVATION -- no universal peak or cell invariance
+
+**Branch / claim.** Every admissible R-595 trajectory starting
+with BCC local peak sites keeps their count, closest neighbors
+and Voronoi incidence throughout the original comparison window.
+
+**Failure mode.** One admissible nonlinear trajectory changes from two to four local maxima over one doubling, with exactly closest neighbors 8 to 2, Voronoi faces 14 to 6, edges 36 to 12 and vertices 24 to 8. Same fast distortion, normalized slow amplitudes (sqrt(1-2 beta^2),beta,beta), beta=39/1000, plus initially density-invisible shell-8 displacement of coefficient 1/200 in the prescribed coordinates. H and Q restored exactly. With this displacement removed there are two local peaks throughout.
+The sign change is visible in linear propagation, and strict
+margins transfer it to actual nonlinear solutions. The secondary
+peaks are lower; the two highest sites remain in place. Even near
+the original witness the eight-way distance tie is not protected.
+
+**Evidence.** [R-596](../claims/C6-SPACETIME-SIGNATURE/notes/geo005-topology-261213-v1.0.tex.txt) sections 3-9,
+[contract](../strategy/physical-candidates/T-055-GEO-005-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo005.json).
+
+**Consequence.** Keep the local preservation theorem. Require
+an explicit prominence or lifetime criterion before inferring
+durable cells. No inference of selection or material defects.

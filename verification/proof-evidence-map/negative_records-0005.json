@@ -1,6 +1,33 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-06-08-scscope-lift-overclaim",
+      "branch": "SC-SCOPE all-orders endpoint lift (B5/B1)",
+      "claim_ref_basis": {
+        "B1-RH-ENUM": "structured_unique_family:B1",
+        "B5-BEYOND-LAYER-BOUND": "structured_unique_family:B5"
+      },
+      "claim_refs": [
+        "B1-RH-ENUM",
+        "B5-BEYOND-LAYER-BOUND"
+      ],
+      "detail": {
+        "consequence": "SC-SCOPE was restored as a B1 named hypothesis; B1 `{H-LAYER}->{H-LAYER,SC-SCOPE}` with tier unchanged at T6. The proved floor sharpening `K_floor<=T'(M)` (R-029) remains a real partial advance (additive endpoint joint `x0.757 -> x0.95--1.03`).",
+        "evidence": "`scscope_joint_endpoint.py` supplies the additive bookkeeping; `scscope_joint_correction.py` verifies the correction 5/5.",
+        "failure_mode": "The withdrawn SC-SCOPE all-orders endpoint lift (`scscope-floor-sharpening` v1.1/v1.2, R-029; B1 `{H-LAYER,SC-SCOPE}->{H-LAYER}`) computed endpoint closure with `rho_lat/(1+max[R_s+R_q])=rho_lat/2.872`. That joint-pairing formula scales linearly in `rho` only as a local approximation at `rho=2.6`. The physically correct additive bookkeeping treats the sunset as an absolute third-cumulant cost `C_sunset=composed/1.13`, which does not vanish when the second-order floor thickens; the joint ratio saturates at `x1.13` rather than growing linearly. The sharpened floor therefore gives `x0.945` (conservative `K_floor<=T'`) to `x1.026` (verified `K_floor<=0.52T'`) -- marginal, not the claimed `x2.28`; the true threshold is `rho>=9.85`, not `3.9`.",
+        "lesson": "Run the conservative established bookkeeping, not a favorable local formula, before claiming closure. The required adversarial self-review was omitted in the lift and caught during follow-up rigorization.",
+        "type": "AUDIT (self-caught overclaim; result downgraded, not a counterexample)."
+      },
+      "detail_title": "SC-SCOPE endpoint-lift bookkeeping overclaim",
+      "family_refs": [
+        "B1",
+        "B5"
+      ],
+      "kind": "audit",
+      "summary": "a local joint-pairing formula was used outside its valid scaling regime",
+      "tag": "AUDIT-2026-06-08-scscope-lift-overclaim"
+    },
+    {
       "anchor": "ng-2026-06-07-scscope-endpoint-joint",
       "branch": "SC-SCOPE all-orders endpoint (B5/B1)",
       "claim_ref_basis": {

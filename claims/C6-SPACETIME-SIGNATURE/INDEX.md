@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  53 proof units  ·  tier span T1
+## (all notes)/  ·  54 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -26,6 +26,7 @@
 | `geo002-growth` | v1.0 | T1* | sections 1, 6 and 7; growing density contrast at homogeneous minimum energy and nearby. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | distinguish nonlinear pattern competition from inherited seed phases before ranking. |
 | `geo003-competition` | v1.0 | T1* | sections 1 and 6-10; strict local-time density preference, no universal shape at small exit. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | test robustness to slower transients only with a specified full-state preparation class. |
 | `geo004-robustness` | v1.0 | T1* | sections 1, 5-8 and 10. Exact BCC preference fails for shared unequal slow backgrounds; aligned symmetric exception on the growing chart. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | quantify distortion rather than exact symmetry only under a specified tolerance and data … |
+| `geo005-topology` | v1.0 | T1* | sections 3-5 local persistence and metric splitting; sections 6-8 same-solution change; section 9 separate highest-site example. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only with a declared persistence criterion, test prominence of the new peaks over time. |
 | `internal-exchange` | v1.0 | T1* | complete regulated charge-transfer flow; | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | physical input, or a precise |
 | `joint-mask` | v1.0 | T1* | joint quadratic bound on the R-586 mask for R-585 paths, with length gain and fixed finite volume. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | isolate the remaining difference terms. |
 | `labelled-finite-dynamics` | v1.0 | T1 | Five finite operator identities for pinned v2. | ANALYTIC, EXACT, EXECUTED; partial Lean. | Separate fixed comparison-map admission. |

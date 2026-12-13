@@ -5,7 +5,7 @@ Compact generated reader surface. The append-only authority is
 record 568 / commit `4db22f4e` and no longer grows.
 Post-cutover full bodies live exactly once in bounded pages under `pages/`.
 
-**1155 accepted events** · latest 25 shown below · machine locator: `index.json`
+**1156 accepted events** · latest 25 shown below · machine locator: `index.json`
 
 Search the complete authority without loading every page:
 
@@ -17,6 +17,7 @@ python verification/scripts/changelog.py search --text <phrase>
 
 | Date | Event | Claims | Full entry |
 |---|---|---|---|
+| 2026-12-13 | `20261213-r-596-t-055-geo-005-periodic-peak-geometry-and` — [R-596 / T-055-GEO-005: periodic peak geometry and a same-trajectory change] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-596-t-055-geo-005-periodic-peak-geometry-and) |
 | 2026-12-13 | `20261213-r-595-t-055-geo-004-slower-modes-break-exact-bo` — [R-595 / T-055-GEO-004: slower modes break exact body-centered preference] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-595-t-055-geo-004-slower-modes-break-exact-bo) |
 | 2026-12-13 | `20261213-r-594-t-055-geo-003-nonlinear-mode-preference-w` — [R-594 / T-055-GEO-003: nonlinear mode preference without universal shape selection] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-594-t-055-geo-003-nonlinear-mode-preference-w) |
 | 2026-12-13 | `20261213-r-593-t-055-geo-002-nonlinear-density-growth-in` — [R-593 / T-055-GEO-002: nonlinear density growth in mixed EXCH] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-593-t-055-geo-002-nonlinear-density-growth-in) |
@@ -41,7 +42,6 @@ python verification/scripts/changelog.py search --text <phrase>
 | 2026-11-15 | `20261115-c6-r581-exact-augmented-exchange-observable-non` — [C6 R581: exact augmented exchange observable nonclosure] - 2026-11-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261115-c6-r581-exact-augmented-exchange-observable-non) |
 | 2026-11-15 | `20261115-c6-exch005-bounded-new-native-analyzer-intake-a` — [C6 EXCH005: bounded new native analyzer intake and evidence hold] - 2026-11-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261115-c6-exch005-bounded-new-native-analyzer-intake-a) |
 | 2026-11-13 | `20261113-c6-exch004-native-pair-readout-calibration-and` — [C6 EXCH004: native pair-readout calibration and unused-response hold] - 2026-11-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261113-c6-exch004-native-pair-readout-calibration-and) |
-| 2026-11-12 | `20261112-c6-r580-phase-sensitive-conserved-exchange-and` — [C6 R580: phase-sensitive conserved exchange and physical state bridge hold] - 2026-11-12 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261112-c6-r580-phase-sensitive-conserved-exchange-and) |
 
 ## Post-cutover pages
 
@@ -49,7 +49,7 @@ Each full event body after the cutover occurs in exactly one page.
 
 | Ordinals | Events | Page |
 |---|---:|---|
-| 1119–1155 | 37 | [001119-001168.md](pages/001119-001168.md) |
+| 1119–1156 | 38 | [001119-001168.md](pages/001119-001168.md) |
 | 1069–1118 | 50 | [001069-001118.md](pages/001069-001118.md) |
 | 1019–1068 | 50 | [001019-001068.md](pages/001019-001068.md) |
 | 969–1018 | 50 | [000969-001018.md](pages/000969-001018.md) |

@@ -522,3 +522,15 @@ limit are different. See the
 [certificate](../../strategy/physical-candidates/T-055-GEO-004-result-v1.json).
 Neither statistical rarity nor the loss of all approximate order
 follows. No tier or physical promotion.
+
+### R-596 / T-055-GEO-005: local versus universal peak geometry
+
+The R-595 distorted fast witness keeps two full-density maxima
+and BCC sites throughout one doubling. Near it the ranked eight
+and the truncated-octahedral face structure persist, although the
+distance ties need not. A different trajectory at the same levels
+changes from two to four local peaks, with box cells at time T.
+See the [proof](notes/geo005-topology-261213-v1.0.tex.txt) and
+[certificate](../../strategy/physical-candidates/T-055-GEO-005-result-v1.json).
+Diagnostic geometry, not selected foam, physical space or a C6
+or T-054 promotion.

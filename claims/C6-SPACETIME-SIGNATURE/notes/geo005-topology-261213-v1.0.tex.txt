@@ -1,0 +1,453 @@
+% Title: Periodic peak geometry after a loss of body-centered symmetry
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-596; T-055-GEO-005, local persistence and a dynamical counterexample
+
+\section{Purpose and scope}
+
+Does losing exact BCC optimality destroy BCC peak geometry?
+Not necessarily. The actual R-595 distorted witness retains two
+peaks per period and their truncated-octahedral cells for the
+entire test window. Nearby perturbations can break the distance
+ties without breaking cell incidence. But there is no general
+preservation theorem: on a single admissible trajectory the full
+density goes from two to four local peaks and its periodic cells
+change from truncated octahedra to rectangular boxes.
+
+\paragraph{What is counted.}
+A site is a local maximum of $\rho=|\Psi|^2$ on the spatial
+torus, with no height threshold or merging. We prove the peaks
+counted here are isolated and nondegenerate at the reported
+endpoints. The two highest sites are tracked separately; they
+do not tell the whole story. For spatial geometry repeat all
+sites periodically in Euclidean space. Normalize one period to
+one for lengths. A point and its translated images have distinct
+labels. We distinguish:
+\begin{itemize}
+\item the set minimizing distance to a given site, excluding itself;
+\item the eight closest images as a set, when separated from ninth;
+\item neighbors sharing a positive-area Voronoi face, and the
+full incidence of faces, edges and vertices.
+\end{itemize}
+Combinatorial type is at issue, not homeomorphism of solid
+convex cells or an identification with physical space.
+
+\paragraph{Fixed model.}
+Keep R-593 through R-595: three spatial dimensions, periodic
+side 16, $V=4096$, $Q=\int(|\Psi|^2/2+|\chi|^2)=11008/27$,
+$H/V=E_h$ at the mixed homogeneous reference. Use the unchanged
+P1 and EXCH Hamiltonian, both floors, exact integration and
+rectangular $K/2K$ projections. Fix each integer $K\ge2$ and
+then small initial RMS $\delta>0$. Use original time
+$0\le\tau\le T=(\log 2)/g_2$. The sine and cosine arguments
+are $\theta_j=2\pi x_j/16$. No dissipation, adjusted rates,
+geometric energy or cutoff limit.
+
+\newpage
+\section{From admissible fields to the actual peak test}
+
+Use the R-595 preparation, not an imposed density evolution.
+Let $P_j$ project to squared integer length $j$.
+The actual initial projections are $ta f$ and $tb s$ on
+shells 2 and 4, with $a^2+b^2=1$, $a,b>0$, real unit $f,s$
+in normalized spatial $L^2$, and $t>0$ adjusted to the full
+initial density RMS. It is a radial parameter, not time.
+In the rotating real frame let $L$ be the pointwise density
+differential, $A_j$ the linear block and $W_j^\pm$ the growing
+and decaying lifts with $LW_j^\pm=1$. Put $g=g_2$.
+
+With no added field, the backward chart of R-595 section 2 has
+leading density variation $t(a e^{g\tau}f+b e^{g_4\tau}s)$.
+For $t w$ added off both shells and off the mean, use R-595
+sections 7-8: solve the two density projections and charge, restore
+energy along $t r(W_4^- - W_4^+)s$, then set the RMS.
+Writing $\mathcal H$ for the Hessian of $(H-\mu Q)/V$ in
+normalized pairing and $p_4$ for the slow cross pairing, the
+leading correction $r_0$ is the small root
+\[
+ p_4 r_0(b-r_0)+\langle w,\mathcal H w\rangle/2=0 .
+\]
+Consequently, up to an irrelevant spatial constant,
+\[
+ \frac{\rho}{t}=a e^{g\tau} f+
+ [(b-r_0)e^{g_4\tau}+r_0 e^{-g_4\tau}]s+
+ Le^{A\tau}w+O_K(t).
+\]
+This is an expansion of the \emph{full} density. The remainder
+is uniform in the stated time interval with any fixed number of
+spatial derivatives: the finite-dimensional solution is analytic
+near the reference on this compact interval, and the density
+has finite Fourier support. Where the inputs are separately
+reflection-even the exact field stays even by equivariance and
+uniqueness, including the chart and level corrections. In the
+cosine variables $X,Y,Z=\cos\theta_1,\cos\theta_2,\cos\theta_3$
+the exact density is then a polynomial by the cosine recursion.
+At fixed $K$ the same estimate holds in $C^2$ on the closed
+cube by finite dimensionality. Angular $C^2$ alone would not
+justify differentiation through inverse cosine at a corner.
+
+\newpage
+\section{The very distortion that beats BCC still has BCC sites}
+
+Set $a=b=1/\sqrt2$, $d=1/2$, $c=\sqrt{3/8}$,
+\[
+ f=2[cX(Y+Z)+dYZ],\qquad s=\sqrt2\cos 2\theta_1 .
+\]
+These are precisely the R-595 section 6 distorted competitor
+and fixed slow wave. Its three fast plane powers are
+$(1/4,3/8,3/8)$, not the balanced triple. With $w=0$, divide
+section 2 by $2a e^{g\tau}$ and discard a constant. The leading
+profile is
+\[
+ F=cX(Y+Z)+dYZ+q X^2,\qquad
+ q=\sqrt2 e^{(g_4-g)\tau}>0 .
+\]
+
+At an angular critical point with $|X|<1$, the first angular
+second derivative is $2q(1-X^2)>0$. At $|X|=1$ use the
+simultaneous half-period shift to reduce to $X=1$. Then
+$F_Y=c+dZ$ and $F_Z=c+dY$ are both strictly positive
+since $c>d$. Thus a critical point must be a corner, and
+any negative $Y$ or $Z$ gives a positive angular curvature.
+The only maxima are the two aligned corners, with angular
+Hessian diagonal $(-2(c+q),-c-d,-c-d)$.
+
+This conclusion is stable under small angular $C^2$ changes.
+Choose disjoint small balls around the two sites with a uniform
+strict concavity margin and a strict drop on each boundary.
+Everywhere else either the gradient is nonzero or the largest
+Hessian eigenvalue is positive; compactness in space and time
+gives a positive lower bound on the maximum of these two tests
+(using gradient norm). Hence exactly one strict maximum remains
+in each ball and no others occur. The balls can be arbitrarily
+small if the allowed perturbation is reduced accordingly.
+
+In the unperturbed chart the actual maxima stay \emph{exactly}
+at these corners by independent reflections. Their heights agree
+by the simultaneous half-period shift. The same count, not
+necessarily exact centering or equal height, holds on an open
+neighborhood in the R-595 matched parameters, including small
+non-growing disturbances. The resulting two-site offset can be
+kept within $1/100$ per coordinate in period units throughout.
+No density threshold is used to obtain this statement.
+
+\newpage
+\section{Two sites: three different neighbor tests}
+
+After translation and lifting write the sites as $\mathbb Z^3$
+and $(\frac12,\frac12,\frac12)+u+\mathbb Z^3$ with
+$|u_i|<1/2$. Inversion about the midpoint interchanges the two
+cosets. Their Voronoi cells are congruent even if density heights
+differ. Around zero the eight opposite central images are
+$u+\sigma/2$, $\sigma_i=\pm1$. Their squared distances are
+\[
+ 3/4+|u|^2+\sigma\cdot u.
+\]
+Other opposite images have a coordinate exceeding one in
+absolute value. The minimum of the displayed distances is
+less than one; the number of closest sites is exactly
+$2^{\#\{i:u_i=0\}}$. All eight precede the unit axial neighbors
+strictly if and only if
+\[
+ |u|^2+\|u\|_1<1/4.
+\]
+This holds at the stated tolerance. There is no such tolerance
+preserving the exact eight-way tie.
+
+\paragraph{A split on actual solutions.}
+Fix an observation time $\tau_*$, for example $T$. In the
+section 3 family choose
+$w=\epsilon e^{-A_1\tau_*}v\sum_i\sin\theta_i$ with $Lv=1$.
+This is an allowed fixed non-growing input, common across fast
+competitors. The matrix inverse exists at this finite time;
+take $\epsilon$ sufficiently small. Charge and projection
+restoration leave the first-order disturbance unchanged and
+$r_0=O(\epsilon^2)$. In the limiting normalized profile the
+additional gradient at the two corners is therefore
+$\pm\epsilon{\bf1}/(2a e^{g\tau_*})+O(\epsilon^2)$.
+With $D={\rm diag}(2(c+q),c+d,c+d)$, the displacements are
+$\pm\epsilon D^{-1}{\bf1}/(2a e^{g\tau_*})+O(\epsilon^2)$
+in radians, by the implicit function theorem. Every coordinate
+of the relative shift is nonzero. Fix such $\epsilon$ and then
+take $\delta$ sufficiently small. The actual field now has one
+strictly closest image per peak at $\tau_*$, while retaining the
+eight ranked neighbors and the face structure proved next.
+This example is existential at a prescribed time, not a statement
+that the splitting holds at all times for that same input.
+
+\newpage
+\section{Exact face-incidence criterion for the two-site lift}
+
+The same-coset constraints give $x\in[-1/2,1/2]^3$. Put
+$y=x-u$. The nearest opposite sites have coordinates
+$u_i+\sigma_i/2$ chosen by the signs of $y_i$, both signs at
+zero. Subtracting squared distances gives the remaining constraint
+\[
+ \sum_i (|y_i|+2u_i y_i)\le R=3/4-|u|^2.
+\]
+The strictly increasing piecewise-linear change
+$z_i=y_i+2u_i|y_i|$ preserves signs and gives exactly
+\[
+ |z_i|\le c_i=1/2-2u_i^2,\qquad \sum_i|z_i|\le R .
+\]
+This is a device for reading active inequalities, not an isometry.
+At $a_0$ saturated coordinate caps there are $2^{a_0}$ nearest
+same-coset sites including zero. On the octahedral boundary
+add $2^{b_0}$ opposite sites, where $b_0$ coordinates vanish.
+These labels determine the incident cells, also after undoing
+the change of variables.
+
+\paragraph{Sharp range.}
+Since $2R=\sum_i c_i$, all six caps cut disjoint tips exactly for
+\[
+ \max_i c_i<R<\min_{i<j}(c_i+c_j)
+ \quad\Longleftrightarrow\quad
+ |u|^2-2\min_i u_i^2<1/4 .
+\]
+Each axial cap has four sides. Each signed octant contributes
+one hexagon, its three triangular corners cut off. The vertices
+have $|z_i|=c_i$, $|z_j|=R-c_i$ and $z_k=0$, giving 24 vertices
+and 36 edges. At a vertex exactly one signed axial face and
+two signed opposite faces are active. This explicit labeling
+identifies every incidence with that at $u=0$. It extends to
+the entire periodic lift by translation and the coset inversion.
+If a largest cap equals or exceeds $R$, the corresponding axial
+faces lose positive area, so the original structure is lost.
+
+Both the ranked-eight and the incidence inequalities hold for
+$\|u\|_\infty\le1/100$; the latter actually holds throughout
+$\|u\|_\infty<1/(2\sqrt2)$ and this uniform radius is sharp
+by taking two equal offsets and the third zero. The two thresholds
+are different: $u=(1/10,1/10,1/10)$ retains incidence but not
+the original eight before the axes. These are geometric
+thresholds, not claims that every offset is dynamically reached.
+
+\newpage
+\section{A trajectory changing the local peak count}
+
+We now keep the same distorted fast profile, $a=b=1/\sqrt2$,
+and use other data allowed by R-595. The wave vectors of the
+following non-growing disturbance have squared length 8 but
+coordinate cutoff only 2. All are retained for every stated $K$.
+Choose the following witness inputs, not new model parameters:
+\[
+\begin{aligned}
+ \beta&=39/1000,\quad \alpha=\sqrt{1-2\beta^2},
+ &\eta&=1/200,\\
+ s&=\sqrt2[\alpha\cos2\theta_1+
+       \beta(\cos2\theta_2+\cos2\theta_3)],\\
+ w&=\eta V_8\cos2\theta_2\cos2\theta_3 .
+\end{aligned}
+\]
+If the reference real order field is $U$ with $p=|U|^2$, take
+$V_8$ purely imaginary in the order component with imaginary
+part $U/(2p)$, zero in the reservoir. Hence $LV_8=0$.
+This hidden initial component is not a source term.
+
+Let $H_8={\rm diag}(X_8,Y_8)$ be the exact R-593 Hessian and
+$A_8=JH_8$. Write
+\[
+ E=V_8^TH_8 V_8/8,\qquad R_8(\tau)=L e^{A_8\tau}V_8 .
+\]
+The factor $1/8$ comes from the Taylor half and spatial mean
+$1/4$ of the squared product. Section 2 gives
+$p_4 r_0(b-r_0)+E\eta^2=0$. The interval checks below certify
+the small simple root. To avoid relying on an unspecified
+smallness radius for this particular $w$, apply the same divided
+equations directly at $t=0$: the derivative in $r$ is
+$p_4(b-2r_0)\ne0$, and the density and charge block remains
+invertible. Thus the solution exists for small $t$, with
+$t/\delta\to1$ since $Lw=0$. No near equality of energy is used.
+
+Both Hessian blocks are positive definite. Conservation of this
+linearized form and Cauchy-Schwarz give at \emph{all} times
+\[
+ |R_8(\tau)|^2\le 8E\, L H_8^{-1}L^T < 1.02 .
+\]
+This is a uniform-in-time bound on this specific first variation,
+not a bound on nonlinear trajectories for infinite time.
+
+\newpage
+\section{Exact transfer of the curvature change}
+
+Divide the density variation by $2ta e^{g\tau}$. Up to a constant
+the leading profile is
+\[
+\begin{aligned}
+ F&=cX(Y+Z)+dYZ+q(\alpha X^2+\beta Y^2+\beta Z^2)\\
+  &\quad +m(2Y^2-1)(2Z^2-1),\\
+ q&=\frac{\sqrt2[(b-r_0)e^{g_4\tau}+r_0e^{-g_4\tau}]}
+             {a e^{g\tau}},\qquad
+ m=\frac{\eta R_8(\tau)}{2a e^{g\tau}}.
+\end{aligned}
+\]
+Write $h=e^{g_4T}$. The rational enclosures give
+\[
+\begin{array}{c|c@{\qquad}c|c}
+ h &(1.976,1.977)&p_4&(-1295,-1294)\\
+ E&(.07472,.07473)&R_8(T)&(.83951,.83952)\\
+ r_0&(2,2.1)\,10^{-9}&&
+\end{array}
+\]
+Put $q_-=\sqrt2(b-r_0)h/(2a)$ and
+$m_+=\eta\sqrt{1.02}/(2a)$. Then $q_-\le q\le\sqrt2$ and
+$|m|\le m_+$. In particular $q_-\alpha>c$,
+$q_-\beta>2m_+$ and $2\sqrt2\beta+4m_+<c+d$.
+
+The profile is strictly convex in each cosine separately. This
+survives the exact $O_K(t)$ correction by section 2. Hence a
+local maximum must be a corner. At a corner test the three signed
+derivatives $X F_X,Y F_Y,Z F_Z$; these are the negatives of the
+angular Hessian entries. An entry zero excludes a maximum by
+strict coordinate convexity. The two aligned corners are strict
+global peaks by the corner values and symmetry. Corners with
+$Y=-Z$ fail one test. The pair with $Y=Z=-X$ passes the first
+test; the other two share the margin
+\[
+ M=d-c+2q\beta+4m,\quad
+ M(0)\in(-.002064,-.002063),\quad M(T)\in(.002601,.002602).
+\]
+For the exact field these strict endpoint signs persist, and
+the two tests remain identical by interchange of axes 2 and 3.
+The simultaneous half-period translation preserves all inputs.
+Thus \textbf{two strict peaks become four on the same trajectory}.
+An intermediate degenerate critical point is unavoidable.
+We do not count crossings or assert monotonicity.
+
+\newpage
+\section{What changed, and what did not?}
+
+At the secondary pair the leading normalized height deficit
+relative to the primary peaks is $4c>0$. Consequently the two
+highest sites stay the same on this trajectory. Counting all
+local maxima, however, gives at $T$ the periodic lattice with
+orthogonal primitive vectors in period units
+\[
+ v_1=(1/2,0,0),\quad v_2=(0,1/2,1/2),\quad
+ v_3=(0,1/2,-1/2).
+\]
+Indeed the corners with $Y=Z$ give all four cosets modulo
+integer periods. The squared length at integer coefficients
+$i,j,k$ is $(i^2+2j^2+2k^2)/4$. Thus there are two closest
+sites, then four, then eight on a tie straddling rank eight.
+The positive-area neighbors are exactly the six signed primitive
+vectors by independent rounding. The Voronoi box is
+$|x_1|\le1/4$, $|x_2|+|x_3|\le1/2$.
+\[
+\begin{array}{c|rrrrr}
+ &\text{sites/period}&\text{closest}&\text{faces}&\text{edges}&
+ \text{vertices}\\ \hline
+ 0&2&8&14&36&24\\
+ T&4&2&6&12&8
+\end{array}
+\]
+This is a change of the face lattice, not just a small displacement.
+The four-site box has non-simple \emph{site ties} at its vertices
+(eight nearest generators). It is not asserted to retain its
+combinatorics under general displacements. The different counts
+of local peaks at the two times do persist for nearby preparations:
+away from corners any critical point has positive curvature in
+an interior coordinate, and at every rejected corner some angular
+curvature is positive. Apply the compactness test of section 3
+at each endpoint.
+
+\paragraph{Control and interpretation.}
+Removing just $w$ and restoring the levels by the same procedure
+makes $r_0=m=0$. Now $M\le d-c+2\sqrt2\beta<0$ throughout;
+the extra peaks do not appear for small $\delta$. The sign
+change with $w$ is already present in the full first variation.
+The nonlinear theorem transfers it to genuine solutions; it
+does not establish spontaneous production of the hidden wave,
+a generic basin, or persistence beyond $T$.
+
+\newpage
+\section{Could counting only the highest peaks restore universality?}
+
+No. Here is a separate preparation, not a continuation of
+section 7. Keep $w=0$ and put
+\[
+ b/a=4,\quad f=2XY,\quad
+ s=\sqrt2\sum_i\alpha_i\cos 2\theta_i,\qquad
+ (\alpha_1,\alpha_2,\alpha_3)=(3/4,\sqrt{171/400},1/10).
+\]
+These are unit profiles. In fact this fast profile maximizes both
+\emph{leading} R-595 comparisons conditional on this slow wave.
+To see it, use R-595 sections 4-5 and denote the amplitude norm
+of the fast $12$-plane by $z$. Its complement has power $1-z^2$.
+The cubic moment is at most $3z(1-z^2)$ by the tensor bound and
+arithmetic-geometric mean. Relative to $2XY$ the mixed moment
+loses at least $(\alpha_2-\alpha_3)(1-z^2)/\sqrt2$. Thus for
+$X'$ denoting either total or matched excess score, the difference
+from the proposed leading score, divided by $a^3$, is at most
+\[
+ (1-z^2)\left[3 A_{X'} z-
+        \frac{4 B_{X'}}{\sqrt2}(\alpha_2-\alpha_3)\right]\le0
+\]
+by the positive intervals in R-595. This is not an exact
+finite-amplitude optimizer claim.
+
+The leading spatial field after division by $2ta e^{g\tau}$ is
+\[
+ XY + 4\sqrt2 e^{(g_4-g)\tau}\sum_i\alpha_i X_i^2
+ \quad\text{up to a constant},\qquad (X_i)=(X,Y,Z).
+\]
+It is strictly convex in each coordinate. All eight corners
+are strict local peaks by $4\sqrt2 h\alpha_2>1$ and
+$\alpha_3>0$. The four with $XY=1$ are highest. Simultaneous
+half-period shift of axes 1 and 2, and independent half-period
+shift of axis 3, preserve the exact data by chart equivariance.
+Thus the four highest sites remain exactly tied after the
+nonlinear correction. The full local lift is simple cubic;
+the global-only lift has the section 8 box with axes permuted.
+Neither is the two-site pattern. This example need not arise
+from evolution of initially body-centered sites.
+
+\newpage
+\section{Devil's-advocate review and evidence}
+
+\textbf{Sites imposed?} The extrema were extracted from the
+actual order density using strict margins and symmetry, not
+from the location of selected Fourier coefficients. The Voronoi
+rule itself is an explicit diagnostic, not an added force law.
+\textbf{Missing images?} The same-coset cube and nearest
+opposite-site formula exhaust the infinite periodic lift.
+A tie at an edge does not make two sites face neighbors.
+\textbf{A truncation artifact?} Every named input fits $K=2$.
+The small-amplitude remainder bounds can depend on each fixed
+cutoff. No cutoff-removal or long-time claim follows.
+
+The primary replay uses the pinned R-593 block formulas and
+R-595 exponential enclosures (outward rational arithmetic).
+It checks both principal-minor tests, the conserved-form bound,
+the restoration root, the endpoint margins, face labels and
+the section 9 comparison. The secondary calculation uses
+92-digit scalar energy differentiation, a full matrix exponential,
+and angular differentiation, not the cosine margin formula.
+An independent rational triple-plane enumeration reconstructs
+the centered, shifted and four-site cells. Finite examples check
+the geometry; the analytic inequalities establish the neighborhoods.
+Lean verifies nine algebraic identities only, not the complete
+analytic or geometric proof. External review is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-596 (C6-SPACETIME-SIGNATURE); T-055-GEO-005.
+Precise statement: sections 3-5 local persistence and metric
+  splitting; sections 6-8 same-solution change; section 9
+  separate highest-site example.
+Scope: side 16, three dimensions, Q = 11008/27, H/V = E_h,
+  each fixed K >= 2, K/2K, small RMS, 0 <= tau <= log(2)/g2.
+Dependencies: R-593, R-594, R-595, original P1 and EXCH.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/geo005_topology.py
+Expected output: GEO005: PASS (76 checks; partial Lean
+  not rerun unless the Lean cache is supplied).
+Falsification gate: incorrect Hessian, failed restoration,
+  wrong sign, missing maxima, image or face label.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no physical cell or foam selection,
+  Pre-A, spacetime, gravity, QFT or continuum conclusion.
+Next required action: only with a declared persistence
+  criterion, test prominence of the new peaks over time.
+\end{verbatim}

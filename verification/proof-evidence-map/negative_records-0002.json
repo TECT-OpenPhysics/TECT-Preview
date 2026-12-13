@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-full-gibbs-half-modular-local-separating-class",
+      "branch": "build a nontrivial bounded finite-support separating class whose two full-Gibbs half-modular endpoint conjugates are bounded",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-r-167-v1-4-closes-the-fixed-beta-canonical-os-m"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "consequence": "Do not require a nontrivial finite-support separating class with both full-Gibbs half-strip endpoints bounded. Global finite-volume spectral analytic elements, direct `D,delta D` convergence, nonlocal or state-weighted classes and the existence of a weaker thermodynamic dynamics remain open. Finite oscillator truncations are not counterexamples to this CCR theorem because their commutator has the top-state defect `i hbar(I-NP_top)`.",
+        "evidence": "Compact spectral compression, three-lines and Cauchy first give `[H,A]` bounded with norm at most `2M/beta`. Choose an extreme site `x` of the support and its outward collar neighbor `y`. Translating `q_y` by `Rv` changes the bounded commutator by exactly `-cR[v.q_x,A]`; division by `R` gives `[q_x,A]=0`. Boosting `p_x` by `hbar Rv` changes it by `(hbar R/chi)[v.p_x,A]`, so `[p_x,A]=0`. One-site Schrodinger irreducibility removes `x`, and finite induction makes `A` scalar. The one-bond witness `exp(-sc q_x.q_y)exp(-ia p_x/hbar)exp(+sc q_x.q_y)` carries the unbounded factor `exp(-sca q_y)` whenever `sca!=0`.",
+        "failure_mode": "Seek a nontrivial bounded finite-support local star-class for which both full interacting Gibbs half-modular endpoint conjugates `exp(+beta H/2)A exp(-beta H/2)` and `exp(-beta H/2)A exp(+beta H/2)` have bounded closures, and use that class as a separating local multiplier core."
+      },
+      "detail_title": "bounded half-strip local observables are scalar",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "strip analyticity first makes `[H,A]` bounded; configuration translations and momentum boosts at an extreme support site then force `[q_x,A]=[p_x,A]=0`, and sitewise irreducibility makes `A` scalar. Retain direct `D,delta D`, nonlocal spectral analytic, state-weighted or weaker topology routes",
+      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FULL-GIBBS-HALF-MODULAR-LOCAL-SEPARATING-CLASS"
+    },
+    {
       "anchor": "ng-2026-08-10-pre-a-st8-q3lock-fourier-second-moment-uniform-norm-lr-cutoff",
       "branch": "obtain a cutoff-uniform operator-norm Lieb--Robinson speed for the exact Q3LOCK quartic by applying the bounded-Weyl theorem to Fourier--Stieltjes cutoffs that agree on expanding balls",
       "claim_ref_basis": {
@@ -2165,28 +2185,6 @@
       "kind": "audit",
       "summary": "R-142 requires the Schur-completed coefficient `c0=a-b^2/c=3/(250P)`; the corrected fibre stays positive rank four, so the opposite tensor inertias are unchanged",
       "tag": "AUDIT-2026-08-02-A13-R144-FIBRE-SCHUR-COEFFICIENT-CORRECTION"
-    },
-    {
-      "anchor": "audit-2026-08-02-a13-r142-q567-physical-output-factor-two",
-      "branch": "use the R-142 integer collision `(17,33,65)` as a `q=5,6,7` common-output witness",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "The old collision remains valid only as a non-dyadic `q=6,7,8` arithmetic witness. Its `q=5,6,7` label and half-output statement, including the corresponding clause of `EXP-000583`, are superseded by R-143. This correction does not affect R-142's innovation compression, shared-probe trace construction, SU(2) fibre block, family-lock covariance split, coefficient-exact scalar-chart positivity, or the C8/C10 negative-band sign theorem, all of which are independent of the mislabeled collision. No tier or A13 gate changes.",
-        "evidence": "Direct integer and sharp-shell recomputation in R-143 gives `2nN=4229940`, root shells `(17,16,15)`, output shell `23`, and gaps `(6,7,8)`. Both the primary and non-importing independent R-143 certificates assert the factor two, harmonic membership, and shell gaps. They also certify the replacement dyadic family `(n,N)=((10,4M),(20,2M),(40,M))`, whose common physical output is `80M`, whose gaps are exactly `(5,6,7)`, and whose three rational coefficients have the same negative parity sign.",
-        "failure_mode": "R-142 used harmonics `(17,33,65)` and carriers `(124410,64090,32538)` as a coherent `q=5,6,7` witness, reporting common output `2114970`. Under R-142's own convention, the physical cosine output is `2nN`, not `nN`, and moved-layer membership is `2^(q-2)<n<=2^(q-1)`."
-      },
-      "detail_title": "R-142 coherence fixture used a half-output and the wrong moved layers",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "audit",
-      "summary": "the displayed `2114970` is `nN`, while the physical mode is `2nN=4229940`; sharp shell membership gives gaps `(6,7,8)`, so the witness is superseded only in its q567 label and replaced by the dyadic same-sign family `(10,20,40)` with carriers `(4M,2M,M)`",
-      "tag": "AUDIT-2026-08-02-A13-R142-Q567-PHYSICAL-OUTPUT-FACTOR-TWO"
     }
   ],
   "kind": "negative_records",
