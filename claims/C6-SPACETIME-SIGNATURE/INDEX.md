@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  45 proof units  ·  tier span T1
+## (all notes)/  ·  46 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@
 | `exchange-observable-state` | v1.0 | T1* | Phase-sensitive norm-charge exchange is exact; phase-blind universal population closure fails. Physical bridge HOLD. | ANALYTIC, EXACT, EXECUTED, CONDITIONAL, INHER… | One calibrated full-law/state/instrument packet or precise error. No repeat source analog… |
 | `fixed-charge-sector` | v1.0 | T1* | fixed-Q mixed minimum set is stable; | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | a physical state/observable packet |
 | `internal-exchange` | v1.0 | T1* | complete regulated charge-transfer flow; | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | physical input, or a precise |
+| `joint-mask` | v1.0 | T1* | joint quadratic bound on the R-586 mask for R-585 paths, with length gain and fixed finite volume. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | isolate the remaining difference terms. |
 | `labelled-finite-dynamics` | v1.0 | T1 | Five finite operator identities for pinned v2. | ANALYTIC, EXACT, EXECUTED; partial Lean. | Separate fixed comparison-map admission. |
 | `matched-reservoir-linear` | v1.0 | T1* | native order spectra classified; | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | new justified state/law input or exact error; |
 | `mixed-charge-floor` | v1.0 | T1* | uniform product floor on a low-energy sublevel. | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | no automatic successor. |

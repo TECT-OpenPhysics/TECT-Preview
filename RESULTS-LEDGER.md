@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-588](#r-588) | Joint mixed Class-II variation | R-585 paths, R-586 mask, R-587 product: cutoff-independent quadratic L2 bound with interval-length gain. Not uniqueness. |
 | [R-587](#r-587) | Actual mixed Class-II profile variation | R-585 regularity suffices for cutoff-independent variation on the R-586 mask. No separated midpoint quadratic L2 bound; joint quadratic control open. |
 | [R-586](#r-586) | Free mixed Class-II endpoint | Three-projection estimate on the EXCH-016 mask, fixed volume and finite time; uniform H2 x L2 x L2, no nonlinear uniqueness. |
 | [R-585](#r-585) | Original Class-II variation in the EXCH weak limit | For R-584 common projected data, a common subsequence gives the original Class-II variation in C(time; H^{-1}) and the coupled weak equations without a defect. No uniqueness or energy equality. |
@@ -20821,6 +20822,17 @@ also excludes a separated midpoint quadratic estimate on subintervals
 using actual translated paths. See the [certificate](strategy/physical-candidates/TECT-EXCH-017-result-v1.json)
 for assumptions and replay. The joint quadratic estimate and uniqueness
 remain open. C6 T1 and T-054 are unchanged.
+
+### R-588 -- Joint quadratic variation on the mixed mask
+
+With the R-587 conventions, |V| <= C_B |I| sup_I d_0^2 on the
+full R-586 mixed mask for R-585 paths or the original same-cutoff
+flows. This resolves the joint question left by R-587, not the
+separated obstruction. The [proof](claims/C6-SPACETIME-SIGNATURE/notes/joint-mask-261213-v1.0.tex.txt)
+uses marked incidences, crossed summation and integer normal
+control through vanishing radius ratios. See the
+[certificate](strategy/physical-candidates/TECT-EXCH-018B-result-v1.json) for scope and replay.
+No full Hessian, uniqueness, C6 tier or T-054 gate change.
 
 ## Notes on status
 

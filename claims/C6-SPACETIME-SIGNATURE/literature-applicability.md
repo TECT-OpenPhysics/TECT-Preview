@@ -454,3 +454,20 @@ or legacy input. NOT ESTABLISHED uniformly as the small-to-output
 squared-radius ratio tends to zero. Independent algebra reconstruction
 and hostile review covered the compact regime only. No PDE uniqueness
 or claim upgrade.
+
+### EXCH-018B: joint variation through vanishing radius ratios
+
+R-587 sections 1 and 3: preserve the product and joint passage.
+EXCH-018: SATISFIED only on each fixed comparable submask, never
+summed over degenerating ratios. Tidor and Yu, arXiv:2407.20221v3,
+https://arxiv.org/pdf/2407.20221v3, Theorems 1.3, 2.1, 5.2
+and Lemma 2.4: SATISFIED for the underlying bounded-complexity
+semialgebraic pair graphs on finite tagged point sets in R^3.
+Geometric cell tests use only bounded-degree inequalities. A
+selected exceptional vertex set need not be definable. The missing
+amplitude support is not a graph input. Arbitrary marked edges
+are NOT covered directly by Theorem 5.2: R-588 section 2 derives
+the variant from the partitions and crossing estimates used on
+pp. 16-18. The rectangle exclusions and uniform direction sum
+are proved locally, not imported. No external PDE theorem,
+source identification or uniqueness claim is inferred.

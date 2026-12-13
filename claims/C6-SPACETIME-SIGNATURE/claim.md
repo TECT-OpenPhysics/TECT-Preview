@@ -430,3 +430,15 @@ distinct data. The combined quadratic bound remains open. See the
 [certificate](../../strategy/physical-candidates/TECT-EXCH-017-result-v1.json) and
 [proof](notes/profile-variation-261213-v1.0.tex.txt). Neither weak
 uniqueness nor its failure follows. No C6 tier or T-054 gate change.
+
+### R-588: joint variation on the full mixed mask
+
+For the same R-585 paths or same-cutoff flows, the joint R-587
+variation costs at most C_B times interval length times the
+squared supremum of d_0. This resolves the joint estimate left
+open above, including arbitrarily small input/output ratios on
+the R-586 mask. It does not estimate the slots separately.
+See the [proof](notes/joint-mask-261213-v1.0.tex.txt) and
+[certificate](../../strategy/physical-candidates/TECT-EXCH-018B-result-v1.json). This is a fixed-volume
+mixed Taylor diagnostic, not a full nonlinear Hessian estimate
+or a uniqueness proof. C6 T1 and T-054 remain unchanged.

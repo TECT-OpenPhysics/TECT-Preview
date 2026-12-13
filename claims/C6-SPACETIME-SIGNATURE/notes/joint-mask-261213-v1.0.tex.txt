@@ -1,0 +1,936 @@
+% Title: Joint Class-II variation on the full mixed mask
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-588; auxiliary estimate, not weak uniqueness
+
+\section{Purpose and scope}
+
+Keep R-585 and R-587: full vector weak paths obtained there, or
+two original flows at the same rectangular cutoffs $K,2K$ on the
+side-16 periodic three-torus. Use volume-normalized norms, canonical
+dimensionless time on a fixed finite window, the original coefficients
+and positive floors. No time change, regularity increase or scalar
+invariant subspace is assumed. This is only the R-586 mixed scalar
+Taylor diagnostic at fixed $A>0$. Let $Z,W$ be the first-component
+midpoint and difference after undoing the free kinetic rotation,
+$d_0$ the sum of the order and reservoir $L^2$ differences,
+$B$ a common order $H^2$ and reservoir $L^4$ bound.
+For $j+k=m$ put $a=|j|^2\le b=|k|^2,c=|m|^2,R=1+c$,
+$P(u)=u^2-\gamma u$, $E=P(a)+P(b)-P(c)$, with the exact R-586
+shift and factor $\lambda$. Keep
+\[
+ a>R^{3/4},\qquad |E|<R^{5/12},\qquad
+ M=AF(A^2)(a+b)+A^3F'(A^2)(c-j\cdot k).
+\]
+
+\begin{theorem}
+On this mask including the exchanged order, the joint variation on
+$I=[s_0,t]$ satisfies
+\[
+ |V|\lesssim_B |I|\sup_I d_0^2
+\]
+independently of cutoff. Constants may depend on the fixed model,
+window and Taylor base.
+\end{theorem}
+
+Indeed write $Q_r=Z_m(r)\overline{W_j(r)W_k(r)}$ per triple.
+By R-587, integrating the \emph{whole} derivative by parts gives
+\[
+ V=\sum M\int_{s_0}^t e^{i\lambda E r}(Q_r-Q_{s_0})\,dr .
+\]
+No separate derivative estimate is used. It suffices to bound the
+positive spatial sum with factors $f_j,g_k,U_m$ by a constant
+times their three $\ell^2$ norms: take $f=g=|W|$, $U_m=R|Z_m|$
+and use $|M|\lesssim_A R$. This also justifies absolute convergence
+on the right. The derivative-side passage is R-587 section 3.
+
+\newpage
+\section{Incidences with marked edges}
+
+On a block $N^2\le c<2N^2$ enlarge the tolerance to
+$D=C_0 N^{5/6}$ with fixed $C_0$ large enough. Bounded blocks
+are harmless. Here $b\asymp N^2$ and $d=c-b\asymp a^2/N^2$
+since $d(b+c-\gamma)=P(a)-E$. We use three pair graphs. Each
+pair determines the third mode; test the displayed restrictions
+with enlarged tolerance but \emph{not} the third amplitude support.
+These are bounded-degree semialgebraic graphs on finite tagged sets
+in dimension three. Extra block restrictions below are also of
+bounded degree or restrictions of the vertex sets.
+
+We need the following modification of Tidor and Yu,
+\emph{Multilevel polynomial partitioning and semialgebraic hypergraphs},
+\url{https://arxiv.org/pdf/2407.20221v3}, Theorems 1.3, 2.1, 5.2
+and Lemma 2.4. Write $p,q$ for the side sizes. Mark arbitrary edges.
+Suppose that in any complete rectangle with at least $u$ rows, at
+most $u$ columns meet a mark \emph{in that rectangle}. For fixed $u$
+the number of marks is
+\[
+ O((pq)^{3/4}+p+q).
+\]
+The ordinary forbidden rectangle case is included by increasing $u$.
+
+Here are details so no definability of the marks is needed.
+Theorem 1.3 with error $e$ gives $O(e^{-3})$ parts per side,
+with nonhomogeneous products of total size $\le epq$.
+For $e=C_1 q^{-1/3}$, in each column part collect all row parts
+complete to it. If fewer than $u$ rows, charge at most $u$ times
+the part size. Otherwise retain at most $u$ active columns for
+recursion. Their total is $\le q/2$ by choice of $C_1$.
+This proves $O(pq^{2/3}+q)$ by geometric summation. With
+$e=C_1p^{-1/3}$ instead recurse on the union of row parts smaller
+than $u$, charging larger parts against their union of complete
+columns at cost $u$ per row. This gives $O(p^{2/3}q+p)$.
+If the error parameter would be large, use the trivial count.
+
+For $A_0=p^{3/8}q^{-1/8}\ge1$, apply the row partition of
+Theorem 2.1 as in the proof of Theorem 5.2, pp.~16--18.
+For its $O(A_0^3)$ cells write $p_i$ for row counts and $q_i$
+for numbers of crossing columns. The crossing estimates there
+(Lemma 2.4 per defining polynomial and the cell occupancy bound)
+give $\sum q_i\lesssim q A_0^2$ and
+$\sum p_i q_i\lesssim pq/A_0$. Apply our first asymmetric
+bound on each crossing graph and use
+$\sum p_i q_i^{2/3}\le p^{1/3}(\sum p_i q_i)^{2/3}$.
+Complete columns cost $up$ except for cells with fewer than $u$
+rows; on their union use the second asymmetric bound, costing
+$O(A_0^2q+p)$. These costs give the assertion. For $A_0<1$ the
+first asymmetric estimate suffices.
+
+As in EXCH-018 (the fixed-ratio proof in the strategy record),
+if these estimates apply on all three projections of some triples,
+their positive sum costs a constant. In fact, sort the amplitudes
+by decreasing magnitude in blocks of ranks $2^i$ through $2^{i+1}-1$.
+For ordered block sizes $2^i\le2^j\le2^k$, count the two smallest
+roles. Dividing by $2^{(i+j+k)/2}$ costs at most a constant times
+\[
+ 2^{-(k-j)/2}(2^{-(j-i)/4}+2^{-i/2}).
+\]
+The block maxima times square roots of sizes have bounded square sums
+by the preceding blocks. Use Cauchy at fixed rank gaps for the first
+kernel; sum in $i$ then use Cauchy at fixed $k-j$ for the second.
+
+\newpage
+\section{The two geometric inputs}
+
+We prove in the second half of this note the following assertions,
+with constants independent of the block:
+\begin{enumerate}
+\item The high pair $(k,m)$ admits no arbitrarily large complete
+squares.
+\item For either low--high pair $(j,k)$ or $(j,m)$, there are
+no arbitrarily large complete squares whose high side contains
+no four collinear points.
+\end{enumerate}
+Here a square means a complete rectangle of equal side counts.
+Thus in a rectangle with sufficiently many low rows, the high
+columns lie on boundedly many lines: take a maximal subset with
+no four collinear. Every other point is on a line through two
+selected points. Singletons can be covered separately.
+
+\section{Rich directions and local blocks}
+
+Call a triple a pivot if for some primitive integer $h$, length
+$L$, all three nonconstant coefficients of
+$E(j,k+th)$ have absolute value $\le C_2 D$. Here $m$ shifts by
+the same $th$. The constant is absolute and fixed sufficiently large.
+On any high line with at least four integer points of a rectangle
+one may find a common pivot for every low row. For any four
+primitive integer parameters $t_i$ choose $i$ maximizing the
+barycentric weight $w_i=1/\prod_{l\ne i}|t_i-t_l|$. For $j\ne i$
+the Lagrange basis polynomial at $j$ has derivative of magnitude
+$w_j/(w_i|t_i-t_j|)\le1$ at $t_i$. Expand the two remaining
+linear factors there: the higher coefficients are bounded as
+well since all gaps are at least one. For the basis at $i$
+expand all three factors. Interpolating each row gives the same
+pivot point for every row. Hence at most three points on a line
+are not common pivots. This works
+also starting from the output line. Thus the nonpivots satisfy
+the marked incidence hypothesis on both low--high projections
+and already have the required spatial estimate.
+
+By EXCH-018 we can restrict to $s=|j|/N$ below a sufficiently
+small fixed constant. Use $s\gtrsim N^{-1/4}$.
+Put $g=j\cdot h$, $K_0=k\cdot h$. The three coefficients are
+\[
+ -4(dK_0+g(c-\gamma/2)),\quad -2dL^2-8gK_0-4g^2,\quad -4gL^2 .
+\]
+They imply, after orienting $g>0$,
+\[
+ |g|/L\asymp d/N\asymp Ns^4,\qquad
+ L\lesssim L_*:=N^{-1/18}s^{-4/3},\qquad s\lesssim N^{-1/24}.
+\]
+Indeed the first equation gives $|g|\lesssim dL/N$.
+Substitution in the second gives
+$d^2 L^2=(4c-2\gamma-2d)g^2+O(dD)$,
+and $D/d\lesssim N^{-1/6}$. Now use the cubic coefficient.
+
+Partition $s$ into bands of ratio at most $N^\nu$, $\nu=1/2000$,
+cut also at $N^{-3/20}$. The number is bounded independently of $N$.
+Let $S$ be the upper band edge. Split $k,m$ into cubes of side
+$NS$ and squared-radius intervals of length $N^2 S^4$.
+Each high cell meets boundedly many opposite cells by addition
+and the bound on $d$. Cauchy thus permits local estimates with
+global low norm. The same is true of the final sum over $N$
+by high-frequency overlap.
+
+\newpage
+\section{Few directions: crossed summation}
+
+For fixed $j$ in this local block take all possible pivot directions
+over all its permitted $k,m$, regardless of amplitude support.
+First suppose their number is bounded. By Cauchy in $m$ we need to
+bound the squared norm of the output convolution of $f,g$ (here
+$g_k$ denotes the second amplitude). Pair triples
+$j+k=j'+k'=m$, and use twice the product bounded by
+$|f_j g_{k'}|^2+|f_{j'}g_k|^2$. For fixed $j,k'$ and one
+pivot direction for the first triple we show there are only
+boundedly many outputs.
+
+In fact with $b'=|k'|^2,a'=|m-k'|^2$,
+\[
+ c=P(a)/(2d)+(d+\gamma)/2+O(D/d),\quad
+ j\cdot k=(d-a)/2,\quad
+ h\cdot k=-gP(a)/(2d^2)-g/2+O(D/d+|g|D/d^2).
+\]
+The last sign of $g/2$ follows from using $c-\gamma/2$.
+For distinct integers $d$ on two such triples,
+$|\Delta c|\asymp N^2|\Delta d|/d$ by subtraction ($d$ values
+are comparable). The unit directions of $j,h$ are nearly
+orthogonal, and the projections of $k$ onto them have magnitudes
+$O(Ns)$ and $(1/2+o(1))|k|$ respectively by the pivot equations.
+Split by the sign of the remaining normal coordinate. Subtracting
+these projection identities gives
+\[
+ |\Delta k|\lesssim N|\Delta d|/d+D/(dL)
+ \lesssim |\Delta c|/N
+\]
+on each sign: use the squared length $c-d$ for the normal
+coordinate which is bounded away from zero in units of $N$.
+But $|\Delta a'|\lesssim NS|\Delta k|$, and hence
+$|\Delta P(a')|\lesssim S^3N^2|\Delta c|$ contradicts
+$P(c)=P(b')+P(a')+O(D)$. Equal $d$ fixes the integer $c$,
+then $b,a'$ by spacing. The two planes for $m$ with normals $j,k'$
+are independent since $k'=k+j-j'$ and $S=o(1)$. Intersect with
+the sphere to get at most two choices. This proves the crossed
+estimate for all lows with a bounded direction count.
+
+\section{Many directions force an exceptional low input}
+
+For the other lows split $L$ into bands of ratio $N^\nu$, again
+boundedly many. Write $L$ for the lower endpoint within a band.
+Let $b_0\asymp N^2$ be the reference square of the input cell,
+$\ell=a^2/(4b_0^{3/2})$ and $\tau=N^{-7/12}s^{-2}$.
+The pivot equations imply with hats denoting unit directions
+\[
+ j\cdot\widehat h=\ell(1+O(e)),\quad
+ \widehat y\cdot\widehat h=-1/2+O(e),\quad
+ e=S^4+\tau^2/L^2 ,
+\]
+where $y$ can be $k$ or $m$. Indeed $d=a^2/(2b_0)(1+O(S^4))$,
+$D/d=O(\tau^2)$, and the shift from $k$ to $m$ in the projection
+uses $g/L$, not $|j|$. Constants in these estimates are uniform.
+
+\newpage
+Around the axis $j$ these unit directions lie in two angular
+caps of width $O(S+e)$, using a common high cell center:
+the two unit projection axes are nearly orthogonal and the
+remaining component has magnitude bounded below.
+Three in one cap have integer determinant bounded by
+\[
+ O\left(N^{3\nu}L^3s^3((S+e)^3+e(S+e))\right)=o(1).
+\]
+To see the cubic width, subtract one direction from the other
+two. In the transverse circle the tangent differences are
+$O(S+e)$, radial ones $O((S+e)^2+s^6 e)$, while axial differences
+are $O(s^3e)$. For the exponent check use $L\lesssim L_*$,
+$s\gtrsim N^{-1/4}$, $S\le N^\nu s$, and expand the powers
+before using $L\ge1$ for negative powers. Thus the directions
+in a cap with many representatives share a plane with primitive
+integer normal $n$.
+
+Take two distinct representatives on the same monotone half
+of the cosine with respect to the projection of $j$ into this
+plane. Such a pair exists for more than four representatives;
+the cosines are positive. Their relative difference is $O(e)$.
+Hence their separation is $O(\sqrt e)$, and the sine of the
+larger angle to the projection is $O(e N^{2\nu}L^2)$ by
+the lower bound $1/(N^{2\nu}L^2)$ on the sine of their separation.
+These follow by the cosine difference formula. Put
+\[
+ F_0=\sqrt e+N^{2\nu}L^2 e,\qquad
+ M_n=|n|\lesssim N^{2\nu}L^2\sqrt e .
+\]
+In the upper bands $s\ge N^{-3/20}$ the latter bound is $o(1)$,
+a contradiction. In the remaining bands $F_0=o(1)$, and
+\[
+ |\operatorname{proj}_{n^\perp}j|=\ell(1+O(F_0^2)),\qquad
+ \angle(j,n)=O(s^3)
+\]
+after orienting $n$ toward $j$. Keep one such pair and normal per
+exceptional low. All decisions here are on low vertices, not a
+modification of the model or a support assumption.
+
+\section{Why exceptional lows cannot make large rectangles}
+
+Within our local block use the low--high pair graphs restricted
+to exceptional lows. We show that even four collinear high points
+have boundedly many common exceptional lows. Choose a common
+pivot $y$ among the four as in section 4, with primitive direction
+$h_0$ of length $L_0$ and $\widehat y\cdot\widehat h_0<0$.
+This works for either high role, whether or not the missing
+high vector lies in its amplitude support or cell: impose both
+high cell conditions on the graph, as fixed geometric tests.
+We have $n\cdot h_0=0$ since its magnitude is
+$O(M_n L_0 s^3)=o(1)$. Thus $\widehat h_0$ differs from the
+direction of the projected $j$ by
+$O(F_0+\tau/L_0)$, by its cosine and the pivot formula.
+
+\newpage
+Compare $\widehat h_0$ to one of the two distinct witnesses
+not parallel to it. They are $o(1)$ apart. On the unit circle in
+$n^\perp$, projection onto $\widehat y$ has derivative bounded
+away from zero there since $\widehat y\cdot\widehat n=O(s)$
+and the projection is near $-1/2$. Using the common cube gives
+\[
+ M_n\lesssim N^\nu L L_0
+ (S+\tau^2/L^2+\tau^2/L_0^2).
+\]
+Indeed the cross product is a nonzero integer multiple of $n$.
+Combining with the previous bound yields
+$S M_n^2/L_0=o(1)$. For clarity, when $L_0\ge L$ use the
+previous bound alone. When $L_0<L$, combine the $S$ term with
+the previous bound by geometric mean and keep the other terms.
+In either case the cost is bounded up to $O(N^{7\nu})$ by
+\[
+ s^4 L_*^3+s^2 L_*^2\tau+s L_*\tau^2+s L_*^2\tau^4 .
+\]
+For $s=N^{-v}$, $3/20\le v\le1/4$, each power of $N$ before
+the slack is at most $-1/36$. As $n$ lies perpendicular to $h_0$
+and almost perpendicular to $y$ within $O(S)$, two such normals
+would have cross product $o(L_0)$, yet if independent this is a
+nonzero integer multiple of $h_0$. Only one unoriented normal occurs.
+
+Fix its sign, put $r=|j|$, and write $d=2y\cdot j+\sigma r^2$,
+$\sigma=1$ for $y=k$ and $-1$ for $y=m$. We have
+$j=r(1+O(s^6))\widehat n+
+\ell(\widehat h_0+O(F_0+\tau/L_0))$.
+Consequently
+\[
+ \sigma r+2y\cdot\widehat n+
+ 2\ell\, y\cdot\widehat h_0/r-r^3/(2b_0)
+ =O(Ns^3(F_0+\tau/L_0+S^4+s^4)).
+\]
+The left side as a function of $r$ has derivative $\sigma+O(s^2)$.
+For two choices, with $s$ the larger ratio, the relative spread
+of $r$ is thus $O(s^2(F_0+\tau/L_0+S^4+s^4))$, using the larger
+error factor. Since $j\cdot h_0=L_0\ell(1+O(S^4+\tau^2/L_0^2))$,
+its spread is $o(1)$. Indeed it costs at most a constant times
+$N^{12\nu}$ times
+\[
+ L_* Ns^4\{s^2(s^2+\tau+L_*^2s^4+\tau^2)+s^4\}
+ + Ns^4\tau^2 .
+\]
+All powers before the slack are at most $-7/180$ on this band.
+In these estimates one may use common upper bounds
+$F_0\lesssim N^{6\nu}(s^2+\tau+L_*^2s^4+\tau^2)$ and
+$L_0\lesssim N^{4\nu/3}L_*$ across the band.
+
+Thus the integer $g_0=j\cdot h_0$ is fixed. The first pivot
+equation reads
+$d(y\cdot h_0+\sigma g_0)+g_0(|y|^2-\gamma/2)=O(D)$.
+The coefficient of $d$ is comparable in magnitude to $NL_0$.
+Hence $d$ is fixed by integrality, and then $a$ by phase spacing.
+The two independent planes for $j$ and its sphere give at most
+two possibilities per sign.
+
+By the second geometric input, exceptional low--high graphs
+therefore exclude large complete squares; the high--high graph
+does too by the first input. Apply section 2 to their actual
+triples. Together with nonpivots and the crossed estimate this
+finishes the analytic reduction.
+
+\newpage
+\section{Rectangle geometry: conventions and separation}
+
+We supply both geometric inputs. The fixed-ratio proof
+(EXCH-018, EXP-001867, \texttt{TECT-EXCH-018-compact-proof-v1.md})
+is used for comparable radii and its divided-difference conventions.
+No uniform limit in its ratio parameter is taken. Suppose rectangles
+with both counts unbounded exist, with no four collinear high points
+in the low--high case. Write $C=N^2$, so $D\asymp C^{5/12}$.
+Use $x,y,x+y$ as the two chosen vectors and missing vector;
+for two inputs take $x=j,y=k$, otherwise negate the chosen input
+and use the output for $y$. Then
+\[
+ |\epsilon P(|x|^2)+P(|y|^2)-P(|x+y|^2)|\le D,\qquad
+ \epsilon=1\ \hbox{or}\ -1
+\]
+in these two cases respectively. The low--high case always has
+$x$ low. In high--high the missing vector is low. Neither chosen
+side has four collinear points: for a varying low use the fixed
+high argument of EXCH-018, and in high--high the same argument
+applies to both. In detail, fixed output gives strict convexity
+of the sum along a unit line (second derivative $\gtrsim C$).
+Otherwise the difference has cubic coefficient $4h\cdot v$ up
+to sign for unit line direction $h$ and fixed high $v$, forced
+to be $O(D)$ by third differences. The quadratic coefficient
+then has magnitude comparable to $C$, since the two squares
+differ by order $C$ and the cross errors cost $O(D\sqrt C)$.
+This contradicts the second differences. Four equal squared
+radii would force the opposite side onto a line by spacing of
+the missing square and two independent differences. Thin to
+distinct squared radii. The affine spans each have dimension
+at least two.
+
+We first dispose of widely separated low scales, to avoid a
+logarithmic number of blocks. All limiting selections below are
+along a putative sequence of growing rectangles. We can keep any
+fixed number of nodes with successive scale ratios tending to
+infinity if no fixed-factor band has unbounded occupancy: greedily
+skip successively larger fixed factors and diagonalize. Conversely
+in a populated fixed-factor band we can pass to a relative cluster
+by finite subdivisions. In a high--high rectangle complete the
+missing square:
+\[
+ (|x+y|^2-\gamma/2)^2=S_i+t_j+O(D).
+\]
+Here row and column are the two signed $P$ values plus constants.
+Distribute the minimum sum equally after removing separate
+minima. Take the upper half of the larger-median side and lower
+half of the other, interchanging sides if needed (keep the
+signs attached to their original summands). Then
+$S_i\ge\max t_j\ge0$ and the low square is comparable to
+$\sqrt{S_i}$. In the low--high case simply use the low row square.
+
+\newpage
+\section{Widely separated low squares}
+
+First let $H_i=|x_i+y_0|^2$ be the missing low squares in
+high--high. Select sufficiently many increasing separated rows,
+so $H_i=o(C)$, discarding the largest if needed.
+Discard the first as well so all column shifts $t_j-t_0$
+are $o(H_i^2)$ uniformly. For any base column, shifts between
+distinct columns have magnitude $\gtrsim C$. The notation $H_i$
+can be rebased, changing it by relative $o(1)$.
+
+We cannot have rank at most one for the matrix of mixed
+differences of the missing integer squares on many such rows
+and columns. Indeed these differences are twice dot products
+of the two difference spans, so both spans must then be planes
+and rank exactly one. Choose $y_1-y_0$ nonorthogonal to the row
+plane. With $m_i=x_i+y_0$ and $t=t_1-t_0$,
+\[
+ U_i=2(|x_i+y_1|^2-H_i)/t=(1+o(1))/H_i .
+\]
+The projection of $m_i$ on the direction of $y_1-y_0$ projected
+into the row plane is affine in $U_i$, since the normal component
+of $m_i$ is constant. Interpolating from the first two rows
+bounds this projection by $O(\sqrt{H_2})$ on later rows, with
+no condition number loss. The remaining coordinate in the
+plane is $\pm\sqrt{H_i}(1+o(1))$. But
+$2y_0\cdot m_i=H_i+O(H_i^2/C)$ by the high square difference.
+The four columns with powers $0,-1,1/2,1$ must be dependent,
+impossible: on four successively separated rows one determinant
+permutation dominates all others in absolute magnitude.
+
+For general rank, reserve later rows beyond the largest square
+$H_*$ of a first group of at least eight. We may choose three
+columns with all mutual shifts $\gtrsim H_*^{4/3}$. Otherwise
+a growing column block has width $w=o(H_*^{4/3})$ (take two
+separated interquantile gaps and pass to a subsequence).
+On later rows the mixed two-minors there are
+\[
+ O(w^3/H_*^4+Dw/H_*^2+(D/H_*)^2)=o(1).
+\]
+Indeed the column differences have common linear term in the
+shift with coefficients $O(1/H_*)$, remainder $O(w^2/H_*^3)$
+by the square root, plus $O(D/H_*)$. This gives the forbidden
+rank at most one by integrality. Choose the three columns
+noncollinear by allowing several choices within separated
+quantile blocks (no four collinear). All these comparisons use
+$D\lesssim H_*^{5/9}$.
+
+With two shifts $t_1,t_2$ now measured from the base, form $U_i$
+as above for each shift, then
+$V_i=-4(U_i(t_2)-U_i(t_1))/(t_2-t_1)=(1+o(1))H_i^{-3}$.
+This follows from the second divided difference of the square
+root; the error relative to the main term is
+$O(D H_i^2/H_*^{8/3})=o(1)$.
+The projection onto the two column differences is affine in
+$U_i(t_1),V_i$. Interpolating at three early rows bounds its norm
+by $O(\sqrt{H_3})$ later, by Cramer's rule: replacing any anchor
+by a later row cannot increase the dominant determinant product
+for powers $0,-1,-3$ by more than a constant factor.
+Now use five later rows and powers $0,-1,-3,1/2,1$, as before.
+
+\newpage
+For a widely separated \emph{chosen} low row let $A_i=|x_i|^2=o(C)$,
+$b_j=|y_j|^2\asymp C$, $v_j=C/(b_j-\gamma/2)$.
+Twice the dot product is, with $p_i=\epsilon P(A_i)$,
+\[
+ -A_i+\frac{p_i v_j}{2C}-\frac{p_i^2v_j^3}{8C^3}
+ +O(A_i^6/C^5)+O(D/C).
+\]
+The first error is smooth with the same bound through two
+$v$ derivatives by Taylor expansion. Again rank at most one is
+impossible: both difference spans would be planes. Choose $y_0,y_1$
+linearly independent with difference not orthogonal to the row
+plane (choose a pair across two distinct projection levels;
+if all such pairs were parallel the columns would be collinear).
+Then $2x_i\cdot y_0\sim-A_i$ and the difference of the two dots,
+after a common rescaling, is $A_i^2(1+o(1))$ on all but boundedly
+many rows. Indeed it is a nonzero integer except on the intersection
+line of two planes, so the additive $O(D/C)$ is negligible.
+Projection onto the two column vectors is therefore
+$O(A_i/\sqrt{A_{\rm pen}})$ on earlier rows by interpolation at
+the two largest, with $A_{\rm pen}$ the penultimate square.
+The remaining coordinate is $\pm\sqrt{A_i}(1+o(1))$.
+Powers $0,1,2,1/2$ now contradict affine planarity.
+
+Reserve earlier rows of maximum $A_*$, keeping many later ones.
+As above take three columns with mutual $v$ gaps
+$\gtrsim C^{4/3}/A_*^2$. Otherwise on an interquantile interval of
+width $w=o(C^{4/3}/A_*^2)$ the earlier mixed two-minors are
+$O(T^3/C+(D/C)T+(D/C)^2)=o(1)$ with $T=A_*^2 w/C$:
+use first and second column differences in the expansion.
+On the later rows the base dot and first and second column
+divided differences, after common rescalings, have powers
+$1,2,4$ in $A_i$ with relative $o(1)$ errors, since
+$DC^2/(A_i^4(\min|\Delta v|)^2)=o(1)$.
+The three functionals must be independent by determinant dominance.
+Interpolating at the three largest rows would give
+$|x_i|=O(A_i/\sqrt{A_{\rm third}})=o(\sqrt{A_i})$
+on earlier ones, where $A_{\rm third}$ is third largest.
+This contradiction completes the separated cases.
+
+\section{Clustered missing low square}
+
+We use the discrete notation of EXCH-018 sections on first and
+second differences, spelling out the changes of scale. As there,
+finite Ramsey selection gives a fixed number of nodes (say 16)
+with all log gaps on a side tending to the same exponent and
+all secant speeds on each side tending to a common value in
+$[0,\infty]$. This means coloring pairs by finite meshes of the
+negative log gap divided by log scale and of arctangent speed,
+then diagonalizing. We can cluster normalized positions by
+compactness. All rebases on a selected set are allowed, since
+the new parameters are smooth changes with derivative tending
+to one in magnitude up to errors smaller than the minimal spacing.
+We write powers up to subpowers for these gaps, using only strict
+exponent margins. Derivatives below refer to limits of factorial
+times divided differences, not to assumed smooth curves of points.
+
+\newpage
+Let $H$ be the middle missing squared radius and $r=C/H$
+up to constant factors. Take $r\to\infty$, since otherwise
+EXCH-018 applies. Write $r=H^{\kappa+o(1)}$, $0\le\kappa\le1/3$,
+$D=H^{d_*+o(1)}$, $d_*=5(1+\kappa)/12\le5/9$,
+$\eta=D/H^2$. Normalize vectors by $\sqrt H$ and take
+$m=x_*+y_*$ unit. Differences cluster since the sums are bounded
+in these units. Parameters $s=|x+y_*|^2,t=|x_*+y|^2$ cluster
+at one; gaps $w,z$ are $H^{-\alpha+o(1)},H^{-\beta+o(1)}$.
+Indeed first cluster both summands of the shifted phase on scale
+$H^2$, and use the square-root formula. Distinct high radii imply
+distinct missing squares and gaps $\ge1/H$. As in EXCH-018 the
+missing square has smooth model
+\[
+ B_H(s,t)=\gamma/(2H)+
+ \sqrt{(s-\gamma/(2H))^2+(t-\gamma/(2H))^2-(1-\gamma/(2H))^2}
+\]
+up to $O(\eta)$. Each chosen square is a separate smooth function
+of its parameter up to $O(\eta)$, with derivatives of every fixed
+positive order $O(1/r)$ by inversion at high radius.
+Integrality of rectangular differences implies $\alpha+\beta\le1$
+as before, since two planes cannot have orthogonal difference spans.
+
+Use the middle base and secants $X_i=(x_i-x_*)/(s_i-1)$, $Y_j$
+analogously. Write $U,V$ for twice second differences, $X,Y$
+for the corrected first secants of EXCH-018 (subtract
+$(s_i-1)|X_i|^2 U/(2u)$, where $u$ is the absolute-gap weighted
+mean of the squared speeds at an opposite-sign pair; likewise $v$).
+In the plane of $m,x_*$ the projections of $X,Y$ tend to $m/2$,
+those of $U,V$ are $-um+o(1+u),-vm+o(1+v)$.
+Indeed $x_*\cdot m\to1/2$ since the two high squares differ by
+$O(1/r)$, and the transverse length of $x_*$ is comparable to
+$\sqrt r$. The first secant errors are $O(\eta/w)$, and
+$\eta/w^2=o(1+u)$ by $u\gtrsim H^{-1}/w^2$ up to subpowers.
+The correction cancels the secant length term exactly as in
+EXCH-018. These are projections onto the moving plane.
+
+Both speeds cannot diverge: the raw secant directions would
+both approach the normal line, since the normalized chords shrink
+and the projected velocity error divided by speed vanishes.
+But $X_i\cdot Y_j=-1/2+o(1)$ by $\eta/(wz)=o(1)$.
+Take the second speed bounded, interchanging labels if needed.
+For a fixed opposite $X_i$ its normal component is bounded below:
+if bounded use the limiting planar product $1/4$, otherwise
+its normal magnitude is asymptotic to its length.
+Subtract the two mixed products with this $X_i$ to obtain
+\[
+ |Y_+-Y_-|\lesssim z+\eta/(wz)
+\]
+up to subpowers. Indeed the planar raw secants differ by
+$O(z+\eta/z)$ and the smooth mixed secant varies by $O(z)$.
+The integer triangle area is therefore
+$O(H z^2(z+H^{d_*-1+o(1)}))$ up to subpowers. Some triangle
+is noncollinear, so $\beta\le1/3$ (rebase at each middle point).
+
+\newpage
+For mixed second differences the targets in order
+$X\cdot Y,U\cdot Y,X\cdot V,U\cdot V$ are
+$-1/2,1,1,-d'$ with respective errors
+$o(1),o(1+u),o(1+v),o((1+u)(1+v))$.
+For $\alpha+\beta\le2/3$ use $d'=5$ directly by differentiation
+of $B_H/2$, since $\eta/(wz)^2=o(1)$.
+Otherwise mixed two-minors vanish as integers:
+$H^2((wz)^3+\eta wz+\eta^2)=o(1)$.
+Use $d'=2$ by rank one; the first slope errors are small since
+$\eta/(w^2z(1+u))\lesssim \eta H/z=o(1)$ and
+$\eta/(wz^2)=o(1)$, up to subpowers.
+The normal components have rank at most one, hence
+\[
+ (-3/4)(-d'-uv)-(1+u/2)(1+v/2)=o((1+u)(1+v)).
+\]
+If the first speed diverges, the opposite normal velocity
+vanishes, $v\to1/4$, and the coefficient of $u$ tends to
+$-3/8$, impossible. Both speeds are bounded, so the area
+test gives $\alpha,\beta\le1/3$ and $d'=5$.
+Both second differences are bounded by the mixed products
+since both first normal components are bounded away from zero.
+Thus the first normal components $\xi,\upsilon$ satisfy
+$\xi\upsilon=-3/4$, $u=1/4+\xi^2,v=1/4+\upsilon^2$ in the limit.
+It follows that $u+v=8$, $uv=5/2$.
+
+If $3(\alpha+\beta)<2-d_*$, the twice-dot matrix of order
+four after Newton differences through order three on each side
+has an unbounded corner, bounded remaining entries and limiting
+mixed determinant
+$\det[(-1,2,-6);(2,-10,54);(-6,54,-450)]=-720$.
+Here the rows of the displayed matrix are separated by semicolons;
+use factorials and $\eta/(wz)^3=o(1)$. This contradicts rank at
+most three. Hence
+$\alpha+\beta\ge(2-d_*)/3>1/2-\kappa/6$.
+Take $\alpha>1/4-\kappa/12$ by exchange.
+For $T$ six times a third row difference,
+$T\cdot y_*=o(1)$ and $T\cdot Y\to-3$ by
+$\eta/(w^3z)=o(1)$. The product rule for $s=|x+y_*|^2$
+bounds its dot with $m+o(1)$ as in EXCH-018.
+These three tests bound $T$, since $y_*/|y_*|$ is asymptotically
+perpendicular to $m$ and $Y$ has nonzero normal part.
+All three row differences through order three have bounded dot
+with $y_*$. The integer volume determinant is thus
+$O(H^{3/2}w^6/\sqrt r)=o(1)$ up to subpowers. This forces
+planarity for each such quadruple. The mixed two-minor is
+nonsingular, so $T$ lies in the span of $X,U$; testing against
+$y_*,Y$ gives $T=-3U+o(1)$. Consequently
+$m\cdot T=3u=-3X\cdot U$ in the limit by the product rule.
+The second normal component $\xi_2$ obeys
+$\xi\xi_2=-u/2$, $\xi_2\upsilon=1+u/2$, so
+$2u^2+2u-1=0$, incompatible with $2u^2-16u+5=0$.
+This proves the high--high assertion.
+
+\newpage
+\section{Clustered chosen low square: scaled differences}
+
+Normalize now by the square root of the middle \emph{high}
+missing square, again denoting that square by $C\asymp N^2$.
+Use $\eta=C^{-19/12}$, $x=x_*,y=y_*$ at the middle,
+$m=x+y$ unit, $r=|x|^2=C^{-\rho+o(1)}\to0$,
+$0\le\rho\le1/4$. All row squares are comparable to $r$.
+Put
+\[
+ \theta_i=|x_i|^2/r-1,\quad
+ \zeta_j=|x+y_j|^2-1,\quad
+ X_i=(x_i-x)/(\sqrt r\,\theta_i),\quad Y_j=(y_j-y)/\zeta_j .
+\]
+Cluster $x_i/\sqrt r,y_j$ and use the same finite Ramsey
+selection, with gap orders $w=C^{-\alpha+o(1)},z=C^{-\beta+o(1)}$
+respectively. The first gaps are at least $1/(Cr)$, the second
+$1/C$. Changing the low base changes the high parameters by
+smooth functions with derivative tending to one and $O(\eta)$
+errors. Write $p=m\cdot x$, $x=pm+h e_1$ in an orthonormal
+frame $m,e_1,e_2$. Then $p=r/2+O(r^2)$, $h\sim\sqrt r$.
+Use subscripts $0,1,2$ for vector components below.
+
+For clarity, the following expansions include both errors from
+the phase and the smooth dependence used for divided differences.
+Write $P_C(u)=u^2-\gamma u/C$, $q_j=|y_j|^2$,
+$T_i=\epsilon P_C(r(1+\theta_i))$, and denote by $G(q,T)$
+the positive large branch satisfying
+$P_C(G)=P_C(q)+T$. Uniformly here
+\[
+ G(q,T)=q+T/(2q-\gamma/C)-T^2/(2q-\gamma/C)^3+O(T^3).
+\]
+All Taylor remainders are smooth with the corresponding derivative
+bounds by the square-root formula on a compact positive range.
+Thus $q_j=G(1+\zeta_j,-T_*)+O(\eta)$ and the missing squares
+are $G(q_j,T_i)+O(\eta)$. The mixed dot difference is therefore
+a smooth rectangular difference of size $O(r^2 wz)$ plus $O(\eta)$.
+It follows that $2\rho+\alpha+\beta\le1$, by integrality and the
+two affine spans. Its mixed two-minors cost in integer units
+\[
+ O(C^2((r^2wz)^3+\eta r^2wz+\eta^2)).
+\]
+Indeed the linear $T$ term is rank one and the first correction
+is quadratic in $T$; the extra gap factors follow by subtraction
+or divided differences. Therefore if $2\rho+\alpha+\beta>2/3$
+the mixed array has rank one.
+
+Put $l_i=\theta_i|X_i|^2$, $k_j=\zeta_j|Y_j|^2$.
+Let $u,v$ be their first divided differences across the two
+opposite-sign increments, hence weighted means as before. Set
+\[
+ A_i=X_{i0}/\sqrt r-pX_{i1}/(h\sqrt r),\quad
+ B_j=Y_{j0},\quad
+ E_j=(Y_{j1}+pY_{j0}/h)/r^{3/2},\qquad F_{ij}=X_i\cdot Y_j/r^{3/2}.
+\]
+Directly from the squared lengths,
+\[
+\begin{aligned}
+ X_{i0}/\sqrt r&=-l_i/2+O(r)+O(\eta/(r w)),\\
+ X_{i1}&=(1-l_i)/2+O(r)(1+|l_i|)+O(\eta/(r w)),\\
+ A_i&=-(1+l_i)/4+O(r)(1+|l_i|)+O(\eta/(r w)),\\
+ B_j&=(1-k_j)/2,\\
+ E_j&=-\epsilon/(4(1+\zeta_j))+O(r)+O(\eta/(r^2 z)),\\
+ F_{ij}&=-\epsilon(1+\theta_i/2)/(2(1+\zeta_j))
+                 +O(r)+O(\eta/(r^2wz)).
+\end{aligned}
+\]
+For example $2x\cdot Y_j=1-(q_j-q_*)/\zeta_j$,
+and $2x\cdot X_i/\sqrt r=1-l_i$. The smooth $O(r)$ terms
+in the first three rows are smooth coefficients, possibly times
+$l_i$; the last two have bounded derivatives through the mixed
+first order after division by $r$. This uses $1/(Cr)=O(r)$.
+The shear gives exactly
+\[
+ X_{i2}Y_{j2}/\sqrt r=-A_i B_j+r\, (F_{ij}-X_{i1}E_j).
+\]
+
+\newpage
+\section{Velocity, curvature and a stronger area lower bound}
+
+Here are the error details for using the last rank-one identity.
+On each two-node side change rows or columns to a value at the
+negative increment and a first divided difference, dividing
+\emph{both} by $1+u$ or $1+v$ respectively.
+Then the nonsmooth errors in the first three rows above cost
+$O(\eta/(r w^2(1+u)))$, and for $E$ at most
+$O(\eta/(r^2 z^2(1+v)))$, up to subpowers.
+Use $u\gtrsim1/(Crw^2)$ and $v\gtrsim1/(Cz^2)$.
+For $F$, if $2\rho+\alpha+\beta\le2/3$, all errors cost at most
+$O(\eta/(r^2w^2z^2))\le C^{-1/4+o(1)}$.
+Otherwise $F$ has rank one exactly. Its values stay away from
+zero, and the displayed leading approximation itself has rank
+one. Compute its mixed difference by the product of the two
+first differences divided by the corner value. First errors
+after normalization cost at most
+$C^{-7/12+o(1)}/(w(1+u))$ or its column analogue, both $o(1)$
+by lattice spacing. Thus replacement by the leading terms in
+these transformed coordinates costs $o(1)$ in either case.
+
+Expand the determinant of the normal products, divide by $r$.
+The first term $-A B$ has zero determinant exactly; the
+other matrix has leading entries
+$-\epsilon(3+2\theta_i+l_i)/(8(1+\zeta_j))$.
+The determinant cross term is the product of the two wedges
+of the respective row and column factors. For unbounded speeds
+we use a sharper normalization to retain these wedges.
+
+If both speeds diverged the two chord directions would approach
+the same normal line by the projection formulae, contradicting
+the mixed product. Thus one side is bounded. On either
+row side, instead of the normalized value row use the convex
+average which annihilates $l_i$, keeping the divided row divided
+by $1+u$. This is adding a multiple of the divided row to the
+original value row and normalizing only the divided row. Its
+coefficients are nonnegative of sum one. In the first three
+formulae the coefficients of $l_i$ are constant on the side,
+by solving the two linear dot equations. Thus the transformed
+value stays bounded with $o(1)$ errors, and its leading $l_i$
+contribution vanishes. Use the identical construction on the
+column side for $k_j$; there too the coefficient is constant.
+The rank-one $F$ calculation remains valid with convex averages
+(the new corner remains separated from zero). This proves
+directly with this latter transformation that
+\[
+ \frac{(1-u)(1-v)}{(1+u)(1+v)}=o(1).
+\]
+Indeed the row wedge of $1+l_i,3+2\theta_i+l_i$ gives
+$2(1-u-u\bar\theta)/(1+u)$ with the averaged increment
+$\bar\theta=o(1)$, and the column wedge
+of $1-k_j,1/(1+\zeta_j)$ gives $(v-1)/(1+v)$ up to such errors.
+If one speed diverges, all opposite first normal components
+tend to zero and the opposite squared speed tends to $1/4$,
+impossible. With both speeds bounded, the normal product formula
+gives $X_{i2}Y_{j2}\sim\sqrt r/8$. Thus $(u,v)$ tends, after
+selection, to $(1,1/4)$ or $(1/4,1)$.
+
+\newpage
+Compute second vectors $U,V$ by twice the first secant differences,
+as before (row lengths now measured in units of $\sqrt r$).
+They are bounded: the planar estimates have bounded slopes,
+and the normal product has bounded slopes after division by
+$\sqrt r$ and is bounded away from zero. More precisely,
+$U_2= X_{i2}(2u+o(1))$ and
+$V_2= Y_{j2}(-2v+o(1))$ by differentiating the leading
+$-A_i B_j$ by divided differences. Here all secants on each
+side have common speed limits. Rebase at the middle node of each
+triangle. The nonzero integer triangle tests now give
+\[
+ \alpha\le(1-\rho)/3,\qquad \beta\le1/3 .
+\]
+
+When $2\rho+\alpha+\beta\le2/3$ we also have
+$\beta\le1/3-\rho/2$. Here are details of the gain.
+There is nothing to show if $\beta<\rho/2$.
+The displayed expansions including the divided differences of
+their errors now cost $O(r+C^{-1/4+o(1)})$ after retaining the
+leading terms: use the direct mixed error for $F$, and its
+bound also dominates the errors for $A,X_1,E$. Keep $\theta$
+exact in $3+2\theta+l$ in the wedge calculation. The row wedge
+error from evaluating a linear function at the average
+$\bar\theta$ is $O(w)$, but it multiplies the column wedge,
+which is $v-1+O(z)$ before normalization. Hence if $v\to1$,
+the row factor stays away from zero and
+\[
+ |v-1|\lesssim z+r+C^{-1/4+o(1)}.
+\]
+For a fixed row, the wedge of $B_j$ and $Y_{j2}$ (value
+and first divided difference) has magnitude at most
+\[
+ O\left(\frac{r^{3/2}}{|X_{i2}|}
+ (|v-1|+z+r+C^{-1/4+o(1)})\right)
+\]
+by the exact normal product: the $A_i B_j$ term cancels.
+If $u\to1$, $|X_{i2}|$ is bounded below. Otherwise it is
+comparable to $\sqrt r$ and the improved $v$ estimate applies.
+The other transverse coordinate after adding $p B_j/h$ is
+$r^{3/2} E_j$. Thus the triangle area is
+$O(C z^3 r^{3/2})$ in integer coordinates up to subpowers
+when $\beta\ge\rho/2$. This proves the stronger inequality.
+
+\section{Planarity tests with a small input}
+
+Put $p_*=2\rho+\alpha+\beta$. First $3p_*\ge19/12$.
+Otherwise take four nodes per side. The smooth twice-dot matrix
+has determinant comparable in absolute value to
+$r^{13}$ times the two four-node Vandermondes. To verify this,
+write its smooth part as
+\[
+ -r(1+\theta)+\sum_{l\ge1} c_l T_i^l(2q_j-\gamma/C)^{1-2l}
+\]
+with nonzero square-root coefficients ($c_1=1,c_2=-1,c_3=2$).
+Use the actual $q_j$ as column nodes. After division by the
+Vandermondes the leading term uses the constant column function
+and $l=1,2,3$. The row factors after extracting their powers of
+$r$ converge with derivatives to nonzero multiples of
+$(1+\theta)^i$ with $i=1,2,4,6$,
+and column powers are $0,-1,-3,-5$ in $2q_j-\gamma/C$.
+Their confluent determinants at positive nodes are nonzero
+by the Vandermonde in the exponents (falling factorials).
+All other terms have higher powers of $r$, by uniformly convergent
+Taylor expansion also through the needed derivatives.
+Similarly cofactors cost $O(r^7 w^3 z^3)$ up to subpowers.
+Hence the inverse times the entry noise is
+$O(\eta/(r^6w^3z^3))=o(1)$ up to subpowers, contradicting
+rank at most three.
+
+\newpage
+Mixed three-minors in integer units are therefore $o(1)$:
+with $W=r^2wz$ they cost
+$O(C^3(W^6+\eta W^3+\eta^2 W+\eta^3))$
+by the same expansion omitting the separable first term and
+using differences based at the corner. Thus one side is planar.
+
+If it is the low side, let $T$ be six times the third difference
+of $x_i/\sqrt r$ with parameter $\theta$. The linear tests
+$y\cdot(\cdot)/\sqrt r$ and $Y\cdot(\cdot)/r^{3/2}$
+on $X,U,T$ have limiting rows
+\[
+ (-1/2,0,0),\qquad (-\epsilon/2,-\epsilon/2,0).
+\]
+Indeed use $2x_i\cdot y=G(q_*,T_i)-q_*-r(1+\theta_i)$
+and the mixed expansion. Here $X,Y$ can be ordinary first
+secants. Even $\eta/(r^2w^3z)=o(1)$, since
+\[
+ 2\rho+3\alpha+\beta
+ \le \min(1+2(1-\rho)/3,4/3+\rho)<19/12 .
+\]
+Thus $T=o(1)$ by planarity and bounded $X,U$. The norm
+square is linear in $\theta$, so the third product rule yields
+$X\cdot U\to0$. But the component limits give
+$X\cdot U\to-u/2+2u(u-1/4)=2u^2-u\ne0$.
+
+If the low side spans three dimensions the high side is planar
+and the mixed rank is two, so $p_*\le2/3$. Use the two linear
+functionals $2x_i\cdot(\cdot)/T_i$ for the base and a second row,
+replacing the second functional by their difference divided by
+the difference of the two $T_i$'s. On high chords their scalar
+functions, modulo constants, converge through three divided
+differences to
+\[
+ (2(1+\zeta))^{-1},\qquad -(2(1+\zeta))^{-3}.
+\]
+This follows from the expansion of $G$; the terms $-|x_i|^2$
+are constant on a row. The largest noise is
+$O(\eta/(r^4 w z^3))=o(1)$ up to subpowers, because
+\[
+ 4\rho+\alpha+3\beta\le
+ \min(4/3+\rho,2-2\rho)\le14/9<19/12.
+\]
+The derivative rows, ignoring nonzero constant factors,
+are $(-1,2,-6)$ and $(-3,12,-60)$. Hence the third high
+vector satisfies $T=-8Y-7V+o(1)$ by planarity. Applying the
+product rule to $|x+y_j|^2=1+\zeta_j$ gives
+$Y\cdot V\to(4-7v)/3$. But $Y_0\to1/2$, $V_0\to-v$,
+the $e_1$ components vanish and
+$V_2=Y_2(-2v+o(1))$, so $Y\cdot V\to-2v^2$, impossible
+for $v=1$ or $1/4$. As in EXCH-018, whenever the third vector
+is bounded the second differences on that quadruple agree in
+the limit by the divided-difference recursion. This proves the
+second geometric assertion and the theorem.
+
+\newpage
+\section{Devil's-advocate review}
+
+\begin{itemize}
+\item \textbf{Is a line-by-line bound being added over all lines?}
+No. Marks handle columns not admitting pivots, crossed summation
+uses a bounded direction count, and the exceptional test restricts
+the low vertices before applying graph incidence. The pivot direction
+of a common line need not have the length of either witness.
+\item \textbf{Can one silently sum fixed-ratio estimates?}
+No. The scale bands have bounded count because they have ratio
+$N^\nu$, not two. Separated levels and clustered levels have
+different proofs. There is no sum of constants as a ratio tends
+to zero.
+\item \textbf{Do the exact checks prove the analytic result?}
+No. They check identities, exponent margins and selected limiting
+contradictions, not the full compactness, incidence or PDE argument.
+The compact proof and Tidor--Yu are dependencies. Independent
+external scrutiny of the scaled wedges, rectangle extraction,
+integer volumes and marked incidence is invited.
+\item \textbf{Does this fix the separated obstruction or prove
+uniqueness?} No. Taking absolute values before recombination is
+not permitted. R-587's separated counterexample stands.
+Nothing here controls the remaining nonlinear Hessian, the
+whole difference equation, or other frequency masks.
+\end{itemize}
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-588 (C6-SPACETIME-SIGNATURE); EXCH-018B.
+Precise statement: joint quadratic bound on the R-586 mask
+  for R-585 paths, with length gain and fixed finite volume.
+Scope: R-586 mixed mask, side-16 torus, fixed finite time.
+Dependencies: R-585--R-587, EXCH-018, Tidor--Yu.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/exch018b_lines.py
+Expected output: EXCH018B: PASS (algebra only).
+Falsification gate: lost rank, unbounded marks, missing direction,
+  invalid error margin or actual divergent masked profiles.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no uniqueness or physical conclusion.
+Next required action: isolate the remaining difference terms.
+\end{verbatim}

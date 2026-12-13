@@ -1,0 +1,39 @@
+{
+  "id": "TECT-EXCH-018B-RESULT-v1",
+  "date": "2026-12-13",
+  "classification": "auxiliary_support",
+  "result_id": "R-588",
+  "exploration_id": "EXP-001868",
+  "overall_verdict": "PROVED_JOINT_MIXED_QUADRATIC_BOUND",
+  "statement": "For I=[s,t], uniformly in the rectangular cutoff, |V| <= C_B |I| sup_I d_0^2 for the joint R-587 product on R^(3/4)<a<R/4, |E|<R^(5/12), and on the entire R-586 mixed mask including both input orders. The spatial bound after recombination is positive and allows fixed deletions. No added regularity.",
+  "scope": "Original EXCH-001, P1 proposed functional, dimensionless canonical time, fixed side-16 torus in three dimensions, volume-normalized pairing, rectangular K and 2K projections, common projection sequence per datum. Uniform on bounded time windows and bounded order H2, reservoir L4 balls; constants may depend on Taylor base A>0. Use only the first-component mixed scalar diagnostic of R-586, with both orderings. No invariant scalar subspace assumed.",
+  "definition": "Use R-587 section 1 exactly: j+k=m, a=|j|^2<=b=|k|^2, c=|m|^2, R=1+c, E=P(a)+P(b)-P(c), P(x)=x^2-gamma*x. With Q_r=Z_m(r) conjugate(W_j(r)W_k(r)), V=sum M integral_s^t exp(i lambda E r)(Q_r-Q_s)dr. The differences in d_0 are the full order and reservoir L2 norms added together. No replacement by free paths.",
+  "method": "Prove a uniform positive spatial l2 trilinear estimate before time integration, with R|Z| on the output. Use marked incidences for nonpivots, crossed output summation for bounded direction counts, and integer normals and inner products to restrict common exceptional lows. Exclude the remaining rectangles by separated-level interpolation or clustered divided differences, integer minor, area and planarity tests. Sum by amplitude rank and bounded high overlap, not by the number of lines.",
+  "dependencies": [
+    "R-585 paths, R-586 multiplier and R-587 product identity and passage",
+    "EXCH-018 fixed-ratio argument, EXP-001867; use only at fixed positive ratio",
+    "Tidor and Yu, arXiv:2407.20221v3 Theorems 1.3, 2.1, 5.2 and Lemma 2.4; the marked version is derived in section 2"
+  ],
+  "evidence_grade": [
+    "ANALYTIC",
+    "INHERITED",
+    "EXACT",
+    "EXECUTED"
+  ],
+  "evidence_sha256": {
+    "claims/C6-SPACETIME-SIGNATURE/notes/joint-mask-261213-v1.0.tex.txt": "a23f897bd7d486955784aef0a2e0796fcd2675f5619bb839fa86f14205d02495",
+    "claims/C6-SPACETIME-SIGNATURE/notes/joint-mask-261213-v1.0.pdf": "4d7218dfcf2b83ecf4f6b8b8ffe5b1a985f3fa31f649ce8bcaf4d871c85671f9",
+    "verification/scripts/exch018b_lines.py": "586b171bce17adcfc7974c5e0e4adfe1ea31319bd14bb014f2db1356ce178468",
+    "verification/lean/Tect/ExchangeLines.lean": "469b85b3f537a42651f6411429d64ee8990bc16be59c5736ca7c91d86a8f8a6f",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch018b.json": "927d92fd37a5ae21732f4cfebbc30d24223c1bbff50b5697114fe7a01e684663",
+    "strategy/physical-candidates/TECT-EXCH-018-compact-proof-v1.md": "2fc0525db25e735ad09cba5c74c04efbb3fc6f2a902e689caf91f76b87890557",
+    "strategy/physical-candidates/TECT-EXCH-018-joint-v1.json": "30fefc70a4c46028ddf0f6d51f1cf187aaa3ac31b14180849b7ce82f073404ad"
+  },
+  "verification": "39 checks including replay of EXCH-018, pivot signs, rational slack after band losses, limiting jets and plane contradictions. Eight partial Lean identities. Three separate hostile reviews of marked counting and direction overlaps, separated scales and clustered missing squares, and the small-input shear and area argument. Four-node pivot, exponent slack and wedge details incorporated. All 16 PDF pages viewed. Not a formal PDE proof or external peer review.",
+  "reproduce": "python -B -X utf8 verification/scripts/exch018b_lines.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/exch018b_lines.py --lean-cache verification/lean/.lake/packages",
+  "expected": "EXCH018B: PASS",
+  "falsifier": "An unbounded marked rectangle after the stated restrictions, invalid rank or exponent argument, loss in the fixed-ratio input or failed common-time passage invalidates the proof. Actual R-585 paths with diverging joint ratio on the stated mask would contradict the bound.",
+  "next_action": "Before attempting uniqueness, isolate the first still uncontrolled term of the actual full Class-II difference pairing outside this fixed-base diagnostic, with its exact coefficient, mode domain and required quadratic estimate. No automatic successor.",
+  "non_claims": "The R-587 separated-slot obstruction stands. No bound for the remaining nonlinear Hessian, other masks, uniqueness or nonuniqueness, whole-sequence convergence, infinite volume, physical Pre-A, spacetime, QFT, gravity, continuum or TOE. No C6 T1 or T-054 gate change."
+}
