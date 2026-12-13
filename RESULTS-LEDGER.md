@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-593](#r-593) | T-055-GEO-002 | Nonlinear density contrast growth from homogeneous mixed EXCH data with arbitrarily small spatial seeds. |
 | [R-592](#r-592) | T-055-GEO-001 | Every R-579 minimum has spatially constant invariant data. |
 | [R-591](#r-591) | Shifted EXCH slabs | Joint lower range uniform through N^(51/100); full bound loses N^(3/46+epsilon). |
 | [R-590](#r-590) | Actual EXCH coefficient phases | One high order mode remains. Power 23/24 of supremum energy does not give signed absorption. |
@@ -20877,6 +20878,16 @@ The [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo001-order-261213-v1.0.tex.txt
 exclude density and conversion contrast in that set. The
 [review](strategy/physical-candidates/T-055-GEO-001-review-v1.md) retains the Kelvin/WP hypothesis separately.
 No statement against excited patterns, no C6 or T-054 promotion.
+
+### R-593 -- Nonlinear density growth at fixed energy and charge
+
+Near the homogeneous fixed-charge minimum, arbitrarily small
+spatial seeds can reach fixed contrast in both invariant densities.
+The [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo002-growth-261213-v1.0.tex.txt) and [certificate](strategy/physical-candidates/T-055-GEO-002-result-v1.json)
+give a common scale over finite cutoffs at the reference energy,
+and a nearby energy interval at each fixed cutoff. Stripes and
+body-centered maxima are both possible. No selected foam,
+persistence, physical identification or mainline promotion.
 
 ## Notes on status
 

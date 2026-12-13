@@ -1,0 +1,32 @@
+{
+  "id": "T-055-GEO-002-RESULT-v1",
+  "date": "2026-12-13",
+  "task_id": "T-111",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-593",
+  "exploration_id": "EXP-001873",
+  "overall_verdict": "PROVED_SMALL_TO_FIXED_INVARIANT_CONTRAST",
+  "question": "Can arbitrarily small spatial perturbations of a native, homogeneous mixed EXCH relative equilibrium reach fixed nonzero invariant density contrast in the actual finite Hamiltonian flow at its own energy and R-579 charge?",
+  "scope": "Original H, tau, real pairing, positive floors and Class-II. Three-dimensional periodic side 16, V=4096, normalized spatial averages for reporting. All fixed integers K>=1, rectangular K/2K, Q=11008/27, no limits or dissipation.",
+  "state_rule": "Use the spatially constant, in-phase lowest real polarization mixed state, chosen by minimizing H within homogeneous fields at that charge, not a new equilibrium law or the R-592 traveling ground family. Derive amplitudes and rotation; verify the choice, energy and constrained character. No external source or fitted drive.",
+  "statement": "The unique homogeneous fixed-Q minimum modulo phase is excited relative to R-592. Arbitrarily small seeds on its own exact H,Q level reach a fixed positive contrast in both densities, with a common target over finite K. For each fixed K the same escape mechanism persists throughout a nonempty interval immediately above that energy, without a common width claim.",
+  "method": "Full real/imaginary Hessians including all polarizations and both floors. Isolate the four roots of the squared-frequency polynomial and test both density observation stacks. At the base use a Fourier power series with a uniform mixed-weight inverse bound; at nearby energies use a backward contraction about the phase of the homogeneous reference.",
+  "rates": "N=|n|^2. One growing pair per spatial harmonic at N=2 (200<10^6 g^2<201) and N=4 if present (193<10^6 g^2<195); no other positive real parts. Twelve independent real fastest directions allow both stripes and conditionally body-centered density maxima. No forced phase relation.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-GEO-002-contract-v1.json": "a4e19c2a11574d574b2689b9ea084c4221c5d8ac3cb1c06b455b88b9ed3c3622",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo002-growth-261213-v1.0.tex.txt": "6efa9ea9b4e3ba81c1b92ed5822b30a13aa68c5a5969f596f713fe8b24ea89b3",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo002-growth-261213-v1.0.pdf": "2c2195036986f047cc6e18943b5da2c0f03590069d52742d1d896d6e3e70c2a2",
+    "verification/scripts/geo002_growth.py": "0500cdff9fb8f512e106f851eb059f67816abbdb94b3fb3972d13e34025191be",
+    "verification/scripts/geo002_independent.py": "8f6e1faa154823a059ef2b89ac25d7df30e7d661920bef9a3c598f967a4fdcb4",
+    "verification/lean/Tect/GeometryGrowth.lean": "71c6caba826f19d2f7f2da65fe970b78b66af5a669655abf1d260929439ee3b3",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo002.json": "b87a709c40034f0f59631a2102b840dc7d478b08e9e7c29342fb80ff0afaad49"
+  },
+  "verification": "Analytic, conditioned on the pinned model. Primary 37 exact checks including provenance, sign and readout intervals; separate 85-digit energy polarization regression with the full eight-coordinate generator. Hostile review added determinant-at-zero and longitudinal checks. Eight Lean identities only; not full proof formalization or external peer review. Nine pages rendered and reviewed.",
+  "reproduce": "python -B -X utf8 verification/scripts/geo002_growth.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/geo002_growth.py --lean-cache verification/lean/.lake/packages",
+  "expected": "GEO002: PASS",
+  "falsifier": "Invalid Hessian, signs or visibility, failure of mixed-weight inverse or local majorant, loss of conserved levels or of the reference-orbit spectral separation.",
+  "next_action": "Only with an independently fixed comparison, test nonlinear competition between phase arrangements on the N=2 shell at the same H,Q and contrast. Distinguish seed inheritance from dynamical preference; no automatic cell ranking.",
+  "non_claims": "No formation from exact symmetry, permanent order, selected Kelvin or A15 morphology, physical state preparation, actual space, continuum, QFT, GR or T-054/C6 promotion. Existence, not a typical initial state or an attractor. No general weak uniqueness, uniform nearby energy width, source-owner import or revival of B3."
+}

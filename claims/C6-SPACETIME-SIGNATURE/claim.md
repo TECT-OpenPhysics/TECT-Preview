@@ -483,3 +483,14 @@ double. A nonzero wave vector does not force density cells. See the
 [decision](../../strategy/physical-candidates/T-055-GEO-001-result-v1.json) and [geometry review](../../strategy/physical-candidates/T-055-GEO-001-review-v1.md).
 No exclusion of excited or thermal patterns, B3 revival, C6 tier
 change, or T-054 promotion.
+
+### R-593 / T-055-GEO-002: instability of homogeneous mixed preparations
+
+Unlike the R-592 global minimum, the minimum over homogeneous
+fields is unstable under spatial perturbations. At fixed H,Q
+arbitrarily small seeds can reach a contrast bounded away from
+zero in both densities. See the [analytic note](notes/geo002-growth-261213-v1.0.tex.txt)
+and [certificate](../../strategy/physical-candidates/T-055-GEO-002-result-v1.json). The common
+contrast scale at the reference energy does not supply a uniform
+width above it. Equal fastest rates allow competing shapes. No
+spontaneous departure from exact uniformity, B3 revival or C6 change.

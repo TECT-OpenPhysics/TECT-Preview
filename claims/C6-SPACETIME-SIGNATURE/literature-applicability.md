@@ -546,3 +546,30 @@ remainder; R-579 section 2, same full finite ellipsoid, charge,
 real polarization and doubled mode, not a claim about shape.
 R-592 derives the shape from the signed parity projection,
 angular bound and equality cases. No new physical source.
+
+## T-055-GEO-002 (2026-12-13)
+
+**Method comparison only.** TECT-YM working records TY-CLM-1049 and
+TY-CLM-1050 (XPL-1351-R1 and XPL-1352-R1, TY-EVT-1179 for the latter)
+are local uncommitted snapshots, with individual note hashes in the
+[contract](../../strategy/physical-candidates/T-055-GEO-002-contract-v1.json). The Kelvin directions
+index a Gram comparison in a four-dimensional Euclidean SU(2) Wilson
+problem. These estimates concern compression and winding leakage, not
+formation of a spatial structure. Their independent mathematical audit
+was pending. Keep coupled blocks before estimating them: here that
+means retaining the full polarized density and reservoir system.
+No spectral constants, transfer, time, source authorization or theorem
+are shared. No modifications to the other project.
+
+**Analogy only.** [Formation of matter-wave soliton trains](https://arxiv.org/abs/1703.04662)
+motivates separating modulational amplification from mature pattern
+selection. It does not supply an experimental EXCH realization.
+[Fourier-Taylor parametrization](https://arxiv.org/abs/1601.00307)
+provides related invariant-chart methodology for parabolic equations;
+its PDE hypotheses do not transfer to this Hamiltonian. R-593 proves
+the mixed-order resolvent estimate and nonlinear recursion directly.
+The moving-reference contraction is derived at fixed cutoff only.
+The search found no exact replacement for this calculation; no priority
+or novelty inference. R-579's pure-reservoir instability is not the
+mixed-state mechanism. R-592 supplies the comparison with the actual
+global minimum, not a linearization about the excited state.

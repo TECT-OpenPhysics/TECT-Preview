@@ -1,0 +1,410 @@
+% Title: How a uniform mixed EXCH state can lose density uniformity
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-593; T-055-GEO-002, nonlinear contrast growth, no cell selection
+
+\section{Purpose and scope}
+
+R-592 excludes spatial contrast at every R-579 global minimum.
+Here we require the preparation to minimize energy only among
+spatially homogeneous fields. This fixes an excited state without
+inserting a spatial template. We do not change the allowed variations
+or dynamics. The question is about instability to small seeds, not
+departure from an exactly symmetric solution.
+
+Use the original side-16 three-torus with normalized spatial averages
+$\langle\cdot\rangle$, $V=4096$, $\Psi\in\mathbb C^3$, $\chi\in\mathbb C$,
+Fourier cutoffs $|n_i|\le K,2K$ respectively for all coordinates
+and each integer $K\ge1$, exact
+integrals and orthogonal projection of the real gradients. With
+$\rho=|\Psi|^2,\ \sigma=|\chi|^2$, keep
+\[
+ H=F_{\rm P1}+\int\left[\sigma/2+\sigma^2/4-
+ e\Re(\bar\chi\Psi^T\Psi)\right],\qquad
+ Q/V=\langle\rho/2+\sigma\rangle=s/2,
+\]
+where $e=1/16$, $s=43/216$, $Q=11008/27$.
+The bracket in orthonormal complex coefficients is $-2i$.
+Time throughout is the canonical $\tau$ of EXCH-001.
+
+\paragraph{Result.}
+Let $E_h=H/V$ at the homogeneous minimum and measure contrast
+by the root mean square deviation from a field's spatial mean.
+At $E_h$, on the same charge surface, there are actual solutions
+starting arbitrarily close to that orbit and reaching strictly
+positive fixed contrast in \emph{both} densities. The target
+contrast can be chosen independently of finite $K$.
+For each fixed $K$ an analogous escape holds on every energy
+density in $(E_h,E_h+\delta_K)$ for some $\delta_K>0$,
+relative to a homogeneous solution there. No uniform width of
+this energy interval is asserted.
+
+The fastest linear growth has squared Fourier index $N=2$.
+Its entire twelve-dimensional real spatial eigenspace is visible
+in both densities. It supports different patterns at the same rate.
+Neither a preferred cellular morphology nor indefinite persistence
+follows. Section 7 states the precise time and preparation boundaries.
+
+\newpage
+\section{A state selected without sites}
+
+Write $M=\operatorname{diag}(.15,.18,.22)-.05\,{\bf1}{\bf1}^T$
+and take its simple lowest eigenvalue $m$ and positive real unit
+eigenvector $u$ (R-158). Put $R=.4740336473$, $\lambda=-.43$,
+$\gamma=1.62$. At fixed homogeneous amplitudes $p=|\Psi|^2$,
+$b=|\chi|$, we have $\Psi^\dagger M\Psi\ge mp$ and
+$\Re(\bar\chi\Psi^T\Psi)\le bp$, with simultaneous equality
+for $\Psi=\sqrt p\,u$, $\chi=b$. The currents vanish. Thus minimize
+\[
+ f(b)=(R+m)p/2+\lambda p^2/4+\gamma p^3/6+b^2/2+b^4/4-ebp,
+ \qquad p=s-2b^2,\quad 0\le b\le\sqrt{s/2}.
+\]
+With $\mu(b)=R+m+\lambda p+\gamma p^2-2eb$ and
+$A=1-2\mu(0)>0$ the derivative is
+\[
+ f'(b)=(1+b^2-2\mu(b))b-ep
+ =Ab+6eb^2+1.86b^3-12.96b^5-es .
+\]
+Here $f''(b)\ge A+.75b-.87b^2>0$ on the full interval.
+Opposite endpoint signs at the following narrower bracket give
+the unique interior minimum $r$:
+\[
+ .1175720768512<r<.1175720768514 .
+\]
+Henceforth $p=s-2r^2$, $\mu=\mu(r)$ and $E_h=f(r)$.
+The equality conditions give just one weighted phase orbit.
+The full rotating equations are stationary since
+\[
+ (R+m+\lambda p+\gamma p^2-\mu-2er)\sqrt p=0,
+ \qquad (1+r^2-2\mu)r=ep .
+\]
+In original variables the factors are $e^{-i\mu\tau}$ and
+$e^{-2i\mu\tau}$. This differs from the constant-density but
+nonconstant-phase shell pair in R-592 and has strictly higher energy
+by that classification. It also differs from the pure reservoir
+orbit of R-579. No chemical-potential history is imposed.
+
+\newpage
+\section{Keep the transverse and density coordinates together}
+
+In the rotating frame take the Hessian of $H-\mu Q$. For a
+normalized real cosine or sine with index $n$, put $N=|n|^2$,
+$h=(\pi/8)^2$, $k=hN$, $d=k(k-.9252754126)$ and
+$B=M-mI+dI$. In order $(\Re\delta\Psi,\Re\delta\chi)=x$ and
+$(\Im\delta\Psi,\Im\delta\chi)=y$, the actual equation is
+\[
+ \dot x=Y_N y,\quad \dot y=-X_N x,\qquad
+ \ddot x=-Y_N X_N x .
+\]
+Both Hessian blocks have off-diagonal column $-2e\sqrt p\,u$;
+their remaining entries are
+\[
+\begin{aligned}
+ X_{\Psi}&=B+2p(\lambda+2\gamma p)uu^T+4pk C_x,
+ &X_{\chi}&=1+3r^2-2\mu,\\
+ Y_{\Psi}&=B+4erI+4pk C_y,
+ &Y_{\chi}&=1+r^2-2\mu.
+\end{aligned}
+\]
+Indeed the quadratic conversion term is $-er(|x_\Psi|^2-|y_\Psi|^2)
+-2e\sqrt p\,u^T(x_\Psi x_\chi+y_\Psi y_\chi)$; the Hessian uses
+twice the diagonal coefficients. Orthogonality and a constant
+background give independent spatial blocks, not independent internal
+polarizations. Every nonzero spatial mode is tangent to fixed $Q$.
+
+\paragraph{Currents with the actual floor.}
+Let $\Pi=\operatorname{diag}(1,1,0)$, $U=u^T\Pi u$,
+$\xi=(-u_2,u_1,0)^T$, $D=I-puu^T/(p+10^{-12})$ and
+$(a,b,c)=(.018,.0075,.009375)/(4+10^{-12})$.
+With $m_A=\Psi^\dagger T_A\Psi$, $J_A=\nabla m_A$ and
+$K_A=J_A-m_A\nabla\rho/(\rho+10^{-12})$, the integrand is
+$\sum_A(a|J_A|^2+2bJ_A\cdot K_A+c|K_A|^2)/2$.
+The three upper Pauli matrices yield
+\[
+ C_x=U[a\Pi+b(\Pi D+D\Pi)+cD\Pi D],
+ \qquad C_y=(a+2b+c)\xi\xi^T.
+\]
+For the first and third matrices the two linear moment rows,
+apart from $2\sqrt p$, are $(u_2,u_1,0)$ and $(u_1,-u_2,0)$;
+their outer products sum to $U\Pi$. Centering multiplies the rows
+by $D$. The imaginary generator gives $\xi$ on $y_\Psi$ only,
+with zero background moment. Both currents vanish at the base,
+so no second derivatives of their coefficients enter. In particular
+$C_y u=0$ but $C_x u$ has a transverse part since $\Pi u$ is not
+parallel to $u$ and the coefficient of $\Pi u$ is positive.
+
+\newpage
+\section{Exact sign and readout certificates}
+
+Put $T=Y_N X_N$. The following entries are test points $10^6 z$,
+not fitted eigenvalues. In each row the signs of $\det(T-zI)$
+are $+,-,+,-,+$. Four sign changes exhaust the monic quartic.
+\[
+\begin{array}{c|rrrrr}
+ N&1^{\rm st}&2^{\rm nd}&3^{\rm rd}&4^{\rm th}&5^{\rm th}\\ \hline
+ 1&0&2000&7000&11000&20000\\
+ 2&-201&-200&5000&20000&40000\\
+ 3&0&1000&8000&20000&40000\\
+ 4&-195&-193&5000&20000&40000\\
+ 5&0&2000&7000&11000&20000
+\end{array}
+\]
+In rows 2 and 4, $\det T<0$ separately, so only the first
+root is negative. The largest positive exponent $g$ obeys
+$200\cdot10^{-6}<g^2<201\cdot10^{-6}$ at $N=2$, present even
+at $K=1$. Another real growing pair occurs at $N=4$ if $K\ge2$.
+At $N=1$, $u^TX_\Psi u<0$ but no exponential growth follows:
+the negative energy direction is not the growth test.
+
+At zero, $X_0$ is positive by the positive longitudinal two-by-two
+minor and the section 2 internal gap; $Y_0$ is nonnegative
+with the phase null vector $(\sqrt p\,u,2r)$ since
+$1+r^2-2\mu=ep/r$. In fact the longitudinal determinant of $X_0$ is
+\[
+  [2p(\lambda+2\gamma p)](1+3r^2-2\mu)-4e^2p>0
+\]
+by section 2. The constant block can have a neutral Jordan chain.
+For $N\ge6$ the exact decimal coefficient gives $6h-.9252754126>0$.
+Adding $d>0$ on $\Psi$ and nonnegative current forms makes both
+blocks positive definite. The reservoir-only modes beyond $K$
+retain both positive scalar entries. This covers the full $2K$ box.
+
+\paragraph{A density measurement, not just a state norm.}
+For each unstable row both $L=(u^T,0)$ and $L=(0,0,0,1)$
+give nonsingular stacks of $L,LT,LT^2,LT^3$ (exact interval checks).
+Thus no eigenvector $x$ of $T$ is missed by either row. For the
+negative eigenvalue $-g_N^2$, take $y=-X_Nx/g_N$, $g=g_2$.
+The density variations are $2\sqrt p\,u^Tx_\Psi$ and $2r x_\chi$.
+Restricting both Hessians to the longitudinal and reservoir
+coordinates before multiplying yields two positive squared
+frequencies on each unstable row. This compression is not invariant.
+
+\newpage
+\section{An actual nonlinear branch with a common contrast scale}
+
+Here is a direct power-series construction; no theorem for a
+parabolic flow is assumed. In the rotating frame write the deviation
+equation $\dot z=A_K z+N_K(z)$, where $A_K$ is the full linearization
+and $N_K(0)=DN_K(0)=0$. Use real coordinates and their complexification
+for estimates. Write
+\[
+ |f|_j=\sum_n(1+|n|)^j|\widehat f(n)|,\quad
+ \mathcal X=(\Psi_2,\chi_2),\qquad \mathcal Y=(\Psi_0,\chi_2)
+\]
+with sum norms, using normalized Fourier coefficients. Each weighted
+space is an algebra by convolution; real conjugation is bounded,
+and rectangular projection is contractive. All estimates are on
+these projected spaces, with constants independent of finite $K$.
+
+\paragraph{Uniform nonlinear estimate.}
+The current integrand is a quadratic form in first derivatives
+with real analytic field coefficients near the base, since
+$\rho+10^{-12}$ is strictly positive there. Expand the reciprocal
+in the algebra about the constant value. Its variational derivative
+has terms of the types $B(\Psi)\partial^2\Psi$ and
+$C(\Psi)\partial\Psi\,\partial\Psi$, by one integration by parts.
+Each is analytic from weight two to zero. The reservoir equation
+has no derivatives and products land at weight two. Thus
+the Taylor multilinear norms of $N_K:\mathcal X\to\mathcal Y$
+have a common convergent majorant $M(t)=\sum_{j\ge2}M_j t^j$.
+Indeed one may majorize each multiplication by the product of
+norms, each derivative by the available weight loss and each
+reciprocal by the absolute geometric series before projection.
+
+\paragraph{Uniform inverse estimate.}
+For all integers $j\ge2$,
+\[
+ \|(jg-A_K)^{-1}\|_{\mathcal Y\to\mathcal X}\le C .
+\]
+For clarity, take out the free skew block $dJ$ on $\Psi$, zero on
+$\chi$, with $J$ the real canonical matrix. At $\ell=jg$ the
+two free inverse norms are $(\ell^2+d^2)^{-1/2}$ and $1/\ell$.
+All remaining entries in the order row are $O((1+|n|)^2)$
+and in the reservoir row $O(1)$. The latter row is bounded
+even for modes outside the order cutoff.
+
+\newpage
+\section{From the resolvent to measurable escape}
+
+For sufficiently large $\ell$ the free inverse applied on the
+left of the remainder is small on $\mathcal X$, uniformly:
+\[
+ \sup_n\frac{(1+|n|)^2}{\sqrt{\ell^2+d^2}}
+ =O(\ell^{-1/2})
+\]
+since $d$ grows as $|n|^4$ outside a fixed ball. This proves
+the bound for large $j$ by a geometric series. For each of the
+finitely many remaining $\ell$, at large $|n|$ first invert the
+order block (inverse $O(|n|^{-4})$), and the positive-frequency
+reservoir block separately (bounded inverse). The off-diagonal
+couplings are bounded. The reservoir Schur correction is
+$O(|n|^{-4})$; substitution recovers the order component with
+at least two derivative gain. The finite list of remaining
+blocks is invertible by section 4 since $\ell>g$.
+The weighted sum estimate follows block by block.
+
+Let $W$ be any real unit spatial eigenmode combination at rate
+$g$, normalized in $\mathcal X$. It is independent of $K$
+since all $N=2$ modes fit. Solve with one real amplitude $b$:
+\[
+ Z_K(b)=bW+\sum_{j\ge2}b^j W_{j,K},\quad
+ W_{j,K}=(jg-A_K)^{-1}[b^j]N_K(Z_K(b)).
+\]
+The right side uses only earlier coefficients. The scalar
+solution of $U=t+C M(U)$ is analytic at zero by the implicit
+function theorem, with nonnegative Taylor coefficients by
+recursion. Induction bounds every coefficient norm by its
+counterpart in $U$. Thus $Z_K=bW+O_{\mathcal X}(b^2)$ on a
+common disk and $gbZ_K'=A_KZ_K+N_K(Z_K)$ there. For each fixed
+finite system this is an identity of convergent series.
+
+Take $b=b_* e^{g\tau}$ for $\tau\le0$, $b_*>0$ small and fixed.
+This is a trajectory in original time after undoing the rotation.
+Backward convergence and conservation give exactly $Q$ and $H/V=E_h$,
+not merely agreement to first order. Initial deviations at $-T$
+are $O(b_*e^{-gT})$. At zero the two contrasts are each
+$c_i b_*+O(b_*^2)$ with $c_i>0$ by section 4. Both exceed
+$c_i b_*/2$ for sufficiently small $b_*$ uniformly in $K$.
+This is genuine small-to-fixed gain, not an extrapolation of
+a linear solution past its validity interval.
+
+\newpage
+\section{Nearby energies and the role of preparation}
+
+Fix $K$ here. The homogeneous subspace is invariant. At fixed
+charge it is compact; section 2 gives a unique minimum orbit.
+Thus every homogeneous solution just above $E_h$ stays close to
+that orbit for all times by the positive energy gap off any
+neighborhood. Every sufficiently close higher energy is attained
+by varying $b$ in section 2. This is an energy interval, not
+the assumption of an attractor.
+
+Choose any such homogeneous reference $B(t)$ and follow its
+weighted phase using the nonvanishing $u^T\Psi_B$. In this frame
+$B$ is uniformly close to the base, and the phase velocity to
+$-\mu$ by smoothness. Rotate the perturbed trajectory by this
+\emph{same reference phase}. The difference satisfies
+\[
+ \dot z=A_K z+F(t,z),\qquad F(t,0)=0,\qquad
+ {\rm Lip}_{|z|\le d} F\le C_K(\epsilon+d),
+\]
+where $\epsilon$ bounds the reference deviations. This uses
+only a coordinate change; no feedback or clock modification.
+
+Let $P$ be the entire spectral projection at $g$ (semisimple by
+the simple root in each independent spatial block), and choose
+$\beta\in(0,g)$ larger than the real parts on $I-P$. On $t\le0$
+with norm $\sup e^{-\beta t}|z(t)|$ use the map
+\[
+ \begin{aligned}
+ z(t)={}&b_* e^{gt}W+\int_0^t e^{A_K(t-s)}P F(s,z(s))\,ds\\
+ &+\int_{-\infty}^t e^{A_K(t-s)}(I-P)F(s,z(s))\,ds .
+ \end{aligned}
+\]
+Both weighted kernels are integrable: the first decays at
+$g-\beta$ in reverse time, and the second absorbs Jordan factors
+by the strict spectral gap. On a ball of radius $2b_*\|W\|$
+the map contracts into itself for small $b_*,\epsilon$. At zero,
+$z(0)=b_*W+O_K(b_*\epsilon+b_*^2)$. Section 4 gives a fixed
+positive lower bound for both contrasts. Backward convergence
+again enforces both conserved quantities exactly. To start near
+a prescribed homogeneous point at $-T$, translate its reference
+solution so it passes through that point then. All bounds are
+independent of $T$. Nothing here guarantees a $K$-independent
+width, all initial directions, or late-time saturation.
+
+\newpage
+\section{What is amplified, and what is not selected}
+
+The $N=2$ shell consists of all permutations and signs of
+$(1,1,0)$. Each real spatial combination multiplies the same
+internal eigenvector. Write $\theta_j=2\pi x_j/16$.
+The leading order density perturbation can be a stripe
+$\cos(\theta_1+\theta_2)$, or proportional to
+\[
+ B(\theta)=\cos\theta_1\cos\theta_2+
+           \cos\theta_2\cos\theta_3+\cos\theta_3\cos\theta_1 .
+\]
+Both use the same maximal exponent. The second profile has
+maximum three exactly at $(0,0,0)$ and $(\pi,\pi,\pi)$ modulo
+$2\pi$: each pair product must be one. Its translates have
+the body-centered arrangement. The sign of the eigenvector can
+be chosen for a positive density coefficient. This is a possible
+leading contrast, not a selection rule for its phases.
+
+For this symmetric choice the section 6 recursion commutes with
+coordinate permutations, separate reflections and the simultaneous
+half-side shift. Indeed the original field equations and rectangular
+projections commute with these spatial actions, and the inverse is
+unique at every higher order. The two centers remain equivalent
+critical points. They are the only global maxima of the order
+density for sufficiently small positive amplitude: after subtracting
+the mean and dividing by amplitude the convergence is in $C^2$
+by the weighted bound. The limiting Hessian at each maximum is
+a negative scalar identity. Use strict concavity in small disjoint
+balls and the strict gap on their compact complement. Conversely
+the stripe retains continuous translation symmetry along its layers
+by the same recursion. These alternatives are consequences of
+degeneracy; neither the initial superposition nor a center extraction
+is predicted. There is no wall, tension, or equal cell volume law here.
+
+\section{Devil's-advocate review}
+
+\begin{itemize}
+\item Exact symmetry cannot generate a seed. The homogeneous
+subspace remains invariant. This is sensitivity to arbitrarily small
+inhomogeneous data, not creation out of an exactly uniform solution.
+\item A growing internal mode might be invisible to density. The
+two nonzero readout determinants per unstable radius address that
+objection. Direct compression to scalar amplitudes misses the effect.
+\item Conservation might allow only a small transient. The
+backward construction reaches a fixed contrast from arbitrarily
+small seeds. Later recurrence or decay of contrast is not excluded.
+\end{itemize}
+
+\newpage
+\section{Reproduction and evidence boundary}
+
+The primary script uses outward rational arithmetic on a fixed
+grid, exact root counts for $M$, and alternating Machin bounds
+for $\pi$. The trial intervals in section 4 are tested, not
+assumed. For the eigenvector it normalizes entries proportional
+to $1/(M_{ii}+.05-m)$ using the rank-one form of $M$. The tiny
+positive shift at $N=6$ would be lost by identifying the rounded
+coefficient with $6h$. Both original floors are retained.
+
+A second implementation differentiates the homogeneous energy
+numerically, polarizes the original moments and gradients, then
+diagonalizes the full eight-coordinate Hamiltonian generator.
+This high-precision regression is independent of the determinant
+derivation, not a substitute for its interval proof. Lean verifies
+eight polynomial identities. Neither tool proves the entire analytic
+construction. Separate mathematical checks addressed current
+normalization, transverse coupling, spectral separation, inverse
+bounds and the moving-reference argument. Further review is invited.
+
+The TECT-YM notes 1155 and 1156 suggested keeping coupled blocks
+before taking bounds. There the Kelvin directions organize
+Wilson estimates; no geometry or SU(2) premise is imported.
+The literature applicability record and contract give provenance.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-593 (C6-SPACETIME-SIGNATURE); T-055-GEO-002.
+Precise statement: sections 1, 6 and 7; growing density
+  contrast at homogeneous minimum energy and nearby.
+Scope: three-dimensional side 16, Q = 11008/27, exact
+  K/2K, every finite K >= 1, original canonical time.
+Dependencies: R-158, EXCH-001/002, R-579, R-592.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/geo002_growth.py
+Expected output: GEO002: PASS (37 exact checks).
+Falsification gate: incorrect block signs or readout,
+  unbounded inverse or invalid backward construction.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no persistent cell selection,
+  physical clock, emergent space, QFT or continuum result.
+Next required action: distinguish nonlinear pattern
+  competition from inherited seed phases before ranking.
+\end{verbatim}

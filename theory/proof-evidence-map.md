@@ -58,13 +58,13 @@ flowchart LR
 |---|---:|---|
 | Status cards | 49 | 48 active; 1 refuted |
 | Reference-only interface pointers | 1 | External locators only; no claim, gate, obligation, or theorem authority |
-| Reusable result records | 417 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
+| Reusable result records | 418 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
 | Negative/audit records | 405 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
-| Proof explorations | 1872 | Route decisions: advanced 1359, failed 269, inconclusive 177, parked 67; non-tier-bearing |
-| Accepted chronological events | 1152 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
-| Tasks | 110 | 19 live; 91 completed |
+| Proof explorations | 1873 | Route decisions: advanced 1360, failed 269, inconclusive 177, parked 67; non-tier-bearing |
+| Accepted chronological events | 1153 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
+| Tasks | 111 | 19 live; 92 completed |
 | Current route gates | 18 | 15 claim-card gates plus live-task child targets, deduplicated |
-| Proof evidence inventory | 446 lineage notes / 427 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3211 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
+| Proof evidence inventory | 447 lineage notes / 428 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3212 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
 
 ## Coverage diagnostics
 
@@ -76,7 +76,7 @@ These are visible migration or metadata debts, not silently dropped records.
 | Historical/superseded notes without sibling PDF | 19 | Paths remain in machine inventory; current-note PDF enforcement is unchanged |
 | Grandfathered notes with incomplete standard footer | 118 | Kept visible; notes first issued on/after 2026-07-24 fail the map gate if any mandatory footer label is absent |
 | Claim cards listing a gate whose registered status begins `CLOSED` | 0 | Exposed as reconciliation debt; the map does not silently flip claim cards |
-| Claim-unbound reusable results / negative records | 157 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
+| Claim-unbound reusable results / negative records | 158 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
 | Completed-task references to retired gate identifiers | 5 | Preserved as `historical_gate_reference` nodes anchored to `todo/todo.json`, never mislinked to the current gate registry |
 | Changelog tokens that are not current claim-card IDs | 480 | Preserved in event metadata but never promoted to claim edges; many are historical proof-unit IDs from the legacy extractor |
 | Changelog negative tags absent from the indexed registry | 4 | Preserved as historical event text, rendered without a false registry anchor, and excluded from negative graph edges |
@@ -28546,6 +28546,21 @@ This table is a review aid, not a substitute for the live TODO order.
 - **Formal authorities:** [R-592](../RESULTS-LEDGER.md#r-592), [NG-2026-12-13-GEO001-INVARIANT-ORDER](../negative-results/registry.md#ng-2026-12-13-geo001-invariant-order), `event:20261213-r-592-t-055-geo-001-classify-all-fixed-charge-e`
 - **Located evidence:** [`strategy/physical-candidates/T-055-GEO-001-result-v1.json`](../strategy/physical-candidates/T-055-GEO-001-result-v1.json) (statement); [`strategy/physical-candidates/T-055-GEO-001-review-v1.md`](../strategy/physical-candidates/T-055-GEO-001-review-v1.md) (Six-tests-in-cost-order); [`claims/C6-SPACETIME-SIGNATURE/notes/geo001-order-261213-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/geo001-order-261213-v1.0.tex.txt) (Rigidity-and-what-it-excludes); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo001.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo001.json) (bounds); [`verification/lean/Tect/GeometryOrder.lean`](../verification/lean/Tect/GeometryOrder.lean) (angular_cubic); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-012)
 
+<a id="exp-001873"></a>
+#### EXP-001873 — T-055-GEO-002: actual nonlinear growth from a homogeneous mixed state
+
+- **Review metadata:** reviewed 2026-12-13; recorded 2026-12-13T12:59:08Z; `contemporaneous`; verdict **advanced**.
+- **Structured scope:** claim [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md); gate [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked); task `T-111`.
+- **Question:** Can arbitrarily small spatial perturbations of a native, homogeneous mixed EXCH relative equilibrium reach fixed nonzero invariant density contrast in the actual finite Hamiltonian flow at its own energy and R-579 charge?
+- **Finite checks:** (1) IDEA-008, IDEA-009, IDEA-012: use coupling and native contrast, defer defects. New input: minimize over homogeneous preparations only, allow all perturbations. Review TECT-YM notes 1155-1156 as method only. Reopen shape comparison only on an independent dynamical discriminator. (2) Original H, tau, real pairing, positive floors and Class-II. Three-dimensional periodic side 16, V=4096, normalized spatial averages for reporting. All fixed integers K>=1, rectangular K/2K, Q=11008/27, no limits or dissipation. (3) Full real/imaginary Hessians including all polarizations and both floors. Isolate the four roots of the squared-frequency polynomial and test both density observation stacks. At the base use a Fourier power series with a uniform mixed-weight inverse bound; at nearby energies use a backward contraction about the phase of the homogeneous reference. (4) Analytic, conditioned on the pinned model. Primary 37 exact checks including provenance, sign and readout intervals; separate 85-digit energy polarization regression with the full eight-coordinate generator. Hostile review added determinant-at-zero and longitudinal checks. Eight Lean identities only; not full proof formalization or external peer review. Nine pages rendered and reviewed.
+- **Finding:** The unique homogeneous fixed-Q minimum modulo phase is excited relative to R-592. Arbitrarily small seeds on its own exact H,Q level reach a fixed positive contrast in both densities, with a common target over finite K. For each fixed K the same escape mechanism persists throughout a nonempty interval immediately above that energy, without a common width claim. N=|n|^2. One growing pair per spatial harmonic at N=2 (200<10^6 g^2<201) and N=4 if present (193<10^6 g^2<195); no other positive real parts. Twelve independent real fastest directions allow both stripes and conditionally body-centered density maxima. No forced phase relation.
+- **Decision reason:** Both observable stacks have full rank; a scalar compression loses the growing direction. Analytic backward trajectories conserve H and Q exactly and demonstrate small-to-fixed contrast, while two competing shapes share the maximal linear rate.
+- **Boundary:** No formation from exact symmetry, permanent order, selected Kelvin or A15 morphology, physical state preparation, actual space, continuum, QFT, GR or T-054/C6 promotion. Existence, not a typical initial state or an attractor. No general weak uniqueness, uniform nearby energy width, source-owner import or revival of B3.
+- **Next / revisit condition:** Only with an independently fixed comparison, test nonlinear competition between phase arrangements on the N=2 shell at the same H,Q and contrast. Distinguish seed inheritance from dynamical preference; no automatic cell ranking.
+- **Related explorations:** continues [EXP-001872](#exp-001872)
+- **Formal authorities:** [R-593](../RESULTS-LEDGER.md#r-593), `event:20261213-r-593-t-055-geo-002-nonlinear-density-growth-in`
+- **Located evidence:** [`strategy/physical-candidates/T-055-GEO-002-result-v1.json`](../strategy/physical-candidates/T-055-GEO-002-result-v1.json) (rates); [`strategy/physical-candidates/T-055-GEO-002-contract-v1.json`](../strategy/physical-candidates/T-055-GEO-002-contract-v1.json) (read_only_method); [`claims/C6-SPACETIME-SIGNATURE/notes/geo002-growth-261213-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/geo002-growth-261213-v1.0.tex.txt) (From-the-resolvent-to-measurable-escape); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo002.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo002.json) (blocks); [`verification/lean/Tect/GeometryGrowth.lean`](../verification/lean/Tect/GeometryGrowth.lean) (pauli); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-012)
+
 
 ## Claim evidence matrix
 
@@ -28600,7 +28615,7 @@ canonical registries; a dash means no unambiguous registry link, not proof absen
 | [C3-EP](../claims/C3-EP/claim.md)<br/>Equivalence principle via Fermi-frame ODE lemma | T6 / ACTIVE | ANALYTIC | [LINEAGE](../claims/C3-EP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824) | - | - | - |
 | [C4-GRAVITY-1LOOP](../claims/C4-GRAVITY-1LOOP/claim.md)<br/>Gravity sector closure at 1-loop | T5 / ACTIVE | ANALYTIC, EXECUTED | [LINEAGE](../claims/C4-GRAVITY-1LOOP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824), [EXP-000859](#exp-000859), +1 | [SCHEME-2LOOP](../claims/GATES.md#scheme-2loop) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
 | [C5-NEWTON-G](../claims/C5-NEWTON-G/claim.md)<br/>Newton-constant relation (T6/T7-SPLIT management) | T6 / ACTIVE | ANALYTIC, MATCHED | [LINEAGE](../claims/C5-NEWTON-G/LINEAGE.md) (0 notes; 0 runs) | - | [R-2026-legacy-newtonG-label](../negative-results/registry.md#r-2026-legacy-newtong-label) | [EXP-000859](#exp-000859), [EXP-000863](#exp-000863) | [GAP-3](../claims/GATES.md#gap-3), [PRED-G-FREEZE](../claims/GATES.md#pred-g-freeze) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
-| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (50 notes; 2449 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-13-GEO001-INVARIANT-ORDER](../negative-results/registry.md#ng-2026-12-13-geo001-invariant-order), [NG-2026-12-13-EXCH017-SPLIT-PROFILE](../negative-results/registry.md#ng-2026-12-13-exch017-split-profile), +147 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +919 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-592 / T-055-GEO-001: classify all fixed-charge EXCH minimizers] - 2026-12-13 | - |
+| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (51 notes; 2450 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-13-GEO001-INVARIANT-ORDER](../negative-results/registry.md#ng-2026-12-13-geo001-invariant-order), [NG-2026-12-13-EXCH017-SPLIT-PROFILE](../negative-results/registry.md#ng-2026-12-13-exch017-split-profile), +147 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +920 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-593 / T-055-GEO-002: nonlinear density growth in mixed EXCH] - 2026-12-13 | - |
 
 ### Sector D
 
@@ -28639,6 +28654,7 @@ entries are no-go lemmas, partial reductions, or conditional consolidations.
 
 | Result | Host claim(s) / same-event route history | Core verified content | Honest boundary |
 |---|---|---|---|
+| [R-593](../RESULTS-LEDGER.md#r-593) T-055-GEO-002 | - | Nonlinear density contrast growth from homogeneous mixed EXCH data with arbitrarily small spatial seeds. | See the detailed result record. |
 | [R-592](../RESULTS-LEDGER.md#r-592) T-055-GEO-001 | -; same event: [NG-2026-12-13-GEO001-INVARIANT-ORDER](../negative-results/registry.md#ng-2026-12-13-geo001-invariant-order) | Every R-579 minimum has spatially constant invariant data. | See the detailed result record. |
 | [R-591](../RESULTS-LEDGER.md#r-591) Shifted EXCH slabs | - | Joint lower range uniform through N^(51/100); full bound loses N^(3/46+epsilon). | See the detailed result record. |
 | [R-590](../RESULTS-LEDGER.md#r-590) Actual EXCH coefficient phases | - | One high order mode remains. Power 23/24 of supremum energy does not give signed absorption. | See the detailed result record. |
@@ -29482,6 +29498,7 @@ The newest 20 entries are shown here. All accepted events, including their notes
 
 | Date | Accepted change | Claims | Negative-result links |
 |---|---|---|---|
+| 2026-12-13 | [R-593 / T-055-GEO-002: nonlinear density growth in mixed EXCH] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-13 | [R-592 / T-055-GEO-001: classify all fixed-charge EXCH minimizers] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-13-GEO001-INVARIANT-ORDER](../negative-results/registry.md#ng-2026-12-13-geo001-invariant-order) |
 | 2026-12-13 | [R-591 EXCH-021: control a growing joint range of shifted slabs] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-13 | [R-590 EXCH-020: isolate one mixed order mode on actual paths] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
@@ -29501,7 +29518,6 @@ The newest 20 entries are shown here. All accepted events, including their notes
 | 2026-11-20 | [R-583: uniform low-energy charge shares in the original finite EXCH] - 2026-11-20 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-11-15 | [C6 R582: matched reservoir spectra, universal shear and finite-time linear bound] - 2026-11-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-11-15-ALT002-BOUNDED-LINEAR-RESERVOIR](../negative-results/registry.md#ng-2026-11-15-alt002-bounded-linear-reservoir) |
 | 2026-11-15 | [C6 R581: exact augmented exchange observable nonclosure] - 2026-11-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-11-15-EXCH006-AUGMENTED-CLOSURE](../negative-results/registry.md#ng-2026-11-15-exch006-augmented-closure) |
-| 2026-11-15 | [C6 EXCH005: bounded new native analyzer intake and evidence hold] - 2026-11-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 
 ## Coverage and maintenance contract
 

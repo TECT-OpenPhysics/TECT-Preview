@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  50 proof units  ·  tier span T1
+## (all notes)/  ·  51 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@
 | `exchange-observable-state` | v1.0 | T1* | Phase-sensitive norm-charge exchange is exact; phase-blind universal population closure fails. Physical bridge HOLD. | ANALYTIC, EXACT, EXECUTED, CONDITIONAL, INHER… | One calibrated full-law/state/instrument packet or precise error. No repeat source analog… |
 | `fixed-charge-sector` | v1.0 | T1* | fixed-Q mixed minimum set is stable; | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | a physical state/observable packet |
 | `geo001-order` | v1.0 | T1* | section 1; all minimizers have constant invariant densities, internal bilinears and conversion. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | reconsider geometry only with new justified native contrast or a precise proof error. |
+| `geo002-growth` | v1.0 | T1* | sections 1, 6 and 7; growing density contrast at homogeneous minimum energy and nearby. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | distinguish nonlinear pattern competition from inherited seed phases before ranking. |
 | `internal-exchange` | v1.0 | T1* | complete regulated charge-transfer flow; | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | physical input, or a precise |
 | `joint-mask` | v1.0 | T1* | joint quadratic bound on the R-586 mask for R-585 paths, with length gain and fixed finite volume. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | isolate the remaining difference terms. |
 | `labelled-finite-dynamics` | v1.0 | T1 | Five finite operator identities for pinned v2. | ANALYTIC, EXACT, EXECUTED; partial Lean. | Separate fixed comparison-map admission. |
