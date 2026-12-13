@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-13-exch015-global-two-high-tail",
+      "branch": "extend EXCH-014 two-high-input tail decay to the full signed mixed free form",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "Extend the operator-norm decay for two high difference inputs on the EXCH-014 wedge to the full free mixed scalar Taylor term.",
+        "consequence": "Do not impose global operator-tail decay. The witness lies inside a bounded low-high sector; it gives neither unboundedness of the full form nor nonuniqueness of weak solutions. EXCH-014 stands.",
+        "evidence": "[Proof and sequence](../strategy/physical-candidates/TECT-EXCH-015-mixed-phase-v1.json), [exact replay](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch015.json). Independent phase and sign checks.",
+        "failure_mode": "An integer near-approximation sequence with fixed output-minus-high squared-radius shift keeps the original full kinetic phase bounded. Both input frequencies diverge, but the normalized bare coefficient tends to a strictly positive limit at the original floors. One fixed short interval retains a nonvanishing response."
+      },
+      "detail_title": "global two-high tail does not vanish",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Exact displaced bounded-phase triads have nonvanishing normalized finite-time response. Uniform boundedness and nonlinear uniqueness are not refuted.",
+      "tag": "NG-2026-12-13-EXCH015-GLOBAL-TWO-HIGH-TAIL"
+    },
+    {
       "anchor": "ng-2026-11-24-exch012-joint-correction-slope",
       "branch": "full instantaneous difference bound for the EXCH-011 local sandwich correction",
       "claim_ref_basis": {
@@ -1991,26 +2012,6 @@
       "kind": "no_go",
       "summary": "an exact two-dimensional positive-operator fixture has `c0 E-A1>0` but `c0^2 E^2-A1^2` indefinite. Operator order cannot be squared; the exact ST8/Q3LOCK cross identity instead closes the second moment without that invalid inference",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FIRST-MOMENT-AUTOMATIC-POWER-UPGRADE"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-faithful-representation-strongstar-abstract-cstar-inference",
-      "branch": "promote strong-star convergence in one selected faithful representation to a representation-independent C-star limit",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-advance-r-167-to-v1-3-and-reject-the-fixed-crit"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "A preregistered fixed-beta W-star topology can support a scoped normal result, but it cannot silently become a phase- and beta-independent abstract C-star `alpha`. Common Hamiltonian dynamics remains open.",
-        "evidence": "In `l_infinity(N)`, the tail projections `f_n=1_{k>=n}` converge strong-star to zero in the faithful multiplication representation on `l2(N)`. Adjoin a nonprincipal-ultrafilter character. The direct sum is still faithful, but every cofinite tail has character value one, so the same sequence converges strong-star to `0 direct-sum 1`.",
-        "failure_mode": "Promote convergence in one selected faithful normal representation to a representation-independent C-star limit without an additional norm, strict-topology, or universal-algebra argument."
-      },
-      "detail_title": "one faithful strong-star topology is not an abstract C-star limit",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "tail projections in `l_infinity` converge strong-star to zero in the faithful multiplication representation, but to `0 direct-sum 1` after adjoining a nonprincipal-ultrafilter character while faithfulness is retained. Keep fixed-representation W-star conclusions separate from a common abstract C-star alpha",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FAITHFUL-REPRESENTATION-STRONGSTAR-ABSTRACT-CSTAR-INFERENCE"
     }
   ],
   "kind": "negative_records",

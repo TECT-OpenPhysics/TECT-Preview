@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-faithful-representation-strongstar-abstract-cstar-inference",
+      "branch": "promote strong-star convergence in one selected faithful representation to a representation-independent C-star limit",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-advance-r-167-to-v1-3-and-reject-the-fixed-crit"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "consequence": "A preregistered fixed-beta W-star topology can support a scoped normal result, but it cannot silently become a phase- and beta-independent abstract C-star `alpha`. Common Hamiltonian dynamics remains open.",
+        "evidence": "In `l_infinity(N)`, the tail projections `f_n=1_{k>=n}` converge strong-star to zero in the faithful multiplication representation on `l2(N)`. Adjoin a nonprincipal-ultrafilter character. The direct sum is still faithful, but every cofinite tail has character value one, so the same sequence converges strong-star to `0 direct-sum 1`.",
+        "failure_mode": "Promote convergence in one selected faithful normal representation to a representation-independent C-star limit without an additional norm, strict-topology, or universal-algebra argument."
+      },
+      "detail_title": "one faithful strong-star topology is not an abstract C-star limit",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "tail projections in `l_infinity` converge strong-star to zero in the faithful multiplication representation, but to `0 direct-sum 1` after adjoining a nonprincipal-ultrafilter character while faithfulness is retained. Keep fixed-representation W-star conclusions separate from a common abstract C-star alpha",
+      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FAITHFUL-REPRESENTATION-STRONGSTAR-ABSTRACT-CSTAR-INFERENCE"
+    },
+    {
       "anchor": "ng-2026-08-10-pre-a-st8-q3lock-duhamel-inner-product-only-common-dynamics",
       "branch": "infer strong-star common dynamics from convergence of an operator and its adjoint only in the Kubo--Mori/Duhamel inner product",
       "claim_ref_basis": {
@@ -2178,29 +2198,6 @@
       "kind": "no_go",
       "summary": "with `A0=2sqrt(ef)`, zero tail, and zero low coupling, the balanced two-channel block has an exact kernel for every tail bound; an independent low-coupled fixture shows that balanced headroom alone also does not force a gap",
       "tag": "NG-2026-07-31-A13-TAIL-ONLY-SHIFTED-DOUGLAS-HEADROOM"
-    },
-    {
-      "anchor": "ng-2026-07-31-a13-separate-floor-weighted-current-energy-absorption",
-      "branch": "pay the zero-floor weighted current energy and floor remainder separately by cutoff-uniform source and terminal-sextic budgets",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "claim_route": "After writing `C_(6,e)=C_(6,0)+R_e`, bound the weighted zero-floor energy `A^2=E integral |W|^2|grad W|^2` and the floor remainder `B_e^2=e E integral |grad W|^2` separately by a cutoff-uniform constant plus source and once-owned terminal sextic.",
-        "consequence": "The sharp floor decomposition and owner-direct-sum action inequality remain valid. The next theorem must estimate the signed `Forest_063-(sqrt(beta_op)A+alpha sqrt(c1)B_e)^2` combination before absolute values, with source and sextic used once. This is a method no-go, not a counterexample to the complete covariance-normal action or Nelson theorem.",
-        "evidence": "R-134 proof note, Sections 3--4 and 11; primary exact radial primitive and asymptotic-slope checks; independent continuum-slope check; R-063 same-regulator covariance-normal reconstruction; R-125 forest bridge.",
-        "failure_mode": "For the zero-control cutoff Gaussian with production covariance comparable to `<k>^-4 I` in three dimensions, real-even covariance makes `W_Lambda(x)` and `grad W_Lambda(x)` independent. The value variance and sixth moment stay bounded, while the gradient variance and hence `A^2` grow linearly in `Lambda`; `B_e^2` grows like `e Lambda`. The source cost is zero. Thus no cutoff-independent separate absorption can hold."
-      },
-      "detail_title": "separate absolute action payments destroy the covariance-normal cancellation",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "the zero-control covariance-normal Gaussian has bounded value sixth moment and zero source cost but E|W|^2|grad W|^2 of order Lambda; the R-063 forest must remain coupled to cancel this derivative divergence",
-      "tag": "NG-2026-07-31-A13-SEPARATE-FLOOR-WEIGHTED-CURRENT-ENERGY-ABSORPTION"
     }
   ],
   "kind": "negative_records",

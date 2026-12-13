@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-13-EXCH015-GLOBAL-TWO-HIGH-TAIL](#ng-2026-12-13-exch015-global-two-high-tail) | extend EXCH-014 two-high-input tail decay to the full signed mixed free form | Exact displaced bounded-phase triads have nonvanishing normalized finite-time response. Uniform boundedness and nonlinear uniqueness are not refuted. |
 | [NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE](#ng-2026-11-24-exch012-joint-correction-slope) | full instantaneous difference bound for the EXCH-011 local sandwich correction | Coefficient-time plus commutator cancels the homogeneous contribution but leaves a positive, growing low-high term at the original floor. No uniqueness refutation. |
 | [NG-2026-11-21-EXCH011-BARE-DIFFERENCE-STABILITY](#ng-2026-11-21-exch011-bare-difference-stability) | uniform bare instantaneous energy bounds on R-585 pairs; separately bounding one correction's time term | Same initial H and Q but distinct preparations violate the bare slope estimate; a localized coefficient-time form also diverges. Same-data uniqueness remains open. |
 | [NG-2026-11-21-EXCH008-WEAK-INITIAL-DRIFT](#ng-2026-11-21-exch008-weak-initial-drift) | uniform initial low-mode drift recovery from fixed Fourier prefixes and H, Q on the R-583 sublevel | Exact matched-sublevel families yield opposite invariant low-mode occupation derivatives. A weak limit with charge defect does not determine the phase-sensitive cubic drift. No finite-time no-go. |
@@ -11263,3 +11264,21 @@ weak-initial-derivative checks.
 **Consequence.** Only the named instantaneous estimate is refuted.
 Time-integrated estimates and different corrections remain possible.
 No same-datum nonuniqueness or conflict with R-585; C6 and T-054 unchanged.
+
+### NG-2026-12-13-EXCH015-GLOBAL-TWO-HIGH-TAIL -- global two-high tail does not vanish
+
+**Branch / claim.** Extend the operator-norm decay for two high difference
+inputs on the EXCH-014 wedge to the full free mixed scalar Taylor term.
+
+**Failure mode.** An integer near-approximation sequence with fixed
+output-minus-high squared-radius shift keeps the original full kinetic
+phase bounded. Both input frequencies diverge, but the normalized bare
+coefficient tends to a strictly positive limit at the original floors.
+One fixed short interval retains a nonvanishing response.
+
+**Evidence.** [Proof and sequence](../strategy/physical-candidates/TECT-EXCH-015-mixed-phase-v1.json),
+[exact replay](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch015.json). Independent phase and sign checks.
+
+**Consequence.** Do not impose global operator-tail decay. The witness
+lies inside a bounded low-high sector; it gives neither unboundedness
+of the full form nor nonuniqueness of weak solutions. EXCH-014 stands.

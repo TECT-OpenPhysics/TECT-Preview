@@ -4521,6 +4521,55 @@
       "task_id": "T-054",
       "title": "EXCH-014: kinetic detuning bounds the bare quartic resonance wedge",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "No proof or refutation of the unrestricted H^2 bound, no time-dependent nonlinear Duhamel estimate, no same-data uniqueness or nonuniqueness, no change to R-585, T-054 or C6, no infinite volume, physical Pre-A, QFT, gravity or TOE.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "The shift is nearly fixed within short output blocks in the separated range. Farther inside the displaced layer the absolute row-count proof loses derivatives; that loss is not a counterexample. A single bounded-phase triple is not many-mode amplification.",
+      "evidence_refs": [
+        "strategy/physical-candidates/TECT-EXCH-015-mixed-phase-v1.json#block_bound",
+        "strategy/physical-candidates/TECT-EXCH-015-mixed-phase-v1.json#radial_bound",
+        "strategy/physical-candidates/TECT-EXCH-015-mixed-phase-v1.json#counterexample",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch015.json#checks",
+        "strategy/research-idea-bank-v1.json#IDEA-008"
+      ],
+      "finding": "The unrestricted free mixed H2 endpoint remains open. Uniform H2 control is proved for a<=L(1+c)^(3/4) and for normalized modulation >=(1+c)^(1/3+eta), with positive eta. The whole mixed sum is bounded at H^(5/2+epsilon). A two-high nondecay sequence rules out a global operator-tail shortcut, not boundedness.",
+      "formal_refs": {
+        "events": [
+          "20261213-exch-015-displaced-kinetic-phase-bounds-and-a-n"
+        ],
+        "negatives": [
+          "NG-2026-12-13-EXCH015-GLOBAL-TWO-HIGH-TAIL"
+        ],
+        "results": []
+      },
+      "gate_ids": [
+        "PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE"
+      ],
+      "id": "EXP-001863",
+      "method": [
+        "Recall IDEA-008 for the original EXCH time and normalization only. No new coupling or external phase is an input. Defer model admission unless a separate owner packet changes the physical scope.",
+        "Use crossed angular Cauchy on fixed shell triples, squared-radius blocks of length sqrt(C), and dyadic modulation summation. Count near-shell rows independently through rational approximation and the sum-of-two-squares identity.",
+        "Construct exact integer high-input triads, preserving the full kinetic constants and signed original numerator. Test a fixed time window and separate operator tail failure from boundedness. Independent and hostile review; 18 algebra checks."
+      ],
+      "next_action": "Single remaining free-input target: control the mixed sum outside EXCH-014 with a>R^(3/4), |E|<R^(1/3+eta) for one fixed 0<eta<2/3, e.g. 1/12. Seek a weighted incidence estimate retaining correlations between radial rows, or normalized many-mode inputs giving divergence. Do not require a vanishing global two-high tail. Only thereafter separately address actual nonlinear amplitudes.",
+      "provenance": "contemporaneous",
+      "question": "Does the uniform signed H^2 x L^2 x L^2 finite-time bound for the free-input bare scalar Class-II Taylor form extend to the displaced small kinetic-phase region outside EXCH-014?",
+      "recorded_at": "2026-12-13T03:41:58Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001862",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-13",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-054",
+      "title": "EXCH-015: partial endpoint on the displaced kinetic region; no global two-high decay",
+      "verdict": "inconclusive"
     }
   ],
   "kind": "proof_explorations",
