@@ -1,0 +1,39 @@
+{
+  "id": "TECT-EXCH-019-RESULT-v1",
+  "date": "2026-12-13",
+  "classification": "auxiliary_support",
+  "result_id": "R-589",
+  "exploration_id": "EXP-001869",
+  "overall_verdict": "PROVED_SIGNED_RESIDUAL_REDUCTION",
+  "uniqueness": "HOLD_FOR_EVIDENCE",
+  "statement": "For two R-585 limits let e=(||w||_2^2+||eta||_2^2)/2. On every oriented subinterval, for every delta>0, |e(t)-e(s)-integral_s^t R| <= delta sup_I e + C(B,delta) integral_I e (last integral unoriented). R is the single signed sum in section 6, not estimated by this result.",
+  "scope": "Actual R-585 weak limits, order in C H^(15/8) bounded in H2, reservoir in C L4 from bounded initial reservoir data. Fixed periodic side 16 in 3D, volume-normalized real pairing, finite window, dimensionless canonical EXCH-001 time, original P1 functional and K/2K preparation. No positive lower bound on the order amplitude. No projected reservoir L-infinity assumption.",
+  "identity": "The local and exchange slope is Im avg[conj(w)^T difference(G) -2 epsilon X conj(w)^T conj(w)+u X^2 conj(eta)^2]. The two mixed terms cancel. Class-II is the full segment Hessian tested on (w,iw), not the scalar Taylor truncation. For jet indices p,q take F_pq=U^T H_pq U/2 with the real averaged blocks of section 3. Only two conjugate difference modes remain. The scalar check includes the m=0 subtraction.",
+  "spatial": "The R-588 positive spatial inequality applies to arbitrary nonnegative arrays. Apply it with (1+c)^(r/2)|F_pq,m| and r the count of differentiated difference slots. All vector blocks on the old mask cost C_B e pointwise. Small-input equal shells use a planar cap. Spacing and derivative gains remove all other near terms except the high single derivative on the small-d strip.",
+  "residual": "With a<=b carrying jet labels, m=j+k, c=|m|^2, R0=1+c, N dyadic for the larger length, keep a>1, |m|>N^(4/7). Retain all jets for |E|>=R0^(5/12), and only one derivative on the strictly larger input if |E|<R0^(5/12), a<=R0^(3/4), 1<=c-b<R0^(5/12). Convolve exp(i(omega_j+omega_k)t) F_pq,m(clamped time) with the section 6 cutoff at N^(15/4); test against the actual rotated conjugate differences with the original jet symbols and take Im. E is a spatial label, not a postulated coefficient dispersion.",
+  "method": "Use a common short time shift on low outputs. High outputs admit a summable off-band primitive with no time differentiation of the composite field. The time filter is fixed on the full window and is not a physical redefinition. The retained sum converges; this alone does not bound it quadratically.",
+  "missing_estimate": "For actual common-data continuations agreeing from 0 to s in either time direction, integral_s^t R <= theta sup_I e on every sufficiently short continuation, theta<1 uniform on the ball. A C_B integral_I e allowance is harmless. This test is equivalent on the zero-start class, not a noncircular proof; a stronger test allows unequal data and an additional C_B e(s).",
+  "evidence_grade": [
+    "ANALYTIC",
+    "INHERITED",
+    "EXACT",
+    "EXECUTED",
+    "CONDITIONAL"
+  ],
+  "evidence_sha256": {
+    "claims/C6-SPACETIME-SIGNATURE/notes/vector-residual-261213-v1.0.tex.txt": "be2ef1f80d6f910410c6a8cb1ca11b0cfd1227cc708e471c39cc3e829a90e410",
+    "claims/C6-SPACETIME-SIGNATURE/notes/vector-residual-261213-v1.0.pdf": "6c12af53e251dce229f57b42ec72a324ceae2e35b973afa9e8c54d1ae3f8a85f",
+    "verification/scripts/exch019_residual.py": "d27bdea55c2c67bdaff62fbf71195e143a99d29857ce624d9ea522304c9ea31c",
+    "verification/lean/Tect/ExchangeResidual.lean": "011251cfcd19f1824028e317c910ad3b401f2b62116f05aa7db7a97171ecc872",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-exch019.json": "14337860a422c4d8747d454b50f73b4a9f6524b749acb7fc9ecfabe58e0ee3d6",
+    "strategy/physical-candidates/TECT-EXCH-018B-result-v1.json": "1885f330a46d3cb02a3b9137f0a30eab636d1a4df101df672bd9d2665c6af798",
+    "claims/C6-SPACETIME-SIGNATURE/notes/joint-mask-261213-v1.0.tex.txt": "a23f897bd7d486955784aef0a2e0796fcd2675f5619bb839fa86f14205d02495"
+  },
+  "verification": "34 exact checks including the R-588 replay, original complex-current second derivatives versus all four real jet blocks on three generators, degenerate and omission-sensitive inputs, symmetric basis, zero output and rational margins. Nine partial Lean identities. Independent/hostile audits of scalar and vector conventions, weak chain rule and increments, temporal split, and small-input counting. Eleven pages rendered and reviewed. No external review or mechanized PDE argument.",
+  "reproduce": "python -B -X utf8 verification/scripts/exch019_residual.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/exch019_residual.py --lean-cache verification/lean/.lake/packages",
+  "expected": "EXCH019: PASS",
+  "falsifier": "A missing mixed jet or sign, failure of the R-588 spatial premise, unbounded count in a removed block, invalid Sobolev increment, failed primitive summability or a violation of the section 1 reduction on actual paths.",
+  "next_action": "Seek a direct signed bound on the section 6 band for actual paths, allowing a controlled start term and a strict fraction of sup e. Preserve joint cancellation. Do not use the energy identity itself to assume the missing estimate.",
+  "non_claims": "No proof or disproof of uniqueness, universal optimality of the cuts, arbitrary-data stability, finite projected reservoir pointwise control, energy equality, whole-sequence convergence, physical dynamics, Pre-A, spacetime, QFT, gravity, continuum or TOE. R-587 separated obstruction stands. C6 T1 and T-054 unchanged."
+}

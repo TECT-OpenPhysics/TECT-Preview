@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-589](#r-589) | Full Class-II signed reduction | Actual R-585 difference energy reduced to one time-band estimate. All jets controlled on the R-588 mask. Not uniqueness. |
 | [R-588](#r-588) | Joint mixed Class-II variation | R-585 paths, R-586 mask, R-587 product: cutoff-independent quadratic L2 bound with interval-length gain. Not uniqueness. |
 | [R-587](#r-587) | Actual mixed Class-II profile variation | R-585 regularity suffices for cutoff-independent variation on the R-586 mask. No separated midpoint quadratic L2 bound; joint quadratic control open. |
 | [R-586](#r-586) | Free mixed Class-II endpoint | Three-projection estimate on the EXCH-016 mask, fixed volume and finite time; uniform H2 x L2 x L2, no nonlinear uniqueness. |
@@ -20833,6 +20834,17 @@ uses marked incidences, crossed summation and integer normal
 control through vanishing radius ratios. See the
 [certificate](strategy/physical-candidates/TECT-EXCH-018B-result-v1.json) for scope and replay.
 No full Hessian, uniqueness, C6 tier or T-054 gate change.
+
+### R-589 -- Full Class-II difference and signed residual
+
+For actual R-585 paths, write e for half the sum of the two squared
+L2 differences. Subtract the section 6 signed residual integral
+from e(t)-e(s). The remainder costs at most delta sup e plus
+C(B,delta) integral e for every delta>0. The R-588 spatial bound,
+shell counts, weak time shifts and a time primitive are used on
+different pieces. The [proof](claims/C6-SPACETIME-SIGNATURE/notes/vector-residual-261213-v1.0.tex.txt)
+and [certificate](strategy/physical-candidates/TECT-EXCH-019-result-v1.json) leave the one-sided
+band estimate open. No uniqueness or C6/T-054 promotion.
 
 ## Notes on status
 

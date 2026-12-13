@@ -471,3 +471,20 @@ the variant from the partitions and crossing estimates used on
 pp. 16-18. The rectangle exclusions and uniform direction sum
 are proved locally, not imported. No external PDE theorem,
 source identification or uniqueness claim is inferred.
+
+### EXCH-019: full vector difference, signed residual
+
+SATISFIED: R-585 sections 1-3 fix the normalized real variation,
+the original Hamiltonian, the side-16 torus and the actual weak
+limits. EXCH-011 positive_reservoir_reduction applies to those
+limits, not to the projected reservoir. EXCH-013 weak_path_proof
+gives dual difference control after removing the kinetic symbol.
+EXCH-015 angular supplies the fixed-shell argument rechecked in
+section 4. R-588 sections 1-7 and their two geometric inputs
+supply only the positive spatial bound on the identical mask;
+its Tidor-Yu dependency and limits are recorded immediately above.
+The signed scalar result alone does NOT supply a vector bound.
+No further external or legacy theorem is imported. Independent
+checks cover the real-pairing sign, both floors, the zero mode,
+low-output weak increments and convolution before time restriction.
+The remaining signed band estimate in R-589 section 7 is UNPROVED.

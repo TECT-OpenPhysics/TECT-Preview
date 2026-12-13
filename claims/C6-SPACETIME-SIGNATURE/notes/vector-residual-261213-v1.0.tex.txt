@@ -1,0 +1,460 @@
+% Title: The full Class-II difference and one signed residual
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-589; analytic reduction, not a uniqueness theorem
+
+\section{Purpose and scope}
+
+Take two actual R-585 weak limits on $[-T,T]$ for EXCH-001,
+not arbitrary paths with matching norms. Keep the three-component
+order field, scalar reservoir, side-16 periodic three-torus,
+volume-normalized real pairing and canonical dimensionless time.
+Keep the P1 proposed functional, both positive floors, zero shell
+bias and the original rectangular $K,2K$ preparations. Only the
+Fourier cutoff was removed. Write
+\[
+ z=(\Psi^++\Psi^-)/2,\quad X=(\chi^++\chi^-)/2,\quad
+ w=\Psi^+-\Psi^-,\quad \eta=\chi^+-\chi^-,\qquad
+ e=(\|w\|_2^2+\|\eta\|_2^2)/2 .
+\]
+Thus $2e\le d_0^2\le4e$ in R-587 notation. This is a distance,
+not the weighted charge. Constants indexed by $B$ allow the fixed
+model, $T$, a common order $H^2$ bound and bounded initial reservoir
+norms in $L^\infty$. No higher smoothness is imposed.
+
+\begin{theorem}
+The single real function $\mathcal R$ defined in section 6 gives,
+for every $\delta>0$ and either orientation of $I$ from $s$ to $t$,
+\[
+ \left|e(t)-e(s)-\int_s^t\mathcal R(r)\,dr\right|
+ \le \delta\sup_I e+C_{B,\delta}\int_I e(r)\,dr.
+\]
+The last integral uses positive length. In particular a one-sided
+short-interval estimate with strict absorption for just this signed
+residual suffices for common-data uniqueness. That estimate remains open.
+\end{theorem}
+
+The ingredients are the R-588 \emph{spatial} lemma, a small-input
+shell count, a low-output time shift, and a temporal frequency split
+of the exact coefficients. The last split does not give a free
+evolution law to a coefficient. No assertion of an optimal width,
+an irreducible frequency set, or stability in a stronger norm is made.
+
+\newpage
+\section{Exact difference identity}
+
+Let $G$ denote the pointwise order gradient left after removing
+the kinetic, Class-II and exchange forces, and $\Delta G$ its
+difference (here not a Laplacian). It is Lipschitz on bounded
+order ranges by the original smooth local potential and fixed
+internal matrices. With $J=-i$ the test on a force is $iw$ or
+$i\eta$. Write $\langle\cdot\rangle$ for spatial average and $u$
+for the reservoir quartic parameter. Exactly,
+\[
+ \begin{aligned}
+ e'&=L+\mathcal H,\\
+ L&=\operatorname{Im}\left\langle
+  \bar w^T\Delta G-2\epsilon X\,\bar w^T\bar w
+                    +uX^2\bar\eta^2\right\rangle,\qquad
+ |L|\le C_B e,\\
+ \mathcal H&=(R_{\rm II}(\Psi^+)-R_{\rm II}(\Psi^-),iw)_{\rm real}.
+ \end{aligned}
+\]
+Indeed the pair source differences are
+$-2\epsilon(X\bar w+\eta\bar z)$ and $-2\epsilon z^Tw$.
+The two mixed contributions are conjugates before taking imaginary
+parts. The cubic difference is
+$(2|X|^2+|\eta|^2/4)\eta+X^2\bar\eta$.
+The linear self-adjoint complex Fourier symbols cancel.
+
+For the weak justification use R-585 and EXCH-011. The reservoir
+integral equation in $L^{4/3}$ gives pointwise absolutely continuous
+paths almost everywhere by Fubini. Its radial self-force rotates;
+thus $|\chi|\le|\chi_0|+\epsilon\int_I|\Psi|^2$ with the integral
+taken between zero and the evaluation time. This gives the derived
+$L^\infty$ bound and the reservoir equation in $L^2$. No such
+pointwise argument is used for projected reservoirs. For the order
+equation test finite Fourier projections of the actual difference.
+Cancel the linear part there and pass by $C_t H^{15/8}$ continuity
+and $C_t H^{-1}$ force control. In particular $e$ is absolutely
+continuous; no strong $H^2$ flow or Hamiltonian energy equality
+is required.
+
+\newpage
+\section{The full vector Hessian, with signs}
+
+Use R-585 section 2 verbatim for the real six-dimensional
+matrix $B_0(y)$ called $B$ there, including $p_As_A^T+s_Ap_A^T$.
+For $y=z+\theta w$, $-1/2\le\theta\le1/2$, put $y_i=\partial_i y$.
+Write $v_0=v$, $v_i=\partial_i v$ for test jets. Define real blocks
+$H_{pq}$, $0\le p,q\le3$, by averaging the following blocks in
+$\theta$ (unit interval, no additional factor):
+\[
+ \begin{aligned}
+ H_{il}&:\ \delta_{il}B_0(y),\\
+ H_{i0} a&:\ DB_0(y)[a]y_i,\qquad H_{0i}=H_{i0}^T,\\
+ a^T H_{00} b&:\ \tfrac12\sum_i y_i^TD^2B_0(y)[a,b]y_i .
+ \end{aligned}
+\]
+Positive indices are spatial. The fundamental theorem of calculus
+on the segment, differentiating both terms of the R-585 variation,
+gives $\mathcal H=\sum_{pq}\langle w_p^T H_{pq}(iw)_q\rangle$
+in real coordinates. There is no Taylor truncation.
+
+In real/imaginary block order let $U=(I_3,iI_3)^T$ denote the
+vertical stack of the two matrices and $F_{pq}=U^TH_{pq}U/2$.
+The real jet of a complex $v$ is $(U\bar v+\bar U v)/2$.
+Thus the mixed conjugations cancel by block-transpose symmetry and
+\[
+ \mathcal H=\operatorname{Im}\sum_{pq}\langle
+              \bar w_p^T F_{pq}\bar w_q\rangle .
+\]
+In particular discarding the complex-linear part is exact, not
+an assumption that $B_0$ commutes with $J$.
+
+Use $h=2\pi/16$ and the Fourier series with exponent $ihj\cdot x$.
+Put $d_0(j)=1$, $d_i(j)=-ihj_i$ (these jet symbols are not
+the distance $d_0$). For $m=j+k$ each ordered contribution is
+\[
+ \operatorname{Im}\,d_p(j)d_q(k)\,
+       \overline{\widehat w_j}^{\,T}\widehat F_{pq,m}
+       \overline{\widehat w_k},
+\]
+where the imaginary part acts on the entire product. Sum all
+ordered pairs exactly once; no extra multiplicity on equal shells.
+
+\newpage
+Write $r={\bf1}_{p>0}+{\bf1}_{q>0}$. Then
+$\|F_{pq}\|_{H^r}\lesssim_B1$ and even
+$\|F_{00}\|_{H^{1/2}}\lesssim_B1$. Indeed smooth compositions
+on bounded ranges preserve $H^2$ by the chain rule and
+$\nabla y\in L^4$. Multiplication by $H^2$ is bounded on $H^1$
+by $H^1\subset L^6$ and $\nabla H^2\subset L^3$.
+For the last assertion place the smooth coefficient on one gradient
+and multiply two $H^1$ functions: the Fourier Cauchy factor squared
+is $\sum_l\langle l\rangle^{-2}\langle m-l\rangle^{-2}
+\lesssim\langle m\rangle^{-1}$, by splitting near each center,
+the comparable region and the outer tail. Sum the other squared
+convolution in $m$. Here $\langle l\rangle=(1+|l|^2)^{1/2}$.
+The original Fourier sum converges absolutely: use $\ell^1$ for
+$F_{il}$ and two $\ell^2$ gradients, or one undifferentiated $w$
+in $\ell^1$ and the other two factors in $\ell^2$.
+
+\paragraph{Scalar normalization check.}
+On the first-component plane only, write $\rho=|y|^2$, $p=y\bar w$,
+and let $F(\rho)$ be the scalar density coefficient of EXCH-011
+(the radial coefficient there called $C$). The Hessian on $(w,iw)$
+is
+\[
+ 2\operatorname{Im}\langle F\nabla p\cdot\nabla p+
+  2F'p\nabla\rho\cdot\nabla p+F''p^2|\nabla\rho|^2/2\rangle ,
+\]
+since $\rho_w=2\operatorname{Re}p$, $\rho_{iw}=2\operatorname{Im}p$
+and $\rho_{w,iw}=0$. At real $A>0$ the constant and first orders
+after averaging, with $\zeta=z_1-A$, give
+\[
+ 2h^2\operatorname{Im}\sum_{j,k}
+ [A^2 F a\,{\bf1}_{m=0}+M\widehat\zeta_m+
+  A^3 F'(c-j\cdot k)\overline{\widehat\zeta_{-m}}]\,
+ \overline{\widehat w_{1,j}\widehat w_{1,k}} .
+\]
+Here $a=|j|^2,b=|k|^2,c=|m|^2$,
+$M=AF(a+b)+A^3F'(c-j\cdot k)$ at $A^2$.
+The first gradient square gives $AF(a+b)$ after symmetrizing,
+its coefficient change gives $-A^3F'j\cdot k$ on both branches,
+and the mixed gradient gives $A^3F'c$. The sign is for $e'$.
+On the old mask the $M$ branch gives the R-587 free term
+plus R-588 variation with these factors, after accounting for
+$-AM{\bf1}_{m=0}$ from $\widehat\zeta_m$ (bounded $a,b$ there).
+The next step instead uses the positive spatial proof.
+
+\newpage
+\section{Spatial removals}
+
+Order $a\le b$, swapping the attached jet indices too if necessary.
+Set $R=1+c$, $P(x)=x^2-\gamma x$,
+$E=P(a)+P(b)-P(c)$, $\gamma=-Z/(Yh^2)$ as in R-587.
+First remove $a\le1$: for fixed $j$, $1+b\lesssim R$,
+so Cauchy in $k$ suffices. Now consider $|E|<R^{5/12}$.
+At large $c$ we have $b\asymp c$; bounded $c$ gives bounded modes.
+Use the envelope $U_m=R^{r/2}|\widehat F_{pq,m}|$ with the
+matrix norm. It is uniformly in $\ell^2$.
+
+\paragraph{Large smaller input.}
+For $a>R^{3/4}$, sections 1--7 and the two geometric inputs of
+R-588 give
+\[
+ \sum_{\rm mask} f_jg_k U_{j+k}
+ \lesssim \|f\|_2\|g\|_2\|U\|_2
+\]
+for arbitrary nonnegative arrays. This is the stronger intermediate
+inequality, not an inference from a signed bound for $M$.
+Since $|d_p(j)d_q(k)|\lesssim R^{r/2}$, this removes the entire
+vector segment Hessian on the mask at cost $C_B e$ per time.
+There is no phase assignment to $F_{pq}$ here.
+
+\paragraph{Small smaller input.}
+Let $a\le R^{3/4}$ and $d=c-b$. Since
+$P(a)-E=d(2c-d-\gamma)$, either $d=0$ or
+$1\le d\lesssim\sqrt c$ at large $c$.
+If $d=0$, then $|j|\lesssim R^{5/48}$. On each common sphere
+for $m,k$ split space into cubes of side $L=R^{5/48}$.
+Only boundedly many neighbors interact per cube. The points of any
+such pair of cubes on the sphere lie in a plane: using a tangent
+plane at one point, the height is $O(L^2/\sqrt c)$, so each
+integer three-dimensional difference determinant is
+$O(L^4/\sqrt c)=o(1)$. On the resulting circle each fixed
+nonzero difference $j$ permits at most two pairs, by intersecting
+with its translate. Thus Cauchy over the pairs costs at most
+$\sqrt2\|f\|_2$ times the two localized high norms. Sum by
+bounded overlap and Cauchy over common radii.
+
+\newpage
+When $d>0$, take $C\le c<2C$ dyadic and blocks of $c$ of length
+$\lceil\sqrt C\rceil$. Their enlarged $b$ blocks have bounded
+overlap. We have $a\asymp\sqrt{Cd}$ by the phase test.
+Use the EXCH-015 angular estimate: on each fixed triple of squared
+radii the sum costs at most a constant times the three shell
+norms $X_a,Y_b,U_c$. In this range it follows by squaring the
+output convolution. At common output $m=j+k=j'+k'$, use the mean
+of $|f_jg_{k'}|^2$ and $|f_{j'}g_k|^2$. For fixed $j,k'$ the
+sphere and their two dot-product planes give at most two outputs.
+Parallel normals would require equal radii or a degenerate triangle
+by squaring the two projection equations
+$2m\cdot j=c+a-b$, $2m\cdot k'=c+b-a$.
+Here $a=o(b)$ and $|2j\cdot k|=|d-a|=o(\sqrt{ab})$.
+
+For fixed $a$ in one block only boundedly many $d$ occur:
+replace $c$ by the left edge at cost $O(C)$ in the phase,
+whose $d$ spacing there is comparable to $C$.
+For each $d$ there are $O(1+C^{5/12}/d)$ choices of $c$,
+by slope $2d$. Conversely fixed $b,c$ give boundedly many
+$a$ by spacing $\gtrsim\sqrt C$. Thus when $d\ge R^{5/12}$
+Cauchy between $X_a$ and $Y_bU_c$ removes all jets.
+
+When $1\le d<R^{5/12}$, dyadic $d\asymp H$ costs at most
+$O(C^{5/24}H^{-1/2})$ by the same argument. If the smaller
+input is differentiated, the gain over the envelope is
+$O(C^{-1/4}H^{1/4})$. For $F_{00}$ use its extra half derivative
+to gain $C^{-1/4}$. Both costs sum in $H$ with margin $C^{-1/24}$,
+then over blocks and dyadic $C$ by overlap of the two high roles.
+Thus in this strip retain only the single derivative on the
+larger input. No integration by parts has moved a derivative
+onto $F_{i0}$.
+
+\newpage
+\section{Low output: use the true time increments}
+
+Let $N$ be dyadic with $N\le\max(|j|,|k|)<2N$.
+Use $\omega_j=Yh^4P(|j|^2)$,
+$W_j(t)=e^{i\omega_jt}\widehat w_j(t)$ on all components and
+$\Omega=\omega_j+\omega_k$. Then
+\[
+ \|\dot W\|_{H^{-2}}\lesssim_B\sqrt e,\qquad
+ \|\partial_t y\|_{H^{-2}}\lesssim_B 1.
+\]
+The first norm means weighted Fourier $\ell^2$. This is the
+EXCH-013 difference estimate with the entire kinetic part
+removed. Indeed a coefficient difference gives a factor $w$;
+in a differentiated difference integrate its derivative onto the
+test in $H^2$, a coefficient or the other gradient. Products
+against $w$ are in $L^2$ by $H^2\subset L^\infty\cap W^{1,4}$.
+Local and exchange differences are $L^2$ controlled by section 2.
+No $L^2$ Lipschitz estimate on the Class-II force is used.
+
+Write $\Delta_\tau$ for a time increment, $0<\tau\le1$. Then
+\[
+ \|\Delta_\tau F_{pq}\|_{H^{-2}}\lesssim_B \tau^{(2+r)/4}.
+\]
+Indeed the increments of $y$ in $H^{-2},H^{-1},L^2$ cost
+$\tau,\tau^{3/4},\tau^{1/2}$ by interpolation. Smooth coefficient
+differences factor through $\Delta_\tau y$ with bounded $H^2$
+multipliers. For $r=2$ this suffices. For $r=1$, a varied gradient
+costs $\tau^{3/4}$ in $H^{-2}$; otherwise pair the field increment
+in $H^{-1}$ against an $H^2$ test times an $H^1$ gradient.
+For $r=0$ a varied gradient costs $\tau^{1/2}$ in $H^{-1}$,
+and the other gradient times the test is in $H^1$.
+A varied smooth factor costs $\tau^{1/2}$ in $L^2$ against
+two $L^4$ gradients and a bounded test.
+
+Remove all remaining $|m|\le M_N=N^{4/7}$. For large $N$ both
+inputs are comparable to $N$ and $\Omega\asymp N^4>0$.
+Choose $\tau=\kappa N^{-4}$, with a single small $\kappa>0$
+such that $|e^{i\Omega\tau}-1|$ is uniformly separated from zero.
+For each pair, write the integrand without its imaginary part as
+$e^{i\Omega r'} Q(r')$, with $Q$ containing $F_{pq}$ and both
+conjugate profiles, and with the jet factors included.
+
+\newpage
+Multiply its integral by $e^{i\Omega\tau}-1$ and translate the
+first integral by $\tau$. This leaves two edge pieces of length
+at most $\tau$ and on the overlap the difference
+$Q(r'-\tau)-Q(r')$, all with the same oscillation.
+Divide by the bounded-away-from-zero factor pairwise.
+The elementary convolution bound used below is
+$\sum_{j,k} f_j g_k A_{j+k}\le\|f\|_2\|g\|_2\|A\|_1$
+for nonnegative arrays, also after deleting pairs.
+
+The coefficient envelope including the jets has $\ell^1$
+norm at most $C_B N^2$: for $r=2,1,0$ respectively use
+$N^2,N M_N^{1/2},M_N^{3/2}$ by Fourier Cauchy. Thus the edge
+cost is $O_B(N^{-2}\sup_I e)$ even for intervals shorter than
+$\tau$. For increments of the coefficient the corresponding
+cost in $\ell^1$ is at most
+\[
+ C_B N^r M_N^{7/2}\tau^{(2+r)/4}=O_B(1)
+\]
+by $H^{-2}$ dual weights on the output ball.
+For an increment of a profile in the band $[N/2,2N]$,
+denoted $W_{\sim N}$, the overlap $L^2_t\ell^2$ norm is at most
+$\tau\|\dot W_{\sim N}\|_{L^2(I;\ell^2)}$. Sum these contributions
+by Cauchy, using
+\[
+ \sum_N\int_I
+  (\|W_{\sim N}\|_2^2+N^{-4}\|\dot W_{\sim N}\|_2^2)
+ \lesssim_B\int_I e .
+\]
+Here $N^2\tau=\kappa N^{-2}$, and a translated undifferentiated
+profile is integrated over a subset of $I$.
+This also sums the coefficient increments. We did not sum
+separate suprema of comparable bands. The edge tail can be made
+arbitrarily small; bounded $N$ costs $C_{B,N_0}\int_I e$
+by finite support.
+
+\newpage
+\section{The single residual and its temporal band}
+
+Here is an exact prescription independent of the interval being
+tested. Take all ordered pairs; in the following list denote the
+smaller square by $a$, the larger by $b$ and carry their jet labels
+with them. Use $a>1$, $|m|>N^{4/7}$. Retain:
+\begin{enumerate}
+\item $|E|\ge R^{5/12}$: all blocks;
+\item $|E|<R^{5/12}$, $a\le R^{3/4}$ and $1\le c-b<R^{5/12}$:
+only a single derivative on the strictly larger input.
+\end{enumerate}
+Ties in the second case, if any, have bounded frequencies and
+are discarded. This list is an upper envelope of the remaining
+difficulty, not a claim that every retained summand is necessary.
+
+Use $\widehat\phi(\xi)=\int e^{-it\xi}\phi(t)\,dt$.
+Fix a real even smooth cutoff equal to one on $[-1,1]$,
+zero outside $[-2,2]$; to be definite use
+$b(2-|\xi|)/(b(2-|\xi|)+b(|\xi|-1))$ with
+$b(x)=e^{-1/x}$ for $x>0$ and zero otherwise.
+Let $\phi$ be its inverse transform,
+$\phi_\Lambda(t)=\Lambda\phi(\Lambda t)$, $\Lambda=N^{15/4}$.
+Clamp time to $[-T,T]$ by $\pi_T$. In the original unswapped
+indices set
+\[
+ G_{pqjk}(t)=e^{i\Omega t}\widehat F_{pq,m}(\pi_T(t)),\qquad
+ \mathcal R(t)=\operatorname{Im}
+ \sum_{\rm retained}d_p(j)d_q(k)\,
+ \bar W_j(t)^T(\phi_\Lambda*G_{pqjk})(t)\bar W_k(t).
+\]
+The convolution is in time only. Before restriction to the
+window this keeps coefficient frequencies $|\xi+\Omega|\le
+2\Lambda$ with a smooth transition. This is a proof device, not
+a physical frequency measurement or a new time law. In particular
+$E$ only labels a spatial set; it is not the modulation of a
+general coefficient.
+
+For $N^{4/7}<|m|\le4N$ the $\ell^1$ coefficient bound, with jets,
+is now $O_B(N^{12/7})$: use respectively
+$N^2(N^{4/7})^{-1/2}, N N^{1/2}, N^{3/2}$.
+It survives convolution up to $\|\phi\|_1$: convolve the
+nonnegative envelope first and then take its sum, not a sum of
+individual time suprema. At least one profile has band norm
+$O_B(N^{-2})$ by the original regularity. Thus the filtered
+and original sums here converge absolutely with dyadic cost
+$O_B(N^{-2/7})$. This convergence alone is not quadratic control.
+
+\newpage
+Let $H$ be the Heaviside step function. The kernel
+$K_\Lambda=H-H*\phi_\Lambda$ satisfies
+\[
+ K'_\Lambda=\delta_0-\phi_\Lambda,\qquad
+ \|K_\Lambda\|_1\le\Lambda^{-1}\int |x\phi(x)|\,dx ,
+\]
+by integrating the absolute difference of translated steps.
+Consequently $K_\Lambda*G$ is a bounded primitive of
+$G-\phi_\Lambda*G$, with no derivative of the extension needed.
+Integrate this part by parts on each interval; the two derivative
+placements are on the actual conjugate profiles. The same
+nonnegative convolution envelope, now times $O(\Lambda^{-1})$,
+gives endpoint and interior costs bounded by
+\[
+ C_B N^{-57/28}\sup_I e+
+ C_B N^{-1/28}\int_I e ,
+\]
+since $\|\dot W_{\le2N}\|_2\lesssim_B N^2\sqrt e$.
+Both sum geometrically. Use direct bounds for the finitely many
+low bands, take the endpoint tails as small as prescribed, and
+combine sections 2, 4 and 5. This proves the theorem.
+
+\section{Exactly what is missing}
+
+One sufficient test, with no separate absolute values, is the
+following. For each bounded family and window find $\ell>0$ and
+$0\le\theta<1$ such that, whenever the two common-data paths have
+agreed from zero up to $s$ in the direction tested,
+\[
+ \boxed{\displaystyle\int_s^t \mathcal R(r)\,dr
+            \le\theta\sup_{[s,t]_{\rm unoriented}} e}
+ \qquad(0<|t-s|\le\ell)
+\]
+for all continuations inside that window, forwards or backwards.
+An extra $C_B\int_I e$ on the right is harmless by shortening
+$\ell$. Indeed choose $\delta<(1-\theta)/2$, then choose a step
+length with $C_{B,\delta}|I|<(1-\theta)/2$. Apply the theorem at
+every intermediate endpoint, starting with $e(s)=0$, and take
+the supremum. The strict contraction forces agreement on the
+step. Iterate in both directions. This is minimal in the sense
+of a single signed zero-start condition for this distance route:
+if common-data uniqueness holds then the test is vacuous since
+$w=0$. It is not a proof of that test. A noncircular stronger
+target would allow unequal data and a finite multiple of $e(s)$.
+
+\newpage
+\section{Devil's-advocate review}
+
+\begin{itemize}
+\item \textbf{Did we use the scalar solution as an invariant
+plane?} No. The segment is in the full real field. The scalar
+check fixes signs and factors; only the positive spatial lemma
+of R-588 transfers directly to arbitrary coefficients.
+\item \textbf{Can the time filter insert an equation for a
+composite field?} No. The fixed extension and convolution
+split an identity. The complement has an explicit primitive;
+the retained integral is still unestimated. No independence of
+time frequencies or free coefficient phase is assumed.
+\item \textbf{Is shell spacing enough everywhere?} No.
+When $1\le d<R^{5/12}$ the cost $O((C^{5/12}/H)^{1/2})$
+is not uniformly bounded. The derivative on the larger input
+alone need not gain a small spatial factor. No divergence or
+actual-path counterexample follows from this loss.
+\item \textbf{What has been verified?} Independent checks
+include real and scalar Hessians, the exchange sign, shell
+restrictions, actual weak time increments and the temporal
+primitive. The algebra replay and partial Lean statements do not
+formalize the analytic argument. External review of the inherited
+incidence proof and all endpoint passages is invited.
+\end{itemize}
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-589 (C6-SPACETIME-SIGNATURE); EXCH-019.
+Precise statement: signed difference reduction in section 1;
+  the retained integral in section 6 is NOT controlled here.
+Scope: actual R-585 limits, fixed torus and finite window.
+Dependencies: R-585, EXCH-011/013/015, R-587 and R-588.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/exch019_residual.py
+Expected output: EXCH019: PASS (partial checks).
+Falsification gate: missing jet, incorrect exchange sign,
+  nonsummable block, invalid increment or frequency filter.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no uniqueness or physical conclusion.
+Next required action: bound or obstruct the signed residual.
+\end{verbatim}

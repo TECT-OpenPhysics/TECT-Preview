@@ -5,7 +5,7 @@ Compact generated reader surface. The append-only authority is
 record 568 / commit `4db22f4e` and no longer grows.
 Post-cutover full bodies live exactly once in bounded pages under `pages/`.
 
-**1148 accepted events** · latest 25 shown below · machine locator: `index.json`
+**1149 accepted events** · latest 25 shown below · machine locator: `index.json`
 
 Search the complete authority without loading every page:
 
@@ -17,6 +17,7 @@ python verification/scripts/changelog.py search --text <phrase>
 
 | Date | Event | Claims | Full entry |
 |---|---|---|---|
+| 2026-12-13 | `20261213-r-589-exch-019-reduce-the-full-class-ii-differe` — [R-589 EXCH-019: reduce the full Class-II difference to a signed band] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-589-exch-019-reduce-the-full-class-ii-differe) |
 | 2026-12-13 | `20261213-r-588-exch-018b-joint-quadratic-variation-throu` — [R-588 EXCH-018B: joint quadratic variation through small input ratios] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-588-exch-018b-joint-quadratic-variation-throu) |
 | 2026-12-13 | `20261213-exch-018-joint-variation-on-comparable-radii-lo` — [EXCH-018: joint variation on comparable radii; low ratio unresolved] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-exch-018-joint-variation-on-comparable-radii-lo) |
 | 2026-12-13 | `20261213-r-587-exch-017-actual-duhamel-variation-and-sep` — [R-587 EXCH-017: actual Duhamel variation and separated obstruction] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-587-exch-017-actual-duhamel-variation-and-sep) |
@@ -41,7 +42,6 @@ python verification/scripts/changelog.py search --text <phrase>
 | 2026-11-12 | `20261112-c6-a2-preserve-operator-requested-creative-cand` — [C6/A2: preserve operator-requested creative candidate sketches] - 2026-11-12 | A2-FULL-PRODUCTION-WELLPOSED, C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261112-c6-a2-preserve-operator-requested-creative-cand) |
 | 2026-11-12 | `20261112-c6-a2-tect-phy-002-proof-aware-candidate-filter` — [C6/A2: TECT-PHY-002 proof-aware candidate filter and charge-link boundary] - 2026-11-12 | A2-FULL-PRODUCTION-WELLPOSED, C6-SPACETIME-SIGNATURE, F3-INFLATION-CMB | [bounded page](pages/001119-001168.md#20261112-c6-a2-tect-phy-002-proof-aware-candidate-filter) |
 | 2026-11-12 | `20261112-a6-a7-self-repaired-v0-1-2-package-with-externa` — [A6 A7: self-repaired v0.1.2 package with external review explicitly deferred] - 2026-11-12 | A6-CLASSII-K-COMPOSITE-DEFINITION, A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE | [bounded page](pages/001119-001168.md#20261112-a6-a7-self-repaired-v0-1-2-package-with-externa) |
-| 2026-11-12 | `20261112-c6-tect-phy-001-bounded-source-intake-phase-sta` — [C6 TECT-PHY-001: bounded source intake, phase-start clarification and durable idea retrieval] - 2026-11-12 | A2-FULL-PRODUCTION-WELLPOSED, C6-SPACETIME-SIGNATURE, F3-INFLATION-CMB | [bounded page](pages/001119-001168.md#20261112-c6-tect-phy-001-bounded-source-intake-phase-sta) |
 
 ## Post-cutover pages
 
@@ -49,7 +49,7 @@ Each full event body after the cutover occurs in exactly one page.
 
 | Ordinals | Events | Page |
 |---|---:|---|
-| 1119–1148 | 30 | [001119-001168.md](pages/001119-001168.md) |
+| 1119–1149 | 31 | [001119-001168.md](pages/001119-001168.md) |
 | 1069–1118 | 50 | [001069-001118.md](pages/001069-001118.md) |
 | 1019–1068 | 50 | [001019-001068.md](pages/001019-001068.md) |
 | 969–1018 | 50 | [000969-001018.md](pages/000969-001018.md) |

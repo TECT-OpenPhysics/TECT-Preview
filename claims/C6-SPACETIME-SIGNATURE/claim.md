@@ -442,3 +442,15 @@ See the [proof](notes/joint-mask-261213-v1.0.tex.txt) and
 [certificate](../../strategy/physical-candidates/TECT-EXCH-018B-result-v1.json). This is a fixed-volume
 mixed Taylor diagnostic, not a full nonlinear Hessian estimate
 or a uniqueness proof. C6 T1 and T-054 remain unchanged.
+
+### R-589: full Class-II difference reduced to one signed integral
+
+On actual R-585 weak limits, use the unweighted sum of squared
+order and reservoir L2 differences divided by two. The full
+segment Hessian on the R-588 mask costs a constant times this
+quantity by the positive spatial lemma. Outside the mask,
+sections 4-6 of the [proof](notes/vector-residual-261213-v1.0.tex.txt)
+remove further terms, leaving one signed temporal band integral.
+Only its stated one-sided estimate would close the short-interval
+argument. See the [certificate](../../strategy/physical-candidates/TECT-EXCH-019-result-v1.json).
+No uniqueness verdict, C6 tier change or T-054 promotion.
