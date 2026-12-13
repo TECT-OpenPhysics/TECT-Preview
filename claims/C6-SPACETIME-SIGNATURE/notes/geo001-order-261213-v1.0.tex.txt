@@ -1,0 +1,297 @@
+% Title: Can a mixed EXCH minimum carry spatial contrast?
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-13; this version issued 2026-12-13
+% Status: R-592; T-055-GEO-001, conditional finite-sector rigidity
+
+\section{Purpose and scope}
+
+R-579 forced both components to be present, not a shape. Does any
+global minimizer display spatial contrast without a template?
+Use the predeclared invariants
+\[
+ \rho=|\Psi|^2,\qquad \sigma=|\chi|^2,\qquad
+ C=\Re(\bar\chi\Psi^T\Psi),\qquad \Psi^\dagger T\Psi
+\]
+for every constant Hermitian matrix $T$. A charged phase by itself
+is not a density cell. All decimal bounds below are exact rationals.
+
+\paragraph{Theorem (parallel task T-110).}
+At every fixed integer $K\ge1$ on the side-16 three-torus, the
+entire R-579 minimizing set is
+\[
+ \boxed{\quad\Psi=\sqrt t\,v_* e^{i\phi},\qquad
+ \chi=w e^{2i\phi},\qquad
+ \phi=\theta+(2\pi/16)n\cdot x,\qquad n\in\{-1,1\}^3.\quad}
+\]
+Here $\theta$ is arbitrary, $v_*$ is a fixed real unit lowest
+eigenvector of the R-158 matrix and $t,w$ are defined in section 2.
+In particular $(\rho,\sigma,C)=(t,w^2,tw)$ pointwise. Translations
+of each pair are weighted global phase rotations. Different
+directions remain possible; absence of contrast is not isotropy.
+
+\paragraph{Inputs.}
+Use normalized volume averages $\langle\cdot\rangle$, $V=16^3$
+and their $L^2$ norm throughout. Use three complex components at
+rectangular cutoff $K$, one complex component at $2K$, exact
+integrals, original positive floors, no aliasing and no new terms:
+\[
+ H=F_{\rm P1}+\int(\sigma/2+\sigma^2/4-eC),\qquad
+ Q/V=\langle\rho/2+\sigma\rangle=s/2,\qquad
+ s=43/216,\quad e=1/16 .
+\]
+Thus $Q=11008/27$. The sources are pinned in the GEO-001 contract.
+The result is about static selection on this compact ellipsoid,
+not spontaneous relaxation in Hamiltonian time. It does not
+identify a material, a cell, or a physical vacuum.
+
+\newpage
+\section{Plane comparison and signed defect}
+
+Set $r=|\chi|$, $c=\gamma/6=.27$, and
+$a=1/2-\mu_t\in(.233,.234)$ by R-158 (3.6) and (5.5).
+With $\mathcal E=(H-\mu_t Q)/V$, the exact P1 completion yields
+\[
+ \mathcal E\ge\langle G(\rho,r)\rangle+D,\qquad
+ G(p,r)=cp(p-s)^2+ar^2+r^4/4-epr.
+\]
+Here $D$ is the quadratic spectral remainder including the factor
+$1/2$. We dropped only the nonnegative Class-II term and
+$e\langle\rho r-C\rangle\ge0$ by $|\Psi^T\Psi|\le\rho$.
+A real-polarized plane with its doubled reservoir mode attains
+equality with $D=0$: all internal bilinears are constant and
+the centered Class-II currents vanish (R-158, R-579). This works
+at arbitrary permitted amplitudes, not by assuming the pure
+minimization statement at a smaller charge.
+
+Write $f(b)=G(s-2b^2,b)$. Define $w$ by the single root in
+$(.025,.027)$ of
+\[
+ f'(b)=2ab+(1+16cs)b^3-48cb^5+6eb^2-es=0,
+ \qquad t=s-2w^2 .
+\]
+The endpoint signs are $-,+$ and $f''\ge 2a-240c(.027)^4>0$
+on this interval. Thus $f(w)\le f(.025)<-.00016$.
+Global optimality will follow without presuming a plane ansatz.
+
+For $\lambda=c(t-s)(3t-s)-ew<0$, subtract the charge tangent.
+Expansion using $f'(w)=0$ gives
+\[
+\begin{aligned}
+ &G(p,r)-f(w)-\lambda(p+2r^2-s)\\
+ &=c(p-4w^2)(p-t)^2-e(p-t)(r-w)\\
+ &\quad+\left[a-2\lambda+(r^2+2rw+3w^2)/4\right](r-w)^2 .
+\end{aligned}
+\]
+The tangent averages to zero. Completing the cross square against
+$a(r-w)^2$ costs $e^2(p-t)^2/(4a)$. Crucially
+$4cw^2+e^2/(4a)<.1ct$. The resulting lower bound is not
+pointwise positive at zero density; the spectral cost is essential.
+
+\newpage
+\section{Two costs and a bound on the mean}
+
+Write $X=\Psi/\sqrt t$, $z=|X|^2$, $v=P_{\rm odd}X$ with all
+three Fourier indices odd, and $u=P_3X$ on $|n|^2=3$ (all
+components). Define $F(z)=(z-.1)(z-1)^2$. Section 2 gives
+\[
+ \frac{\mathcal E-f(w)}{ct^3}
+ \ge \langle F(z)\rangle+1.1\|X-v\|_2^2+65\|v-u\|_2^2 .
+ \tag{1}
+\]
+The inequality is strict if $z\ne1$ on a set of positive measure,
+by the strict square reserve. For $h=\pi^2/64$, $Y=1$ and
+$Z=-.9252754126$, the radial cost before division by $ct^2$ is
+\[
+ \frac12(N-3)h[(N+3)Yh+Z],\qquad N=|n|^2 .
+\]
+It exceeds $1.1cs^2$ off the shell (test $N=2,4$ by convexity).
+Off-shell all-odd modes have $N\ge11$ and cost above $65cs^2$.
+The internal remainder is nonnegative. These are disjoint charges,
+not two uses of the same gap.
+
+Only fields with $\mathcal E\le f(w)$ need consideration.
+With $k=5e^2/(16a)$, Young's inequality absorbs $4ar^2/5$
+and loses $k\rho^2$. Since
+$c(p-s)^2-kp\ge-ks-k^2/(4c)$ and $\langle\rho\rangle\le s$,
+\[
+ \langle r^2\rangle\le R=\frac5a
+ \left[s(ks+k^2/(4c))-.00016\right].
+\]
+Let $m_0=(s-2R)/(s-2(.025)^2)$; then $\langle z\rangle\ge m_0$.
+By $F(z)=z(z-1.05)^2+.0975z-.1$, (1) and orthogonality,
+\[
+ m:=\langle|u|^2\rangle\ge
+ m_0-(.1-.0975m_0)/1.1>.992 .
+\]
+Eight coefficients give $|u|^2\le8m\le 8s/t<9$ by Cauchy.
+These bounds use the original charge; the mean was not set to one.
+
+\newpage
+\section{Removing the off-shell modes}
+
+Put $g(R)=(.75R^2-.1)(R^2-1)^2$. Then $F(R^2)\ge g(R)$.
+The radial map $g(R)+1.1R^2$ is convex and nondecreasing on
+$R\ge0$: its derivative starts at zero and its second derivative is
+\[
+ 22.5(R^2-32/75)^2+1/250 .
+\]
+It defines a convex function on the underlying real vector space.
+Average $X$ over the eight side-half translations, with a sign
+$(-1)^{\sum_j\epsilon_j}$ for translation by $8\epsilon$,
+$\epsilon\in\{0,1\}^3$. The signed values are the arguments
+of the convex function, all averaging weights positive. Their mean
+is $v$. Jensen and Parseval replace the first two terms on the
+right of (1) by the lower bound $\langle g(|v|)\rangle$.
+
+We show pointwise, with $y=|u|^2$, $x=1-y$ and $x_+=\max(x,0)$,
+\[
+ g(|v|)+65|v-u|^2\ \ge\ .6x^2-.7x_+^3 . \tag{2}
+\]
+For $y\le1$, take the supporting plane of the same convex function
+at $u$ and complete the square in $v-u$. The gradient of $g(|u|)$
+is $2u(y-1)(2.25y-.95)$. Thus the left side is at least
+\[
+ \left[.75y-.1-\frac{y(2.25y-.95)^2}{65-1.1}\right](y-1)^2
+ \ge(.70y-.1)(y-1)^2 .
+\]
+
+For $|u|=1+d$, $0\le d\le2$, put $R=|v|$. If $R<1$, then
+$g(R)\ge-.4(1-R)^2$, so the sum is at least $65d^2$.
+If $1\le R<1+.6d$, use $65(.4d)^2\ge.6(2+d)^2d^2$.
+Otherwise $R(R+1)\ge(1+.1d)(2+d)$ by direct multiplication.
+Then $g(R)\ge .65(1+.1d)^2(2+d)^2(R-1)^2$.
+Combining with $65(R-1-d)^2$ and minimizing the quadratic
+proves (2), since
+\[
+ \frac1{.65(1+.1d)^2}+\frac{(2+d)^2}{65}<1/.6
+\]
+by convexity and the two endpoints. No high-frequency
+smallness or additional reservoir support restriction was assumed.
+
+\newpage
+\section{Why a depression in density cannot pay}
+
+The shell makes $x=1-|u|^2$ a real polynomial with frequencies
+in $\{-2,0,2\}^3$, $\langle x\rangle<.008$, $x\le1$.
+We prove
+\[
+ \langle x_+^3\rangle\le .8525\langle x^2\rangle. \tag{3}
+\]
+If $\|x\|_2<.16$, Fourier Cauchy gives
+$\|x\|_\infty\le\sqrt{27}\|x\|_2<.8525$.
+
+For the other case, integrate the first coordinate. Holding the
+others fixed, $x=A+B\cos\alpha$, with $B\ge0$, $A+B\le1$,
+and uniform angle $\alpha$ after a phase shift. We claim
+\[
+ {\mathbb E}_\alpha x_+^3\le A_+^2+3B^2/8 .
+\]
+If $A\le0$, bound $x_+^3\le B^2(\cos\alpha)_+^2$, of mean $B^2/4$
+on the right. If $B=0$ the claim is immediate.
+For $A,B>0$ integrate $x^3$ and add back the negative part cubed,
+bounded in mean by $(B-A)_+^3/4$ since
+$(-x)_+\le(B-A)_+(-\cos\alpha)_+$.
+The total is at most $A^3+3AB^2/2+(B-A)_+^3/4$.
+Put $q=A/B$. Using $B\le1/(1+q)$ reduces the claim to
+\[
+ q^2-9q/8+3/8-(1-q)_+^3/4\ge0.
+\]
+For $q\ge1$ the quadratic is positive. Otherwise the expression is
+$(q-1/2)^2(q+1)/4+(q-3/8)^2/4+7/256$.
+
+In the other two coordinates shift independently by zero or
+a quarter side. The four $A$ values average to $\delta=\langle x\rangle$,
+since the nonconstant modes change sign. For four centered values,
+the positive square sum is at most $3/4$ of the total: at most
+three negatives have equal total magnitude to the positives,
+so their square sum is at least one third of the positive square sum.
+Integrating and using the triangle inequality gives
+$\|A_+\|_2\le\sqrt{3/4}\|A\|_2+.008$.
+Now $\|x\|_2^2=\|A\|_2^2+\|B\|_2^2/2$ and
+$.008/\|x\|_2\le.05$. Hence the ratio is at most
+$.75+2(.05)+(.05)^2=.8525$. This proves (3).
+
+\newpage
+\section{Rigidity and what it excludes}
+
+By (1)--(3), every competitor at or below the plane value satisfies
+\[
+ 0\ge\frac{\mathcal E-f(w)}{ct^3}\ge(13/4000)\|1-|u|^2\|_2^2 .
+\]
+The reserve in (1) forces $\rho=t$ everywhere. The exact tangent
+then forces $r=w$ and all dropped nonnegative terms vanish.
+In particular $D=0$ confines $\Psi$ to the lowest shell and
+the one-dimensional lowest internal eigenspace (R-158 matrix:
+subtract it from a sufficiently large scalar identity to obtain
+an entrywise positive matrix). Thus $\Psi=v_* P$ with $P$ a
+scalar trigonometric polynomial of constant nonzero modulus.
+If its support contains more than one frequency, a generic real
+linear functional orders it strictly. The Fourier coefficient of
+$|P|^2$ at the difference of the unique maximum and minimum
+has just one nonzero contribution, impossible. Hence there is
+a single wave. Since $v_*$ is real, equality in $C\le\rho r$
+forces the doubled phase. Conversely each listed pair attains
+the bound. This proves the theorem. For P1 alone at its original
+charge, R-158 saturation directly forces the same single-wave
+argument with squared modulus $s$ and without a reservoir.
+
+\paragraph{Interpretation.}
+The plane pair is a relative equilibrium: constrained stationarity
+gives $dH=\eta\,dQ$, hence the original flow there is generated by
+$\eta Q$, a weighted phase rotation. No time rescaling is used.
+Conservation also precludes relaxation from higher energy to
+this compact minimizing set at fixed cutoff. Translation-equivariant
+finite evolution keeps exactly homogeneous initial fields homogeneous
+by uniqueness. Neither fact decides the fate of a perturbed state,
+metastability or finite-temperature order. The conclusion excludes
+a native cell contrast only at the specified minima. This is no
+verdict on spatial order in other ensembles or on a continuum limit.
+
+\section{Devil's-advocate review}
+Could holes win by phase separation? The local tangent is indeed
+negative at some inputs; (1)--(3), not pointwise convexity, exclude it
+under the integral. Could multiple shell modes hide in orthogonal
+polarizations? The internal gap acts before the scalar support
+argument. Could the doubled mode be cut off? $|2n_j|=2\le2K$
+even at $K=1$. Could a rotated or imposed foam refute the result?
+It would need a field in the same periodic space at the same charge
+with energy no higher and nonconstant invariant data.
+
+\newpage
+\section{Reproduction and limits of verification}
+
+The verifier takes a pinned contract and hashes all eight source
+artifacts. It reads the EXCH parameters and P1 symbol, encloses
+$\pi$ by alternating arctangent sums, checks both spectral gaps,
+the trial and tangent, the mean estimate, the radial and angular
+bounds, and the strict margin. It uses the R-158 enclosure for the
+internal ground energy, not a floating eigenvalue fit.
+A second check on the angular cubic uses positive coefficients
+after rational substitution on two halves of the interval.
+Lean checks seven polynomial identities, not the functional
+inequalities, integration, Fourier classification or physical claims.
+Separate reviews tested the parity projection, the mean constraint
+and the angular argument. External mathematical review is invited.
+The companion review in the physical-candidates directory records
+why the foam literature supplies questions, not assumptions.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-592 (C6-SPACETIME-SIGNATURE); T-055-GEO-001.
+Precise statement: section 1; all minimizers have constant
+  invariant densities, internal bilinears and conversion.
+Scope: three-dimensional periodic side 16, each finite
+  integer K >= 1, original K/2K and Q = 11008/27.
+Dependencies: R-158, EXCH-001, EXCH-002, R-579.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/geo001_order.py
+Expected output: GEO001: PASS (36 exact checks).
+Falsification gate: invalid spectral/mean/parity/angle
+  bound, or an admitted contrasting minimum.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: not a phase diagram, equilibrium
+  ensemble, generic evolution, vacuum or spacetime theorem.
+Next required action: reconsider geometry only with new
+  justified native contrast or a precise proof error.
+\end{verbatim}

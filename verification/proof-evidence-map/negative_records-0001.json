@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-13-geo001-invariant-order",
+      "branch": "T-055-GEO-001 at R-579 minima",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-GEO-001: some R-579 global minimum has nonconstant density, conversion or Hermitian polarization data.",
+        "consequence": "Do not extract Kelvin or A15 sites in this sector. Reopen on a proof error or independent evidence of a different admissible state with invariant contrast. No other state is excluded.",
+        "evidence": "[R-592](../claims/C6-SPACETIME-SIGNATURE/notes/geo001-order-261213-v1.0.tex.txt), [decision](../strategy/physical-candidates/T-055-GEO-001-result-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo001.json).",
+        "failure_mode": "Every minimum is one plane and its locked double. The spectral gap pays for off-shell modes and quarter-period centering controls the remaining depressions. This is not just a trial comparison."
+      },
+      "detail_title": "no cells at the fixed-sector minimum",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Locked planes only. No invariant cells at this charge and volume.",
+      "tag": "NG-2026-12-13-GEO001-INVARIANT-ORDER"
+    },
+    {
       "anchor": "ng-2026-12-13-exch017-split-profile",
       "branch": "EXCH-017 separated midpoint Duhamel derivative on R-585 pairs",
       "claim_ref_basis": {
@@ -1993,26 +2014,6 @@
       "kind": "no_go",
       "summary": "exact star commutators grow as a product of one leaf coordinate per branch, so three leaves defeat `s=1/2` and four defeat `s=3/4`; repeated edges do the same. The full star nevertheless resums to a unitary phase. Retain the unique-path tree theorem and replace the false coefficient target by all-bond unitary Trotter or cut/forest resummation",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FIXED-S-COEFFICIENTWISE-FIRST-PASSAGE-BRANCH-RESPONSE"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-fixed-beta-envelope-automatic-cross-beta-gluing",
-      "branch": "infer one beta-independent dynamics merely from separately valid fixed-beta OS/KMS envelopes",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-r-167-v1-5-identifies-the-selected-hamiltonian"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "Fixed-beta OS reconstruction does not automatically glue across temperature. A beta-independent algebra and one common derivation must be constructed before beta-to-infinity, algebraic-ground or GNS-gap claims. This does not reject such a construction.",
-        "evidence": "On `M_2` with the diagonal configuration algebra, take `(beta_1,H_1)=(1,-sigma_x)` and `(beta_2,H_2)=(2,-2sigma_x)`. Both are exact faithful stochastically positive finite KMS systems. If one inner generator produced both Gibbs densities at the displayed temperatures, it would equal `-beta_j^(-1)log rho_j` modulo scalars for both `j`; those two operators differ by a nonscalar multiple of `sigma_x`. Both v1.5 engines recompute the mismatch.",
-        "failure_mode": "Infer one beta-independent dynamics solely because a canonical common normal W-star envelope exists separately at every fixed beta."
-      },
-      "detail_title": "fixed-beta KMS systems need not share a generator",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "two exact stochastically positive `M_2` Gibbs systems at different beta require nonscalar-different generators. Construct one beta-independent algebra and derivation before any cross-beta or ground-state passage",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FIXED-BETA-ENVELOPE-AUTOMATIC-CROSS-BETA-GLUING"
     }
   ],
   "kind": "negative_records",

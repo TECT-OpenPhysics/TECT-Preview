@@ -1,6 +1,29 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-07-31-a13-unweighted-rational-d2-floor-uniformity",
+      "branch": "obtain a floor-uniform production estimate by separating the rational coefficient and bounding its unweighted second spatial derivative",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "claim_route": "Prove the production spatial multiplier estimate by separating the rational coefficient map `C_e` from its complete Gram and bounding `D2 C_e` uniformly in the density floor in unweighted `H2`.",
+        "consequence": "A coefficientwise unweighted `H2` estimate cannot be the floor-uniform production proof. This does not refute the complete Gram route: the cancellation between `C D2C` and `(DC)^2` inside `D2(C^T C)` is retained by R-130 Theorem 5.1.",
+        "evidence": "R-130 proof note, Section 6; exact SymPy derivation; independent adaptive boundary-rescaled quadrature at floors `1e-2`, `1e-4`, and `1e-6`.",
+        "failure_mode": "On the normalized circle let `F_e(s)=s^3/(s^2+e)` and `G_e(x)=F_e(sin x)`. The boundary profile `f(y)=y^3/(1+y^2)` has `f''(y)=2y(3-y^2)/(1+y^2)^3` and exact integral `integral_R |f''|^2=3pi/4`. The two zero layers give `sqrt(e)||G_e''||_2^2 -> 3/4`, hence `||G_e''||_2 ~ (sqrt(3)/2)e^(-1/4)`."
+      },
+      "detail_title": "separated rational second derivatives are not floor-uniform",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "for `F_e(s)=s^3/(s^2+e)` and `G_e(x)=F_e(sin x)`, `sqrt(e)||G_e''||_2^2 -> 3/4`, hence `||G_e''||_2 ~ (sqrt(3)/2)e^(-1/4)`. The no-go targets separated `D2 C`, not the cancellation retained in `D2(C^T C)`",
+      "tag": "NG-2026-07-31-A13-UNWEIGHTED-RATIONAL-D2-FLOOR-UNIFORMITY"
+    },
+    {
       "anchor": "ng-2026-07-31-a13-tail-only-shifted-douglas-headroom",
       "branch": "infer a strict shifted-Douglas or production-graph gap from an arbitrarily small collar tail alone",
       "claim_ref_basis": {
@@ -2234,28 +2257,6 @@
       "kind": "no_go",
       "summary": "bounded Rademacher and complete Gaussian-forest fixtures have a negative optimized bracket even after exact q/r ownership is restored; `J_B` must remain coupled to the covariance deficit, and the production-weighted full-frame lower form is still open",
       "tag": "NG-2026-07-27-A13-AUTOMATIC-POSTERIOR-COVARIANCE-POSITIVITY"
-    },
-    {
-      "anchor": "ng-2026-07-27-a13-abstract-fibre-xy-covariance-debt",
-      "branch": "derive the complete posterior/source-action lower form from positive Gram structure, matching payment, and separate quadratic/sextic moment bounds alone",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "This is an abstract method no-go, not a production torus or paid-action counterexample. The fibre is non-Gaussian, its covariance grows without the production shell relation, and it has no spatial derivative or adapted-source graph. The missing theorem must exploit production scale-weighted covariance coupling, spatial paracomposition/Hardy gain, or an equivalent complete signed Wick/forest estimate. Payment tuning and finer coefficient revelation cannot supply that missing input. Rational (6.5), complete `H_N`, REG, `OVERLAP_src`, Nelson, and Sector A remain open.",
-        "evidence": "For every integer `N>=2`, take the centred three-atom fibre `P[(Z,G)=(N,0)]=N^-6`, `P[(Z,G)=(0,+/-N^3)]=(1-N^-6)/2`. With `B=Z^2`, `c=W_0=0`, and any `R>0`, one has `Gamma=N^6-1`, `K=N^-4`, `q=0`, and `C_post=-N^2+N^-4`, `O=S_R+C_post/2-P_R-W_0=-N^2/2+N^-4/2`. Nevertheless the generous proxies are `X=E Z^2=N^-4` and `Y=E Z^6=1`. Thus no cutoff-independent `O>=-kappa X-zeta Y-C` follows from those abstract inputs. Both R-100 executables verify the formulas exactly for a growing sequence of `N`. R-100 proof note, Theorem 6.1; primary `167/167` and standard-library independent `84/84` pre-integration certificates.",
-        "failure_mode": "Prove the complete posterior/source-action lower form from positive-semidefinite Gram structure, matching matrix payment, `q/r` ownership, and separate quadratic/sextic moment bounds, without a production spatial/root covariance coupling."
-      },
-      "detail_title": "PSD and separate X/Y moments do not control abstract covariance debt",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "a centred three-atom family has `B=Z^2`, `X=E Z^2=N^-4`, `Y=E Z^6=1`, `q=0`, but complete owner `-N^2/2+N^-4/2`. This is an abstract non-Gaussian method no-go, not a production counterexample; the missing theorem must use production scale-weighted spatial/root covariance coupling or an equivalent signed Wick/forest estimate",
-      "tag": "NG-2026-07-27-A13-ABSTRACT-FIBRE-XY-COVARIANCE-DEBT"
     }
   ],
   "kind": "negative_records",

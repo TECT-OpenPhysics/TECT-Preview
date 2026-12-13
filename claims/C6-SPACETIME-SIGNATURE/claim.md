@@ -474,3 +474,12 @@ with all smaller modes together. The full sum still costs
 N^(3/46+epsilon). The [certificate](../../strategy/physical-candidates/TECT-EXCH-021-result-v1.json)
 records HOLD_FOR_EVIDENCE on full uniformity. No normalized
 divergence, signed absorption or weak uniqueness verdict.
+
+### R-592 / T-055-GEO-001: no invariant contrast at the R-579 minima
+
+At the original fixed charge and each finite K, the [proof](notes/geo001-order-261213-v1.0.tex.txt)
+classifies the full minimizing set as one shell wave and its locked
+double. A nonzero wave vector does not force density cells. See the
+[decision](../../strategy/physical-candidates/T-055-GEO-001-result-v1.json) and [geometry review](../../strategy/physical-candidates/T-055-GEO-001-review-v1.md).
+No exclusion of excited or thermal patterns, B3 revival, C6 tier
+change, or T-054 promotion.

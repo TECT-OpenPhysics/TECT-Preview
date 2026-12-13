@@ -1,0 +1,32 @@
+{
+  "id": "T-055-GEO-001-RESULT-v1",
+  "date": "2026-12-13",
+  "task_id": "T-110",
+  "parent": "T-055",
+  "idea": "IDEA-012",
+  "classification": "negative_result",
+  "result_id": "R-592",
+  "exploration_id": "EXP-001872",
+  "negative_id": "NG-2026-12-13-GEO001-INVARIANT-ORDER",
+  "overall_verdict": "DISPROVED_AT_FIXED_SECTOR_GLOBAL_MINIMA",
+  "question": "For each finite K>=1, does any global minimizer in R-579 have nonconstant rho=|Psi|^2, sigma=|chi|^2 or C=Re(conj(chi)*Psi^T Psi)? Test also the Hermitian internal bilinears. Phase of a single charged plane wave is not an invariant cell.",
+  "scope": "Original side-16 torus in three dimensions, volume 4096. Exact integrals, R-579 charge Q=11008/27, complex 3-vector Psi in rectangular K and scalar chi in 2K. Same positive floors and full Class-II. No relaxation, continuum, statistical or physical input.",
+  "statement": "Every minimizer is a single R-158 shell plane in the lowest real polarization and its locked doubled reservoir wave. Both components coexist, but every registered invariant is spatially constant. For P1 alone the shell equality at its own original charge also forces one plane.",
+  "method": "Optimize the exact plane pair, subtract the charge tangent, control density holes by distinct non-odd and odd spectral gaps, signed half-period Jensen and angular third moment with quarter-period centering. Strict reserve, internal spectral simplicity and unique extremal Fourier differences classify equality.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-GEO-001-contract-v1.json": "5b1b02a6c7d67870c44d764c7548ed68af04f132c74efbed3b2920bf54057d10",
+    "strategy/physical-candidates/T-055-GEO-001-review-v1.md": "1986183ff3ce54f8969487a38481ad950536e983812ea1fd46fe14b8f6afae55",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo001-order-261213-v1.0.tex.txt": "dcff5a8ae9f2403bf5bac633204efbb3ef24c3eb8b9a07fe356ffa2376546c9e",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo001-order-261213-v1.0.pdf": "233cc790fa5d170797a390f9d6500bb24cdc47185d59cc5a1a390f05852ae0a0",
+    "verification/scripts/geo001_order.py": "912d73f075c011dd9502044d89c6f9935aca887c759a78ff5b54a6595d802817",
+    "verification/lean/Tect/GeometryOrder.lean": "96ea71f8294b56556c9d86f62cf4a555e8b6efff5777b2e9d1122d3282ffbb13",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo001.json": "787477cf7c60f566e303502adcf6d4a47fd4ead241a31b56df5bbea3716d1f2e"
+  },
+  "verification": "Analytic conditional on R-158 and R-579 inputs. 36 exact checks including source pins, rational bounds and independent angular Bernstein coefficients. Seven polynomial Lean identities only. Independent hostile checks of mean, parity and angular bounds plus end-to-end mathematical reread. Seven pages visually reviewed. Not external peer review.",
+  "reproduce": "python -B -X utf8 verification/scripts/geo001_order.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/geo001_order.py --lean-cache verification/lean/.lake/packages",
+  "expected": "GEO001: PASS",
+  "falsifier": "A violation of a spectral, parity, mean or angular bound, or a same-sector state at or below the plane energy with nonconstant invariant data.",
+  "next_action": "Park Kelvin/A15 ranking in this sector. Revisit only on a precise error or independently justified state with invariant contrast; no automatic successor.",
+  "non_claims": "Static fixed-charge test, not dynamical formation, physical vacuum, emergence of dimension, Pre-A, QFT, spacetime, gravity or TOE. No exclusion of perturbed dynamics, other charges, local minima or thermal patterns. B3 remains refuted. C6 T1 and T-054 unchanged."
+}

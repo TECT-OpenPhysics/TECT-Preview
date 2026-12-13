@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-13-GEO001-INVARIANT-ORDER](#ng-2026-12-13-geo001-invariant-order) | T-055-GEO-001 at R-579 minima | Locked planes only. No invariant cells at this charge and volume. |
 | [NG-2026-12-13-EXCH017-SPLIT-PROFILE](#ng-2026-12-13-exch017-split-profile) | EXCH-017 separated midpoint Duhamel derivative on R-585 pairs | Translated solutions violate quadratic L2 control uniformly on subintervals. No statement against joint cancellation or uniqueness. |
 | [NG-2026-12-13-EXCH015-GLOBAL-TWO-HIGH-TAIL](#ng-2026-12-13-exch015-global-two-high-tail) | extend EXCH-014 two-high-input tail decay to the full signed mixed free form | Exact displaced bounded-phase triads have nonvanishing normalized finite-time response. Uniform boundedness and nonlinear uniqueness are not refuted. |
 | [NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE](#ng-2026-11-24-exch012-joint-correction-slope) | full instantaneous difference bound for the EXCH-011 local sandwich correction | Coefficient-time plus commutator cancels the homogeneous contribution but leaves a positive, growing low-high term at the original floor. No uniqueness refutation. |
@@ -11304,3 +11305,19 @@ limit for each preparation before sending S to infinity.
 **Consequence.** The absolute slot sum cannot give this quadratic
 estimate either. Do not split the common-time derivative to decide
 the signed joint estimate. This does not refute same-data uniqueness.
+
+### NG-2026-12-13-GEO001-INVARIANT-ORDER -- no cells at the fixed-sector minimum
+
+**Branch / claim.** T-055-GEO-001: some R-579 global minimum has
+nonconstant density, conversion or Hermitian polarization data.
+
+**Failure mode.** Every minimum is one plane and its locked double.
+The spectral gap pays for off-shell modes and quarter-period centering
+controls the remaining depressions. This is not just a trial comparison.
+
+**Evidence.** [R-592](../claims/C6-SPACETIME-SIGNATURE/notes/geo001-order-261213-v1.0.tex.txt),
+[decision](../strategy/physical-candidates/T-055-GEO-001-result-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-13-geo001.json).
+
+**Consequence.** Do not extract Kelvin or A15 sites in this sector.
+Reopen on a proof error or independent evidence of a different
+admissible state with invariant contrast. No other state is excluded.

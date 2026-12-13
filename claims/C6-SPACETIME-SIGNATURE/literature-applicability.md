@@ -530,3 +530,19 @@ checks addressed the minus sign and arbitrary shifts, ball
 covering, low bin summation and finite scale versus uniform
 limit. The simultaneous lossless smaller-input range in sections
 2-5 is proved directly. No sharpness or novelty inference.
+
+## T-055-GEO-001 (2026-12-13)
+
+The [geometry review](../../strategy/physical-candidates/T-055-GEO-001-review-v1.md) separates
+Kelvin and WP interface optimization, templated monodisperse foam,
+A15 copolymer stability and photonic geometry from the TECT question.
+NOT APPLICABLE as theorem inputs: no equal-volume cells, imposed
+walls, stretching entropy, dielectric operator or dissipative
+Swift-Hohenberg dynamics in the fixed EXCH functional. Related
+periodic cubic-quintic pattern and second-harmonic searches did
+not supply this constrained classification. No novelty inference.
+APPLIES: R-158 sections 2-3, unchanged P1 symbol and positive
+remainder; R-579 section 2, same full finite ellipsoid, charge,
+real polarization and doubled mode, not a claim about shape.
+R-592 derives the shape from the signed parity projection,
+angular bound and equality cases. No new physical source.

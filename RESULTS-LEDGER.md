@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-592](#r-592) | T-055-GEO-001 | Every R-579 minimum has spatially constant invariant data. |
 | [R-591](#r-591) | Shifted EXCH slabs | Joint lower range uniform through N^(51/100); full bound loses N^(3/46+epsilon). |
 | [R-590](#r-590) | Actual EXCH coefficient phases | One high order mode remains. Power 23/24 of supremum energy does not give signed absorption. |
 | [R-589](#r-589) | Full Class-II signed reduction | Actual R-585 difference energy reduced to one time-band estimate. All jets controlled on the R-588 mask. Not uniqueness. |
@@ -20867,6 +20868,15 @@ it is O_epsilon(N^(3/46+epsilon)). The [proof](claims/C6-SPACETIME-SIGNATURE/not
 and [certificate](strategy/physical-candidates/TECT-EXCH-021-result-v1.json)
 do not resolve full uniformity, signed absorption or uniqueness.
 No tier or T-054 change.
+
+### R-592 -- Invariant rigidity of the fixed-charge EXCH minimum
+
+At each finite K on the side-16 torus, Q=11008/27, all global
+minimizers are one lowest shell wave and its locked doubled wave.
+The [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo001-order-261213-v1.0.tex.txt) and [decision](strategy/physical-candidates/T-055-GEO-001-result-v1.json)
+exclude density and conversion contrast in that set. The
+[review](strategy/physical-candidates/T-055-GEO-001-review-v1.md) retains the Kelvin/WP hypothesis separately.
+No statement against excited patterns, no C6 or T-054 promotion.
 
 ## Notes on status
 

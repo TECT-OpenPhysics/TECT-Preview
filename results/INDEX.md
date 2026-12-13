@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**416 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**417 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-592`](../RESULTS-LEDGER.md#r-592) | Invariant rigidity of the fixed-charge EXCH minimum | See authority |
 | [`R-591`](../RESULTS-LEDGER.md#r-591) | Shifted EXCH slabs across smaller inputs | See authority |
 | [`R-590`](../RESULTS-LEDGER.md#r-590) | Actual EXCH phases and the one-carrier remainder | See authority |
 | [`R-589`](../RESULTS-LEDGER.md#r-589) | Full Class-II difference and signed residual | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-570`](../RESULTS-LEDGER.md#r-570) | PAH-v2 labelled finite operator consistency | See authority |
 | [`R-569`](../RESULTS-LEDGER.md#r-569) | PAH-OMC-030 finite-strip to minimal Markov bridge | See authority |
 | [`R-568`](../RESULTS-LEDGER.md#r-568) | PAH-OMC-029 fixed-generator Markov uniqueness | See authority |
-| [`R-567`](../RESULTS-LEDGER.md#r-567) | PAH-OMC-028 nonlinear closure proof repair | See authority |
 
 Search without loading the full ledger:
 

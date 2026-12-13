@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-fixed-beta-envelope-automatic-cross-beta-gluing",
+      "branch": "infer one beta-independent dynamics merely from separately valid fixed-beta OS/KMS envelopes",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-r-167-v1-5-identifies-the-selected-hamiltonian"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "consequence": "Fixed-beta OS reconstruction does not automatically glue across temperature. A beta-independent algebra and one common derivation must be constructed before beta-to-infinity, algebraic-ground or GNS-gap claims. This does not reject such a construction.",
+        "evidence": "On `M_2` with the diagonal configuration algebra, take `(beta_1,H_1)=(1,-sigma_x)` and `(beta_2,H_2)=(2,-2sigma_x)`. Both are exact faithful stochastically positive finite KMS systems. If one inner generator produced both Gibbs densities at the displayed temperatures, it would equal `-beta_j^(-1)log rho_j` modulo scalars for both `j`; those two operators differ by a nonscalar multiple of `sigma_x`. Both v1.5 engines recompute the mismatch.",
+        "failure_mode": "Infer one beta-independent dynamics solely because a canonical common normal W-star envelope exists separately at every fixed beta."
+      },
+      "detail_title": "fixed-beta KMS systems need not share a generator",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "two exact stochastically positive `M_2` Gibbs systems at different beta require nonscalar-different generators. Construct one beta-independent algebra and derivation before any cross-beta or ground-state passage",
+      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-FIXED-BETA-ENVELOPE-AUTOMATIC-CROSS-BETA-GLUING"
+    },
+    {
       "anchor": "ng-2026-08-10-pre-a-st8-q3lock-first-moment-automatic-power-upgrade",
       "branch": "square the first weighted-energy form cone to obtain higher weighted-energy moments",
       "claim_ref_basis": {
@@ -2172,29 +2192,6 @@
       "kind": "no_go",
       "summary": "discrete summation by parts leaves the internal variation `sum_e(chi_e-chi_(e+1))K_e`; alternating endpoints make this term grow while the terminal difference is zero, and a coherent far/near fixture exposes the same cancellation double-spend",
       "tag": "NG-2026-07-31-A13-WEDGE-ONLY-FUTURE-TELESCOPE"
-    },
-    {
-      "anchor": "ng-2026-07-31-a13-unweighted-rational-d2-floor-uniformity",
-      "branch": "obtain a floor-uniform production estimate by separating the rational coefficient and bounding its unweighted second spatial derivative",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "claim_route": "Prove the production spatial multiplier estimate by separating the rational coefficient map `C_e` from its complete Gram and bounding `D2 C_e` uniformly in the density floor in unweighted `H2`.",
-        "consequence": "A coefficientwise unweighted `H2` estimate cannot be the floor-uniform production proof. This does not refute the complete Gram route: the cancellation between `C D2C` and `(DC)^2` inside `D2(C^T C)` is retained by R-130 Theorem 5.1.",
-        "evidence": "R-130 proof note, Section 6; exact SymPy derivation; independent adaptive boundary-rescaled quadrature at floors `1e-2`, `1e-4`, and `1e-6`.",
-        "failure_mode": "On the normalized circle let `F_e(s)=s^3/(s^2+e)` and `G_e(x)=F_e(sin x)`. The boundary profile `f(y)=y^3/(1+y^2)` has `f''(y)=2y(3-y^2)/(1+y^2)^3` and exact integral `integral_R |f''|^2=3pi/4`. The two zero layers give `sqrt(e)||G_e''||_2^2 -> 3/4`, hence `||G_e''||_2 ~ (sqrt(3)/2)e^(-1/4)`."
-      },
-      "detail_title": "separated rational second derivatives are not floor-uniform",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "for `F_e(s)=s^3/(s^2+e)` and `G_e(x)=F_e(sin x)`, `sqrt(e)||G_e''||_2^2 -> 3/4`, hence `||G_e''||_2 ~ (sqrt(3)/2)e^(-1/4)`. The no-go targets separated `D2 C`, not the cancellation retained in `D2(C^T C)`",
-      "tag": "NG-2026-07-31-A13-UNWEIGHTED-RATIONAL-D2-FLOOR-UNIFORMITY"
     }
   ],
   "kind": "negative_records",
