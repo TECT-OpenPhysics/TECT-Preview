@@ -5460,6 +5460,62 @@
       "task_id": "T-118",
       "title": "T-055-GEO-009: first nonlinear pair on one exact unseeded orbit",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "Fixed symmetric preparation and cutoff only. Peak types change, not their symmetry-fixed positions. Not the maximum of P/D by inference. The window after loss is finite; later recurrence is open. Comparison benchmarks are not detection thresholds. No other cutoff, preparation, universal onset, material defect, stable foam, chosen lattice, physical space, Pre-A, QFT, gravity, continuum, C6 or T-054 promotion.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "An all-path exit bound matches explicit paths. The axial cost crosses below the growing diagonal cost, then vanishes at a verified change of critical-point type. A separate early decrease also excludes monotonicity.",
+      "evidence_refs": [
+        "strategy/physical-candidates/T-055-GEO-010-result-v1.json#statement",
+        "strategy/physical-candidates/T-055-GEO-010-contract-v1.json#tests",
+        "claims/C6-SPACETIME-SIGNATURE/notes/geo010-survival-261214-v1.0.tex.txt#An-exact-two-saddle-escape-formula",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-geo010.json#checks",
+        "verification/lean/Tect/GeometrySurvival.lean#survival_interval",
+        "strategy/research-idea-bank-v1.json#IDEA-012"
+      ],
+      "finding": "Two secondary strict density maxima exist precisely on (birth,loss) in [0,224], with 18.16<birth<18.18, 218.698<loss<218.702 and lifetime in (200.518,200.542). Exactly two primaries otherwise. At loss a positive axial quartic excludes the new maxima. No split, displacement or return through 224. The exact all-path drop P is the lesser of diagonal and axial drops. P/t decreases between 32 and 36, increases strictly from 40 to the unique pass switch (194.144,194.148), then decreases strictly to zero. At this absolute maximum 2.023<P/t<2.025 and .098<P/D<.099. P divided by either initial or instantaneous spatial RMS exceeds .000019 on [24,218], .01 on [104,208] and .07 on [180,196].",
+      "formal_refs": {
+        "events": [
+          "20261214-r-601-t-055-geo-010-finite-lifetime-and-competi"
+        ],
+        "negatives": [
+          "NG-2026-12-14-GEO010-PERMANENT-GROWTH"
+        ],
+        "results": [
+          "R-601"
+        ]
+      },
+      "gate_ids": [
+        "C6-BCC-PREMISE-BLOCKED"
+      ],
+      "id": "EXP-001881",
+      "method": [
+        "IDEA-008, IDEA-009, IDEA-012: new time enclosure to 224 and a two-route exit test. Use native exchange and actual peak and pass geometry. Defer physical defects until persistent sites have a physical identification. No legacy or external theorem import.",
+        "Original P1 and EXCH rotating quadratures, 3D side 16, rectangular 2/4, exact integration, Q=11008/27 and H/V=E_h. One witness, no cutoff or infinite time limit.",
+        "Exact restored R-600 pair t=6e-8, including the reservoir and all corrections. No reset or fresh seed at 20; accumulate residual from zero.",
+        "Follow the symmetric pair at (1,-1,-1) and its negative in cosine coordinates. Test loss of strict maximality and possible splitting. R-597 all-path escape to either higher aligned primary. Bound prominence over both initial and moving RMS. Compare R-597 level 0.000019 for longer than two time units as a benchmark, not an experimental cutoff.",
+        "Original tau from zero to 224, selected after unverified scouting for a possible axial event. Include all intervening times. No claim of infinite lifetime or of absence of a later return.",
+        "Uninterrupted Chebyshev defect bound with weak Class-II integral and analytic alias tail, Fourier error propagation and Bernstein bounds. Strict separate convexity excludes off-corner maxima. Local exit barrier matches two paths; envelope derivatives and simultaneous rate bounds isolate the switch and the axial loss.",
+        "ANALYTIC, INHERITED, EXECUTED. 56 slabs from zero, state error below 2^-40, 832 closed geometry cells from 16. Independent Pauli collocation and RK4 at two resolutions on eight probes with shared preparation. Hostile sign, parity, error, detour, optimizer and loss tests. Seven partial Lean checks. Seven PDF pages reviewed. Not external review."
+      ],
+      "next_action": "Only if separately authorized, test whether the high-prominence episode survives small matched symmetry breaking with no shell-eight seed. No automatic successor.",
+      "provenance": "contemporaneous",
+      "question": "On the actual R-600 orbit do the new sites develop nontrivial all-path prominence, persist, grow monotonically, disappear or reappear?",
+      "recorded_at": "2026-12-14T00:51:56Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001880",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-14",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-119",
+      "title": "T-055-GEO-010: a finite episode governed by two escape saddles",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",

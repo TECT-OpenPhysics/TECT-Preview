@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**425 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**426 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-601`](../RESULTS-LEDGER.md#r-601) | Finite lifetime and a switch of the highest connecting pass | See authority |
 | [`R-600`](../RESULTS-LEDGER.md#r-600) | First extra density pair on a restored no-input orbit | See authority |
 | [`R-599`](../RESULTS-LEDGER.md#r-599) | Generation without the seeded peak episodes | See authority |
 | [`R-598`](../RESULTS-LEDGER.md#r-598) | Asymmetric peak recurrence and the limit of paired timing | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-579`](../RESULTS-LEDGER.md#r-579) | fixed-charge selection and actual stability | See authority |
 | [`R-578`](../RESULTS-LEDGER.md#r-578) | hypothetical internal-exchange parent | See authority |
 | [`R-577`](../RESULTS-LEDGER.md#r-577) | PAH-v2 displayed-state Markov sufficiency obstruction | See authority |
-| [`R-576`](../RESULTS-LEDGER.md#r-576) | PAH-v2 maximal-path freezing in declared local clocks | See authority |
 
 Search without loading the full ledger:
 

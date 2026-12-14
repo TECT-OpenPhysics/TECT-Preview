@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-601](#r-601) | T-055-GEO-010 | Two competing saddles and finite secondary-peak lifetime on the exact R-600 orbit. |
 | [R-600](#r-600) | T-055-GEO-009 | First extra pair on a verified no-input orbit at K=2; no same-data linear transition. |
 | [R-599](#r-599) | T-055-GEO-008 | Shell eight generated from zero; two primary maxima throughout small growth. |
 | [R-598](#r-598) | T-055-GEO-007 | Recurrence survives small symmetry breaking; paired timing and universality fail. |
@@ -20987,6 +20988,19 @@ See [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo009-crossing-261214-v1.0.tex.
 [certificate](strategy/physical-candidates/T-055-GEO-009-result-v1.json) and
 [boundary](negative-results/registry.md#ng-2026-12-14-geo009-linear-sufficiency).
 No stable cell, C6 T1 or mainline promotion.
+
+<a id="r-601"></a>
+### R-601 -- Finite lifetime and a switch of the highest connecting pass
+
+On the same R-600 orbit the prominence of each new maximum
+exceeds 7% of moving density RMS throughout [180,196].
+The diagonal and axial escape costs exchange order once.
+The pair loses maximality after a lifetime in (200.518,200.542)
+and does not recur through 224. No assertion beyond the window.
+See [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo010-survival-261214-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-GEO-010-result-v1.json) and
+[boundary](negative-results/registry.md#ng-2026-12-14-geo010-permanent-growth).
+No C6 T1 or mainline promotion.
 
 ## Notes on status
 

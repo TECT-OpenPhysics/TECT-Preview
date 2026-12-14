@@ -1,0 +1,301 @@
+% Title: Two escape saddles and the lifetime of the unseeded pair
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-14; this version issued 2026-12-14
+% Status: R-601; T-055-GEO-010, finite orbit and negative persistence test
+
+\section{Purpose and scope}
+
+A peak can sharpen in one direction while its easiest escape
+becomes cheaper. We track the highest connecting pass, not
+just the signs of the curvatures. On the R-600 trajectory
+the new peaks have a substantial but finite episode. Neither
+monotone growth of their prominence nor permanent survival
+holds for this preparation.
+
+\paragraph{The same input.}
+Keep P1 and EXCH on the periodic three-torus of side 16,
+rectangular order/reservoir cutoffs $2/4$, both Class-II
+regularizers, exact integration, $Q=11008/27$ and $H/V=E_h$.
+Use exactly R-600 sections 2--3 at radial $t=6\cdot10^{-8}$:
+the charge normal and reversed component are restored along
+with the four order coefficients. Neither field has shell
+eight initially. This does not impose a zero on its squared
+density. No extra seed, damping, change of time or reset at
+20. The horizon 224 in original Hamiltonian time $\tau$
+was chosen after scouting, not for a blind forecast.
+
+\paragraph{Lifetime and contrast.}
+For $\rho=|\Psi|^2$ let $D$ be its spatial standard
+deviation (normalized volume), $\delta=D(0)$. Each new
+maximum has prominence $P$ above the best pass to the
+higher primary sites. There are exactly four density maxima
+on the open interval $(\tau_b,\tau_d)$, two otherwise on
+$[0,224]$. The paired maxima share the same prominence.
+\[
+\begin{aligned}
+18.16&<\tau_b<18.18, &218.698&<\tau_d<218.702,\\
+200.518&<\tau_d-\tau_b<200.542 .
+\end{aligned}
+\]
+Throughout $[104,208]$ the drop exceeds $1\%$ of $D$;
+it exceeds $7\%$ throughout $[180,196]$. These are
+relative to fluctuations, not to mean density or an
+instrument threshold. No return is excluded beyond 224.
+
+\newpage
+\section{Continuation without reinitialization}
+
+The pinned R-600 proof supplies the restored initial
+interval, existence of the branch, the exact gradient,
+the $[0,20]$ peak count and the birth bracket. We repeat
+the state enclosure from zero. For the Fourier sum of
+Euclidean quadrature norms $W$ write $z'=Az+N(z)$ in
+rotating displacement. Use the nonnegative majorant $M$
+of R-600 section 4, with the same $a,b,c$ and reciprocal
+bound, now tested at $.01$. Ball substitution gives
+\[
+ M(.01)-M(0)-.01 M'(0)<4(.01)^2 .
+\]
+Hence $\|N\|\le4x^2$ for $x=\|z\|_W\le.01$ and
+$\|DN\|\le8x$ for $x\le.005$, since
+$n2^{2-n}\le2$ for $n\ge2$. The linear logarithmic norm
+bound remains $.022$, the operator norm bound $3.9$.
+
+On each of 56 slabs of length four use a degree 22
+Chebyshev proposal $Z$ on $u=(\tau-\tau_{\rm mid})/2$.
+The code tests $s=\sum\|Z_j\|_W<.003$ and
+$w=\sum4^j\|Z_j\|_W<.01$. For $s<.001$ use $m=10$
+midpoint angles on each half-period, otherwise 12.
+Common reflection of all three angles about $\pi/2$
+pairs the nodes: the cosine indices have even total
+parity. The derivative and its test both reverse, so
+each weak product is unchanged. Halving the sum and
+the divisor together preserves the quadrature.
+
+Polynomial test products have coordinate width at most
+16, below $2m$. At order $n$ the rational current
+gradient has width at most $2n$ before a test of width
+two. Thus alias requires $n\ge m-1$. The R-600 section 5
+current majorant at $.1$ is below $.1$; distinct retained
+frequencies have distinct residues. Add
+$\eta=.1(10s)^{m-1}$ in $W$ for the entire spatial tail,
+including the derivative slot at the output frequency.
+The original nine-node restoration is unchanged.
+
+\newpage
+\section{Continuous defect and readout errors}
+
+Let $d$ be the largest computed norm of the defect
+$Z_u/2-AZ-N(Z)$ at the 23 Lobatto nodes, before alias.
+A valid continuous defect bound is
+\[
+  \Delta=\sqrt{44}(d+\eta)+8w^2/4^{23}.
+\]
+Indeed the interpolation norm is at most $\sqrt{44}$ by
+weighted discrete orthogonality and Cauchy--Schwarz
+(R-600 section 6). Linear terms interpolate exactly.
+The $4^j$ coefficient norm is submultiplicative by the
+Chebyshev product rule. Thus the weighted sum for $N$
+is at most $4w^2$; each omitted mode and its folded
+interpolant together cost at most twice its coefficient.
+
+With $J$ the full left jump and $e$ the incoming error,
+use an upward dyadic bound $\widehat\Delta$ and enclose
+the entire slab by
+\[
+ (e+J+4\widehat\Delta)
+ \exp\{4[.022+8(s+10^{-8})]\}<E\le 2^{-40}.
+\]
+Start with the exact restored interval; carry error and
+jumps across every join. This difference estimate precludes
+a first exit from the $10^{-8}$ tube and $s+10^{-8}<.005$.
+It concerns the exact Hamiltonian flow. Charge and energy
+are those of this flow, not asserted exact invariants of
+the floating proposals.
+
+For $F=(\rho-\langle\rho\rangle)/t$ multiply the cosine
+series with time degree 44. Centering deletes one spatial
+coefficient. Each proposed coefficient is enclosed at
+radius $10^{-13}$ before evaluation, in scaled units.
+In addition the spatial coefficient-sum errors in $F$
+and $\partial_\tau F$ are bounded respectively by
+$e_F=E/t$ and $5e_F$ on the geometry slabs. Indeed the
+field factor is below $.420$, velocity error below
+$(3.9+.04)E+\widehat\Delta<5E$, proposed speed below
+$.020$ by the same bounds on the field equation. Use
+$2(.420)5+2(.020)<5$. Density scale and time remain
+distinct; no finite differences estimate these rates.
+
+\newpage
+\section{Counting peaks over the whole torus}
+
+In cosine coordinates $(X,Y,Z)$, $F$ has degree at most
+four per coordinate, with $Y,Z$ exchange and simultaneous
+sign symmetry inherited by uniqueness. On $[16,224]$ the
+following are strict interval tests. Each pure cube
+second derivative is positive. Consequently an interior
+cosine coordinate excludes a local maximum. At a corner
+$q$ the angular Hessian is diagonal with entries
+$-\sum n_i^2 F_n q^n$. At the aligned primaries all are
+negative. These sites lie higher than $p=(1,-1,-1)$
+and its negative. At $(1,1,-1)$ the last entry is positive.
+This exhausts the other corners by symmetry.
+
+At $p$, write the entries as $H_x,H_y,H_y$. R-600 covers
+birth through 20. Then $H_y<0$ through 224; $H_x<0$
+through 216 and $H_x'>0$ on $[216,224]$. It changes
+from negative to positive between 218.698 and 218.702.
+At zero, strict cube convexity gives an increasing
+quartic angular direction: the linear term in $1-X$
+vanishes. Thus the pair ceases to be maximal even at
+equality. It does not drift or split. The critical
+points themselves do not disappear.
+
+\paragraph{How the inequalities are verified.}
+On each spatial box write a univariate polynomial in
+the unit coordinate as $\sum c_l u^l$. Use the control
+values $\sum_{l\le j}\binom{j}{l}c_l/\binom{m}{l}$
+in degree $m$ and tensor products thereof. Positivity
+follows by the nonnegative partition of unity. Bound
+time by the absolute Chebyshev tail or subdivide and
+use $|T_j(x)-T_j(y)|\le\min(2,j^2|x-y|)$. Pay true
+state errors \emph{pointwise} after bounding the proposal,
+not as errors on its Bernstein coefficients. Per $e_F$
+the costs are 16 for a first derivative or corner entry,
+80 for a pure second derivative, 256 for mixed and
+$2(80+256)=672$ for a two-coordinate second derivative.
+These follow from $\|T_n'\|_\infty=n^2$ and
+$\|T_n''\|_\infty=n^2(n^2-1)/3$ for $n\le4$.
+
+\newpage
+\section{An exact two-saddle escape formula}
+
+For $\tau_b<\tau<\tau_d$ define $P/t$ as $F(p)$ minus
+the supremum, over continuous paths from $p$ to either
+higher primary, of the minimum $F$ along the path. Define
+\[
+\begin{aligned}
+ A(a)&=F(p)-F(1-a,-1,-1),\\
+ B(b)&=F(p)-F(1,-1+b,-1+b),\quad 0\le a,b\le2 .
+\end{aligned}
+\]
+Both paths lift by arccosines. The first ends at the
+negative primary. On $[16,220]$ the code bounds both
+second derivatives above by $-1$ over the full segments.
+While the peaks exist, $A'(0)=-H_x>0$ and
+$B'(0)=-2H_y>0$, whereas $A'(.6),B'(.3)<0$.
+Hence each drop has a unique interior maximum, at
+$a_*<.6,b_*<.3$ respectively. Write these values
+as $A_*,B_*$.
+
+\paragraph{No cheaper detour.}
+Use $a=1-X$, $b=1+(Y+Z)/2$, $v=(Y-Z)/2$.
+Until first exit from $a<a_*,\, b<b_*$, including the
+exit, $X\ge.4$ and $-1\le Y,Z\le-.4$. There
+$F_{XY},F_{XZ}>0$ and at $X=1$,
+$F_{vv}=F_{YY}-2F_{YZ}+F_{ZZ}<0$ by section 4's tests.
+Integrating $F_X$ from $X$ to 1 therefore costs at least
+$A(a)$. At $X=1$ the maximum at fixed $b$ is at $v=0$
+by evenness and strict concavity. Thus
+\[
+ F(p)-F(X,Y,Z)\ge A(a)+B(b).
+\]
+Both terms are nonnegative up to exit. A path to any
+higher point must exit. The two explicit paths attain
+the matching bound, so $P/t=\min(A_*,B_*)$ exactly.
+
+Both passes are saddles. On the axial one $F_{XX}>0$
+and $F_Y,F_Z<0$ by the mixed signs from $p$.
+On the other, diagonal and difference curvatures have
+opposite signs, and $F_X>0$ gives negative angular
+curvature at $X=1$. No uniqueness of all paths is needed.
+
+\newpage
+\section{A switch of the controlling saddle}
+
+Use 16 closed time cells per slab from 16, with finer
+event probes. For either drop $f$, a floating search only
+proposes a test point $x$. Evaluate its height with
+additional error $\min(2,kx)e_F$ and its derivative with
+$ke_F$, for $k=16,32$ respectively. If the resulting
+absolute slope bound is $r$, strong concavity puts the
+maximum between $f(x)$ and $f(x)+r^2/2$ by the tangent
+parabola, with optimizer $u$ within $r$ of $x$. For
+$f(z)=\sum_{i\ge1}c_i z^i$ the time derivative of the
+optimal value divided by $u$ is
+$\sum c_i' u^{i-1}$ at an interior optimum, by stationarity.
+The mean value theorem costs $5ke_F$ for the extra error.
+Apply the sign result only during existence, with $u>0$.
+
+From birth to 192, $B_*<A_*$; from 196 to loss,
+$A_*<B_*$. On $[192,196]$ the axial value decreases
+strictly, the diagonal one increases strictly. Strict
+opposite orderings at the endpoints below isolate
+the unique switch and give at the switch
+\[
+\begin{aligned}
+ 194.144&<\tau_c<194.148,\\
+ 2.023&<P/t<2.025,\qquad .098<P/D<.099 .
+\end{aligned}
+\]
+In fact $B_*$ increases from 40 through 196 and $A_*$
+decreases from 192 to loss. Before 40, $B_*<.01$.
+Hence $\tau_c$ is the unique peak of $P$ (also $P/\delta$),
+not asserted to maximize $P/D$. As $H_x$ tends to zero
+the axial barrier vanishes by $A_*\le H_x^2/2$. At birth
+use $B_*\le2H_y^2$ instead.
+
+For $D/t$ use Parseval weights $2^{-\#\{i:n_i\ne0\}}$
+and error $e_F$. On $[24,218]$, $D/t>1.00013>\delta/t$
+and $P/D>.000019$. Thus the R-597 comparison level holds
+for both denominators over 194 units. Section 1's stronger
+subinterval tests also use both exits throughout.
+
+\newpage
+\section{Devil's-advocate review and verification}
+
+\paragraph{Does sharper mean taller?}
+No. The strict intervals for $P/t$ at $\tau=32,36$ are
+$(.000500,.000501)$ and $(.000496,.000497)$.
+This already refutes monotonicity. Later checks at 120,
+180, 216 and 218 respectively give $(.114,.115)$,
+$(1.22,1.23)$, $(.103,.104)$ and $(.008,.009)$.
+These probes alone would not establish a lifetime.
+
+\paragraph{Could a different route or a missed mode matter?}
+Section 5 covers every path, including nonsymmetric
+detours. Section 4 excludes every noncorner maximum,
+not merely displacement on an axis. Exact reflection
+symmetry is used, not inferred for nearby data. No
+thermodynamic or continuum statement follows.
+
+\paragraph{Independent evidence.}
+A separate collocation calculation differentiates the
+Pauli moments and uses the transposed derivative for
+flux, RK4 with four and eight steps per unit and roots of
+edge derivatives. At eight probes the two resolutions
+differ by less than $.000002$ on the six readouts.
+Curvatures and pre-loss edge drops agree with the main
+calculation within $.002$ in scaled units. This shares
+the preparation and is an approximate guard only.
+Seven Lean lemmas check local algebra, sign or interval
+implications, not the trajectories. External review invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-601 (C6-SPACETIME-SIGNATURE); T-055-GEO-010.
+Precise statement: sections 1 and 4-7; one finite episode.
+Scope: R-600 datum, K=2, original tau in [0,224].
+Dependencies: P1, EXCH, R-597 definition, R-599, R-600.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/geo010_survival.py
+Expected output: GEO010: PASS.
+Falsification gate: residual failure, exit bypass,
+  missed maximum, switch or crossing sign reversal.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no late recurrence prediction,
+  physical space, stable cells, Pre-A, QFT or gravity.
+Next required action: only if authorized, test persistence
+  of the high-drop episode under symmetry breaking.
+\end{verbatim}

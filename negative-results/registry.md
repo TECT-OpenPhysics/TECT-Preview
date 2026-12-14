@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-14-GEO010-PERMANENT-GROWTH](#ng-2026-12-14-geo010-permanent-growth) | T-055-GEO-010 | Neither monotone prominence nor permanent survival holds on the R-600 orbit. |
 | [NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY](#ng-2026-12-14-geo009-linear-sufficiency) | T-055-GEO-009 | Same-data linear propagation with the exact density square cannot reproduce this first peak pair. |
 | [NG-2026-12-13-GEO008-SEED-EQUIVALENCE](#ng-2026-12-13-geo008-seed-equivalence) | T-055-GEO-008 matched control | Nonlinear generation and matching the initial benchmark do not imply secondary peaks. |
 | [NG-2026-12-13-GEO007-PAIRED-UNIVERSALITY](#ng-2026-12-13-geo007-paired-universality) | T-055-GEO-007 asymmetric data | Three peaks near transitions exclude mandatory pairing. Other matched asymmetric states do not recur. |
@@ -11456,3 +11457,22 @@ unlike the four on the nonlinear orbit after the threshold.
 **Consequence.** Nonlinear response is required in this
 comparison. No attribution to an isolated shell, new law,
 stable foam or selection independent of initial symmetry.
+
+### NG-2026-12-14-GEO010-PERMANENT-GROWTH -- A finite episode is not permanent growth
+
+**Branch / claim.** T-055-GEO-010, C6-SPACETIME-SIGNATURE.
+Exact R-600 preparation and time; no forced oscillatory field.
+
+**Failure mode.** The all-path prominence in radial units
+lies in (.000500,.000501) at 32 and (.000496,.000497)
+at 36. After a long increase the cheapest exit switches
+from diagonal to axial and collapses at loss between
+218.698 and 218.702. This is loss of maximality, not drift.
+
+**Evidence.** [R-601](../claims/C6-SPACETIME-SIGNATURE/notes/geo010-survival-261214-v1.0.tex.txt) sections 4-7,
+[contract](../strategy/physical-candidates/T-055-GEO-010-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-geo010.json).
+
+**Consequence.** Monotone prominence and uninterrupted
+permanence are false even for this one no-input witness.
+Neither survival on other preparations nor a later return
+beyond 224 is ruled out.

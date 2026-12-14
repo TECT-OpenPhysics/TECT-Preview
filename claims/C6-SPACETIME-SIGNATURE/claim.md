@@ -578,3 +578,13 @@ The same-data linear density including its square retains
 two sites. The symmetry fixes positions, not the new peak
 type. See [proof](notes/geo009-crossing-261214-v1.0.tex.txt) and
 [certificate](../../strategy/physical-candidates/T-055-GEO-009-result-v1.json). No authority or tier promotion.
+
+### R-601 / T-055-GEO-010: finite lifetime on the same trajectory
+
+On the R-600 preparation the additional pair has a lifetime
+between 200.518 and 200.542 time units. Its prominence above
+the highest connecting pass exceeds 1% of current density RMS
+throughout [104,208]. The controlling saddle switches once;
+the pair loses maximality without splitting or returning
+through 224. See [proof](notes/geo010-survival-261214-v1.0.tex.txt)
+and [certificate](../../strategy/physical-candidates/T-055-GEO-010-result-v1.json). No C6 or mainline promotion.

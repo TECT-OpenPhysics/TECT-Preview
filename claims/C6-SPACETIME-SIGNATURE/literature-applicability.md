@@ -671,3 +671,15 @@ match for the shell-eight transition or first peak birth.
 Prove contraction, alias tails and defect propagation in
 the note. Independently check gradient signs and space-time
 scales with a periodic FFT. No external priority claim.
+
+### 2026-12-14 -- T-055-GEO-010 / R-601: labeled peak versus all paths
+
+[Cohen-Steiner, Edelsbrunner and Harer, Main Theorem](https://math.uchicago.edu/~shmuel/AAT-readings/Data%20Analysis%20/Stability.pdf#page=3)
+compares persistence diagrams by a uniform function error.
+The torus is triangulable and the readouts continuous. No
+tameness premise or diagram matching is needed or imported:
+a bottleneck bound alone does not identify these sites, the
+attaining pass or the duration in Hamiltonian time. Use the
+R-597 definition and prove the exit inequality, optimizer
+switch and actual loss directly. No matching native lifetime
+certificate in the bounded legacy search. No priority claim.

@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-14-geo010-permanent-growth",
+      "branch": "T-055-GEO-010",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-GEO-010, C6-SPACETIME-SIGNATURE. Exact R-600 preparation and time; no forced oscillatory field.",
+        "consequence": "Monotone prominence and uninterrupted permanence are false even for this one no-input witness. Neither survival on other preparations nor a later return beyond 224 is ruled out.",
+        "evidence": "[R-601](../claims/C6-SPACETIME-SIGNATURE/notes/geo010-survival-261214-v1.0.tex.txt) sections 4-7, [contract](../strategy/physical-candidates/T-055-GEO-010-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-geo010.json).",
+        "failure_mode": "The all-path prominence in radial units lies in (.000500,.000501) at 32 and (.000496,.000497) at 36. After a long increase the cheapest exit switches from diagonal to axial and collapses at loss between 218.698 and 218.702. This is loss of maximality, not drift."
+      },
+      "detail_title": "A finite episode is not permanent growth",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Neither monotone prominence nor permanent survival holds on the R-600 orbit.",
+      "tag": "NG-2026-12-14-GEO010-PERMANENT-GROWTH"
+    },
+    {
       "anchor": "ng-2026-12-14-geo009-linear-sufficiency",
       "branch": "T-055-GEO-009",
       "claim_ref_basis": {
@@ -2001,26 +2022,6 @@
       "kind": "no_go",
       "summary": "two finite Gibbs systems have the same diagonal sharp-time Gram and multiplier action but distinct real-time rotations and midpoint Euclidean two-point functions `1` and `4/5`. Retain the full common positive-time cylinder module and translation action used by the canonical fixed-beta mixture theorem",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-SHARP-TIME-OS-GRAM-ONLY-REAL-TIME-FUNCTORIALITY"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-raw-local-resolvent-point-norm-bond-kick-continuity",
-      "branch": "use the raw local basic-resolvent norm as a point-continuous topology for the exact cross-bond kick",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-advance-r-167-to-v1-3-and-reject-the-fixed-crit"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "Every fixed shear may still act as a resolvent-algebra automorphism. What fails is point-norm continuity of this subflow and any Trotter proof which silently assumes it. Critical graph, strict and normal topologies and existence of the full Hamiltonian dynamics remain open.",
-        "evidence": "With `beta_delta(A)=B_delta^*AB_delta`, the exact kick sends `p_x` to `p_x+delta c q_y`. Thus `R_x=(i+p_x)^(-1)` is sent to `(i+p_x+delta c q_y)^(-1)`. The pair `p_x,q_y` strongly commutes and has joint spectrum `R^2`. The squared denominator minus numerator in the resolvent-difference ratio is exactly `(1+uv)^2`; choosing `uv=-1` proves norm distance one for every `delta!=0`.",
-        "failure_mode": "Use the raw local basic-resolvent norm as the point-continuous topology for an all-bond Lie--Trotter construction."
-      },
-      "detail_title": "the cross-bond shear is not point-norm continuous on a basic resolvent",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "for `R_x=(i+p_x)^(-1)`, every nonzero kick gives `||(i+p_x+delta c q_y)^(-1)-R_x||=1` in the declared `B_delta^* A B_delta` convention. Retain each fixed shear automorphism, but use a critical energy-graph, strict, or normal topology rather than point-norm Trotter continuity",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-RAW-LOCAL-RESOLVENT-POINT-NORM-BOND-KICK-CONTINUITY"
     }
   ],
   "kind": "negative_records",
