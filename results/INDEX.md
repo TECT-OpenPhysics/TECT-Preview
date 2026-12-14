@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**424 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**425 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-600`](../RESULTS-LEDGER.md#r-600) | First extra density pair on a restored no-input orbit | See authority |
 | [`R-599`](../RESULTS-LEDGER.md#r-599) | Generation without the seeded peak episodes | See authority |
 | [`R-598`](../RESULTS-LEDGER.md#r-598) | Asymmetric peak recurrence and the limit of paired timing | See authority |
 | [`R-597`](../RESULTS-LEDGER.md#r-597) | Relative prominence and intermittent secondary density peaks | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-578`](../RESULTS-LEDGER.md#r-578) | hypothetical internal-exchange parent | See authority |
 | [`R-577`](../RESULTS-LEDGER.md#r-577) | PAH-v2 displayed-state Markov sufficiency obstruction | See authority |
 | [`R-576`](../RESULTS-LEDGER.md#r-576) | PAH-v2 maximal-path freezing in declared local clocks | See authority |
-| [`R-575`](../RESULTS-LEDGER.md#r-575) | PAH-v2 original-time displayed-readout freezing | See authority |
 
 Search without loading the full ledger:
 

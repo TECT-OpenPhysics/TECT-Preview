@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-14-geo009-linear-sufficiency",
+      "branch": "T-055-GEO-009",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-GEO-009, C6-SPACETIME-SIGNATURE, K=2, one restored R-599 point, radial parameter 6e-8.",
+        "consequence": "Nonlinear response is required in this comparison. No attribution to an isolated shell, new law, stable foam or selection independent of initial symmetry.",
+        "evidence": "[R-600](../claims/C6-SPACETIME-SIGNATURE/notes/geo009-crossing-261214-v1.0.tex.txt) sections 7-8, [contract](../strategy/physical-candidates/T-055-GEO-009-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-geo009.json).",
+        "failure_mode": "Propagate the identical full initial fields by the linearized equation and square the resulting order field. The transverse curvature divided by the radial input stays above .01 through time 20. Exactly two maxima remain, unlike the four on the nonlinear orbit after the threshold."
+      },
+      "detail_title": "Inherited density square alone is insufficient",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Same-data linear propagation with the exact density square cannot reproduce this first peak pair.",
+      "tag": "NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY"
+    },
+    {
       "anchor": "ng-2026-12-13-geo008-seed-equivalence",
       "branch": "T-055-GEO-008 matched control",
       "claim_ref_basis": {
@@ -2000,26 +2021,6 @@
       "kind": "no_go",
       "summary": "for `R_x=(i+p_x)^(-1)`, every nonzero kick gives `||(i+p_x+delta c q_y)^(-1)-R_x||=1` in the declared `B_delta^* A B_delta` convention. Retain each fixed shear automorphism, but use a critical energy-graph, strict, or normal topology rather than point-norm Trotter continuity",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-RAW-LOCAL-RESOLVENT-POINT-NORM-BOND-KICK-CONTINUITY"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-raw-configuration-character-bounded-generator-core",
-      "branch": "use raw rational configuration characters as a bounded W-star generator core",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-r-167-v1-5-identifies-the-selected-hamiltonian"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "Raw characters remain bounded orbit labels and Duhamel-form seeds. Bounded temporal smears form the valid smooth core and obey `delta(A_f)=-A_(f')`. No canonical momentum embedding or bounded raw-core generator follows.",
-        "evidence": "For nonzero finite-support `xi`, the exact form-core identity is `[H,W_xi]=W_xi[(hbar/chi)xi.p+hbar^2||xi||^2/(2chi)]`. The momentum multiplier is unbounded. The same calculation also gives the positive scalar double commutator and exact Duhamel norm used constructively in `R-167 v1.5`; the primary and independent verifiers distinguish these two domains.",
-        "failure_mode": "Treat the bounded rational configuration characters themselves as a bounded W-star generator core for the exact Schrodinger dynamics."
-      },
-      "detail_title": "raw characters have an unbounded first generator",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "`[H,W_xi]` contains the unbounded multiplier `(hbar/chi)xi.p`; raw characters remain valid bounded orbit and Duhamel-form seeds, while temporal smears supply the bounded smooth core",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-RAW-CONFIGURATION-CHARACTER-BOUNDED-GENERATOR-CORE"
     }
   ],
   "kind": "negative_records",

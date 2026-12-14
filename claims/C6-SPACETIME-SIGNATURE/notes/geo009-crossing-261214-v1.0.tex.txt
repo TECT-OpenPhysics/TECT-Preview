@@ -1,0 +1,406 @@
+% Title: First secondary peaks without a shell-eight seed
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-14; this version issued 2026-12-14
+% Status: R-600; T-055-GEO-009, one validated finite trajectory
+
+\section{Purpose and scope}
+
+Can the R-599 no-input family gain a density maximum by
+the original dynamics? \textbf{Yes, for a specified member.}
+The same initial fields under the linearized dynamics,
+including the square in the density, retain only two peaks.
+This is not a theorem of typical pattern selection.
+
+Keep P1 and EXCH (R-593, R-595, R-599) on the periodic
+three-torus of side 16, volume 4096. Fix rectangular cutoffs
+2 for $\Psi\in\mathbb C^3$ and 4 for $\chi\in\mathbb C$,
+both floors, exact integration, $Q=11008/27$ and $H/V=E_h$.
+The positive radial parameter $t=6\cdot10^{-8}$ of R-599
+section 2 was selected after exploratory scouting. It is
+\emph{not} a time or a fitted physical constant. The clock
+is the original Hamiltonian $\tau$ throughout $[0,20]$.
+Let $\rho=|\Psi|^2$ and $D=\|\rho-\langle\rho\rangle\|_2$
+with normalized volume. Count all local maxima without a
+height threshold, in angles $\theta=2\pi x/16$.
+
+\paragraph{Enclosed result.}
+$1.00012<D(0)/t<1.00013$. The RMS grows strictly. There
+is a unique first threshold in this window with
+\[
+ 18.16<\tau_*<18.18,\qquad
+ 1.3089<D(\tau_*)/t<1.3094.
+\]
+There are exactly two maxima for $0\le\tau\le\tau_*$ and
+four for $\tau_*<\tau\le20$. At equality the additional
+sites still have an increasing quartic direction. Thus
+$\tau_*$ is an infimum, not the first time with four strict
+maxima. The window does not resolve subsequent loss or return.
+
+\paragraph{Interpretation.}
+Initial orientation and symmetry are inherited. Two specified
+critical points change type under nonlinear evolution. This
+does not show arbitrary nucleation sites, stable cells or
+vacuum selection. R-599 was an existence statement about
+a sufficiently small window with no numerical lower bound
+on its radius. The present trajectory is not a contradiction.
+
+\newpage
+\section{Exact finite preparation}
+
+Use the R-599 rotating frame, with the positive choice of
+the lowest family vector, order base $U$, $p=|U|^2$,
+reservoir base $r$, charge normal $n_Q=(U,2r)$ and growing
+lifts $W_2,W_4$. The script brackets the same isolated roots
+and solves the normalized eigenvector equations in balls.
+Write $X,Y,Z$ for the three cosines, $C_i=\cos2\theta_i$,
+$\beta=0.039$, $\alpha=\sqrt{1-2\beta^2}$ and
+$s=\sqrt2[\alpha C_1+\beta(C_2+C_3)]$.
+Use radial parameter $0\le u\le t$, displacement $u h$, with
+\[
+\begin{aligned}
+ h={}& W_2[a_1 X(Y+Z)+b_1 YZ]\\
+ &+W_4[c_1 C_1+d_1(C_2+C_3)]\\
+ &+v_5(W_4^- -W_4)s+v_6 n_Q.
+\end{aligned}
+\]
+This is the symmetric reduction of R-599 by local uniqueness;
+the two fields have no shell eight whatsoever. The unknown
+$v=(a_1,b_1,c_1,d_1,v_5,v_6)$ is restored, not fitted.
+For the first four equations take the coefficients of
+$(\rho-p)/u$ on these four shapes minus
+$(\sqrt3/2,1/\sqrt2,\alpha,\beta)$. The last equation is
+the charge difference per volume divided by $u|n_Q|^2$.
+Divide the rotating energy difference per volume by $u^2$
+and $p_4/\sqrt2$ for equation five, where $p_4$ is the
+R-595 reversed pairing. Before the latter normalization its
+quadratic part is
+\[
+ p_4v_5[(\alpha c_1+2\beta d_1)/\sqrt2-v_5]
+ +v_6^2 n_Q^T X_0 n_Q/2 .
+\]
+Here $X_0$ acts on real components. The factor $1/2$ in
+cosine averages matters. Orthogonality and nullity of the
+two growing lifts give this formula; $W_4^-$ reverses the
+imaginary part only. All divided equations extend to zero.
+The RMS is then determined by this exact field, not set
+equal to $t$.
+
+\newpage
+\section{Exact force and restoration certificate}
+
+Identify complex components with real pairs. Use the
+gradient of $(H-\mu Q)/V$ in normalized pairing and rotate
+$(x,y)\mapsto(y,-x)$. The three Pauli forms are real
+symmetric matrices $T$ on the order quadratures $z$.
+For each physical spatial derivative $d=\partial_i z$ set
+\[
+ D_0=z^Tz+\text{floor},\quad f=z^TTz/D_0,\quad
+ J=2z^TTd,\quad H_1=2z^Td,\quad K=J-f H_1 .
+\]
+Absorb the two current multipliers and the common mass
+denominator into $a,b,c$ so the energy is
+$(aJ^2+2bJK+cK^2)/2$. For $v'=bJ+cK$ and $w'=aJ+bK+v'$,
+the undifferentiated and derivative slots are
+\[
+\begin{aligned}
+ 2[w'Td-v' f d-v'H_1(Tz-fz)/D_0],\\
+ 2[w'Tz-v'f z].
+\end{aligned}
+\]
+Test the latter against the derivative of the same cosine
+basis. Add the P1 local potential, linear dispersion and
+the EXCH terms as in R-595. Subtract the linearized force
+before evaluation to avoid cancellation. For restoration,
+\texttt{nonlinear} returns the energy beyond quadratic
+divided by $u^2$ and its raw derivative in $h$.
+For example if $L=2U^T h_\Psi$, $A=|h_\Psi|^2$,
+$P=L+uA$ in real coordinates, the order remainder is
+$u[(\lambda+2\gamma p)A(L+P)/4+\gamma P^3/6]$.
+The exchange remainder is
+$-u\,{\rm Re}(\bar h_\chi h_\Psi^T h_\Psi)/16$
+in complex notation.
+
+\paragraph{Branch proof.}
+Let $F$ denote the six equations in section 2. Center at
+$v_0=(\sqrt3/2,1/\sqrt2,\alpha,\beta,0,0)$ with widths
+$(.032,.025,.013,.011,.001,.04)$. In their scaled maximum
+norm, including section 5 errors, ball evaluation gives
+$\|F(v_0)\|<.82$ and $\|I-F'\|<.08$ on the box uniformly
+in $u$. Thus $v-F(v)$ maps into itself contractively.
+The unique continuous branch includes the zero-scale lift.
+At $u=t$ four midpoint Newton steps propose a center in
+the box with residual $<.92\cdot10^{-13}$ in that norm.
+The fixed point lies within $10^{-13}$ by contraction.
+No accuracy of a floating root finder is presumed.
+
+\newpage
+\section{Bounds in the full retained space}
+
+Use the sum of Euclidean norms of Fourier coefficients of
+all real quadratures, denoted by $\|\cdot\|_W$. Under
+separate reflections it equals the sum on cosine products.
+Projection contracts it, and convolution for each bounded
+multilinear form costs at most the product of norms times
+the form norm. Write the displacement equation as
+$z'=Az+N(z)$. For a positive majorant at radius $x$ take
+\[
+\begin{gathered}
+ Q_0=.415+x,\quad R_0=.118+x,\quad U_0=.786x,\\
+ I=(.171-.83x-x^2)^{-1},\quad j=2Q_0 U_0,\quad
+ k=j(1+Q_0^2 I),\\
+ f=aj+bk,\quad h=bj+ck .
+\end{gathered}
+\]
+Indeed $p>.171$, $|U|<.415$, $r<.118$, and an order
+derivative costs $2\pi/8<.786$ even on the projected flux.
+Expanding the reciprocal geometrically and using the nine
+current terms of section 3 gives
+\[
+\begin{aligned}
+ C(x)=18[& fU_0+h(U_0+Q_0 j I+Q_0^2 U_0 I+Q_0^3 j I^2)\\
+         &+.786(fQ_0+h(Q_0+Q_0^3 I))],\\
+ M(x)=C(x)&+|\lambda|Q_0^3+\gamma Q_0^5+
+ 2\epsilon Q_0 R_0+R_0^3+\epsilon Q_0^2 .
+\end{aligned}
+\]
+Drop orders zero and one in this nonnegative series.
+At $.005$ the remaining sum divided by $.005^2$ is below
+$3.66$. Thus for $x\le.001$, $\|N\|\le3.66x^2$ and
+$\|DN\|\le7.32x$, since $n(1/5)^{n-2}\le2$ for $n\ge2$.
+
+For each order block $A=(0,Y;-X,0)$ the symmetric part
+has norm $\|X-Y\|/2$. The three Pauli rows $2TU$ are
+orthogonal, the $K$ rows follow by a contraction. Hence the
+positive current metric has norm $\le4p(a+2b+c)<.00730$;
+the difference of its diagonal blocks has that same bound.
+Without it the difference has norm below $.0295$
+(eigenvalues $-4\epsilon r$, $-4\epsilon r+2(\lambda+
+2\gamma p)p$, $2r^2$). Add at most
+$12(\pi/8)^2(.00730)$, then halve to get $<.022$.
+Reservoir-only blocks satisfy this too. Summing the norm
+inequalities gives error exponent $.030$ on this ball.
+
+\newpage
+\section{Spatial quadrature with a rigorous tail}
+
+A finite cosine transform alone would not be exact for
+the rational Class-II terms. Use nine midpoint angles per
+axis on $[0,\pi]$. For an even test product this is the
+same as eighteen periodic midpoints. Flux uses the sine
+derivative of the cosine test. All other polynomial weak
+products have coordinate degree at most 16, including the
+reservoir quartic. Thus their averages are exact before
+arithmetic enclosure.
+
+For a retained output the quadrature aliases Fourier
+coefficients modulo 18 with unit-modulus signs. Distinct
+retained outputs have distinct residues. Hence summing
+the omitted terms in the Fourier norm bounds the entire
+projection error without a mode-count factor. The derivative
+multiplier on flux is at the \emph{output} frequency.
+Equivalently combine both slots at the folded frequency
+before the triangle inequality in section 4. The degree $n$
+part in the order displacement has coordinate width at most
+$2n$. For an energy average aliasing requires $n\ge9$.
+For the gradient one adds width two from the test, so
+$n\ge8$ is necessary.
+
+The current energy majorant $9(fj+hk)/2$ at $x=.1$ is below
+$.002$; $C(.1)<.1$. Consequently for norm $w\le.0003$
+the gradient alias is at most $.1(.003)^8$. In section 3,
+$w\le2000u$ and the norm of each derivative of $h$ in
+the six coefficients is below 2000. For the scaled energy
+equation the error is bounded even at zero by continuity:
+\[
+ E_{\rm alias}=\frac{.002(20000t)^9}{t^2 |p_4/\sqrt2|}.
+\]
+Each coefficient derivative costs at most $9E_{\rm alias}$
+since $n(20000t)^{n-9}\le9$ for $n\ge9$. This follows
+termwise from the same absolute multilinear majorant;
+$9E_{\rm alias}<10^{-15}$ is included in the Jacobian
+budget. The derivative of the quadrature energy is exactly
+the weak product with the lift, including its spatial
+derivative. The charge and projected density tests have no
+rational denominator.
+
+\newpage
+\section{A posteriori control of the actual trajectory}
+
+Use five slabs of length four. On each use $x=(\tau-
+\tau_{\rm mid})/2$ and propose a degree $n=22$ polynomial
+$P(x)=\sum P_j T_j(x)$ in displacement. Floating Picard
+iteration only proposes coefficients. Treat their binary
+values as fixed numbers. Symmetrize and zero the nonretained
+entries before validation. Arb balls (160 bits) test
+\[
+ \sum\|P_j\|_W<.00025,\qquad
+ b=\sum 4^j\|P_j\|_W<.001 .
+\]
+At the $n+1$ Lobatto nodes enclose the defect
+$P_x/2-AP-N(P)$ with the alias error of section 5.
+Let $d$ bound its maximum norm there.
+
+\paragraph{Why this is a continuous-time check.}
+The Lobatto interpolation norm is at most $\sqrt{2n}$.
+Indeed the basis $1,\sqrt2 T_1,\ldots,\sqrt2 T_{n-1},T_n$
+is orthonormal in the discrete weights $1/n$ with half
+endpoints, by summing cosines. Cauchy--Schwarz bounds the
+sum of absolute cardinal weights by the Euclidean norm of
+this basis vector at the evaluation point. The derivative
+and linear terms interpolate exactly. The coefficient norm
+weighted by $4^j$ is submultiplicative because
+$2T_i T_j=T_{i+j}+T_{|i-j|}$. Section 4 therefore bounds
+the weighted sum for $N(P)$ by $3.66b^2$. Each higher
+Chebyshev mode folds to one lower mode on the grid, hence
+the full defect is at most
+\[
+ \sqrt{2n}\,d+8b^2/4^{n+1}<10^{-16}.
+\]
+
+At each left endpoint add the entire polynomial jump to
+the previous error (start with the restored interval).
+For incoming error $e$ the slab bound is
+$(e+4\cdot10^{-16})e^{.12}$, or use the smaller verified
+defect. Section 4 and integration of the difference
+inequality prove it up to a first exit from $.001$.
+The computed bounds are all below $E=10^{-14}$, excluding
+such exit. This certifies the exact Hamiltonian solution,
+not a discrete-time or modified-energy orbit.
+
+\newpage
+\section{Continuous spatial exclusion and first crossing}
+
+Write $F=(\rho-\langle\rho\rangle)/t$. Reflection in each
+axis, exchange of the last two axes and common half-period
+translation persist by uniqueness. $F$ is a polynomial in
+$(X,Y,Z)$ of degree at most four in each. Multiply the
+cosine series exactly, using time degree $44$ and spatial
+sum and difference. Section 6 bounds the coefficient-sum
+error by $E/t$: before division use
+$2(.415+.001)E$. For the time derivative use $4E/t$.
+Indeed each linear block has norm below $3.9$ by symmetric
+row sums of $X,Y$, and the derivative of $N$ adds less
+than $.008$. Thus the velocity error is at most $4E$,
+the proposed speed is below $.004$, and the density rate
+error before division is bounded by
+$2(.416)4E+2(.004)E$. Centering deletes a coefficient.
+
+Enclose each time polynomial on 64 equal parts per slab
+by the midpoint value of each $T_j$ plus radius
+$\min(2,j^2/64)$ from $|\sin jx|\le j|\sin x|$. For each
+coordinate $i$ the cube second derivative costs
+$n_i^2(n_i^2-1)/3\le80$ per mode (differentiate the finite
+cosine expansion of $\sin(n_i x)/\sin x$). Keep the pure
+$T_2$ coefficient with sign, paying this absolute budget
+for the others. The lower bounds are strictly positive in
+all 320 boxes. Separate strict convexity excludes a maximum
+with even one interior cosine. This argument concerns all
+points, not just the quadrature grid.
+
+At a corner $P$ the angular Hessian is diagonal; entry $i$
+is $-\sum_n n_i^2 F_n P^n$, with error $\le16E/t$.
+At $(1,1,1)$ all entries are negative. At $(1,1,-1)$
+the last is positive. At $(1,-1,-1)$ the first is negative;
+the last two are equal, denoted $H_y$. These three cases
+exhaust corners up to symmetry. If $H_y=0$, strict convexity
+at a stationary endpoint in the cosine variable gives a
+positive quartic angular variation. This is not a maximum.
+
+\newpage
+\section{Time, contrast and interaction diagnosis}
+
+$H_y>0$ through $\tau=16$; on $[16,20]$ its derivative
+is below $-.0008$. The latter check includes $64E/t$
+in the slope error. The signed probes and centered RMS are
+\[
+\begin{array}{c|cc}
+ \tau & H_y & D/t\\ \hline
+ 18.16 & (.000012,.000019)&(1.3089,1.3090)\\
+ 18.18 & (-.000014,-.000008)&(1.3092,1.3094)
+\end{array}
+\]
+The derivative of $(D/t)^2/2$ is positive on every box:
+take the weighted coefficient product of $F$ and its time
+derivative with weights $2^{-\#\{i:n_i\ne0\}}$. Subtract
+each sum-error bound times the other's largest approximate
+coefficient and their product. This proves the first-crossing
+statement with a monotone, measured amplitude coordinate.
+
+\paragraph{Same-data control.}
+For linear evolution multiply $W_2,W_4,W_4^-$ by
+$e^{g_2\tau},e^{g_4\tau},e^{-g_4\tau}$ respectively.
+Include the square in the density. On 160 closed time boxes
+the nonconstant linear displacement divided by $t$ has
+norm below 3000. The constant correction in the same units
+is bounded by $|v_6|\,|n_Q|e^{.44}$. Only their cross term
+can affect centered density: allow $2t$ times these bounds
+and a derivative cost four. The same strict convexity and
+other-corner exclusions hold, with $H_y>.01$ throughout.
+Thus the inherited square and linear growth do not suffice.
+
+\paragraph{Opposing contributions.}
+For the actual displacement $z$, compare the contribution
+to $H_y$ from $2U^T P_j z_\Psi/t$ in real quadratures with
+that from $P_j F$. Throughout the crossing bracket:
+\[
+\begin{array}{c|cc}
+ j & \text{linear readout of generated field}&
+ \text{whole density shell}\\ \hline
+ 6 & (-.023,-.020)&(.043,.044)\\
+ 8 & (.006,.008)&(-.043,-.041)
+\end{array}
+\]
+Both fields begin at zero on these shells. The direct
+shell-eight term opposes the change of sign; the density
+square reverses its net sign. This is an additive accounting,
+not a claim about switching off a coupling.
+
+\newpage
+\section{Devil's-advocate review and verification}
+
+\paragraph{Hidden injection or branch switch?}
+Shell eight in the fields is zero at every preparation
+order. Not so in density. The uniform restoration box
+connects to zero and fully restores projected shapes,
+charge and energy. Only the chart parameter is selected.
+This is an existence test after scouting, not a blind
+prediction of a critical amplitude common to all data.
+
+\paragraph{Aliasing, signs and timing?}
+Independent implementation: full periodic FFT of the Pauli
+moments, strong flux divergence, RK4 with step $1/8$ and
+18 points per direction. At times $0,18,19,20$ the signed
+corner curvature and RMS in the stated units agree with
+the certified probes within $.00001$. This reuses the
+initial fields but not the weak time integrator. It is a
+numerical guard, not the proof. The latter uses the weak
+spatial slots, continuous defect, all corner classes and
+the interval budgets in sections 3--8.
+
+\paragraph{Is this a selected lattice?}
+No. The sites already exist as stationary points imposed
+by symmetry; their type changes. A persistent four-site
+pattern, a generic basin or a cutoff-independent result
+would require different evidence. Seven Lean checks cover
+local algebra and signs only. External review of the
+analytic and executable arguments is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-600 (C6-SPACETIME-SIGNATURE); T-055-GEO-009.
+Precise statement: sections 1 and 7-8; first extra pair
+  after a unique crossing in (18.16,18.18).
+Scope: one restored datum, K=2, original tau in [0,20].
+Dependencies: P1, EXCH, R-593, R-595, R-599.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/geo009_crossing.py
+Expected output: GEO009: PASS.
+Falsification gate: branch gap, incorrect tail, missed peak,
+  unverified crossing, or a transition in the linear control.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no stable foam, physical space,
+  universality, Pre-A, QFT, gravity or continuum.
+Next required action: only if separately authorized,
+  test saddle separation and survival on this same orbit.
+\end{verbatim}

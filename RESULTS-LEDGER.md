@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-600](#r-600) | T-055-GEO-009 | First extra pair on a verified no-input orbit at K=2; no same-data linear transition. |
 | [R-599](#r-599) | T-055-GEO-008 | Shell eight generated from zero; two primary maxima throughout small growth. |
 | [R-598](#r-598) | T-055-GEO-007 | Recurrence survives small symmetry breaking; paired timing and universality fail. |
 | [R-597](#r-597) | T-055-GEO-006 | Three complete secondary-peak episodes and one still active; positive relative saddle drops. |
@@ -20974,6 +20975,18 @@ as regards the count. See [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo008-gen
 [certificate](strategy/physical-candidates/T-055-GEO-008-result-v1.json) and
 [boundary](negative-results/registry.md#ng-2026-12-13-geo008-seed-equivalence).
 C6 T1 unchanged; no physical or mainline inference.
+
+<a id="r-600"></a>
+### R-600 -- First extra density pair on a restored no-input orbit
+
+At fixed cutoff 2 and radial parameter 6e-8, the R-599
+preparation gains two maxima just after an infimum between
+18.16 and 18.18. The linear same-data orbit does not. Peak
+positions inherit symmetry; the change of type is dynamic.
+See [proof](claims/C6-SPACETIME-SIGNATURE/notes/geo009-crossing-261214-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-GEO-009-result-v1.json) and
+[boundary](negative-results/registry.md#ng-2026-12-14-geo009-linear-sufficiency).
+No stable cell, C6 T1 or mainline promotion.
 
 ## Notes on status
 

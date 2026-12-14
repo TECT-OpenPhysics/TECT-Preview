@@ -5,30 +5,30 @@ Compact generated reader surface. The complete current machine inventory is
 `../CATALOG.md` is a frozen compatibility volume at commit `4db22f4e`
 for historical verifiers and no longer grows.
 
-**11430 artefacts** · **49 live claim cards** ·
+**11438 artefacts** · **49 live claim cards** ·
 130 superseded artefacts retained
 
 ## By kind
 
 | Kind | Artefacts | Canonical bytes |
 |---|---:|---:|
-| Claim cards (registry layer) (`claim-card`) | 604 | 5,274,882 |
-| Working proof notes (on claim cards) (`proof-note`) | 1068 | 118,399,528 |
+| Claim cards (registry layer) (`claim-card`) | 604 | 5,276,552 |
+| Working proof notes (on claim cards) (`proof-note`) | 1070 | 118,773,096 |
 | Theory synthesis documents (Layer 2) (`synthesis`) | 345 | 7,747,022 |
 | Migrated legacy notes (immutable) (`archive-note`) | 72 | 1,509,315 |
 | Migrated legacy scripts (runnable) (`archive-script`) | 22 | 319,000 |
 | Migrated legacy run artefacts (immutable) (`archive-artefact`) | 21 | 302,036 |
 | Reviewed legacy research records (`legacy-research-record`) | 140 | 164,393 |
 | Generated legacy sector, claim, and gate views (`legacy-research-view`) | 16 | 205,000 |
-| Fresh run artefacts (TSv2 evidence) (`run-artefact`) | 3433 | 333,748,587 |
+| Fresh run artefacts (TSv2 evidence) (`run-artefact`) | 3434 | 333,751,703 |
 | Domain codes (`code`) | 1914 | 29,287,735 |
-| Verification harness (`verification`) | 1208 | 26,595,196 |
+| Verification harness (`verification`) | 1211 | 26,634,973 |
 | Papers (publication layer) (`paper`) | 124 | 7,411,597 |
 | Website (publication layer) (`website`) | 4 | 20,775 |
-| Registries and ledgers (`registry`) | 42 | 1,656,786 |
+| Registries and ledgers (`registry`) | 42 | 1,658,267 |
 | Governance policies (`policy`) | 25 | 238,146 |
-| Root documents (`root-doc`) | 14 | 2,459,495 |
-| Other tracked files (`other`) | 2378 | 72,785,737 |
+| Root documents (`root-doc`) | 14 | 2,460,562 |
+| Other tracked files (`other`) | 2380 | 72,807,919 |
 
 ## Use
 

@@ -568,3 +568,13 @@ small growth. The density square alone was already nonzero.
 See the [proof](notes/geo008-generation-261213-v1.0.tex.txt) and
 [certificate](../../strategy/physical-candidates/T-055-GEO-008-result-v1.json).
 No physical, uniform-cutoff or C6 tier inference.
+
+### R-600 / T-055-GEO-009: first extra pair without shell-eight input
+
+On one exact R-599 preparation with K=2 and radial t=6e-8,
+two additional strict maxima appear immediately after a
+unique threshold in (18.16,18.18), through tau=20.
+The same-data linear density including its square retains
+two sites. The symmetry fixes positions, not the new peak
+type. See [proof](notes/geo009-crossing-261214-v1.0.tex.txt) and
+[certificate](../../strategy/physical-candidates/T-055-GEO-009-result-v1.json). No authority or tier promotion.

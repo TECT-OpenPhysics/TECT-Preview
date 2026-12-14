@@ -658,3 +658,16 @@ quadratic mode coupling and harmonic generation supplied none.
 Use R-593 to R-598 for the native blocks and comparison only.
 Compute the projected cubic variation directly and bound the
 growing-time error and full density geometry separately.
+
+### 2026-12-14 -- T-055-GEO-009 / R-600: verified nonlinear onset
+
+[Breiding, Rose and Timme, section 3.1](https://arxiv.org/pdf/2011.05000#page=6):
+comparison with interval root testing, not an import of
+polynomial system certification for a rational integral. The
+finite scaled map has a nonsingular lift and positive floors;
+the nonpolynomial spatial integral and a continuous-time
+first event require additional error bounds. No direct legacy
+match for the shell-eight transition or first peak birth.
+Prove contraction, alias tails and defect propagation in
+the note. Independently check gradient signs and space-time
+scales with a periodic FFT. No external priority claim.

@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 98
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 99
 
 ## In progress
 
@@ -352,3 +352,6 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
 - **T-117** T-055-GEO-008: shell-8 generation from zero initial field and its peak effect  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - No source, forcing or model change. Zero both shell-8 fields exactly. Distinguish initial density square from generated response and test shape and time scales.
   - _updated 2026-12-13_
+- **T-118** T-055-GEO-009: enclose first secondary peak on the R-599 zero-input branch  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - Test actual nonlinear flow at fixed cutoff. Preserve all matched levels, time and angular observables. No physical or mainline promotion.
+  - _updated 2026-12-14_

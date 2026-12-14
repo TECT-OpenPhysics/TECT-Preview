@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY](#ng-2026-12-14-geo009-linear-sufficiency) | T-055-GEO-009 | Same-data linear propagation with the exact density square cannot reproduce this first peak pair. |
 | [NG-2026-12-13-GEO008-SEED-EQUIVALENCE](#ng-2026-12-13-geo008-seed-equivalence) | T-055-GEO-008 matched control | Nonlinear generation and matching the initial benchmark do not imply secondary peaks. |
 | [NG-2026-12-13-GEO007-PAIRED-UNIVERSALITY](#ng-2026-12-13-geo007-paired-universality) | T-055-GEO-007 asymmetric data | Three peaks near transitions exclude mandatory pairing. Other matched asymmetric states do not recur. |
 | [NG-2026-12-13-GEO006-UNBROKEN-PEAKS](#ng-2026-12-13-geo006-unbroken-peaks) | T-055-GEO-006 on R-596 | The new pair disappears three times. Absolute prominence has no positive seed-independent floor. |
@@ -11437,3 +11438,21 @@ There are only two maxima throughout, including that crossing.
 **Consequence.** Neither the density square nor a generated
 Fourier mode certifies new peaks. No extrapolation to finite
 contrast, other prepared shapes, or an impossibility theorem.
+
+### NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY -- Inherited density square alone is insufficient
+
+**Branch / claim.** T-055-GEO-009, C6-SPACETIME-SIGNATURE,
+K=2, one restored R-599 point, radial parameter 6e-8.
+
+**Failure mode.** Propagate the identical full initial fields
+by the linearized equation and square the resulting order
+field. The transverse curvature divided by the radial input
+stays above .01 through time 20. Exactly two maxima remain,
+unlike the four on the nonlinear orbit after the threshold.
+
+**Evidence.** [R-600](../claims/C6-SPACETIME-SIGNATURE/notes/geo009-crossing-261214-v1.0.tex.txt) sections 7-8,
+[contract](../strategy/physical-candidates/T-055-GEO-009-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-geo009.json).
+
+**Consequence.** Nonlinear response is required in this
+comparison. No attribution to an isolated shell, new law,
+stable foam or selection independent of initial symmetry.

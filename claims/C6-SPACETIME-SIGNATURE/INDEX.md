@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  57 proof units  ·  tier span T1
+## (all notes)/  ·  58 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -30,6 +30,7 @@
 | `geo006-persistence` | v1.0 | T1* | sections 3-6, two secondary peaks in four episodes, relative prominence and no absolute floor. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only on separate authorization, test robustness of recurrent episodes without exact symme… |
 | `geo007-asymmetry` | v1.0 | T1* | sections 1-4 relative recurrence; 5-7 asymmetric open sets with split counts or no recurrence. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only if separately authorized, test dependence on initial oscillatory content at fixed le… |
 | `geo008-generation` | v1.0 | T1* | sections 2-5 nonlinear shell-eight field, 6 initial-size crossing, 7 two actual density maxima. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only if separately authorized, bound the first finite-contrast departure on zero-input da… |
+| `geo009-crossing` | v1.0 | T1* | sections 1 and 7-8; first extra pair after a unique crossing in (18.16,18.18). | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only if separately authorized, test saddle separation and survival on this same orbit. |
 | `internal-exchange` | v1.0 | T1* | complete regulated charge-transfer flow; | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | physical input, or a precise |
 | `joint-mask` | v1.0 | T1* | joint quadratic bound on the R-586 mask for R-585 paths, with length gain and fixed finite volume. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | isolate the remaining difference terms. |
 | `labelled-finite-dynamics` | v1.0 | T1 | Five finite operator identities for pinned v2. | ANALYTIC, EXACT, EXECUTED; partial Lean. | Separate fixed comparison-map admission. |

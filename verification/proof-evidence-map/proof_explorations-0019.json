@@ -5404,6 +5404,62 @@
       "task_id": "T-117",
       "title": "T-055-GEO-008: zero-input shell-eight transfer without new peaks",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "One scouted symmetric preparation. No universality, absence of a smaller radial seed with a crossing, long-time survival, symmetry-free choice of sites, prediction for other cutoffs or causal ablation. R-599 still holds sufficiently near zero. No modified seed law, source, dissipation, time or carrier. No universality for arbitrary data, nonlinear saturation, cutoff-uniform radius, physical cells or defects, Kelvin/A15 selection, Pre-A, QFT, gravity, continuum or mainline promotion.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "Two new peaks at symmetry-fixed stationary sites follow from a transverse sign crossing with separate strict cube convexity and all-time exclusion of other maxima. The same-data linear control fails to reproduce it.",
+      "evidence_refs": [
+        "strategy/physical-candidates/T-055-GEO-009-result-v1.json#statement",
+        "strategy/physical-candidates/T-055-GEO-009-contract-v1.json#tests",
+        "claims/C6-SPACETIME-SIGNATURE/notes/geo009-crossing-261214-v1.0.tex.txt#Continuous-spatial-exclusion-and-first-crossing",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-geo009.json#open_bounds",
+        "verification/lean/Tect/GeometryCrossing.lean#guard_opposite",
+        "strategy/research-idea-bank-v1.json#IDEA-012"
+      ],
+      "finding": "At radial t=6e-8 the unseeded restored R-599 datum has exactly two local density maxima through the unique threshold 18.16<tau*<18.18 and four immediately after, through tau=20. Centered density RMS D increases strictly: 1.00012<D(0)/t<1.00013 and 1.3089<D(tau*)/t<1.3094. At equality a positive quartic angular direction still excludes each new maximum. Same-data linear propagation including the density square keeps two peaks. At the transverse corner the direct generated field readouts on shells 6 and 8 contribute (-.023,-.020) and (.006,.008) to curvature in units of t. Whole density shells 6 and 8 contribute (.043,.044) and (-.043,-.041). The nonlinear response changes critical-point type at inherited sites. No isolated-channel cause inferred.",
+      "formal_refs": {
+        "events": [
+          "20261214-r-600-t-055-geo-009-first-extra-pair-without-a"
+        ],
+        "negatives": [
+          "NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY"
+        ],
+        "results": [
+          "R-600"
+        ]
+      },
+      "gate_ids": [
+        "C6-BCC-PREMISE-BLOCKED"
+      ],
+      "id": "EXP-001880",
+      "method": [
+        "IDEA-008, IDEA-009, IDEA-012: new finite-radius witness at K=2. Use native exchange and the actual all-peak test with a validated orbit and same-data linear control. Defer defects pending persistent sites. No legacy or external theorem imported.",
+        "Original P1 and EXCH rotating quadratures, 3D side 16, rectangular 2/4, exact integration, Q=11008/27 and H/V=E_h. One witness, no cutoff or infinite time limit.",
+        "R-599 section 2, positive radial parameter t=0.00000006, actual initial RMS determined by the full density. Selected after floating scouting, not a blind test. No field shell eight, preserve exact projected shapes and both levels.",
+        "All local maxima on the continuous torus. Use actual order density RMS about the spatial mean, not the linear growth proxy. Compare same-data linear evolution and its squared density.",
+        "Original tau in [0,20]. First time means the infimum for extra maxima. No extension beyond the verified horizon.",
+        "Scaled exact contraction from radial zero. Weak Class-II integral with analytic alias tail, Arb-validated Chebyshev residual, Fourier norm propagation, strict separate cosine convexity and transverse angular Hessian crossing. All retained modes and intervening times included. Compare identical linear data.",
+        "ANALYTIC, INHERITED, EXECUTED. Five slabs, 320 closed boxes, 160 linear boxes; state error below 1e-14, continuous defect below 1e-16. Independent periodic strong-divergence FFT/RK4 probes at 0,18,19,20 reuse initial data; hostile review of branch, normalization, aliasing, interpolation tail, saddle timing and direct vs squared readout. Seven Lean algebraic and sign checks only. Nine PDF pages reviewed. Not external review."
+      ],
+      "next_action": "Only if authorized, bound the all-path saddle drop and survival of the new pair on the same orbit. No automatic successor.",
+      "provenance": "contemporaneous",
+      "question": "Can the exact unseeded R-599 branch develop a first extra local density maximum dynamically? Enclose time and RMS at onset and distinguish interaction from inherited shape.",
+      "recorded_at": "2026-12-14T00:17:28Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001879",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-14",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-118",
+      "title": "T-055-GEO-009: first nonlinear pair on one exact unseeded orbit",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",

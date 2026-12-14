@@ -1,0 +1,114 @@
+{
+  "id": "R-600",
+  "contract_sha256": "aa220f7141c00315d9ea7a7882add85880b76013ea3b118cfb724766beebc0c2",
+  "verifier": "9c6b77b6e5ee9e4ad740ee6e2e1faff3f86f9fc9b851f837d60a139ad1262ca3",
+  "independent": "252b9dae4868db60ce0c426af02b1109b4c53f0f5ffa256c4149ad09ca65bc96",
+  "open_bounds": {
+    "initial_rms_scaled": [
+      "1.00012",
+      "1.00013"
+    ],
+    "H_left": [
+      ".000012",
+      ".000019"
+    ],
+    "H_right": [
+      "-.000014",
+      "-.000008"
+    ],
+    "rms_left": [
+      "1.3089",
+      "1.3090"
+    ],
+    "rms_right": [
+      "1.3092",
+      "1.3094"
+    ],
+    "H_end": [
+      "-.00224",
+      "-.00222"
+    ],
+    "linear_readout_6": [
+      "-.023",
+      "-.020"
+    ],
+    "density_6": [
+      ".043",
+      ".044"
+    ],
+    "linear_readout_8": [
+      ".006",
+      ".008"
+    ],
+    "density_8": [
+      "-.043",
+      "-.041"
+    ]
+  },
+  "independent_H_and_RMS_over_t": {
+    "0": [
+      0.0223245,
+      1.0001235
+    ],
+    "18": [
+      0.0002283,
+      1.3058638
+    ],
+    "19": [
+      -0.0010285,
+      1.325027
+    ],
+    "20": [
+      -0.0022308,
+      1.3443504
+    ]
+  },
+  "trajectory": {
+    "step_count": 5,
+    "substeps_per_step": 64,
+    "degree": 22,
+    "state_error_max": "1e-14",
+    "defect_max": "1e-16",
+    "transition_tau_open": [
+      "18.16",
+      "18.18"
+    ]
+  },
+  "meaning": "First pair on one restored trajectory. See proof for error budgets.",
+  "partial_lean": {
+    "compiler_version": "Lean (version 4.32.1, x86_64-w64-windows-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)",
+    "toolchain": {
+      "lakefile": "verification/lean/lakefile.toml",
+      "lakefile_sha256": "a67c26b5518afd984e53eae28a0ba4948c6bb01680d7c360e8b36386eb98962b",
+      "lockfile": "verification/lean/lake-manifest.json",
+      "lockfile_sha256": "4308d953726ebe0a8e8fdb7aa5da996c8bfcd45d4a58f6f1b3b40e25d2521964",
+      "mathlib_input_revision": "v4.32.1",
+      "mathlib_revision": "520045ab14e26149ee970e2e617ca04b09bde5d6",
+      "toolchain": "leanprover/lean4:v4.32.1",
+      "toolchain_file": "verification/lean/lean-toolchain",
+      "toolchain_sha256": "8e3538e0ab5f81a3ee04927d8838c8c674e0e112838b4b3ce87ec218143276af"
+    },
+    "source_sha256": "82d532b1f7f5c12c5fc11b639f488b97444c4506b81737df1a74b71aee21956e",
+    "package_revisions": {
+      "mathlib": "520045ab14e26149ee970e2e617ca04b09bde5d6",
+      "plausible": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+      "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "importGraph": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+      "proofwidgets": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+      "aesop": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+      "Qq": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+      "batteries": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+      "Cli": "88679d088c9720c27ebdf2ba4dafe17341747f94"
+    },
+    "declarations": [
+      "flux_difference",
+      "pressure_remainder",
+      "second_rate",
+      "cross_terms",
+      "apex_quartic",
+      "guard_opposite",
+      "first_order_growth"
+    ],
+    "exit_code": 0
+  }
+}

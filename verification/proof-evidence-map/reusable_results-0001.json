@@ -2,13 +2,39 @@
   "data": [
     {
       "accepted_event_ids": [
-        "20261213-r-599-t-055-geo-008-nonlinear-generation-withou"
+        "20261214-r-600-t-055-geo-009-first-extra-pair-without-a"
+      ],
+      "anchor": "r-600",
+      "claim_ref_basis": {},
+      "claim_refs": [],
+      "co_recorded_negative_tags": [
+        "NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY"
+      ],
+      "detail": {},
+      "detail_title": "First extra density pair on a restored no-input orbit",
+      "family_refs": [],
+      "id": "R-600",
+      "normalized_detail": {
+        "boundary": "",
+        "proof_anchor": "",
+        "publication_target": "",
+        "reuse": "",
+        "statement": ""
+      },
+      "summary": "First extra pair on a verified no-input orbit at K=2; no same-data linear transition.",
+      "title": "T-055-GEO-009"
+    },
+    {
+      "accepted_event_ids": [
+        "20261213-r-599-t-055-geo-008-nonlinear-generation-withou",
+        "20261214-r-600-t-055-geo-009-first-extra-pair-without-a"
       ],
       "anchor": "r-599",
       "claim_ref_basis": {},
       "claim_refs": [],
       "co_recorded_negative_tags": [
-        "NG-2026-12-13-GEO008-SEED-EQUIVALENCE"
+        "NG-2026-12-13-GEO008-SEED-EQUIVALENCE",
+        "NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY"
       ],
       "detail": {},
       "detail_title": "Generation without the seeded peak episodes",
@@ -2675,35 +2701,6 @@
       },
       "summary": "R-493 / EXP-001474 proves pointwise intertwining after N(f)=max(2,m_f+1) on the full-Q grade-blind finite cylinder algebra for unchanged PAH-001 rates; primary 22/22, independent 16/16, hostile 13/13, integrated 21/21 and Lean R493 pass. This is T0 claim-nonbearing finite algebraic progress only; weak Gibbs-L2, closability, infinite volume, continuum and physical conclusions remain open.",
       "title": "PAH-OMC-013 full-Q eventual generator intertwining on the grade-blind cylinder"
-    },
-    {
-      "accepted_event_ids": [
-        "20260904-r-492-pah-omc-012-full-q-graded-domain-2026-09"
-      ],
-      "anchor": "r-492",
-      "claim_ref_basis": {},
-      "claim_refs": [],
-      "co_recorded_negative_tags": [],
-      "detail": {
-        "classification_and_boundary": "This is a T0 claim-nonbearing MAINLINE_ADVANCE for the finite full-Q domain/map gate only. It repairs the domain-definition obstruction identified by R-491 by allowing the grade to change; it does not prove a fixed-Q intertwining. R-490 C_sw=540 remains a domination-only input. No active gate, claim tier or physical status changes. No generator intertwining, weak Gibbs-L2 convergence, infinite-volume dynamics, continuum limit, physical Pre-A, spacetime, gravity, QFT, Yang--Mills, mass-gap, cosmic-origin or TOE conclusion follows. Markov time remains external stochastic time.",
-        "evidence": "The primary verifier passes 17/17 assertions, the independent non-importing verifier passes 15/15, hostile review rejects 10/10 mutation shortcuts, the integrated verifier passes 16/16, and Lean R492 compiles under the pinned Lean 4.32.1 toolchain. The primary lane checks binary and singleton charge patterns for n=2..6 at representative R_max=1,2,5; the independent lane covers n=2..7 at the same R_max values. These samples supplement the exact nonnegative-sum and finite-bound argument; they do not replace the all-n, all-R statement by a finite sample.",
-        "next": "Run one dedicated PAH-OMC-011 re-test on this total graded domain. Keep PAH-001 rates and functional fixed, do not add a cross-Q Gibbs mixture, and stop at the first exact rootwise mismatch. Until that separate test passes, retain the Stage 2 gate as HOLD_FOR_EVIDENCE.",
-        "source_pins": "| source | SHA-256 | |---|---| | PAH-001 | 03e7ccdf7ff26fbd902ddc2c46a0cfd693ba2c5e861489aa87fb696882c2ea37 | | PAH-OMC-004 | 38163b7f0320cc7041cda4230bc0f6f07cfdc589cd3f12fdbab9f86c25a3a10c | | PAH-OMC-008 | b103665b9361c6a4b52b791280ce2503e5aeddbffe67a78d08c4c2a45fc8228a | | PAH-OMC-010 | 8386a70a445af90eca9a5f678e9f6c910369a56dca6544f653ac388894850f69 | | PAH-OMC-010 manifest | 97c9ebb3a28f83f93a3b79de527ce0e57b0be346ef6f77d99e59e7b3fa9ea4e3 | | R-490 primary run | 4bcefef42ee2692d19344376fa2161743f0edb2043ada6d4867d1618b883dac3 | | PAH-OMC-012 contract | 180228b83e44f46406b302c97ff6caab023240eeaa19997618012074930f3e72 | | PAH-OMC-012 manifest | cf53cdc78d40a793cf218491a4794055e847fefc4628c0d188a47990fe70713b | | Lean R492 normalized | 16920d9382e231f491f0992ea0bcca519286d5005c73239bcc6664f9cbb46521 |",
-        "statement": "R-492 / EXP-001461 defines and verifies a separately researcher-owned finite bookkeeping domain for the unchanged PAH-001 model. For the unchanged PAH-OMC-004 strip G_n, n>=2, and the PAH-OMC-010 path K=2, M_s=M_psi=1, epsilon=1/2, beta=nu=1, unit displayed couplings and every integer R_max=R>=1, it forms Omega_n^gr(R) = disjoint_union_(Q in {0,...,M_psi|V_n|}) {Q} x Omega_(rho_(n,R,Q),Q). The neutral map retains every old aperture, phase, radial and link coordinate, drops only the new column and d_n, and recomputes the coarse grade Q_c=sum_(v in V_n) ell_v. For every fine state, Q_f-Q_c=sum_(v in V_(n+1)\\V_n) ell_v>=0, so the output is a member of exactly one coarse graded component and is deterministic. No retained charge is changed and no charge redistribution, conditional averaging or new transition is introduced. The pointwise lift I f=f composed with p is therefore total on the graded domain. Explicit ell_a, ell_d, H_0 and H_1 R-488 witnesses have nonzero lifts at positive finite component Gibbs weight. Restricting the graded direct sum to any fixed Q recovers the existing PAH-001 functional, Q-preserving move set, generator and pi_(rho,Q) exactly. The graded Gibbs reference is the family of those component measures; no cross-Q mixture is invented.",
-        "where_proven": "strategy/pa-hyp/PAH-OMC-012-full-Q-graded-domain-v1.json, strategy/pa-hyp/PAH-OMC-012-full-Q-graded-domain-manifest.json, strategy/pa-hyp/PAH-OMC-012-full-Q-graded-domain-exploration.json, the three foundation scripts, the integrated verifier, verification/lean/Tect/R492.lean, the Lean registry entry, and the four run artefacts under claims/C6-SPACETIME-SIGNATURE/runs/2026-09-04-pah-omc012-full-q-graded-domain/."
-      },
-      "detail_title": "PAH-OMC-012 full-Q charge-graded common domain and neutral refinement map",
-      "family_refs": [],
-      "id": "R-492",
-      "normalized_detail": {
-        "boundary": "",
-        "proof_anchor": "",
-        "publication_target": "",
-        "reuse": "",
-        "statement": "R-492 / EXP-001461 defines and verifies a separately researcher-owned finite bookkeeping domain for the unchanged PAH-001 model. For the unchanged PAH-OMC-004 strip G_n, n>=2, and the PAH-OMC-010 path K=2, M_s=M_psi=1, epsilon=1/2, beta=nu=1, unit displayed couplings and every integer R_max=R>=1, it forms Omega_n^gr(R) = disjoint_union_(Q in {0,...,M_psi|V_n|}) {Q} x Omega_(rho_(n,R,Q),Q). The neutral map retains every old aperture, phase, radial and link coordinate, drops only the new column and d_n, and recomputes the coarse grade Q_c=sum_(v in V_n) ell_v. For every fine state, Q_f-Q_c=sum_(v in V_(n+1)\\V_n) ell_v>=0, so the output is a member of exactly one coarse graded component and is deterministic. No retained charge is changed and no charge redistribution, conditional averaging or new transition is introduced. The pointwise lift I f=f composed with p is therefore total on the graded domain. Explicit ell_a, ell_d, H_0 and H_1 R-488 witnesses have nonzero lifts at positive finite component Gibbs weight. Restricting the graded direct sum to any fixed Q recovers the existing PAH-001 functional, Q-preserving move set, generator and pi_(rho,Q) exactly. The graded Gibbs reference is the family of those component measures; no cross-Q mixture is invented."
-      },
-      "summary": "R-492 / EXP-001461 proves a total, unique neutral coordinate restriction on the source-owned disjoint union of all finite PAH-001 charge components, with Q_f-Q_c equal to the nonnegative dropped-charge sum and nonzero lifts for ell_a, ell_d, H_0 and H_1. Primary 17/17, independent 15/15, hostile 10/10, integrated 16/16 and Lean R492 pass. This is T0 claim-nonbearing finite domain/map progress only; it does not close PAH-OMC-011 intertwining, add a global Gibbs mixture, or establish infinite-volume, continuum, physical Pre-A, spacetime, QFT, Yang--Mills or TOE conclusions.",
-      "title": "PAH-OMC-012 full-Q charge-graded common domain and neutral refinement map"
     }
   ],
   "kind": "reusable_results",
