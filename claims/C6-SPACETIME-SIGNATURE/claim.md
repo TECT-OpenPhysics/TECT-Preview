@@ -599,3 +599,13 @@ nodes. See [proof](notes/spatial-state-261214-v1.0.tex.txt) and
 [certificate](../../strategy/physical-candidates/T-055-STATE-001-result-v1.json).
 This is full-state equivalence, not a measured projection, a reduced
 local law, uniform inversion, C6 or T-054 progress.
+
+### R-603 / T-055-STATE-002: no uniform inverse for the full register
+
+Each finite inverse from R-602 survives. On its very same levels,
+however, two preparations with identical reservoir and zero local
+momentum have arbitrarily close full data in every fixed spatial
+derivative norm while their squared orbit distance stays above 0.34.
+See [proof](notes/spatial-stability-261214-v1.0.tex.txt) and
+[certificate](../../strategy/physical-candidates/T-055-STATE-002-result-v1.json).
+No nonuniqueness of evolution, physical or mainline inference.

@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-14-state002-uniform-inverse",
+      "branch": "T-055-STATE-002",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-002, C6-SPACETIME-SIGNATURE. Recover both fields modulo a single weighted phase in normalized L2, uniformly over K, using all pointwise products and momentum density in the spatial supremum norm.",
+        "consequence": "Even a fixed number of spatial derivatives does not supply this uniform modulus. Fixed-K uniqueness stands. Other state restrictions, nonlocal observables and time histories are not ruled out.",
+        "evidence": "[R-603](../claims/C6-SPACETIME-SIGNATURE/notes/spatial-stability-261214-v1.0.tex.txt) sections 2-4, [contract](../strategy/physical-candidates/T-055-STATE-002-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-spatial-stability.json).",
+        "failure_mode": "Smooth separated lobes with one relative sign change give orthogonal finite projections. Exact energy repair by initial polarization keeps both registers arbitrarily close. The state distance does not shrink. The constant reservoir and the local momentum coincide at every cutoff in the sequence."
+      },
+      "detail_title": "No common modulus for the R-602 inverse",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Opposite parities defeat cutoff-independent recovery even with local momentum.",
+      "tag": "NG-2026-12-14-STATE002-UNIFORM-INVERSE"
+    },
+    {
       "anchor": "ng-2026-12-14-state001-pointwise-closure",
       "branch": "T-055-STATE-001",
       "claim_ref_basis": {
@@ -2003,26 +2024,6 @@
       "kind": "no_go",
       "summary": "a two-level Hamiltonian perturbation has its perturbation, modular derivative, direct evolved difference and direct modular derivative all tending to zero, while the evolved projection has `M_0` growing as `2 exp(beta n/4)/n`. Direct projected locality is strictly weaker and remains viable",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-SMALL-D-DELTA-D-UNIFORM-HALF-STRIP-MULTIPLIER-INFERENCE"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-single-rung-energy-constrained-sitewise-influence-recurrence",
-      "branch": "propagate one frequency-blind energy-constrained site-influence rung through the exact bond kick with a neighbor coefficient tending to zero with the step",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-r-167-v1-4-closes-the-fixed-beta-canonical-os-m"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "A surviving bond-locality proof must keep a Weyl-frequency profile or lose an analytic rung. The exact graph Banach and energy-constrained form propagation through one kick survives, and a Weyl-Fourier hierarchy has a shear/radius recurrence; quartic onsite invariance of the required all-moment orbit-Frechet scale and thermodynamic Cauchy remain open. This is not a no-dynamics theorem.",
-        "evidence": "For one bond `xy`, the exact kick sends `A=W_a(x)=exp(-ia p_x/hbar)` to `A exp(-ic delta a q_y/hbar)`. Against the fixed normalized graph test `C_b=W_b(y)/G_y(W_b)`, the symmetric energy-constrained strong-star response is `(2sqrt(2)/G_y(W_b)) abs(sin(c delta a b/(2hbar)))`. The initial `y` influence is zero and the source-site influence is uniformly bounded, while choosing `a=pi hbar/(c abs(delta)b)` makes the new `y` response exactly `2sqrt(2)/G_y(W_b)` for every nonzero `delta`.",
-        "failure_mode": "Use a single sitewise energy-constrained influence seminorm and prove a bond-step recurrence whose neighbor-transfer coefficient `epsilon(delta)` tends to zero uniformly over all bounded source observables."
-      },
-      "detail_title": "one frequency-blind rung cannot have a small bond coefficient",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "the kick sends `W_a(x)` to `W_a(x)exp(-ic delta a q_y/hbar)`; choosing `a=pi hbar/(c|delta|b)` leaves an order-one commutator with a fixed normalized `W_b(y)` test for every nonzero step. Retain a Weyl-frequency or analytic-rung hierarchy and prove its quartic onsite orbit closure",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-SINGLE-RUNG-ENERGY-CONSTRAINED-SITEWISE-INFLUENCE-RECURRENCE"
     }
   ],
   "kind": "negative_records",

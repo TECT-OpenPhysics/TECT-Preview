@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-603](#r-603) | T-055-STATE-002 | Uniform inversion fails on the exact EXCH levels even for full local data. |
 | [R-602](#r-602) | T-055-STATE-001 | Opposite contrast rates at identical local orbit data; momentum density completes the finite state. |
 | [R-601](#r-601) | T-055-GEO-010 | Two competing saddles and finite secondary-peak lifetime on the exact R-600 orbit. |
 | [R-600](#r-600) | T-055-GEO-009 | First extra pair on a verified no-input orbit at K=2; no same-data linear transition. |
@@ -21024,3 +21025,13 @@ the global orbit and its induced flow. See [proof](claims/C6-SPACETIME-SIGNATURE
 [certificate](strategy/physical-candidates/T-055-STATE-001-result-v1.json) and
 [obstruction](negative-results/registry.md#ng-2026-12-14-state001-pointwise-closure).
 No uniform inverse, physical projection or T-054 promotion.
+
+### R-603 -- No cutoff-uniform inverse on the R-602 joint levels
+
+For every sufficiently large K, the full register admits pairs
+on the original Q and H levels with errors smaller than every
+inverse power in every fixed spatial derivative norm, yet squared
+phase distance 2p > 0.34. See the [proof](claims/C6-SPACETIME-SIGNATURE/notes/spatial-stability-261214-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-STATE-002-result-v1.json) and
+[obstruction](negative-results/registry.md#ng-2026-12-14-state002-uniform-inverse).
+No contradiction to fixed-K inversion, physical or mainline claim.

@@ -697,3 +697,16 @@ point, floors and full Hessian; the energy expansion is checked
 separately by direct substitution. The hostile tests cover weights,
 normalization, translation and zeros. No uniform inverse, physical
 state, legacy import or novelty priority.
+
+### 2026-12-14 -- T-055-STATE-002 / R-603: relative sign and resolution
+
+[Markowich and Sierra, Proposition 1](https://arxiv.org/pdf/1805.04161#page=4)
+is a scalar comparison on an open component of positive density.
+DOES-NOT-APPLY as a theorem for a periodic weighted vector pair or
+the exact projected EXCH levels. No weak evolution result is imported.
+R-602 supplies the finite inverse and register; R-593 sections 2-3
+supply the same initial levels and Pauli convention. Opposite sign
+lobes, finite energy repair and an orbit gap require new checks here.
+Independent Laurent sums and hostile checks cover dispersion, both
+floors, zero sets and order of approximation. No matching legacy
+input in the bounded index lookup; no priority claim.

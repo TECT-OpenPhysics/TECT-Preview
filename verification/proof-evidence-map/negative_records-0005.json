@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-07-17-a3-galerkin-ball-underbound",
+      "branch": "A3 full-production discretization T6 v2.1",
+      "claim_ref_basis": {
+        "A3-FULL-PRODUCTION-DISCRETIZATION-CONTINUUM": "explicit_negative_event:20260717-repair-and-re-enact-a3-full-production-discreti"
+      },
+      "claim_refs": [
+        "A3-FULL-PRODUCTION-DISCRETIZATION-CONTINUUM"
+      ],
+      "detail": {
+        "consequence": "The v2.1 note and original PUBLISHED bundle are superseded, not deleted. T6 was treated as challenged until the repair derived $F(P_Nu(\\tau))\\leq E_+(M_2)$, a separate uniform Galerkin $H^2$ envelope, common-ball evolution constants, directed rounding, and a subtraction-free conservative logarithmic Gronwall enclosure. T6 is re-enacted only by replacement bundle `A3-Full-Production-Discretization-T6-Repair-260717`, digest `6d15d165a73d3a2af07e10fce07394ce8b83311e571ba2aae2fbbc61c31d2e41`.",
+        "evidence": "Adversarial comparison of the v1.0 quantitative-majorant implementation and v2.1 referee note; repaired primary audit 21/21; non-importing full-chain audit 24/24; integrated verifier 124/124; corrected referee note v2.2.",
+        "failure_mode": "The v2.1 evolution argument assigned the restarted exact-Galerkin solution the continuum energy-derived $H^2$ envelope without proving $F(P_Nu)\\leq F(u)$. The former independent 10/10 audit did not reconstruct this trajectory ball or the downstream Lipschitz/Gronwall chain; selected displayed upper bounds were also rounded inward."
+      },
+      "detail_title": "A3 v2.1 exact-Galerkin evolution underbound",
+      "family_refs": [
+        "A3"
+      ],
+      "kind": "audit",
+      "summary": "continuum H2 ball reused for exact-Galerkin trajectory without proof",
+      "tag": "AUDIT-2026-07-17-A3-GALERKIN-BALL-UNDERBOUND"
+    },
+    {
       "anchor": "r-2026-07-16-n001-bcc-seed-collapse",
       "branch": "N-001 q1a BCC-seed sweep",
       "claim_ref_basis": {

@@ -5568,6 +5568,58 @@
       "task_id": "T-120",
       "title": "T-055-STATE-001: from spatial pictures to a sufficient finite register",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "Same constant reservoir, order and reservoir masses, integrated scalar conversion and identically zero local momentum. Not necessarily equal internal populations. No K threshold, trajectory separation, statistical statement, stability test of a new observable or continuum solution asserted. Not a counterexample to fixed-K separation, physical measurement or evolution. No production owner, continuum dynamics, vacuum, C6, T-054, physical Pre-A, spacetime, QFT or gravity claim.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "The weighted reservoir and pointwise products cannot resolve a relative sign between separated lobes. Fixed-cutoff analytic continuation does not give uniform control. Projection respects parity and the simple energy root is stable.",
+      "evidence_refs": [
+        "strategy/physical-candidates/T-055-STATE-002-result-v1.json#statement",
+        "strategy/physical-candidates/T-055-STATE-002-contract-v1.json#tests",
+        "claims/C6-SPACETIME-SIGNATURE/notes/spatial-stability-261214-v1.0.tex.txt#Uniform-inversion-fails",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-spatial-stability.json#checks",
+        "verification/lean/Tect/SpatialStability.lean#coefficient_order",
+        "strategy/research-idea-bank-v1.json#IDEA-012"
+      ],
+      "finding": "At every sufficiently large K there is a matched pair with full register errors O(K^-N) for every fixed C^j norm and every power N, yet weighted phase orbit distance squared exactly 2p > 0.34, p=43/216-2r^2 at the R-593 stationary reservoir r. Thus no common inverse modulus exists. Each finite inverse remains continuous.",
+      "formal_refs": {
+        "events": [
+          "20261214-r-603-t-055-state-002-no-cutoff-uniform-inverse"
+        ],
+        "negatives": [
+          "NG-2026-12-14-STATE002-UNIFORM-INVERSE"
+        ],
+        "results": [
+          "R-603"
+        ]
+      },
+      "gate_ids": [
+        "C6-BCC-PREMISE-BLOCKED"
+      ],
+      "id": "EXP-001883",
+      "method": [
+        "Smooth two lobes separated by a zero band and reverse one sign. Opposite half-shift parities survive exact Fourier projection and normalization. Vary only real initial polarization along a single curve. Opposite energy signs and a unique simple positive polynomial root restore both energies exactly at every sufficiently large K.",
+        "Analytic and inherited; 22 exact checks including independent Laurent sums, rational energy brackets and adverse controls, 37 inherited R-593 checks rerun and seven partial Lean lemmas. Internal independent and hostile analytic review. Five PDF pages reviewed. No external review; no finite table replaces the asymptotic proof.",
+        "IDEA-008 and IDEA-012: test full register conditioning, not further peak tracking. IDEA-009 deferred until persistent physical defects can be identified. New input: explicit common norms and a matched sequence. No holdout."
+      ],
+      "next_action": "Only on separate authorization test whether a cutoff-independent finite band of native order modes can provide a stable phase reference through cross-site coherence, with no assumed overlap. No automatic successor or physical identification.",
+      "provenance": "contemporaneous",
+      "question": "Is inversion of the entire R-602 spatial register uniformly continuous modulo global weighted phase over the joint levels as the original rectangular cutoff increases?",
+      "recorded_at": "2026-12-14T03:59:50Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001882",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-14",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-121",
+      "title": "T-055-STATE-002: cutoff-uniform local reconstruction fails on the exact joint levels",
+      "verdict": "failed"
     }
   ],
   "kind": "proof_explorations",

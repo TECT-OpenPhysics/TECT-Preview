@@ -97,6 +97,7 @@ Tier profile: T6x4 T5x1 T1x1
 | NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY | Inherited density square alone is insufficient | Propagate the identical full initial fields |
 | NG-2026-12-14-GEO010-PERMANENT-GROWTH | A finite episode is not permanent growth | The all-path prominence in radial units |
 | NG-2026-12-14-STATE001-POINTWISE-CLOSURE | A spatial picture need not define its dynamics | A conjugate pair of mixed axial perturbations |
+| NG-2026-12-14-STATE002-UNIFORM-INVERSE | No common modulus for the R-602 inverse | Smooth separated lobes with one relative sign |
 
 ---
 

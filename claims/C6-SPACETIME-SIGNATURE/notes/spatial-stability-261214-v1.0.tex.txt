@@ -1,0 +1,271 @@
+% Title: Local data cannot stably resolve a relative sign in EXCH
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-14; this version issued 2026-12-14
+% Status: R-603; T-055-STATE-002; negative uniform inversion test
+
+\section{Purpose and scope}
+
+R-602 gives a continuous inverse at each fixed finite cutoff,
+using one nonzero patch and uniqueness of Fourier polynomials.
+We test the dependence on cutoff, not the existence of that
+inverse. Keep EXCH-001 and P1 on the side-16 periodic three-torus
+with original dimensionless units, normalized spatial averages
+$\langle\cdot\rangle$, exact integrals, both positive regularizers
+and rectangular cutoffs $K,2K$ for $(\Psi,\chi)$.
+Use only the joint level
+\[
+ Q=16^3\langle|\Psi|^2/2+|\chi|^2\rangle=11008/27,\qquad
+ H/16^3=E_h
+\]
+of R-593. No evolution, change of time, phase ensemble or new
+term is required. These are deterministic preparations.
+
+\paragraph{Frozen distances.}
+Compare the entire unprojected spatial register
+\[
+ R(X)=(\Psi\Psi^\dagger,|\chi|^2,\bar\chi\Psi\Psi^T,
+       \tfrac12\Im(\Psi^\dagger\nabla\Psi+\bar\chi\nabla\chi))
+\]
+by the maximum of the four spatial supremum norms, Frobenius
+or Euclidean on components, at identical positions. For
+$X=(\Psi,\chi)$ and $Y=(\Phi,\xi)$ use the orbit distance
+\[
+ d(X,Y)^2=\min_{|z|=1}\langle|\Psi-z\Phi|^2+|\chi-z^2\xi|^2\rangle.
+\]
+Uniform recovery requires a single modulus tending to zero
+with the input error for all same-cutoff pairs.
+
+\paragraph{Theorem.}
+For every sufficiently large $K$ there are two preparations
+$X_K,Y_K$ on these exact levels such that
+\[
+ \|R(X_K)-R(Y_K)\|_{C^j}=O_{j,N}(K^{-N})
+ \quad(j,N=0,1,\dots),\qquad d(X_K,Y_K)^2=2p>0.34 .
+\]
+Here $p$ is the order density of the homogeneous state, not
+a floor. The reservoir fields are identical, the local
+momenta vanish and no axial mode can have squared index eight.
+In particular there is no uniform inverse modulus, even with
+any fixed finite number of spatial derivatives. Smoothness
+is a property of the examples, not a hypothesis on the domain.
+
+\paragraph{Mechanism.}
+The order field tends to two separated lobes. One preparation
+reverses the sign of just one lobe. Local products lose the sign;
+opposite Fourier parities protect the distance. The main issue
+is to keep the true energy exact, not simply close, after
+each finite projection.
+
+\newpage
+\section{Two energy signs without a profile fit}
+
+Use the positive real unit lowest eigenvector $u$ of
+$M=\operatorname{diag}(.15,.18,.22)-.05\,{\bf1}{\bf1}^T$
+with eigenvalue $m$. R-593 sections 2--3 give
+$r\in(.1175720768512,.1175720768514)$,
+$p=43/216-2r^2\in(.17,.18)$ and
+$E_h=H(\sqrt p\,u,r)/16^3$.
+Take real unit $v$, real axial $F$ with $\langle F^2\rangle=1$
+and set $\Psi=\sqrt p\,v F,\ \chi=r$. Then $Q$ is exact.
+Both field masses and the integrated scalar conversion
+$\langle\bar\chi\Psi^T\Psi\rangle=rp$ stay fixed.
+The exact energy excess per volume is
+\[
+ G_F(v)=A_F+\tfrac p2(v^TMv-m)+L_F(v_1^2+v_2^2)^2 ,
+\]
+\[
+ A_F=\tfrac p2\langle Y|\Delta F|^2+Z|\nabla F|^2\rangle
+ +\tfrac{\lambda p^2}4(\langle F^4\rangle-1)
+ +\tfrac{\gamma p^3}6(\langle F^6\rangle-1).
+\]
+Here $(Y,Z,\lambda,\gamma)=(1,-.9252754126,-.43,1.62)$.
+For $\rho=p F^2$, $j=\epsilon/(\rho+\epsilon)$,
+$\epsilon=10^{-12}$, the Class-II coefficient is
+\[
+ L_F=\tfrac12\langle(a+2b j+c j^2)|\nabla\rho|^2\rangle,\qquad
+ (a,b,c)=(.018,.0075,.009375)/(4+10^{-12}).
+\]
+Indeed the Pauli moments are $\rho(2v_1v_2,0,v_1^2-v_2^2)$.
+Centering multiplies each raw gradient by $j$. This keeps
+the cross term and both original floors, including at nodes.
+
+\paragraph{A test before smoothing.}
+Let $\theta=2\pi x_1/16$, $h=(2\pi/16)^2\in(.15,.16)$ and
+$F_0=\cos^2\theta/\sqrt{3/8}$. Constant Fourier coefficients
+give
+\[
+ \langle F_0^4\rangle=35/18,\quad\langle F_0^6\rangle=77/18,\quad
+ \langle|\nabla F_0^2|^2\rangle=40h/9 .
+\]
+The nonconstant pair carries weight $1/3$, so dispersion
+contributes $p d_4/6$ with $-.22<d_4=4h(4h+Z)<-.18$
+by the vertex bound and the two endpoints. Consequently
+$0\le L_{F_0}<.004p^2$. Put $q_4=\lambda(17/18)/4$ and
+$q_6=\gamma(59/18)/6$. Testing the constant family direction
+$(1,1,1)/\sqrt3$ gives $m\le1/30$. Thus
+\[
+\begin{aligned}
+ G_{F_0}(u)/p &< -.18/6+q_4(.17)+q_6(.18)^2+.004(.18)<-.003/.17,\\
+ G_{F_0}(e_3)/p &> (.17-1/30)/2-.22/6+q_4(.18)>.0022/.17.
+\end{aligned}
+\]
+
+\newpage
+\section{A smooth pair and the exact finite energy repair}
+
+Take a fixed smooth even cutoff $\zeta$ equal to zero on
+$[-1,1]$ and one for $|x|\ge2$, between zero and one.
+Multiply $F_0$ by $\zeta(\cos\theta/\varepsilon)$ and
+renormalize to unit RMS to obtain $F$. This is a construction
+of initial data, not a modification of either regularizer.
+Before rescaling the removed term is supported on intervals
+of total length $O(\varepsilon)$ and its derivatives of orders
+$j=0,1,2$ are $O(\varepsilon^{2-j})$ there. Hence $F\to F_0$
+in $H^2$ and $C^1$ as $\varepsilon\downarrow0$. Both signs
+in section 2 survive by continuity of the displayed integrals.
+Fix one such $\varepsilon$ once and for all before taking $K$ large.
+
+Set $G=\operatorname{sgn}(\cos\theta)F$. The open zero bands
+make $G$ smooth without a jump cost. Then $F^2=G^2$ and the
+two profiles have identical derivative energies, hence the same
+$A$ and $L$. Translation by $\pi$ in angle fixes $F$ and
+negates $G$. Write $F_K,G_K$ for their separate orthogonal
+Fourier projections through $K$, each divided by its own RMS.
+For all sufficiently large $K$ this is defined. The parities
+are unchanged, so $\langle F_K G_K\rangle=0$ exactly.
+For every fixed derivative order $j$ and power $N$ the errors
+in $C^j$ are $O_{j,N}(K^{-N})$: integrate Fourier coefficients
+by parts more than $j+N+1$ times and sum the tail. Normalization
+preserves the estimate. It passes to $A$ and $L$ by the product
+rule and the fixed positive denominator.
+
+\paragraph{One common energy crossing.}
+For either profile set
+$v(t)=(u+t e_3)/\sqrt D$, $D=1+2ct+t^2$, $c=u_3>0$,
+$t\ge0$. Here $t$ is a direction parameter, not time, and
+$c$ now denotes a component. Write $B=p(.17-m)/2>0$ and
+$C=L(1-c^2)^2\ge0$. Since $Mu=mu$, the excess times $D^2$ is
+\[
+ P(t)=A D^2+B t^2 D+C .
+\]
+At the common smooth limit and for each large projected profile,
+$A+C<0<A+B$ by the endpoint signs. The coefficients in ascending
+order are
+\[
+ A+C,\quad 4cA,\quad (2+4c^2)A+B,\quad
+ 2c(2A+B),\quad A+B .
+\]
+As $A<0$, a nonnegative quadratic coefficient forces a positive
+cubic coefficient. There is just one change of sign. Divide
+by $t^i$ for the first strictly positive coefficient index $i$.
+The derivative of the resulting expression is positive on $t>0$
+(the constant coefficient of $P$ gives a strictly positive
+contribution). The limits at zero and infinity have opposite
+signs. Hence the positive root is unique and simple.
+
+\newpage
+\section{Uniform inversion fails}
+
+The two projected polynomials converge in coefficients, faster
+than any inverse power, to the same polynomial. Its simple
+positive root has a neighborhood on which its derivative is
+bounded away from zero. Both projected roots eventually lie
+there by the opposite signs at the ends and uniqueness.
+Evaluating the limiting polynomial at either projected root
+and applying the mean value theorem gives the same rapid
+rate for convergence of both roots to the common root.
+Thus also $v_K^+$ and $v_K^-$, the two corresponding
+polarizations, approach a common unit vector with this rate.
+
+Take the two exact finite initial states
+\[
+ X_K=(\sqrt p\,v_K^+ F_K,r),\qquad
+ Y_K=(\sqrt p\,v_K^- G_K,r).
+\]
+The energy is exact by the two roots, not an estimate with
+a residual. The charge is exact by normalization. Real fields
+give zero momentum density identically. The reservoir is constant,
+and the order matrices equal $p F_K^2 v_K^+(v_K^+)^T$ and
+$p G_K^2 v_K^-(v_K^-)^T$. Each conversion matrix is just
+$r$ times the corresponding order matrix. The equality
+$F^2=G^2$ and the rates just proved yield the stated error
+for the entire register. Yet, for every unit complex $z$,
+\[
+ \langle|\sqrt p\,v_K^+ F_K-z\sqrt p\,v_K^- G_K|^2
+       +|r-z^2 r|^2\rangle=2p+r^2|1-z^2|^2 .
+\]
+The minimum is $2p$ even if translations are also allowed:
+a translate retains the opposite parity. A common modulus
+would send these distances to zero, a contradiction.
+
+\paragraph{Interpretation.}
+This is stronger than failure of a Lipschitz constant. It rules
+out any uniform modulus in the declared norms. Even the total
+charge density is at least $r^2$ on these witnesses; no such
+bound was imposed. A reservoir of weight two cannot distinguish
+an order-field sign through the pair product alone. The order
+density itself has no assumed lower bound. The two integrated
+sector masses and scalar conversion agree, not necessarily
+the three separate internal populations.
+
+\paragraph{Relation to prior methods.}
+Markowich and Sierra, \emph{Non-Uniqueness of Weak Solutions of
+the Quantum-Hydrodynamic System}, arXiv:1805.04161, Proposition 1,
+discuss phase on a connected positive-density component.
+That scalar comparison does not supply an EXCH pair. Here the
+local sign ambiguity of the smooth limiting profiles is combined
+with the exact P1 energy crossing and orthogonal finite supports.
+We claim neither literature priority nor nonuniqueness of an
+evolution.
+
+\newpage
+\section{Devil's-advocate review and verification}
+
+\paragraph{Does this use two identical finite registers?}
+No. That would contradict R-602; finite Fourier polynomials
+cannot be flipped independently across an open zero band.
+The bands occur in the smooth comparison functions. The two
+realized finite registers approach one another but remain
+different. Finite injectivity gives no common conditioning.
+No new mesh or observation projector hides information.
+
+\paragraph{Is a singular state or extra assumption smuggled in?}
+No discontinuous phase is differentiated through nonzero
+amplitude. The smoothing cost uses the double zero; a sharp
+flip at a simple zero could leave a measure in the second
+derivative. We fix the mask before projection. The sequence
+is smooth by construction, and uses no unbounded high-frequency
+energy correction. The test concerns inversion of snapshots,
+not separation of subsequent trajectories.
+
+\paragraph{Independent checks.}
+The primary rational calculation uses binomial moments.
+A separate Laurent convolution checks normalization, second
+and fourth Fourier weights, both nonlinear moments and
+the density-gradient norm. The inherited R-593 replay
+checks the homogeneous input. Adverse checks vary a Fourier
+weight, dispersion sign and Pauli factor. Independent internal
+review checked the spectral brackets and questioned whether
+the two energy corrections approach the same branch. The
+simple crossing answers this without any fit.
+Seven Lean lemmas cover selected algebra, not the compact
+approximation or limiting argument. External review invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-603 (C6-SPACETIME-SIGNATURE); T-055-STATE-002.
+Precise statement: section 1; the uniform inverse is false.
+Scope: exact R-593 levels; same finite K per pair, K increasing.
+Dependencies: P1, EXCH-001, R-593 and R-602 register definitions.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/spatial_stability.py
+Expected output: SPATIAL-STABILITY: PASS.
+Falsification gate: wrong endpoint, failed energy repair, nonvanishing
+  register mismatch, or vanished orbit separation.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no physical projection, Pre-A, continuum
+  dynamics, spacetime, QFT, gravity or production-owner claim.
+Next required action: only on new authorization, test whether native
+  cross-site coherence suffices with cutoff-independent noise control.
+\end{verbatim}

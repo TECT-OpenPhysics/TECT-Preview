@@ -1,0 +1,32 @@
+{
+  "id": "T-055-STATE-002-RESULT-v1",
+  "task_id": "T-121",
+  "date": "2026-12-14",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-603",
+  "negative_id": "NG-2026-12-14-STATE002-UNIFORM-INVERSE",
+  "exploration_id": "EXP-001883",
+  "overall_verdict": "DISPROVED_CUTOFF_UNIFORM_INVERSE_FIXED_K_SEPARATION_INTACT",
+  "question": "Is inversion of the entire R-602 spatial register uniformly continuous modulo global weighted phase over the joint levels as the original rectangular cutoff increases?",
+  "scope": "Original P1 and EXCH-001, side 16 torus in three dimensions, exact integrals, both positive Class-II floors, every fixed finite K>=1 with rectangular K/2K. Same K within each pair, Q=11008/27 and H/V=E_h exactly on each member; no time evolution or change of tau. No extra regularity, density gap, statistical law or phase chart required of admissible preparations.",
+  "register": "Unprojected R-602 P=Psi Psi*, sigma=|chi|^2, W=conj(chi) Psi Psi^T and pi=Im(Psi* grad Psi+conj(chi) grad chi)/2. Error: maximum over all four uniform spatial norms with Frobenius/Euclidean components. Output: infimum over |z|=1 of the normalized L2 product distance comparing Psi versus z Psi' and chi versus z^2 chi'. Same spatial coordinates.",
+  "statement": "At every sufficiently large K there is a matched pair with full register errors O(K^-N) for every fixed C^j norm and every power N, yet weighted phase orbit distance squared exactly 2p > 0.34, p=43/216-2r^2 at the R-593 stationary reservoir r. Thus no common inverse modulus exists. Each finite inverse remains continuous.",
+  "method": "Smooth two lobes separated by a zero band and reverse one sign. Opposite half-shift parities survive exact Fourier projection and normalization. Vary only real initial polarization along a single curve. Opposite energy signs and a unique simple positive polynomial root restore both energies exactly at every sufficiently large K.",
+  "boundary": "Same constant reservoir, order and reservoir masses, integrated scalar conversion and identically zero local momentum. Not necessarily equal internal populations. No K threshold, trajectory separation, statistical statement, stability test of a new observable or continuum solution asserted.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-002-contract-v1.json": "40accf0fc3c9c1d633fc68fc87842fd7ba2e708d0786b7be12a7a222fe26cfc8",
+    "claims/C6-SPACETIME-SIGNATURE/notes/spatial-stability-261214-v1.0.tex.txt": "9ee6770234576ab838fba3af391952f1b619981df3596f7b0f25db83f1161a53",
+    "claims/C6-SPACETIME-SIGNATURE/notes/spatial-stability-261214-v1.0.pdf": "5ebe81f6eddbbff726a8864d7275b1f801d25e0eaaeb0271b1f0e6caaff36c1a",
+    "verification/scripts/spatial_stability.py": "6bdf3022557f23ef79910c86bfe7193f9ec399d322f3a0aa95706f6643399398",
+    "verification/lean/Tect/SpatialStability.lean": "da3eb7fb9268e635992473d57ad9319cf73fb83e4c588cabe3d96a563be4ed45",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-spatial-stability.json": "66f21afa297446b18b4711cbdce4a9b02e592f51f8abcae48fd6e289ed8cb8a4"
+  },
+  "verification": "Analytic and inherited; 22 exact checks including independent Laurent sums, rational energy brackets and adverse controls, 37 inherited R-593 checks rerun and seven partial Lean lemmas. Internal independent and hostile analytic review. Five PDF pages reviewed. No external review; no finite table replaces the asymptotic proof.",
+  "reproduce": "python -B -X utf8 verification/scripts/spatial_stability.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/spatial_stability.py --lean-cache verification/lean/.lake/packages",
+  "expected": "SPATIAL-STABILITY: PASS",
+  "falsifier": "A lost strict sign, missing Class-II or dispersion weight, non-realizable energy repair, residual register difference or failed orbital orthogonality.",
+  "next_action": "Only on separate authorization test whether a cutoff-independent finite band of native order modes can provide a stable phase reference through cross-site coherence, with no assumed overlap. No automatic successor or physical identification.",
+  "non_claims": "Not a counterexample to fixed-K separation, physical measurement or evolution. No production owner, continuum dynamics, vacuum, C6, T-054, physical Pre-A, spacetime, QFT or gravity claim."
+}

@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-14-STATE002-UNIFORM-INVERSE](#ng-2026-12-14-state002-uniform-inverse) | T-055-STATE-002 | Opposite parities defeat cutoff-independent recovery even with local momentum. |
 | [NG-2026-12-14-STATE001-POINTWISE-CLOSURE](#ng-2026-12-14-state001-pointwise-closure) | T-055-STATE-001 | Pointwise orbit data and total momentum do not fix the next density change. |
 | [NG-2026-12-14-GEO010-PERMANENT-GROWTH](#ng-2026-12-14-geo010-permanent-growth) | T-055-GEO-010 | Neither monotone prominence nor permanent survival holds on the R-600 orbit. |
 | [NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY](#ng-2026-12-14-geo009-linear-sufficiency) | T-055-GEO-009 | Same-data linear propagation with the exact density square cannot reproduce this first peak pair. |
@@ -11495,3 +11496,24 @@ density variance. The rates are insensitive to translations.
 **Consequence.** This excludes a universal autonomous law on
 the stated data, not laws with extra phase-gradient information,
 memory or restricted preparation. No physical no-go.
+
+### NG-2026-12-14-STATE002-UNIFORM-INVERSE -- No common modulus for the R-602 inverse
+
+**Branch / claim.** T-055-STATE-002, C6-SPACETIME-SIGNATURE.
+Recover both fields modulo a single weighted phase in normalized
+L2, uniformly over K, using all pointwise products and momentum
+density in the spatial supremum norm.
+
+**Failure mode.** Smooth separated lobes with one relative sign
+change give orthogonal finite projections. Exact energy repair
+by initial polarization keeps both registers arbitrarily close.
+The state distance does not shrink. The constant reservoir
+and the local momentum coincide at every cutoff in the sequence.
+
+**Evidence.** [R-603](../claims/C6-SPACETIME-SIGNATURE/notes/spatial-stability-261214-v1.0.tex.txt) sections 2-4,
+[contract](../strategy/physical-candidates/T-055-STATE-002-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-spatial-stability.json).
+
+**Consequence.** Even a fixed number of spatial derivatives
+does not supply this uniform modulus. Fixed-K uniqueness stands.
+Other state restrictions, nonlocal observables and time histories
+are not ruled out.
