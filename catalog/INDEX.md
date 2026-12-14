@@ -5,7 +5,7 @@ Compact generated reader surface. The complete current machine inventory is
 `../CATALOG.md` is a frozen compatibility volume at commit `4db22f4e`
 for historical verifiers and no longer grows.
 
-**11449 artefacts** · **49 live claim cards** ·
+**11450 artefacts** · **49 live claim cards** ·
 130 superseded artefacts retained
 
 ## By kind
@@ -26,8 +26,8 @@ for historical verifiers and no longer grows.
 | Papers (publication layer) (`paper`) | 124 | 7,411,597 |
 | Website (publication layer) (`website`) | 4 | 20,775 |
 | Registries and ledgers (`registry`) | 42 | 1,659,733 |
-| Governance policies (`policy`) | 25 | 244,689 |
-| Root documents (`root-doc`) | 14 | 2,462,458 |
+| Governance policies (`policy`) | 26 | 264,874 |
+| Root documents (`root-doc`) | 14 | 2,464,715 |
 | Other tracked files (`other`) | 2382 | 72,832,745 |
 
 ## Use

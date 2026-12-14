@@ -6,6 +6,24 @@ Maintainer: Jusang Lee (jtkor@outlook.com) · Bootstrapped: 2026-06-05
 
 ---
 
+## Start here
+
+[TECT-Preview](https://github.com/TECT-OpenPhysics/TECT-Preview) is the
+active research repository. [TECT](https://github.com/TECT-OpenPhysics/TECT)
+is the legacy publication, not the current proof ledger.
+
+- [Current status and open gates](management/INDEX.md) · [Claim tiers](CLAIMS.md) ·
+  [Proof evidence](theory/proof-evidence/INDEX.md) · [Failed routes](negative-results/INDEX.md)
+- [Publication boundaries](governance/publication-tiers.md): P0 is private
+  and excluded. P1 is the public verification record. P2 presents selected
+  P1 material; publication does not strengthen a claim.
+- [Review and reproduction](#quickstart-for-reviewers) · [License and citation](#license-and-citation)
+
+[TECT Evidence](https://github.com/TECT-OpenPhysics/TECT-Evidence) maps
+selected evidence. [Yang-Mills](https://github.com/TECT-OpenPhysics/Yang-Mills)
+and [TECT-YM](https://github.com/TECT-OpenPhysics/TECT-YM) are separate
+research programmes. Links do not transfer conclusions between projects.
+
 ## Positioning (binding, honest-scope)
 
 TECT is operated as a **Unified Classical Field Theory (UCFT) / partial-TOE research
@@ -53,6 +71,16 @@ Publication tiers P0/P1/P2 are defined in `governance/publication-tiers.md`.
 
 ## Quickstart for reviewers
 
+Use the [recorded dependencies](requirements.txt) and [setup instructions](SESSION.md).
+The ledger checks structure, not mathematical truth. For example,
+`python -B -X utf8 verification/scripts/geo010_survival.py --geometry-only`
+checks the finite geometry against a stored enclosure. Omit the flag to
+rebuild the orbit and repeat the independent numerical comparisons.
+[R-601](strategy/physical-candidates/T-055-GEO-010-result-v1.json) is one
+finite preparation, cutoff and time window. It does not supply a common
+production dynamics, uniform limit estimates or a calibrated physical clock.
+Physical spacetime, gravity, QFT and a unified theory remain unproved.
+
 ```bash
 # 1. Validate the claim ledger (schema, DAG, tier-monotonicity)
 python verification/scripts/lint_claims.py
@@ -75,13 +103,23 @@ See `REVIEWING.md` for the recommended attack surface.
 
 ## Relationship to the legacy corpus
 
-The 2024–2026 research record (≈440 math notes, solvers, run archives) lives in a
-separate legacy repository (`TECT2/Contents`). It is being migrated into this
-repository **pull-based and re-validated**, claim by claim — never bulk-copied.
-Disposition of every legacy file is tracked in `archive/MIGRATION-LEDGER.md`.
-Until a legacy evidence pointer is migrated, claim cards cite it with the prefix
-`legacy:` and the claim cannot rise above tier T6 (see
-`governance/migration-plan.md`).
+Selected historical material is indexed and rechecked for each proposed
+use. An archived reference alone is not an admitted premise. See the
+[legacy research policy](governance/legacy-research-knowledge-base.md).
+
+## License and citation
+
+Original public material that the rights holder can license is available
+under [CC BY 4.0](governance/LICENSE) (SPDX: `CC-BY-4.0`).
+Private material is excluded. Third-party content, data, dependencies
+and separately licensed items retain their own terms and notices.
+No grant is implied for material of uncertain origin or licensing authority.
+
+Cite Jusang Lee, *TECT-Preview: Topological Energy Condensate Theory*,
+the claim or result ID, file path and exact commit used. For example:
+[R-601, result card at commit ecddc4f80](https://github.com/TECT-OpenPhysics/TECT-Preview/blob/ecddc4f80f3e088f5d82f3af4e95b4118779ad35/strategy/physical-candidates/T-055-GEO-010-result-v1.json).
+When reusing covered material, credit the author, link the source and
+[license](https://creativecommons.org/licenses/by/4.0/), and indicate changes.
 
 ## Language policy
 
