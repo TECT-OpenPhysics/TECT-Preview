@@ -100,6 +100,18 @@ source admission, independent review or release checks.
    identity. Record a material route decision with
    `check_direction_control.py --add --file <record.json>`.
 
+   **Before choosing a calculation**, apply the
+   [evidence review](governance/research-continuity.md#evidence-review)
+   to the exact claim in view. Read the first open prerequisite printed by
+   `python verification/scripts/check_evidence_review.py` for the
+   main packet (also run by doctor and release). Check the relevant prior
+   failure, identify the changed input and name what would change the
+   decision. If nothing changed, respect the existing park; this review
+   grants no work budget. A mathematical question need not have a detector.
+   For a physical comparison, reconstruct the measurement and an independent
+   reference separately before asking what the model predicts. Record the
+   scope and next missing input in the existing contract and handoff.
+
 5. **Pick up the work** — the live task ledger:
 
    ```bash

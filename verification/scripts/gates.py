@@ -13,7 +13,7 @@ Each entry is (label, [script, *args]) with a BARE script name; each caller
 prefixes the path it needs (doctor: SCRIPTS/<name>; release_check:
 verification/scripts/<name>).
 """
-__version__ = "1.9.0"
+__version__ = "1.10.0"
 
 # --check sync gates (generated surface == its source). Order is display-only.
 SYNC_GATES = [
@@ -30,6 +30,7 @@ SYNC_GATES = [
     ("exploration-time", ["check_exploration_time.py"]),
     ("observation-inverse", ["check_obs_inverse.py"]),
     ("research-continuity", ["check_research_continuity.py"]),
+    ("evidence-review", ["check_evidence_review.py"]),
     ("direction-control", ["check_direction_control.py"]),
     ("legacy-research", ["legacy_research.py", "build", "--check"]),
     ("legacy-search-contract", ["legacy_search.py", "selftest"]),

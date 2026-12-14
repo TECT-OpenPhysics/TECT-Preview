@@ -710,8 +710,8 @@
   },
   "completion_checkpoint": {
     "status": "COMPLETE",
-    "verified_parent_head": "b8136631a259772e6d17bee41f3d44bd8ffd0241",
-    "verified_at_utc": "2026-12-14T00:52:09Z",
+    "verified_parent_head": "ecddc4f80f3e088f5d82f3af4e95b4118779ad35",
+    "verified_at_utc": "2026-12-14T02:00:04Z",
     "branch": "main",
     "remote": "tect",
     "remote_ref": "refs/heads/main",
@@ -721,7 +721,7 @@
       "results": 426,
       "negative_records": 413,
       "explorations": 1881,
-      "changelog_events": 1161,
+      "changelog_events": 1162,
       "tasks": 119
     },
     "requirements": [
@@ -735,6 +735,7 @@
       "one explicit next action per lane"
     ],
     "evidence": [
+      "Event 1162: T0 evidence review at selection and handoff, with first-open prerequisite and bounded adverse conclusions. Existing programme and direction-control gates unchanged. No scientific credit or new task.",
       "R-601 / T-055-GEO-010 / T-119 / EXP-001881 / event 1161: finite high-prominence episode, passage switch and axial loss on the R-600 trajectory through 224. No physical or T-054 promotion. No automatic successor.",
       "R-600 / T-055-GEO-009 / T-118 / EXP-001880 / event 1160: first nonlinear extra pair on one unseeded R-599 trajectory, no linear crossing. No physical, C6 or T-054 promotion. No automatic successor; release and remote checks are separate.",
       "R-599 / T-055-GEO-008 / T-117 / EXP-001879 / event 1159: shell eight generated without the initial field, no extra peaks through small growth. No physical, C6 or T-054 promotion. No automatic successor; release and remote checks are separate.",
@@ -1006,6 +1007,12 @@
   ],
   "current_work_packet": {
     "id": "P1-DYNAMIC-OWNER-OBSERVATION-MAP-001",
+    "evidence_review": {
+      "supported": [],
+      "first_open": "MODEL",
+      "reason": "The production dynamics owner and common domain are not established for this packet. A finite EXCH trajectory or an observed slope supplies neither.",
+      "reentry": "A new hash-pinned owner packet meeting R-192 and R-471 or an explicit source-authorized counterexample. No unchanged search or automatic successor."
+    },
     "status": "ACTIVE",
     "exact_question": "Can a source-owned candidate dynamics and one candidate-neutral temporal observable be frozen so that models sharing the same static functional are tested as an equivalence class rather than selected by static fit?",
     "forward_scope": "Fill the R-192 production-owner slots in exact order for one versioned candidate: generator or transfer, state, projection, time boundary, heat-root map, filtration, raw-current spatial intertwiner, and production one-use q ledger. The finite identity-mobility F_ref process remains a comparator only.",
@@ -1098,6 +1105,7 @@
     "Load this programme and the latest referenced exploration checkpoint.",
     "Verify immutable hashes and mutable semantic IDs.",
     "Return to P0R on any authority, pointer, task, gate, phase, generated-surface, queue, or remote drift.",
+    "Check the first open prerequisite in evidence_review against the applicable negative record and changed input; no automatic admission.",
     "Select the one active phase per lane and freeze scope, acceptance, falsifier, and stop condition before work.",
     "Write route verdicts through the exploration ledger and formal results or negatives only when warranted.",
     "Regenerate, release-check, queue, commit, push, and run --strict-baseline at a logical checkpoint."

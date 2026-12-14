@@ -61,7 +61,7 @@ flowchart LR
 | Reusable result records | 426 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
 | Negative/audit records | 413 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
 | Proof explorations | 1881 | Route decisions: advanced 1368, failed 269, inconclusive 177, parked 67; non-tier-bearing |
-| Accepted chronological events | 1161 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
+| Accepted chronological events | 1162 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
 | Tasks | 119 | 19 live; 100 completed |
 | Current route gates | 18 | 15 claim-card gates plus live-task child targets, deduplicated |
 | Proof evidence inventory | 455 lineage notes / 436 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3221 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
@@ -29634,6 +29634,7 @@ The newest 20 entries are shown here. All accepted events, including their notes
 
 | Date | Accepted change | Claims | Negative-result links |
 |---|---|---|---|
+| 2026-12-14 | [Research continuity: review the first unmet evidence prerequisite] - 2026-12-14 | - | - |
 | 2026-12-14 | [R-601 / T-055-GEO-010: finite lifetime and competing escape saddles] - 2026-12-14 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-14-GEO010-PERMANENT-GROWTH](../negative-results/registry.md#ng-2026-12-14-geo010-permanent-growth) |
 | 2026-12-14 | [R-600 / T-055-GEO-009: first extra pair without a seed] - 2026-12-14 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY](../negative-results/registry.md#ng-2026-12-14-geo009-linear-sufficiency) |
 | 2026-12-13 | [R-599 / T-055-GEO-008: nonlinear generation without seeded peak episodes] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-13-GEO008-SEED-EQUIVALENCE](../negative-results/registry.md#ng-2026-12-13-geo008-seed-equivalence) |
@@ -29653,7 +29654,6 @@ The newest 20 entries are shown here. All accepted events, including their notes
 | 2026-12-13 | [R-586 EXCH-016: mixed Class-II endpoint by integer rank descent] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-13 | [EXCH-016: crossed output curves and short radial blocks] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-13 | [EXCH-015: displaced kinetic-phase bounds and a nondecaying high-input family] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
-| 2026-12-03 | [EXCH-014: original kinetic detuning controls the bare quartic resonance wedge] - 2026-12-03 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 
 ## Coverage and maintenance contract
 

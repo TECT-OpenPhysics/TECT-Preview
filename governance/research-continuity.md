@@ -145,6 +145,90 @@ Every material checkpoint records:
 Missing fields remain `MISSING` or `NOT_ADMITTED`; they are not inferred from
 nearby evidence.
 
+### Evidence review
+
+Run `python verification/scripts/check_evidence_review.py` alongside
+the continuity validator. Add `--self-test` for misuse cases. This is
+an additive doctor and release check; the original validator stays intact.
+
+Effective 2026-12-14. Use this at selection, blockage and handoff. It is
+a set of questions for **one inference**, not new phases, grades, task
+assignments or permission to promote. The original proof and inverse
+contracts, holdout locks and direction-control decisions still govern.
+A finite mathematical result can stand without an experimental test.
+
+**Before spending the budget.** Read the relevant negative record first.
+State the smallest claim at risk and the input that changed. Reuse a
+check only within its source, input, environment and scope. Try removing
+each added premise: what breaks, can it be derived, and what alternatives
+survive? Energy, phase and geometry intuitions may suggest a discriminator
+or counterexample, not supply a law, clock or calibration.
+
+In the existing contract, freeze the version, allowed range, rejection
+rule, uncertainties, required resolution and inconclusive case before
+calculating. Record prior exposure, including scouting. A target used
+to design a test is retrospective even when no coefficient was fitted.
+
+| Question, in dependency order | What a supporting record must distinguish |
+|---|---|
+| `MODEL` | Native variables, preparation, state, generator, units, symmetries, conserved quantities, domain, cutoff, time and error bounds. Separate minima from excited data and initial derivatives from interval claims. |
+| `RECONSTRUCT` | Acquire usable sources first. Distinguish quoted, recomputed and inaccessible reductions, selection, corrections and covariance. Rebuild the reference law independently with sign, units and a reversal or null check. Neither output is a model prediction. |
+| `MAP` | Connect preparation, length, clock, observable, readout and transfer to the measurement using derivation or independent calibration. Audit nuisance degeneracies and identify only the surviving combinations. Do not encode the target in the map. |
+| `RECOVER` | With that map fixed, compare the original dynamics to the established effect: sign, scale, functional dependence and residuals with uncertainty. Report conditional or fitted agreement separately. |
+| `TRANSFER` | Carry one physical coefficient set across applicable experiments. Separate derived, independently supplied, calibrated and free quantities under the constants firewall. Justify apparatus-specific changes; track shared data and systematic errors. |
+| `COMPARE` | Test named independent alternatives with the same observable, preparation constraints, data access, calibration opportunities and error budget. Account for flexibility, adequacy and ties. Removing an interaction tests sensitivity, not superiority. |
+| `PREDICT` | Freeze a resolvable distinguishing contrast, sign or range, selection, scorer, precision, rejection rule and untouched test partition before unsealing. Redesign if competing predictions overlap at available precision. |
+| `TEST` | Require genuinely independent empirical evidence, not another view of the calibration data. Audit leakage, shared references, power and residuals. No retuning for validation credit. |
+
+Work on the first material gap. Independent source audits can proceed
+in parallel without conferring downstream credit. A partial reconstruction
+supports only a narrower test with a reason why missing steps cannot affect
+it. Do not score a TECT candidate without the complete admitted
+`F_reg -> F_lim -> F_eff -> F_obs` chain. This review does not unlock data.
+
+**Record once.** In the existing method, finding, boundary and next-action
+fields, state the following (use locators instead of duplicating evidence):
+
+- Which inference and scope? What was derived, assumed, calibrated or seen?
+- What was replayed, independently implemented or derived, externally
+  reviewed, or independently observed? Identify shared inputs and effective
+  coverage. Internal checks, Lean and publication do not imply the latter two.
+- What was excluded, what survives, and what exact input would justify
+  continuing, redesigning, withdrawing or stopping? Preserve failed versions
+  and their dependents. A revision needs a new version and fresh test.
+
+For the main programme only, `current_work_packet.evidence_review` names
+the first open question, its reason and re-entry input. The ordered
+`supported` prefix contains a local path, SHA-256 and scope per supported
+question (keys: `step`, `path`, `sha256`, `scope`). Cite stable public files,
+tracked in Git; no private or local-only sources. For credit through
+`RECOVER`, require an identified model at L3 or L4 and retrospective data;
+a conditional calculation is recorded separately. Through `PREDICT`, also
+require a distinct prospective partition, and through `TEST` require L4.
+These are necessary labels, not a leakage audit or evidence of agreement.
+An empty prefix gives no downstream credit. `END` means the
+checklist is exhausted, never that the evidence is scientifically valid.
+The validator checks order, provenance and role consistency, not the
+adequacy of a cited argument. No retrospective backfill of issued results.
+
+**When evidence is adverse.** A correct mathematical counterexample can
+reject a universal statement. For noisy data use the frozen test. Correct
+errors in units, implementation or derivation and trace dependent claims.
+Insufficient data or power supports neither side. A failed or ambiguous map
+limits that identification; a point failure excludes only tested values.
+Reject a physical application only with justified correspondence, errors
+and coverage of its allowed family, not a sample grid. If the conflict is
+unavoidable, seek independent review of the weakest necessary premise,
+including revision or abandonment of a core assumption. No post hoc rescue.
+
+**Two scope checks for current work.** [R-601](../strategy/physical-candidates/T-055-GEO-010-result-v1.json)
+addresses finite density geometry. Its second implementation shares the
+preparation. No physical length, seconds, detector, stable material cell
+or gravity follows. A physical test needs a specified measurement and
+independent scale, not a longer run. The [R-581 intake](../strategy/physical-candidates/R581-preparation-readout-intake.json)
+needs one common preparation and readout protocol; stitching two apparatuses
+together would not supply it. Neither example fills the T-054 owner gap.
+
 ## 7. State machine and loop control
 
 The allowed stage states are `UNSTARTED`, `READY`, `ACTIVE`, `CHECKPOINTED`,
