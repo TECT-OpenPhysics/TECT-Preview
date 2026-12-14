@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-14-state003-finite-samples",
+      "branch": "T-055-STATE-003",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-003, C6-SPACETIME-SIGNATURE. Add any fixed finite list of complex coefficients of both fields to the R-602 register for uniform recovery on the exact R-603 levels.",
+        "consequence": "Fixed scalar supplements fail even with all order interference channels. This does not exclude spatially resolved reservoir interference, growing lists or time histories.",
+        "evidence": "[R-604](../claims/C6-SPACETIME-SIGNATURE/notes/phase-reference-261214-v1.0.tex.txt) sections 4-5, [contract](../strategy/physical-candidates/T-055-STATE-003-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-phase-reference.json).",
+        "failure_mode": "A notched reservoir and opposite transverse harmonics outside the sampled list have equal samples and identical order fields. Odd moments vanish. Local differences approach zero, yet the orbit distance stays positive after exact energy repair."
+      },
+      "detail_title": "Fixed Fourier supplements are insufficient",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "A fixed list of coefficients misses a reservoir sign even with R-602.",
+      "tag": "NG-2026-12-14-STATE003-FINITE-SAMPLES"
+    },
+    {
       "anchor": "ng-2026-12-14-state002-uniform-inverse",
       "branch": "T-055-STATE-002",
       "claim_ref_basis": {
@@ -2004,26 +2025,6 @@
       "kind": "no_go",
       "summary": "a two-level Gibbs fixture has a self-adjoint tail whose square expectation tends to zero and whose modular derivative vanishes, yet its commutator with a contraction has divergent Duhamel norm and dual expectation. Require a structured half-modular-strip multiplier bound or direct projected `D,delta D` locality",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-STATIC-MODULAR-TAIL-ARBITRARY-BOUNDED-MULTIPLIER"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-small-d-delta-d-uniform-half-strip-multiplier-inference",
-      "branch": "infer uniform evolved half-strip `M_0,M_1` bounds from small direct Duhamel `D,delta D` tails",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-advance-r-167-to-v1-3-and-reject-the-fixed-crit"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "Uniform evolved multipliers are a stronger sufficient route, not an equivalent reformulation. Direct projected `D,delta D` locality on a separating test class remains the live secondary gate.",
-        "evidence": "Let `H_n=diag(0,n)`, `K_n=H_n+epsilon_n sigma_x`, `epsilon_n=exp(-beta n/4)`, `A=P_0`, and `t_n=pi hbar/sqrt(n^2+4epsilon_n^2)`. The perturbation, its modular derivative, `D_n=tau_(t_n)^(K_n)(P_0)-P_0`, and `[log rho_n,D_n]` all tend to zero in Duhamel norm. Nevertheless the off-diagonal matrix element gives `M_0(tau_(t_n)^(K_n)(P_0))` asymptotic lower bound `2 exp(beta n/4)/n`, which diverges; `M_1` diverges faster.",
-        "failure_mode": "Treat small direct Duhamel norms of an evolved difference `D` and its first modular derivative as equivalent to uniform half-strip `M_0,M_1` bounds for the evolved observable."
-      },
-      "detail_title": "direct modular tails are strictly weaker than evolved multipliers",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "a two-level Hamiltonian perturbation has its perturbation, modular derivative, direct evolved difference and direct modular derivative all tending to zero, while the evolved projection has `M_0` growing as `2 exp(beta n/4)/n`. Direct projected locality is strictly weaker and remains viable",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-SMALL-D-DELTA-D-UNIFORM-HALF-STRIP-MULTIPLIER-INFERENCE"
     }
   ],
   "kind": "negative_records",

@@ -2,6 +2,37 @@
   "data": [
     {
       "accepted_event_ids": [
+        "20260905-q3lock-r-498-periodic-open-pressure-seam-and-mi"
+      ],
+      "anchor": "r-498",
+      "claim_ref_basis": {},
+      "claim_refs": [],
+      "co_recorded_negative_tags": [],
+      "detail": {
+        "classification_and_boundary": "R-498 is T0 and claim-nonbearing. It is a normalization and finite scaling audit, not an unconditional pressure result. It preserves the EXP-000780 -> EXP-000781 -> EXP-000782 authority chain and does not promote EXP-000782 or R-497. No strict cusp, positive zero mode, DLR multiplicity, extremality, purity, clustering, common dynamics, KMS state, ground-state phase, gap, continuum, physical-vacuum, cosmological, Sector-A, CP1, C6, Pre-A, or Yang--Mills conclusion follows. No manuscript, submission, upload, release, tag, or PDF is created; PDF work remains deferred until content review and final freeze.",
+        "corrective_precedence_exp_001589": "Section 4 of the hash-pinned audit note displays `48*c^2*L^2/(eta*g)` once. That display is false; use `288*c^2*L^2/(eta*g)`, as already stated below, in the original EXP-000780 authority and in the existing verifier. The exact counterexample and the assembled thermodynamic argument are recorded in `strategy/q3lock-thermodynamic-pressure-content-260905.md`, Sections 5--7, and `AUDIT-2026-09-05-Q3LOCK-SEAM-COEFFICIENT-TRANSCRIPTION`. This pointer does not alter the pinned historical note or promote R-498.",
+        "evidence": "The executable audit passes `64/64` assertions and writes a deterministic JSON artifact. It enumerates open, periodic and seam edge multisets for `L=2,4,6,8`, rejects the half-incidence constant-field mutation, checks the incidence-derived Young bound on deterministic and seeded-random fields, and verifies the decreasing `eta=L^(-1/2)` density diagnostic. Two clean runs have identical artifact bytes.",
+        "next": "Obtain independent acceptance of the shared form core, min--max trace comparison, multidimensional Fekete argument and convex equicontinuity, then re-run the complete EXP-000780--782 and R-497 lanes from a clean snapshot before considering any bounded claim or manuscript freeze.",
+        "source_pins": "| source | SHA-256 | |---|---| | EXP-000780 fixed-lattice certificate | `d3fe75aff3960df90f8b0567bd6d0114c54baba6642b1def90d62f6e52333628` | | independent audit note | `03e44ad940cf2fb123f6fd0edd9478b70bb5e64e5ad5b99f3c059f56cb0442c8` | | auxiliary verifier | `961a9b47a3a06b8657ba39f77443a273658109a97762c873c89fbc9b98dbe5e4` | | result artifact | `288e0e8ea37f66f11d99371b5012284fff4defabb3ccff25519f0d4d260dd1c4` |",
+        "statement": "R-498 / EXP-001580 registers a standalone T0, claim-nonbearing auxiliary result for the finite-volume pressure comparison in the exact fixed-spacing positive-lambda eight-component Q3LOCK model. The explicit positive-direction periodic edge multiset has `3L^2` scalar seam occurrences and `48L^2` endpoint occurrences over eight components. The declared difference form expands with periodic onsite coefficient `3c` (and with site-dependent open degree `(c/2)d_R(y)`), not `3c/2`. Incidence-based Young absorption gives `0 <= B_L <= eta Q_L + 288*c^2*L^2/(eta*g)`. With `eta=L^(-1/2)` this is an `O(L^(-1/2))` density comparison after division by `8L^3`. The audit also fixes the min--max trace-sandwich direction and the need for convex equicontinuity when the open trace is evaluated at `beta(1+eta)`.",
+        "status": "`T0`, `claim_bearing=false`, finite diagnostic only. The result does not certify the common form core, unbounded min--max comparison, multidimensional Fekete limit, or local-uniform pressure convergence; those remain independent mathematical review gates in R-497.",
+        "where_proven": "`strategy/q3lock-pressure-seam-minmax-independent-audit-260905.md`, `verification/scripts/q3lock_pressure_seam_minmax_audit.py`, and `claims/C6-SPACETIME-SIGNATURE/runs/2026-09-05-q3lock-pressure-seam-minmax-audit/result.json`."
+      },
+      "detail_title": "EXP-001580 Q3LOCK periodic/open pressure seam and min--max audit",
+      "family_refs": [],
+      "id": "R-498",
+      "normalized_detail": {
+        "boundary": "",
+        "proof_anchor": "",
+        "publication_target": "",
+        "reuse": "",
+        "statement": "R-498 / EXP-001580 registers a standalone T0, claim-nonbearing auxiliary result for the finite-volume pressure comparison in the exact fixed-spacing positive-lambda eight-component Q3LOCK model. The explicit positive-direction periodic edge multiset has `3L^2` scalar seam occurrences and `48L^2` endpoint occurrences over eight components. The declared difference form expands with periodic onsite coefficient `3c` (and with site-dependent open degree `(c/2)d_R(y)`), not `3c/2`. Incidence-based Young absorption gives `0 <= B_L <= eta Q_L + 288*c^2*L^2/(eta*g)`. With `eta=L^(-1/2)` this is an `O(L^(-1/2))` density comparison after division by `8L^3`. The audit also fixes the min--max trace-sandwich direction and the need for convex equicontinuity when the open trace is evaluated at `beta(1+eta)`."
+      },
+      "summary": "R-498 / EXP-001580 records a T0 claim-nonbearing finite edge/seam normalization and min--max scaling audit. Correct periodic onsite allocation is 3c (not 3c/2); the incidence Young bound gives 288 c^2 L^2/(eta g), and eta=L^(-1/2) yields an O(L^(-1/2)) density diagnostic. Conditional pressure/form-domain, Fekete and moving-beta steps remain open; deterministic evidence is 64/64 and no theorem or PDF is issued.",
+      "title": "EXP-001580 Q3LOCK periodic/open pressure seam and min--max audit"
+    },
+    {
+      "accepted_event_ids": [
         "20260905-q3lock-r-497-standalone-result-registration-wit",
         "20260905-q3lock-external-source-bytes-and-bibliography-f",
         "20260905-q3lock-verification-lane-result-hash-correction",
@@ -3325,37 +3356,6 @@
       },
       "summary": "R-396 v1.0 is a T0 claim-nonbearing finite checkpoint under EXP-001239. A fixed Petz map transports the projected Gibbs recovery error back to the original local state across 12 systems, 62 tripartitions and 992 rows; primary 5,961/5,961, independent 6/6, hostile 3/3, integrated 23/23 and Lean R396 pass. The maximum transported error is 0.0260340558191261 and the maximum adjacent-cutoff ratio is 6.91143733666218, so dimension-safe QCMI, moment, common-alpha and all Q3LOCK/QFT gates remain open",
       "title": "Finite recoverability-first projected Petz transport"
-    },
-    {
-      "accepted_event_ids": [
-        "20260830-finite-gibbs-gentle-spectral-complement-bridge"
-      ],
-      "anchor": "r-395",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "proof_anchor_exact"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "co_recorded_negative_tags": [],
-      "detail": {
-        "cutoff_diagnostic_and_adversarial_boundary": "The maximum adjacent-cutoff disturbance ratio is 4.2093805087121146, so the finite bridge is not a cutoff-uniform statement. At V=5, d=4, width=2, beta=2 and E=4, the observed disturbance is 0.029711359234405613, the genuine factor-two bound is 0.04694627015634729, and a factor-one mutation gives 0.023473135234173644 and is caught. The trace norm is compared to the unnormalised projected state and its trace is checked against the window mass. No dimension-safe QCMI/Petz continuity theorem, uniform moment bound, Gibbs complement, shell modulus, common core, Cook/common-alpha, OS/KMS/GNS, gap, continuum, C6, Sector-A or Pre-A result is claimed.",
-        "finite_verification": "The primary lane passes 16,440/16,440 checks, the non-importing independent lane passes 6/6 aggregate checks, the integrated verifier passes 22/22 and Lean R395 compiles. The grid contains 13 volume/cutoff systems, 158 core layouts and 3,160 rows, with both orientations, both core widths and all four beta values. The tail range is 0 to 0.857090394095672 and the trace-disturbance range is 2.220446049250313e-16 to 0.8589478229401646. Direct gentle and Markov-composed bound violation counts are zero; projector error is at most 8.297531967272571e-15.",
-        "proven_in": "[R-395 certificate](strategy/pre-a-cp1-st8-q3lock-gibbs-gentle-projection-bridge-certificate-260830.md), [Lean entrypoint](verification/lean/Tect/R395.lean), primary/independent/hostile scripts, integrated verifier, [scope note](claims/C6-SPACETIME-SIGNATURE/notes/gibbs-gentle-projection-bridge-260830.md), and saved run artefacts.",
-        "result_id": "R-395 is a T0, claim-nonbearing finite checkpoint under EXP-001238. It takes the positive shifted-energy projector from R-394 and measures the state disturbance caused by discarding its complement: `d_E = ||rho_W - P_E rho_W P_E||_1`, with tail mass `tau_E = Tr(rho_W Q_E)`. The finite gentle envelope is `d_E <= 2 sqrt(tau_E)`; composing the R-394 first-moment Markov estimate gives `d_E <= 2 sqrt(Tr(rho_W K_W)/E)`."
-      },
-      "detail_title": "Finite Gibbs gentle spectral-complement bridge",
-      "family_refs": [],
-      "id": "R-395",
-      "normalized_detail": {
-        "boundary": "",
-        "proof_anchor": "[R-395 certificate](strategy/pre-a-cp1-st8-q3lock-gibbs-gentle-projection-bridge-certificate-260830.md), [Lean entrypoint](verification/lean/Tect/R395.lean), primary/independent/hostile scripts, integrated verifier, [scope note](claims/C6-SPACETIME-SIGNATURE/notes/gibbs-gentle-projection-bridge-260830.md), and saved run artefacts.",
-        "publication_target": "",
-        "reuse": "",
-        "statement": ""
-      },
-      "summary": "R-395 v1.0 is a T0 claim-nonbearing finite checkpoint under EXP-001238. The full trace-norm disturbance from the unnormalised low-energy projection is bounded by 2 sqrt(tail), and the R-394 first-moment Markov bound composes across 13 systems, 158 core layouts and 3,160 rows; primary 16,440/16,440, independent 6/6, integrated 22/22 and Lean R395 pass. The maximum disturbance is 0.8589478229401646 and the maximum adjacent disturbance ratio is 4.2093805087121146, so uniform moment, dimension-safe QCMI transfer and all Q3LOCK/QFT gates remain open",
-      "title": "Finite Gibbs gentle spectral-complement bridge"
     }
   ],
   "kind": "reusable_results",

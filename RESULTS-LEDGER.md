@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-604](#r-604) | T-055-STATE-003 | A finite reference works with spatial interference, not as a fixed list of Fourier samples. |
 | [R-603](#r-603) | T-055-STATE-002 | Uniform inversion fails on the exact EXCH levels even for full local data. |
 | [R-602](#r-602) | T-055-STATE-001 | Opposite contrast rates at identical local orbit data; momentum density completes the finite state. |
 | [R-601](#r-601) | T-055-GEO-010 | Two competing saddles and finite secondary-peak lifetime on the exact R-600 orbit. |
@@ -21035,3 +21036,13 @@ phase distance 2p > 0.34. See the [proof](claims/C6-SPACETIME-SIGNATURE/notes/sp
 [certificate](strategy/physical-candidates/T-055-STATE-002-result-v1.json) and
 [obstruction](negative-results/registry.md#ng-2026-12-14-state002-uniform-inverse).
 No contradiction to fixed-K inversion, physical or mainline claim.
+
+### R-604 -- A finite phase reference is not a finite list of readings
+
+On the R-603 levels, the order mass at squared index at most six
+exceeds 1/40. Weighted spatial interference against this finite bank
+gives a cutoff-independent orbit inverse. Fixed scalar samples added
+to R-602 do not. See [proof](claims/C6-SPACETIME-SIGNATURE/notes/phase-reference-261214-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-STATE-003-result-v1.json) and
+[obstruction](negative-results/registry.md#ng-2026-12-14-state003-finite-samples).
+No native detector, compression, physical or mainline conclusion.

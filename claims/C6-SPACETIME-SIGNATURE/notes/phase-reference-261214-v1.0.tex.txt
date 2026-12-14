@@ -1,0 +1,307 @@
+% Title: A finite phase reference is not a finite list of readings
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-14; this version issued 2026-12-14
+% Status: R-604; T-055-STATE-003; two observation maps on the same joint level
+
+\section{Purpose and scope}
+
+R-602 separates finite states; R-603 excludes a common inverse
+modulus for those local data. Can native low modes repair the loss?
+We distinguish two meanings of using a reference.
+
+\paragraph{Setting.}
+On the side-16 periodic three-torus use the same dimensionless
+P1 and EXCH-001, exact integrals and volume means $\langle\cdot\rangle$,
+$\Psi\in\mathbb C^3,\ \chi\in\mathbb C$, rectangular Fourier cutoffs
+$K,2K$ respectively, every integer $K\ge1$. Use $\theta=2\pi x/16$,
+$\widehat f(n)=\langle f e^{-i n\cdot\theta}\rangle$ (orthonormal
+coefficient divided by $\sqrt V$). Write $\rho=|\Psi|^2$,
+$\sigma=|\chi|^2$, $s=43/216$, $e=1/16$, $V=16^3$. Keep
+\[
+ \langle\rho+2\sigma\rangle=s,\quad Q=11008/27,\qquad
+ H/V=F_{\rm P1}/V+
+ \langle\sigma/2+\sigma^2/4-e\Re(\bar\chi\Psi^T\Psi)\rangle=E_h,
+\]
+the homogeneous minimum energy density of R-593. All comparisons
+are at identical coordinates and one instant. The distance is
+\[
+ d(X,Y)^2=\min_{|z|=1}\langle|\Psi-z\Phi|^2+|\chi-z^2\xi|^2\rangle ,
+ \qquad X=(\Psi,\chi),\quad Y=(\Phi,\xi).
+\]
+
+\paragraph{Two answers.}
+Keep the full unprojected R-602 register
+\[
+ R=(\Psi\Psi^\dagger,\sigma,\bar\chi\Psi\Psi^T,
+        \Im(\Psi^\dagger\nabla\Psi+\bar\chi\nabla\chi)/2)
+\]
+with its maximum uniform spatial norm.
+\begin{enumerate}
+\item Add intensities comparing the fields at each point to
+order coefficients with $|n|^2\le6$ (section 3). There is a
+cutoff-independent Lipschitz inverse on the image, with an
+explicit decoder for noisy data. These intensities suffice
+by themselves. They are spatial functions, not a bounded number of scalars.
+\item Instead add any fixed finite list of raw Fourier coefficients
+of both fields, even with complex phases in a common convention.
+There is no uniform inverse modulus. The added numbers can coincide
+exactly while every fixed spatial derivative of the register difference
+vanishes in the limit and the orbit distance stays positive.
+\end{enumerate}
+No density gap or extra regularity is required. This is an information
+test, not an implementation of a detector.
+
+\newpage
+\section{The energy forces a reference}
+
+For $h=(2\pi/16)^2$, $N=|n|^2$, $k=hN$, the P1 dispersion is
+$d_N=k(k+Z)$ with $Z=-.9252754126$. The other quadratic terms
+are $R_0\rho/2+\Psi^\dagger M\Psi/2$ with $R_0=.4740336473$,
+$M=\operatorname{diag}(0,.03,.07)+.15(I-{\bf1}{\bf1}^T/3)\ge0$.
+Use the variational potential $\lambda\rho^2/4+c\rho^3$,
+$\lambda=-.43,\ c=1.62/6$. Both original floors stay positive;
+the Class-II form including the mixed term is nonnegative since
+$.2\cdot .15>.1^2$ and its positive scalings preserve positivity.
+No solver density guard is assumed.
+
+Take the comparison number $q=1/10$. For $r=|\chi|$,
+$|\Psi^T\Psi|\le\rho$ and
+\[
+\begin{aligned}
+ r^2/2+r^4/4-e\rho r
+ &= (1+q)r^2/2-q^2/4-e(q+1/4)\rho-e^2\rho^2\\
+ &\quad +(r^2-q-2e\rho)^2/4+e\rho(r-1/2)^2 .
+\end{aligned}
+\]
+Complete the remaining density square:
+$c\rho^3-(e^2-\lambda/4)\rho^2\ge-(e^2-\lambda/4)^2\rho/(4c)$.
+Eliminating $\langle\sigma\rangle$ by charge, Parseval yields
+\[
+ E_h\ge C+\sum_n(d_N/2-B)|\widehat\Psi(n)|^2,\qquad
+ C=(1+q)s/4-q^2/4,
+\]
+\[
+ B=(1+q)/4+e(q+1/4)-R_0/2+(e^2-\lambda/4)^2/(4c)<.072 .
+\]
+For $N\ge7$, $h>.154$ and $k\ge7(.154)$ give
+$d_N/2\ge7(.154)(7(.154)-.93)/2>B$.
+Globally $B-d_N/2\le B+Z^2/8<1/5$.
+
+For the homogeneous trial $b=1/10$, $v=(5,4,3)^T/\sqrt{50}$,
+$p=s-2b^2$, the field $(\sqrt p\,v,b)$ has the required charge.
+It need not have the target energy: it bounds the minimum from above.
+Direct rational substitution gives
+\[
+ E_h\le A=(R_0+v^TMv)p/2+\lambda p^2/4+cp^3+b^2/2+b^4/4-ebp
+ < C-1/200 .
+\]
+Consequently
+\[
+ \boxed{\sum_{|n|^2\le6}|\widehat\Psi(n)|^2>1/40.}
+\]
+Zero pad absent indices. There are $1+6+12+8+6+24+24=81$
+indices, hence $243$ scalar anchors $a_l=\widehat\Psi_c(n)$.
+As $243/100^2<1/40$, some $|a_l|>m=1/100$.
+This is collective. The homogeneous minimizer itself has no nonzero
+frequency. No preselected component or pointwise floor is required.
+
+\newpage
+\section{From spatial interference to the orbit}
+
+For each $l$ and each $(w,b)=(\Psi_j,a_l)$ or $(\chi,a_l^2)$
+supply the four real spatial functions
+\[
+ I_d(w,b)=|w+i^d b|^2,\quad d=0,1,2,3 .
+\]
+The two summands have the same global phase weight. These functions
+are invariant, with no projection of products. The sum and reference
+here define observation maps, not states substituted in $H$.
+Pointwise expansion gives
+\[
+ w\bar b=(I_0-I_2+i(I_1-I_3))/4 .
+\]
+Thus we observe $A_l=\Psi\bar a_l$, $D_l=\chi\bar a_l^2$.
+This is cross-site information: $\bar a_l$ uses an integral over the
+torus. The doubled phase is essential. There is no independent
+choice of reservoir phase.
+
+\paragraph{Noise, including a change of maximizing index.}
+Take maximum per-intensity spatial RMS error $\eta$, also bounded by
+maximum uniform error. Then $\|\widetilde A_l-A_l\|_2\le\sqrt3\eta$
+and $\|\widetilde D_l-D_l\|_2\le\eta$. For $l=(j,n)$ let
+$y_l=\Re\widehat{(\widetilde A_l)_j}(n)$. The true coefficient is
+$|a_l|^2$, so $|y_l-|a_l|^2|\le\eta$ by Cauchy--Schwarz.
+Pick any maximizing $l$ among present indices, and put
+\[
+ t^2=\max(m^2,y_l),\qquad
+ \widetilde X=(\widetilde A_l/t,\widetilde D_l/t^2),\qquad t>0 .
+\]
+By section 2, $y_l\ge m^2-\eta$. With $a=|a_l|$ we have
+$|t^2-a^2|\le 2\eta$ and $|t-a|\le2\eta/t$.
+This is a decoder safeguard from a proven bound, not a floor on a
+field. Rephase the true state so $a_l=a$, arbitrarily if $a=0$.
+Then $A_l=a\Psi$, $D_l=a^2\chi$. By charge and the triangle inequality,
+\[
+\begin{aligned}
+ \|\widetilde A_l/t-\Psi\|_2
+ &\le(\sqrt3/m+2\sqrt{s}/m^2)\eta,\\
+ \|\widetilde D_l/t^2-\chi\|_2
+ &\le(1+2\sqrt{s/2})\eta/m^2 .
+\end{aligned}
+\]
+No smallness assumption or tie gap is used. With noisy inputs the
+output need not satisfy the constraints. If the data instead belong
+to an exact second state, its decoding is exact up to phase. The
+Euclidean sum of these two constants therefore bounds the Lipschitz
+constant for $d$ on the exact image, independently of $K$.
+The bound is conservative, not an experimental precision claim.
+
+\newpage
+\section{Finite coefficients alone: an exact matched pair}
+
+Give the observer all of $R$ and any fixed finite list of Fourier
+coefficients of the two fields. Even equality in a shared raw phase
+convention will not suffice.
+
+\paragraph{Keep room for a hidden sign.}
+Use R-603 sections 2--3: a real smooth axial profile $F(\theta_1)$
+of RMS one has an open zero interval. For the constant reservoir
+$r_*>0$ of R-593 and $p_*=s-2r_*^2$, the energy excess of
+$(\sqrt{p_*}\,v F,r_*)$ is strictly negative at the lowest real
+unit eigenvector $u$ of $M$ and strictly positive at $e_3$.
+These are the only profile signs we import. They follow by cutting
+off the double zeros of the normalized squared cosine at a small
+fixed width, not by postulating a nodal region for all states.
+
+Take a smooth $B(\theta_1)$ equal to $r_*$ except in a small
+subinterval there, $0\le B\le r_*$, zero on a smaller open interval.
+For $\Psi=\sqrt{s-2\langle B^2\rangle}\,v F$, both strict signs
+survive a sufficiently narrow notch: only the change in amplitude
+and the integrals of the reservoir potential and conversion matter.
+There are no reservoir derivatives in $H$; P1 on this fixed profile
+is continuous in amplitude with both floors retained. Fix the notch.
+Choose smooth nonnegative $b$ of RMS one supported strictly inside
+that smaller interval. Let $m_0$ be an integer larger than every
+sampled $|n_2|$ and positive. Set
+\[
+ h_0=b(\theta_1)(\cos(m_0\theta_2)+\cos(4m_0\theta_2)).
+\]
+It has RMS one, $B h_0=F h_0=0$. Fix $\delta>0$ small enough that
+replacing $B$ by $B\pm\delta h_0$ and using the corresponding charge
+normalization still leaves both signs and positive order mass.
+This uses ordinary continuity with the already fixed smooth fields.
+
+\paragraph{Realize the two preparations.}
+Project $F$ at $K$ and divide by its RMS to get $F_K$.
+Write $B_K,h_K$ for the projections of $B,h_0$ at $2K$. For
+$2K\ge4m_0$ all transverse frequencies survive; the envelope is
+projected only in the first coordinate. Set
+\[
+ A_K=\langle B_K^2\rangle,\quad D_K=\delta^2\langle h_K^2\rangle,\quad
+ p_K=s-2(A_K+D_K),\qquad
+ X_K^\pm=(\sqrt{p_K}\,v_K F_K,\ B_K\pm\delta h_K).
+\]
+The transverse averages of $h_K$ and $h_K^3$ are exactly zero:
+no three members of $\{\pm1,\pm4\}$ sum to zero. Thus $Q$ is exact
+and the two energies coincide for every common real unit $v_K$.
+Indeed all odd terms in the reservoir potential vanish on integration,
+as does the odd conversion term against the axial order field.
+
+\newpage
+\section{Separation and failure of a common modulus}
+
+Smooth tails of each fixed function converge in every $C^j$
+faster than $K^{-L}$ for any prescribed power $L$, by repeated
+integration by parts and summation. The RMS normalization preserves
+this estimate. In particular $p_K$ is eventually positive and the
+energy signs persist at both endpoints, including the derivative
+terms of P1. Along the normalized segment from $u$ to $e_3$
+continuity gives one common $v_K$ at energy density $E_h$ exactly.
+No continuity of the chosen root in $K$ is needed. The width,
+envelope, frequency and perturbation were fixed before this limit.
+
+\paragraph{Data.}
+The order fields are identical. The only reservoir difference has
+second index $\pm m_0,\pm4m_0$, so the entire fixed sample list agrees
+exactly. All fields are real, so the local momenta are zero.
+The differences of the two remaining register entries are
+\[
+ \Delta\sigma=4\delta B_K h_K,\qquad
+ \Delta W=2\delta h_K p_K F_K^2 v_K v_K^T .
+\]
+They approach zero faster than every inverse power in every fixed
+$C^j$ norm, since $B h_0=F h_0=0$ and $|v_K|=1$. No exact
+finite equality of the full local registers is being asserted.
+
+\paragraph{Microscopic distance.}
+By transverse orthogonality, for every $|z|=1$ the squared distance
+before minimizing is
+\[
+ p_K|1-z|^2+A_K|1-z^2|^2+D_K|1+z^2|^2
+ \ \ge\ 4\min(A_K,D_K).
+\]
+The right side tends to $4\min(\langle B^2\rangle,\delta^2)>0$.
+This contradicts any common inverse modulus. Even the order
+interference channels alone, added to the weaker input, would be
+identical in the pair and would not help.
+
+Nor are the preparations just translates: the nonzero constant
+reservoir coefficient forces $z^2=1$ under a proposed translated
+match, while indices $(0,m_0,0)$ and $(0,4m_0,0)$ would require a
+unit complex number and its fourth power both to be $-1$. Their
+amplitudes stay nonzero because $b$ has positive mean.
+The theorem uses identical coordinates as in R-603.
+
+The finite list here is fixed, not a list growing with $K$ or
+an arbitrary nonlinear coding scheme. The notch is in the comparison
+profiles, not a discontinuity in a finite state. No trajectory or
+infinite-dimensional solution is used.
+
+\newpage
+\section{Devil's-advocate review}
+
+\paragraph{Is a reference inserted?}
+Only the data map is proposed. Section 2 uses no lower bound on
+either density. An independent comparison with $q=b=0$ and
+$v=(1,1,1)^T/\sqrt3$ still gives band mass above $.009$.
+The sharper result uses a reservoir trial and the original
+variational factors, not the mismatched older declared functional.
+
+\paragraph{Do finite measurements suffice?}
+No such claim. The number of reference modes is fixed but full
+spatial interference retains increasing bandwidth. The four-phase
+identity is elementary; compare Alexeev, Bandeira, Fickus and Mixon,
+\emph{Phase Retrieval with Polarization}, arXiv:1210.7752, section 2,
+Lemma 2.1 for a three-phase version. Their measurement model is not
+the EXCH joint level. No frame stability theorem is imported.
+Neither native access to these channels nor optimality is established.
+
+\paragraph{Can the negative test leak?}
+Yes if the design is changed: a constant background yields a nonzero
+density cross term; frequencies $1,2$ would permit a cubic resonance.
+The notch and $1,4$ pair avoid these defects. Independent internal
+review challenged the background and verified the odd-moment test;
+a separate review checked the anchor switch and zero-anchor case.
+Exact code checks signs, units, rational budgets, charge, Fourier
+counts and adverse controls, and replays R-603 and R-593 inputs.
+Lean checks ten algebraic steps, not the full analytic proof.
+No experimental or external review is claimed. External review invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-604 (C6-SPACETIME-SIGNATURE); T-055-STATE-003.
+Precise statement: sections 1--5, two distinct data maps.
+Scope: all finite K for the bound; large K for the obstruction.
+Dependencies: P1, EXCH-001, R-593, R-602, R-603.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/phase_reference.py
+Expected output: PHASE-REFERENCE: PASS.
+Falsification gate: missing spectral gap, wrong phase weight,
+  failed odd moments, energy signs or separation.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no physical readout, continuum dynamics,
+  Pre-A, vacuum, spacetime, QFT or gravity conclusion.
+Next required action: only with separate approval, test native
+  access to reservoir phase information without adding a detector.
+\end{verbatim}

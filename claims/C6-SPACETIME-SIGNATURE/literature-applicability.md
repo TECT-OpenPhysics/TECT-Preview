@@ -710,3 +710,19 @@ lobes, finite energy repair and an orbit gap require new checks here.
 Independent Laurent sums and hostile checks cover dispersion, both
 floors, zero sets and order of approximation. No matching legacy
 input in the bounded index lookup; no priority claim.
+
+### 2026-12-14 -- T-055-STATE-003 / R-604: reference versus readout
+
+[Alexeev et al., section 2, Lemma 2.1](https://arxiv.org/pdf/1210.7752#page=3)
+compares complex amplitudes by polarization. APPLIES as elementary
+complex algebra; four-phase expansion checked here. DOES-NOT-APPLY
+as a stability theorem: no assumed spanning measurement frame,
+random probes or single-weight orbit for this EXCH pair. No external
+estimate imported. Bounded legacy and strategy search for phase
+retrieval / low-mode reference / cross-site coherence found no
+applicable EXCH certificate. R-593 supplies the homogeneous minimum;
+R-603 sections 2-3 supply a smooth profile with strict endpoint signs.
+The normalized Fourier bank, weighted interference bounds and exact
+two-harmonic obstruction are proved here. Rational and hostile review
+cover sign, normalization, nodes, odd moments and fixed list before K.
+No empirical or priority claim.

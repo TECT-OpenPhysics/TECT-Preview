@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-14-STATE003-FINITE-SAMPLES](#ng-2026-12-14-state003-finite-samples) | T-055-STATE-003 | A fixed list of coefficients misses a reservoir sign even with R-602. |
 | [NG-2026-12-14-STATE002-UNIFORM-INVERSE](#ng-2026-12-14-state002-uniform-inverse) | T-055-STATE-002 | Opposite parities defeat cutoff-independent recovery even with local momentum. |
 | [NG-2026-12-14-STATE001-POINTWISE-CLOSURE](#ng-2026-12-14-state001-pointwise-closure) | T-055-STATE-001 | Pointwise orbit data and total momentum do not fix the next density change. |
 | [NG-2026-12-14-GEO010-PERMANENT-GROWTH](#ng-2026-12-14-geo010-permanent-growth) | T-055-GEO-010 | Neither monotone prominence nor permanent survival holds on the R-600 orbit. |
@@ -11517,3 +11518,21 @@ and the local momentum coincide at every cutoff in the sequence.
 does not supply this uniform modulus. Fixed-K uniqueness stands.
 Other state restrictions, nonlocal observables and time histories
 are not ruled out.
+
+### NG-2026-12-14-STATE003-FINITE-SAMPLES -- Fixed Fourier supplements are insufficient
+
+**Branch / claim.** T-055-STATE-003, C6-SPACETIME-SIGNATURE.
+Add any fixed finite list of complex coefficients of both fields
+to the R-602 register for uniform recovery on the exact R-603 levels.
+
+**Failure mode.** A notched reservoir and opposite transverse
+harmonics outside the sampled list have equal samples and identical
+order fields. Odd moments vanish. Local differences approach zero,
+yet the orbit distance stays positive after exact energy repair.
+
+**Evidence.** [R-604](../claims/C6-SPACETIME-SIGNATURE/notes/phase-reference-261214-v1.0.tex.txt) sections 4-5,
+[contract](../strategy/physical-candidates/T-055-STATE-003-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-phase-reference.json).
+
+**Consequence.** Fixed scalar supplements fail even with all
+order interference channels. This does not exclude spatially
+resolved reservoir interference, growing lists or time histories.

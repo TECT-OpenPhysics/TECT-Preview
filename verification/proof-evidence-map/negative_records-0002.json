@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-small-d-delta-d-uniform-half-strip-multiplier-inference",
+      "branch": "infer uniform evolved half-strip `M_0,M_1` bounds from small direct Duhamel `D,delta D` tails",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-advance-r-167-to-v1-3-and-reject-the-fixed-crit"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "consequence": "Uniform evolved multipliers are a stronger sufficient route, not an equivalent reformulation. Direct projected `D,delta D` locality on a separating test class remains the live secondary gate.",
+        "evidence": "Let `H_n=diag(0,n)`, `K_n=H_n+epsilon_n sigma_x`, `epsilon_n=exp(-beta n/4)`, `A=P_0`, and `t_n=pi hbar/sqrt(n^2+4epsilon_n^2)`. The perturbation, its modular derivative, `D_n=tau_(t_n)^(K_n)(P_0)-P_0`, and `[log rho_n,D_n]` all tend to zero in Duhamel norm. Nevertheless the off-diagonal matrix element gives `M_0(tau_(t_n)^(K_n)(P_0))` asymptotic lower bound `2 exp(beta n/4)/n`, which diverges; `M_1` diverges faster.",
+        "failure_mode": "Treat small direct Duhamel norms of an evolved difference `D` and its first modular derivative as equivalent to uniform half-strip `M_0,M_1` bounds for the evolved observable."
+      },
+      "detail_title": "direct modular tails are strictly weaker than evolved multipliers",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "a two-level Hamiltonian perturbation has its perturbation, modular derivative, direct evolved difference and direct modular derivative all tending to zero, while the evolved projection has `M_0` growing as `2 exp(beta n/4)/n`. Direct projected locality is strictly weaker and remains viable",
+      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-SMALL-D-DELTA-D-UNIFORM-HALF-STRIP-MULTIPLIER-INFERENCE"
+    },
+    {
       "anchor": "ng-2026-08-10-pre-a-st8-q3lock-single-rung-energy-constrained-sitewise-influence-recurrence",
       "branch": "propagate one frequency-blind energy-constrained site-influence rung through the exact bond kick with a neighbor coefficient tending to zero with the step",
       "claim_ref_basis": {
@@ -2149,28 +2169,6 @@
       "kind": "audit",
       "summary": "the scalar slice omits the family masses and off-diagonal lock matrix; R-150 replaces it by the exact positive `A(p)=a(p)I+M` covariance before any theorem is registered",
       "tag": "AUDIT-2026-08-02-A13-R150-SCALAR-SLICE-AS-FULL-PRODUCTION-COVARIANCE"
-    },
-    {
-      "anchor": "audit-2026-08-02-a13-r150-coincident-cross-as-projected-cross",
-      "branch": "promote the same-point cancellation `K_i(x,x)=0` to a zero nonlocal or Fourier-coefficient cross synthesis",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "The R-150 sign is restricted to the local full-output identity. Any nonlocal or separate Fourier-output owner must retain the R-149 cross-derivative terms and be recombined before a sign is assigned.",
-        "evidence": "For one simultaneous antipodal pair at wavevector `p`, R-150 computes `K_i(x,y)=2p_i Gamma(p) sin(p.(x-y))/V` and `K_i^coef=p_i[[0,-Gamma(p)],[Gamma(p),0]]`. Both are generically nonzero. In the exact normalized-circle fixture `W=a cos x+b sin x` and `V=-a sin x+b cos x`, the unhalved constant and second-harmonic projected packets have expectations `-1/2` and `+1/2`, while their exhaustive sum is zero.",
-        "failure_mode": "Infer from the exact same-point identity `K_i(x,x)=0` that the two-point, nonlocal-output, or Fourier-coefficient field-current cross synthesis also vanishes."
-      },
-      "detail_title": "local cancellation is not operator cancellation",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "audit",
-      "summary": "the exact two-point kernel is `2p_i Gamma(p) sin(p.(x-y))/V` and the coefficient cross is a nonzero skew block; a normalized-circle projection fixture has expected packets `-1/2` and `+1/2`",
-      "tag": "AUDIT-2026-08-02-A13-R150-COINCIDENT-CROSS-AS-PROJECTED-CROSS"
     }
   ],
   "kind": "negative_records",

@@ -1,0 +1,38 @@
+{
+  "id": "T-055-STATE-003-CONTRACT-v1",
+  "date": "2026-12-14",
+  "base": "aa397d56aa22b441dd6b43285be4768733c1a331",
+  "task_id": "T-122",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "strategy/physical-candidates/TECT-EXCH-001-result-v1.json": "e932c9a837af12538109490358042f113447d4ed1efa838aebab2f6d7ff8c7cf",
+    "claims/A1-PRODUCTION-FUNCTIONAL-REALISATION/production_functional_manifest.json": "88da7764302b20b0dde6e10902e94b1e26ec3c5274759c7fa51ca6302868b565",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo002-growth-261213-v1.0.tex.txt": "6efa9ea9b4e3ba81c1b92ed5822b30a13aa68c5a5969f596f713fe8b24ea89b3",
+    "claims/C6-SPACETIME-SIGNATURE/notes/internal-exchange-261112-v1.0.tex.txt": "5dbdb69615cbe46b78dab1eb0db39da5346c997af5ecefad7286e284edae515f",
+    "strategy/physical-candidates/T-055-STATE-001-contract-v1.json": "50fcfc03046a0044798f5a528848c81b5460b652df0574a5fcb59a10b250d3c3",
+    "strategy/physical-candidates/T-055-STATE-001-result-v1.json": "39712300e0ef1e558211ea0baa6f70453be8d340fcef3863e8981ebb6c8baab2",
+    "claims/C6-SPACETIME-SIGNATURE/notes/spatial-state-261214-v1.0.tex.txt": "d478ddfca4690c1cdb4c834faa9adc14e6ec5398d00e00ecfa12ef83418bfdce",
+    "verification/scripts/geo002_growth.py": "0500cdff9fb8f512e106f851eb059f67816abbdb94b3fb3972d13e34025191be",
+    "verification/scripts/geo002_independent.py": "8f6e1faa154823a059ef2b89ac25d7df30e7d661920bef9a3c598f967a4fdcb4",
+    "strategy/physical-candidates/T-055-STATE-002-contract-v1.json": "40accf0fc3c9c1d633fc68fc87842fd7ba2e708d0786b7be12a7a222fe26cfc8",
+    "strategy/physical-candidates/T-055-STATE-002-result-v1.json": "ca96d3cb853c6e06a7582657b9a1177f0a68ccde317f392cb47f192ec1aaeacc",
+    "claims/C6-SPACETIME-SIGNATURE/notes/spatial-stability-261214-v1.0.tex.txt": "9ee6770234576ab838fba3af391952f1b619981df3596f7b0f25db83f1161a53",
+    "verification/scripts/spatial_stability.py": "6bdf3022557f23ef79910c86bfe7193f9ec399d322f3a0aa95706f6643399398"
+  },
+  "question": "Can a fixed finite band of native order modes supply a phase reference on every R-603 state and enable cutoff-uniform recovery? Distinguish using it for interference from merely listing low coefficients.",
+  "scope": "Unchanged R-593/R-603 levels, exact H/V=E_h and Q=11008/27, three-dimensional periodic side 16, original dimensionless P1 and EXCH-001 with both positive regularizers, all finite integers K>=1 and rectangular K/2K. Normalized Fourier coefficients (volume means), no projection of products. Same positions and time, weighted global phase only.",
+  "register": "Keep R-602. Reference bank: three components of Psi, |n|^2<=6, zero pad. For each coefficient a test spatial intensities |Psi_c + i^j a|^2 and |chi + i^j a^2|^2, j=0,1,2,3, separately for each c and scalar chi. Test the weaker input R-602 plus any fixed finite raw Fourier coefficient list of both fields separately. No assumed physical measurement.",
+  "norms": "R-603 full register max uniform norm. New errors max over spatial channels of volume-normalized L2 (also test uniform data); scalar samples absolute errors. Output R-603 volume-RMS product distance modulo (z,z^2). Seek a common modulus for same-cutoff pairs; address corrupt data, ties, missing anchors and exact energy.",
+  "tests": [
+    "Derive a collective bound from the actual energy or produce an obstruction. No density floor, assumed coherence, additional regularity, change of time, modified action or fitted reference.",
+    "Bounded analytic design after R-603, not blind prediction: test spectral cost vs the homogeneous trial, invariant interferometry and a separated reservoir sign with a band exclusion. Compare both data models. No automatic successor."
+  ],
+  "ideas": [
+    "IDEA-008",
+    "IDEA-009",
+    "IDEA-012"
+  ],
+  "non_claims": "Not a physical readout, compression, evolution estimate, continuum, Pre-A, vacuum, spacetime, QFT, gravity, T-054 closure or C6 promotion."
+}

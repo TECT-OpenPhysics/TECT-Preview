@@ -609,3 +609,13 @@ derivative norm while their squared orbit distance stays above 0.34.
 See [proof](notes/spatial-stability-261214-v1.0.tex.txt) and
 [certificate](../../strategy/physical-candidates/T-055-STATE-002-result-v1.json).
 No nonuniqueness of evolution, physical or mainline inference.
+
+### R-604 / T-055-STATE-003: finite reference versus finite data
+
+Charge and energy force a usable low-mode reference at all finite K.
+Spatial intensities against the reference bank recover both fields
+modulo weighted phase with a uniform noise bound. In contrast, even
+adding a fixed finite Fourier list to R-602 misses a reservoir sign.
+See [proof](notes/phase-reference-261214-v1.0.tex.txt) and
+[certificate](../../strategy/physical-candidates/T-055-STATE-003-result-v1.json).
+No detector, compression, evolution stability, C6 or T-054 closure.

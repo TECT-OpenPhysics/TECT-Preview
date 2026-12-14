@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 102
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 103
 
 ## In progress
 
@@ -363,4 +363,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-14_
 - **T-121** T-055-STATE-002: uniform recovery from the full R-602 spatial register  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - One fixed-norm inversion test on the exact EXCH joint levels. No artificial floor, extra regularity or physical promotion.
+  - _updated 2026-12-14_
+- **T-122** T-055-STATE-003: test a finite low-mode phase reference on the R-603 levels  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-604 / EXP-001884 / event 1165: uniform reconstruction with spatial interference only; fixed Fourier supplements fail. Auxiliary; no physical readout or automatic successor.
   - _updated 2026-12-14_

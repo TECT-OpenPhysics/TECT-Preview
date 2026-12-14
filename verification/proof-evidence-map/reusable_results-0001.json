@@ -2,6 +2,30 @@
   "data": [
     {
       "accepted_event_ids": [
+        "20261214-r-604-t-055-state-003-phase-reference-versus-fi"
+      ],
+      "anchor": "r-604",
+      "claim_ref_basis": {},
+      "claim_refs": [],
+      "co_recorded_negative_tags": [
+        "NG-2026-12-14-STATE003-FINITE-SAMPLES"
+      ],
+      "detail": {},
+      "detail_title": "A finite phase reference is not a finite list of readings",
+      "family_refs": [],
+      "id": "R-604",
+      "normalized_detail": {
+        "boundary": "",
+        "proof_anchor": "",
+        "publication_target": "",
+        "reuse": "",
+        "statement": ""
+      },
+      "summary": "A finite reference works with spatial interference, not as a fixed list of Fourier samples.",
+      "title": "T-055-STATE-003"
+    },
+    {
+      "accepted_event_ids": [
         "20261214-r-603-t-055-state-002-no-cutoff-uniform-inverse"
       ],
       "anchor": "r-603",
@@ -26,13 +50,15 @@
     },
     {
       "accepted_event_ids": [
-        "20261214-r-602-t-055-state-001-phase-information-and-fin"
+        "20261214-r-602-t-055-state-001-phase-information-and-fin",
+        "20261214-r-604-t-055-state-003-phase-reference-versus-fi"
       ],
       "anchor": "r-602",
       "claim_ref_basis": {},
       "claim_refs": [],
       "co_recorded_negative_tags": [
-        "NG-2026-12-14-STATE001-POINTWISE-CLOSURE"
+        "NG-2026-12-14-STATE001-POINTWISE-CLOSURE",
+        "NG-2026-12-14-STATE003-FINITE-SAMPLES"
       ],
       "detail": {},
       "detail_title": "Momentum completes the spatial register at finite cutoff",
@@ -2609,37 +2635,6 @@
       },
       "summary": "R-499 / EXP-001583 records a T0 claim-nonbearing finite-algebra audit of the Q3 mixed-derivative, supermodularity, periodic interpolation, and clipped-product steps. The verifier passes 306/306 exact-rational assertions; P-06 loop-topology, moment, pressure, phase, DLR and external-review gates remain open, and no PDF is issued.",
       "title": "EXP-001583 Q3LOCK FKG mixed-derivative and interpolation audit"
-    },
-    {
-      "accepted_event_ids": [
-        "20260905-q3lock-r-498-periodic-open-pressure-seam-and-mi"
-      ],
-      "anchor": "r-498",
-      "claim_ref_basis": {},
-      "claim_refs": [],
-      "co_recorded_negative_tags": [],
-      "detail": {
-        "classification_and_boundary": "R-498 is T0 and claim-nonbearing. It is a normalization and finite scaling audit, not an unconditional pressure result. It preserves the EXP-000780 -> EXP-000781 -> EXP-000782 authority chain and does not promote EXP-000782 or R-497. No strict cusp, positive zero mode, DLR multiplicity, extremality, purity, clustering, common dynamics, KMS state, ground-state phase, gap, continuum, physical-vacuum, cosmological, Sector-A, CP1, C6, Pre-A, or Yang--Mills conclusion follows. No manuscript, submission, upload, release, tag, or PDF is created; PDF work remains deferred until content review and final freeze.",
-        "corrective_precedence_exp_001589": "Section 4 of the hash-pinned audit note displays `48*c^2*L^2/(eta*g)` once. That display is false; use `288*c^2*L^2/(eta*g)`, as already stated below, in the original EXP-000780 authority and in the existing verifier. The exact counterexample and the assembled thermodynamic argument are recorded in `strategy/q3lock-thermodynamic-pressure-content-260905.md`, Sections 5--7, and `AUDIT-2026-09-05-Q3LOCK-SEAM-COEFFICIENT-TRANSCRIPTION`. This pointer does not alter the pinned historical note or promote R-498.",
-        "evidence": "The executable audit passes `64/64` assertions and writes a deterministic JSON artifact. It enumerates open, periodic and seam edge multisets for `L=2,4,6,8`, rejects the half-incidence constant-field mutation, checks the incidence-derived Young bound on deterministic and seeded-random fields, and verifies the decreasing `eta=L^(-1/2)` density diagnostic. Two clean runs have identical artifact bytes.",
-        "next": "Obtain independent acceptance of the shared form core, min--max trace comparison, multidimensional Fekete argument and convex equicontinuity, then re-run the complete EXP-000780--782 and R-497 lanes from a clean snapshot before considering any bounded claim or manuscript freeze.",
-        "source_pins": "| source | SHA-256 | |---|---| | EXP-000780 fixed-lattice certificate | `d3fe75aff3960df90f8b0567bd6d0114c54baba6642b1def90d62f6e52333628` | | independent audit note | `03e44ad940cf2fb123f6fd0edd9478b70bb5e64e5ad5b99f3c059f56cb0442c8` | | auxiliary verifier | `961a9b47a3a06b8657ba39f77443a273658109a97762c873c89fbc9b98dbe5e4` | | result artifact | `288e0e8ea37f66f11d99371b5012284fff4defabb3ccff25519f0d4d260dd1c4` |",
-        "statement": "R-498 / EXP-001580 registers a standalone T0, claim-nonbearing auxiliary result for the finite-volume pressure comparison in the exact fixed-spacing positive-lambda eight-component Q3LOCK model. The explicit positive-direction periodic edge multiset has `3L^2` scalar seam occurrences and `48L^2` endpoint occurrences over eight components. The declared difference form expands with periodic onsite coefficient `3c` (and with site-dependent open degree `(c/2)d_R(y)`), not `3c/2`. Incidence-based Young absorption gives `0 <= B_L <= eta Q_L + 288*c^2*L^2/(eta*g)`. With `eta=L^(-1/2)` this is an `O(L^(-1/2))` density comparison after division by `8L^3`. The audit also fixes the min--max trace-sandwich direction and the need for convex equicontinuity when the open trace is evaluated at `beta(1+eta)`.",
-        "status": "`T0`, `claim_bearing=false`, finite diagnostic only. The result does not certify the common form core, unbounded min--max comparison, multidimensional Fekete limit, or local-uniform pressure convergence; those remain independent mathematical review gates in R-497.",
-        "where_proven": "`strategy/q3lock-pressure-seam-minmax-independent-audit-260905.md`, `verification/scripts/q3lock_pressure_seam_minmax_audit.py`, and `claims/C6-SPACETIME-SIGNATURE/runs/2026-09-05-q3lock-pressure-seam-minmax-audit/result.json`."
-      },
-      "detail_title": "EXP-001580 Q3LOCK periodic/open pressure seam and min--max audit",
-      "family_refs": [],
-      "id": "R-498",
-      "normalized_detail": {
-        "boundary": "",
-        "proof_anchor": "",
-        "publication_target": "",
-        "reuse": "",
-        "statement": "R-498 / EXP-001580 registers a standalone T0, claim-nonbearing auxiliary result for the finite-volume pressure comparison in the exact fixed-spacing positive-lambda eight-component Q3LOCK model. The explicit positive-direction periodic edge multiset has `3L^2` scalar seam occurrences and `48L^2` endpoint occurrences over eight components. The declared difference form expands with periodic onsite coefficient `3c` (and with site-dependent open degree `(c/2)d_R(y)`), not `3c/2`. Incidence-based Young absorption gives `0 <= B_L <= eta Q_L + 288*c^2*L^2/(eta*g)`. With `eta=L^(-1/2)` this is an `O(L^(-1/2))` density comparison after division by `8L^3`. The audit also fixes the min--max trace-sandwich direction and the need for convex equicontinuity when the open trace is evaluated at `beta(1+eta)`."
-      },
-      "summary": "R-498 / EXP-001580 records a T0 claim-nonbearing finite edge/seam normalization and min--max scaling audit. Correct periodic onsite allocation is 3c (not 3c/2); the incidence Young bound gives 288 c^2 L^2/(eta g), and eta=L^(-1/2) yields an O(L^(-1/2)) density diagnostic. Conditional pressure/form-domain, Fekete and moving-beta steps remain open; deterministic evidence is 64/64 and no theorem or PDF is issued.",
-      "title": "EXP-001580 Q3LOCK periodic/open pressure seam and min--max audit"
     }
   ],
   "kind": "reusable_results",
