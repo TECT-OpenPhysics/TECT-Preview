@@ -1,0 +1,32 @@
+{
+  "id": "T-055-STATE-001-RESULT-v1",
+  "task_id": "T-120",
+  "date": "2026-12-14",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-602",
+  "negative_id": "NG-2026-12-14-STATE001-POINTWISE-CLOSURE",
+  "exploration_id": "EXP-001882",
+  "overall_verdict": "DISPROVED_POINTWISE_CLOSURE_PROVED_FINITE_SEPARATION_WITH_LOCAL_MOMENTUM",
+  "question": "Does the entire pointwise weighted-phase orbit, plus total canonical momentum, fix the next density change on the R-593 levels? If not, does the canonical momentum density separate full states modulo one global weighted phase and induce an exact flow?",
+  "scope": "Unchanged EXCH-001 and P1, each finite K>=1, exact rectangular K/2K projection, normalized averages on periodic side 16 in three dimensions, Q=11008/27 and H/V=E_h, original tau. All such preparations, not only one growing chart.",
+  "register": "All points: P=Psi Psi*, sigma=|chi|^2 and complex W=conj(chi) Psi Psi^T. Compare total momentum with the full pointwise vector pi=Im(Psi* grad Psi + conj(chi) grad chi)/2. Compare on the realizable image only.",
+  "statement": "At each fixed finite K>=1 there exist two exact shell-eight-free preparations with identical complete pointwise phase invariants and zero total momentum but opposite nonzero initial rates of half the centered density variance. Adding all three components of the canonical momentum density yields a continuous exact flow on the realizable image, equivalent to the full flow modulo global weighted U(1). Omitting any coordinate from this register fails.",
+  "method": "R-593 full Hessian at homogeneous excited energy, implicit restoration on the exact charge surface, conjugation and mixed real/imaginary axial perturbation. An open nonzero patch and uniqueness of trigonometric polynomials extend a single phase through all zeros.",
+  "boundary": "Not the exact R-600 initial field, not a change in peak count, not an impossibility for special ensembles, history, alternative encodings or statistical prediction. No uniform inverse, lower-dimensional closure or graph-core inference. This is a mathematical state comparison, not the production projection.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-001-contract-v1.json": "50fcfc03046a0044798f5a528848c81b5460b652df0574a5fcb59a10b250d3c3",
+    "claims/C6-SPACETIME-SIGNATURE/notes/spatial-state-261214-v1.0.tex.txt": "d478ddfca4690c1cdb4c834faa9adc14e6ec5398d00e00ecfa12ef83418bfdce",
+    "claims/C6-SPACETIME-SIGNATURE/notes/spatial-state-261214-v1.0.pdf": "c722516a2a1bc4a3ab4f133b384466d50c7fa6ae85c9fdb678d611036e182dc0",
+    "verification/scripts/spatial_state.py": "ce395945da225e08dabf1c7555f2025bd548f2f422a9cbd733742d11660c8c10",
+    "verification/lean/Tect/SpatialState.lean": "3e1f52b5a2617cfaea30849b6b270be30dea65b722bd1691a9f75103e97ab8c2",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-spatial-state.json": "9fce6d5d1233e911fbf1656b5a90a159d63661daaafeb4a4934e0a4472b27f07"
+  },
+  "verification": "Analytic; inherited R-578 flow and R-593 Hessian (37 growth checks rerun); 25 exact checks including direct constrained energy, normalization, wrong weights and translation controls. Separate analytic and hostile reviews; shared inputs. Six Lean algebra lemmas only. Five PDF pages reviewed. No external review or physical data.",
+  "reproduce": "python -B -X utf8 verification/scripts/spatial_state.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/spatial_state.py --lean-cache verification/lean/.lake/packages",
+  "expected": "SPATIAL-STATE: PASS",
+  "falsifier": "Failure of energy or charge matching, non-strict or identical rate signs, unequal pointwise orbit, or a distinct full orbit with the entire register unchanged.",
+  "next_action": "Only on separate approval, test stability of inversion on these same energy and charge levels with a common norm and no assumed density floor as K varies. A physical use requires independent phase-sensitive preparation and readout. T-054 retains its own R-192/R-471 intake.",
+  "non_claims": "No low-dimensional closure, local PDE, cutoff-uniform inversion, state selection, measurement, physical projection, source heat, Pre-A, spacetime, continuum, C6 or T-054 promotion. No automatic follow-up."
+}

@@ -1,0 +1,265 @@
+% Title: What a density picture misses in the EXCH flow
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-14; this version issued 2026-12-14
+% Status: R-602; T-055-STATE-001; finite state separation, no physical identification
+
+\section{Purpose and scope}
+
+A density pattern is a readout. Is it also a state from which one
+can evolve? We give the readout every pointwise internal and
+conversion observable without derivatives, not just a peak list.
+All comparisons are at the same spatial coordinates and instant;
+no time trace is supplied.
+
+\paragraph{Model.}
+Use EXCH-001 and the full P1 energy on the periodic three-torus
+of side 16, every fixed finite integer $K\ge1$, exact integration
+and rectangular Fourier projections at $K,2K$ for the three-component
+order field $\Psi$ and scalar reservoir $\chi$. Both floors stay
+positive. Set $\rho=\Psi^\dagger\Psi$, $\sigma=|\chi|^2$ and use
+volume averages $\langle\cdot\rangle$. With $e=1/16$,
+\[
+ H=F_{\rm P1}+\int(\sigma/2+\sigma^2/4-e\Re(\bar\chi\Psi^T\Psi)),
+ \qquad Q=V\langle\rho/2+\sigma\rangle=11008/27 .
+\]
+Fix $H/V=E_h$ from R-593. Use the original dimensionless Hamiltonian
+time $\tau$, with bracket $-2i$ per orthonormal complex coefficient.
+The only phase quotient here is the global symmetry of weights $1,2$.
+
+\paragraph{Result.}
+Define the spatial functions
+\[
+ B=(P,\sigma,W)=(\Psi\Psi^\dagger,\sigma,\bar\chi\Psi\Psi^T),
+ \qquad
+ \boldsymbol\pi=\tfrac12\Im(\Psi^\dagger\nabla\Psi+\bar\chi\nabla\chi).
+\]
+Even $B$ and the total momentum together allow opposite nonzero
+rates of $A=\langle(\rho-\langle\rho\rangle)^2\rangle/2$.
+With the entire momentum density, the register separates the
+global orbits and carries the exact continuous flow. Each Cartesian
+component matters if only a subset is kept. This is a change of
+state coordinates, not a claim of compression or a new force.
+
+\paragraph{Why this question.}
+R-592 finds uniform invariants at the true fixed-charge minima.
+R-593--595 distinguish excited growth from universal shape selection.
+R-596--598 allow topology changes and finite peak episodes.
+R-599--601 separate generated harmonics and a finite unseeded
+episode from a permanent structure. None of these tests establishes
+that a snapshot determines its own evolution. R-580--581 addressed
+much smaller integrated registers. The new comparison is retrospective,
+not an independent physical prediction.
+
+\newpage
+\section{An exact pair with matched charge and energy}
+
+Use the real lowest unit polarization $u$, homogeneous reservoir
+$r>0$, $s=43/216$, $p=s-2r^2>0$ and frequency $\mu$ of R-593,
+sections 2--3. Write $f(b)$ for the homogeneous energy density
+at reservoir $b$ and order amplitude $\sqrt{s-2b^2}$. In particular
+$f(r)=E_h$, $f'(r)=0$, $f''(r)>0$.
+For any coordinate $i$ put $w=\cos(2\pi x_i/16)$,
+$k=(2\pi/16)^2$ and $d=k(Yk+Z)<0$ by the P1 coefficients.
+Consider, for small $\delta>0$ and a small fixed $\eta>0$,
+\[
+ z_\pm=1+(\eta\pm i_{\rm c})\delta w,\quad q=|z_\pm|^2,\quad
+ \Psi_\pm=a u z_\pm,\quad \chi_\pm=b z_\pm^2,\qquad
+ a^2=\frac{s-2b^2\langle q^2\rangle}{\langle q\rangle}.
+\]
+Here $i_{\rm c}^2=-1$, $a>0$, $b=r+c\delta$.
+These are alternative preparations on the same levels, not
+the R-600 growing data. Only axial indices through one and two
+are used; neither field contains shell eight. The formula imposes
+$Q$ exactly. At each point the fields differ by the weighted
+phase $z_-/z_+$, so every derivative-free local invariant agrees.
+In particular $W=a^2 b q^2 uu^T$ is real. A spatially varying
+phase is not a symmetry of the full Hamiltonian.
+
+\paragraph{Energy restoration.}
+Conjugation preserves $H$: the imaginary Pauli moment and both
+its gradients (raw and centered) reverse together, so even the
+mixed Class-II product is unchanged. The dispersion is real and
+even. For the normal mode let $v=(\sqrt p\,u,2r)$ and let
+$X_1,Y_1$ denote the real and imaginary Hessian blocks of
+$H-\mu Q$ in the R-593 normalized pairing. Then
+\[
+ Y_1v=(d\sqrt p\,u,0),\qquad
+ B_\eta=pd+\eta^2 v^TX_1v<0
+\]
+for all sufficiently small $\eta>0$. Indeed $C_yu=0$,
+the term $4er\sqrt p$ cancels the cross term and
+$(1+r^2-2\mu)r=ep$. The real block is retained, not set to zero.
+Orthogonality to the homogeneous tangent, stationarity and
+$\langle w^2\rangle=1/2$ give
+\[
+ H/V-E_h=\delta^2\left(f''(r)c^2/2+B_\eta/4\right)+O_K(\delta^3).
+\]
+The left side divided by $\delta^2$ extends analytically near
+$\delta=0$ (positive floors, finite modes, positive radicand).
+At $c_*=\sqrt{-B_\eta/(2f''(r))}$ its $c$ derivative is
+$f''(r)c_*>0$. The implicit function theorem gives a common
+$c(\delta)$ with exact equality, not just a quadratic energy match.
+
+\newpage
+\section{Same picture, opposite contrast rates}
+
+The original orthogonal projections contain the complete linearized
+mode. In the rotating frame $\dot x=Y_1 y$ on that block; the
+homogeneous first-order change is real, hence contributes no real
+velocity. Rotation does not affect $\rho$. Therefore at zero
+\[
+ \rho_\pm-\langle\rho_\pm\rangle=2p\eta\delta w+O_K(\delta^2),
+ \qquad \dot\rho_\pm=\pm 2pd\delta w+O_K(\delta^2),
+ \qquad
+ \dot A_\pm=\pm 2\eta p^2d\delta^2+O_K(\delta^3).
+\]
+The last formula follows by averaging the product; the centered
+first factor kills the mean rate. Smoothness in the finite space
+controls the remainders. The two signs are strict for sufficiently
+small $\delta>0$ at each fixed $K$. Thus for these data there
+is a positive short-time interval with different contrast values
+at every common positive time, by differentiability. No claim
+about a change in peak count is needed.
+
+The bracket fixes the momentum convention: in an orthonormal
+Fourier basis $\int\pi_i$ is one half the sum of physical wave
+numbers in direction $i$ times squared moduli of all coefficients.
+It generates $-\partial_i$ on both fields. There is no extra
+charge weight here. Directly,
+\[
+ \boldsymbol\pi_\pm=\pm\delta(a^2/2+b^2 q)\nabla w .
+\]
+Both integrate to zero by periodicity (a function of $w$ times
+$\nabla w$). Only the chosen component distinguishes them.
+Repeating the construction on any axis excludes dropping that
+component while retaining the other two. This is not minimality
+among arbitrary encodings.
+
+\paragraph{Logical scope.}
+Equal $B$ as functions also gives equal spatial derivatives of
+$B$, identical peak data and identical real or complex integrated
+conversion. Even these data plus total momentum cannot prescribe
+the next density for every full preparation. A common Markov
+kernel would have to send the same input to two distinct point
+masses. Particular ensembles, a history-dependent law and
+statistical prediction with an error budget are different tests.
+If $\eta=0$ the two profiles are related by half translation;
+a labeled derivative alone would then miss this distinction.
+The nonzero common amplitude perturbation prevents this failure.
+
+\paragraph{What the extra input measures.}
+The phase gradient lost in the pointwise orbit is a spatial
+comparison. A nonzero difference in $\boldsymbol\pi$ need not
+mean reservoir conversion: the initial imaginary pair product
+here vanishes. We do not identify canonical momentum density
+with the charge flux of a fourth-order equation, nor with an
+instrument readout.
+
+\newpage
+\section{Sufficiency on the realizable image}
+
+Suppose two preparations give identical $B$ and
+$\boldsymbol\pi$. If $\Psi$ is not identically zero, choose a
+connected open ball on which one component $\Psi_m$ never
+vanishes. On this ball $\lambda=\Psi'_m/\Psi_m$ has modulus one.
+The $jm$ entries of $P$ give $\Psi'=\lambda\Psi$; the $mm$
+entry of $W$ gives $\chi'=\lambda^2\chi$ even if $\chi=0$.
+At a point with $\Psi=0$ the only reservoir orbit datum is
+$\sigma$. Thus $B$ indeed captures the entire pointwise orbit.
+The complex matrix matters to this argument: its trace alone
+can vanish for a nonzero order vector such as $(1,i,0)^T$.
+
+On the chosen ball the momentum product rule gives
+\[
+ 0=\boldsymbol\pi'-\boldsymbol\pi
+   =(\rho/2+\sigma)\Im(\bar\lambda\nabla\lambda).
+\]
+Since $\Re(\bar\lambda\nabla\lambda)=0$ and $\rho>0$ there,
+$\lambda$ is a single constant $\lambda_0$ on the ball. The
+differences $\Psi'-\lambda_0\Psi$ and
+$\chi'-\lambda_0^2\chi$ are trigonometric polynomials vanishing
+on an open box. Fixing two coordinates and multiplying by a
+monomial gives an ordinary polynomial with infinitely many
+zeros. Apply this in each coordinate in turn. The differences
+vanish everywhere, without a global argument function.
+
+If $\Psi\equiv0$ then also $\Psi'\equiv0$; take a ball where
+$\chi\ne0$ using $Q>0$. The same calculation for $\chi'/\chi$
+uses $\sigma/2>0$ as coefficient. Take one constant square
+root of the resulting phase after extending the equality.
+This covers even the pure reservoir on the larger charge shell.
+
+\paragraph{Induced dynamics.}
+Let $M$ be the joint level, $R=(B,\boldsymbol\pi)$, and
+$\Phi_\tau$ the complete R-578 flow. $M$ is compact, being a
+closed subset of the finite charge ellipsoid. Weighted global
+phase is symplectic, preserves $H$ and commutes with the
+projections. Thus $\Phi_\tau$ descends to $M/U(1)$.
+The induced map $\bar R$ is a continuous bijection from that
+compact quotient to the Hausdorff image $R(M)$ and has a
+continuous inverse. The required group is
+\[
+ S_\tau=\bar R\,\bar\Phi_\tau\,\bar R^{-1}.
+\]
+It is jointly continuous, with inverse $S_{-\tau}$. For tests
+$g$ whose pullback $g\circ R$ extends smoothly to the ambient
+field space, the uniform derivative at zero pulls back to
+$\{g\circ R,H\}$ on $M$ by compactness. This is independent
+of extension by tangency along actual orbits. Register
+polynomials separate points and contain constants, hence give
+dense real tests. No assertion of a graph core for a production
+generator follows.
+
+\newpage
+\section{Devil's-advocate review and verification}
+
+\paragraph{Could this be a choice of coordinates?}
+The two signs concern a translation-invariant contrast, not
+a label or the location of a maximum. Momentum density is
+one sufficient addition, not necessarily the unique one.
+The canonical convention is fixed by translations; changes
+by spatial divergences are not silently allowed.
+
+\paragraph{Was the energy adjusted approximately?}
+No. The derivative in the divided equation establishes an
+exact branch. The independent algebra check substitutes
+$A_0=a^2$ from the constraint into the local energy
+\[
+ (R_0+m)A_0 q/2+\lambda_4(A_0q)^2/4+\gamma(A_0q)^3/6+
+ b^2q^2/2+b^4q^4/4-eA_0bq^2 .
+\]
+Here $R_0,\lambda_4$ are the P1 mass and quartic coefficient.
+At fixed $b=r$, the coefficient of $\delta^2$ in $A_0$ is
+$-p l-2r^2(2l+2\eta^2)$ with $l=(1+\eta^2)/2$.
+The raw Pauli moments are proportional to $A_0q$; the
+centered gradient linearization multiplies their gradients by
+$\mathrm{floor}/(p+\mathrm{floor})$. Including these terms
+and dispersion reproduces section 2. This uses shared P1
+inputs, not an independent physical measurement.
+
+\paragraph{Does reconstruction survive limits?}
+Not inferred. Smooth disjoint bumps can be assigned independent
+constant phases without changing either register. This is a
+warning about the separation argument outside finite Fourier
+spaces, not a same-energy limit counterexample. No uniform
+noise tolerance, local reduced PDE, physical state or clock
+is supplied. The scalar nonvanishing setting of Khesin,
+Misiolek and Modin, \emph{Geometry of the Madelung transform},
+Theorem 2.4, arXiv:1807.07172, is a comparison, not an
+import. Six Lean checks cover algebra only. Independent
+external review is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-602 (C6-SPACETIME-SIGNATURE); T-055-STATE-001.
+Precise statement: sections 1-4.
+Scope: each finite K, R-593 levels.
+Dependencies: P1, EXCH-001, R-578, R-593.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8 verification/scripts/spatial_state.py
+Expected output: SPATIAL-STATE: PASS.
+Falsification gate: failed restoration, velocity sign or orbit separation.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no Pre-A, spacetime, QFT, gravity or limit result.
+Next required action: only revisit on new state or reconstruction evidence.
+\end{verbatim}

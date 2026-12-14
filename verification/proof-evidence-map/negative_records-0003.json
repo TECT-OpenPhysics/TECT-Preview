@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-08-02-a13-r149-real-covariance-double-halving",
+      "branch": "divide `diag(C,C)` by two after defining `C=(aI+M)^(-1)` as each real-coordinate covariance",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "The original denominator `160P(2rho+1)^4d_den(a)^2` is retained; the action's outer `1/2` remains separate. Future covariance audits must state whether the covariance matrix in use is `Sigma_C` (complex) or `C=A^(-1)` (per real coordinate) before realification. This correction changes no sign, phase verdict, T-050 status, or Sector-A status.",
+        "evidence": "A6 pins `E[Psi Psi*]=D_A6=2A^(-1)`; within R-149 this complex covariance is denoted `Sigma_C:=D_A6`, while each real and imaginary coordinate has covariance `A^(-1)`. A7 pins `Gamma_R=(1/2)realify(Sigma_C)`. With `C=A^(-1)`, these identities give exactly `Gamma_R=diag(C,C)`. The proposed additional factor `1/2` repeats the A7 conversion. The primary and independent symbolic tensors both scale quadratically in `Gamma`, exposing the spurious factor four.",
+        "failure_mode": "After defining `C(a)=(aI+M)^(-1)` as the covariance of each real and imaginary coordinate, replace the six-real covariance `diag(C,C)` by `(1/2)diag(C,C)` and divide the R-149 tensor by four."
+      },
+      "detail_title": "do not apply the complex-to-real factor twice",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "audit",
+      "summary": "writing the A6 complex covariance locally as `Sigma_C:=D_A6=2C`, A7 gives `Gamma_R=(1/2)realify(Sigma_C)=diag(C,C)`; a second halving spuriously divides the tensor by four and was rejected before registration",
+      "tag": "AUDIT-2026-08-02-A13-R149-REAL-COVARIANCE-DOUBLE-HALVING"
+    },
+    {
       "anchor": "audit-2026-08-02-a13-r147-r063-forest-bracket-conflation",
       "branch": "identify the signed adapted R-063 partial-Wick forest with a positive Doob bracket or compare the current-root trace pointwise with a strict-past bracket",
       "claim_ref_basis": {
@@ -2236,28 +2258,6 @@
       "kind": "no_go",
       "summary": "two opposite subvisits of one source-block traverse, sharing the same fixed target heat and root derivative, cancel exactly when grouped signed but each has a nonzero far harmonic with squared size `cA^2`; the mixed payload is only `O(A)`. Only this per-subvisit architecture is retired: distinct temporal roots/heats, a once-only pure-`X` payment, the complete signed form, and the regular one-shot class remain open or intact",
       "tag": "NG-2026-07-27-A13-NONNEGATIVE-PER-SUBVISIT-CARTAN-ATOMIZATION"
-    },
-    {
-      "anchor": "ng-2026-07-27-a13-low-hermite-stein-derivative-closure",
-      "branch": "close the same-root Wick and conditional-mean debts by low-Hermite projection followed by Gaussian integration by parts and the accepted Doob square",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "Low-Hermite compression is a reusable exact reduction, but the current unweighted Stein/Doob route has no positive root/shell gain. Revisit after a production-specific weighted estimate for `Pi_0,Pi_1,Pi_2` or a direct signed cancellation avoiding adapted-control differentiation. This does not refute either route with a new gain or the complete `H_N` form.",
-        "evidence": "R-096 proves exactly that a raw quadratic Wick contraction sees only coefficient Hermite ranks zero, one, and two. In the centered root the raw term sees rank two, while the coefficient mean `q` and transformed mean `r` see rank one of different coefficients. For an adapted coefficient `C(xi,A(xi))`, Stein differentiation produces `C_A A'` at first order and `2 C_(xi A)A' + C_(AA)(A')^2 + C_A A''` at second order. Exact polynomial fixtures make every selector term nonzero. The bounded family `h_L=-tanh(L xi)` has optimized bracket tending to `-1/pi` while `E|h_L'|^2` grows like `4L/(3 sqrt(2pi))`. Independently, `sqrt(2)cos(Nx) H_2(g)` has the same rank-two pairing for every `N`, so the projection creates no spatial decay. Both R-096 executables reproduce these facts without importing each other.",
-        "failure_mode": "Project the same-root coefficient to its low Hermite chaoses, use Gaussian integration by parts, and pay the resulting derivatives from the already accepted Doob square."
-      },
-      "detail_title": "Hermite orthogonality is not a spatial or adapted-derivative gain",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "raw Wick sees only coordinate ranks zero through two, but Stein differentiation of an adapted coefficient produces selector derivatives `A'`, `A''`, and mixed terms; the bounded `-tanh(L xi)` fixture retains a nonzero limiting negative bracket while derivative energy grows linearly, and Hermite projection leaves an arbitrary spatial carrier unchanged",
-      "tag": "NG-2026-07-27-A13-LOW-HERMITE-STEIN-DERIVATIVE-CLOSURE"
     }
   ],
   "kind": "negative_records",

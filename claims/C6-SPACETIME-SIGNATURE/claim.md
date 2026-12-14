@@ -588,3 +588,14 @@ throughout [104,208]. The controlling saddle switches once;
 the pair loses maximality without splitting or returning
 through 224. See [proof](notes/geo010-survival-261214-v1.0.tex.txt)
 and [certificate](../../strategy/physical-candidates/T-055-GEO-010-result-v1.json). No C6 or mainline promotion.
+
+### R-602 / T-055-STATE-001: which spatial state evolves?
+
+At each finite K on the R-593 levels, even all pointwise internal
+and conversion data plus total momentum can have opposite initial
+density-contrast rates. The full local canonical momentum vector
+completes these data up to weighted global phase, including across
+nodes. See [proof](notes/spatial-state-261214-v1.0.tex.txt) and
+[certificate](../../strategy/physical-candidates/T-055-STATE-001-result-v1.json).
+This is full-state equivalence, not a measured projection, a reduced
+local law, uniform inversion, C6 or T-054 progress.

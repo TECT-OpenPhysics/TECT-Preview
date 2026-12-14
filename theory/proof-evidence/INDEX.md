@@ -8,9 +8,9 @@ Authorities: `theory/proof-evidence-map.md`, `verification/proof-evidence-map.js
 This page is the bounded starting point. The complete compatibility map remains
 available for issued verifiers and deep cross-record searches.
 
-**49 claims** · **426 results** · **413 negatives/audits** · **1881 proof explorations** · **1162 accepted events**
+**49 claims** · **427 results** · **414 negatives/audits** · **1882 proof explorations** · **1163 accepted events**
 
-Exploration verdicts: advanced: 1368 · failed: 269 · inconclusive: 177 · parked: 67
+Exploration verdicts: advanced: 1369 · failed: 269 · inconclusive: 177 · parked: 67
 
 ## Efficient lookup
 

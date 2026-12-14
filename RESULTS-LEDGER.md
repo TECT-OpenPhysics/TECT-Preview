@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-602](#r-602) | T-055-STATE-001 | Opposite contrast rates at identical local orbit data; momentum density completes the finite state. |
 | [R-601](#r-601) | T-055-GEO-010 | Two competing saddles and finite secondary-peak lifetime on the exact R-600 orbit. |
 | [R-600](#r-600) | T-055-GEO-009 | First extra pair on a verified no-input orbit at K=2; no same-data linear transition. |
 | [R-599](#r-599) | T-055-GEO-008 | Shell eight generated from zero; two primary maxima throughout small growth. |
@@ -21013,3 +21014,13 @@ No C6 T1 or mainline promotion.
 - This ledger does not duplicate the claim ledger (`CLAIMS.md`): a row here is
   a *reusable artefact extracted from* a claim, pointing back to its proof.
 \n
+
+### R-602 -- Momentum completes the spatial register at finite cutoff
+
+At each fixed K on the R-593 levels the same pointwise weighted
+phase orbits and zero total momentum allow opposite contrast
+rates. Adding the full local canonical momentum vector determines
+the global orbit and its induced flow. See [proof](claims/C6-SPACETIME-SIGNATURE/notes/spatial-state-261214-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-STATE-001-result-v1.json) and
+[obstruction](negative-results/registry.md#ng-2026-12-14-state001-pointwise-closure).
+No uniform inverse, physical projection or T-054 promotion.

@@ -5,12 +5,13 @@
 
 Authorities: `negative-results/registry.md`.
 
-**413 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 337 · retraction: 5
+**414 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 338 · retraction: 5
 
 Latest 25 records:
 
 | ID | Type | Tested route |
 |---|---|---|
+| [`NG-2026-12-14-STATE001-POINTWISE-CLOSURE`](registry.md#ng-2026-12-14-state001-pointwise-closure) | no_go | T-055-STATE-001 |
 | [`NG-2026-12-14-GEO010-PERMANENT-GROWTH`](registry.md#ng-2026-12-14-geo010-permanent-growth) | no_go | T-055-GEO-010 |
 | [`NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY`](registry.md#ng-2026-12-14-geo009-linear-sufficiency) | no_go | T-055-GEO-009 |
 | [`NG-2026-12-13-GEO008-SEED-EQUIVALENCE`](registry.md#ng-2026-12-13-geo008-seed-equivalence) | no_go | T-055-GEO-008 matched control |
@@ -35,7 +36,6 @@ Latest 25 records:
 | [`NG-2026-10-14-PAH-TIME002-DECLARED-CLOCK-FREEZING`](registry.md#ng-2026-10-14-pah-time002-declared-clock-freezing) | no_go | use declared local clocks alone to restore W motion |
 | [`NG-2026-09-14-PAH-V2-SG001-FIXED-TIME`](registry.md#ng-2026-09-14-pah-v2-sg001-fixed-time) | no_go | original-time semigroup convergence for the unchanged R-573 fixed character |
 | [`NG-2026-09-13-PAH-V2-GD002-GIBBS-L2`](registry.md#ng-2026-09-13-pah-v2-gd002-gibbs-l2) | no_go | full-cylinder original fine-Gibbs generator Cauchy under the adopted PAH-v2 comparison |
-| [`NG-2026-09-12-PAH-V2-GD001-SUP-CAUCHY`](registry.md#ng-2026-09-12-pah-v2-gd001-sup-cauchy) | no_go | full-cylinder sup generator Cauchy under the adopted PAH-v2 comparison |
 
 Search without loading the full registry:
 

@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-14-STATE001-POINTWISE-CLOSURE](#ng-2026-12-14-state001-pointwise-closure) | T-055-STATE-001 | Pointwise orbit data and total momentum do not fix the next density change. |
 | [NG-2026-12-14-GEO010-PERMANENT-GROWTH](#ng-2026-12-14-geo010-permanent-growth) | T-055-GEO-010 | Neither monotone prominence nor permanent survival holds on the R-600 orbit. |
 | [NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY](#ng-2026-12-14-geo009-linear-sufficiency) | T-055-GEO-009 | Same-data linear propagation with the exact density square cannot reproduce this first peak pair. |
 | [NG-2026-12-13-GEO008-SEED-EQUIVALENCE](#ng-2026-12-13-geo008-seed-equivalence) | T-055-GEO-008 matched control | Nonlinear generation and matching the initial benchmark do not imply secondary peaks. |
@@ -11476,3 +11477,21 @@ from diagonal to axial and collapses at loss between
 permanence are false even for this one no-input witness.
 Neither survival on other preparations nor a later return
 beyond 224 is ruled out.
+
+### NG-2026-12-14-STATE001-POINTWISE-CLOSURE -- A spatial picture need not define its dynamics
+
+**Branch / claim.** T-055-STATE-001, C6-SPACETIME-SIGNATURE.
+One exact rule for all preparations using every derivative-free
+pointwise invariant plus the total canonical momentum.
+
+**Failure mode.** A conjugate pair of mixed axial perturbations
+on the exact R-593 charge and energy levels agrees on this whole
+register but has opposite strict rates of half the centered
+density variance. The rates are insensitive to translations.
+
+**Evidence.** [R-602](../claims/C6-SPACETIME-SIGNATURE/notes/spatial-state-261214-v1.0.tex.txt) sections 2-4,
+[contract](../strategy/physical-candidates/T-055-STATE-001-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-spatial-state.json).
+
+**Consequence.** This excludes a universal autonomous law on
+the stated data, not laws with extra phase-gradient information,
+memory or restricted preparation. No physical no-go.

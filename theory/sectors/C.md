@@ -96,6 +96,7 @@ Tier profile: T6x4 T5x1 T1x1
 | NG-2026-12-13-GEO008-SEED-EQUIVALENCE | Matching the old initial size does not reproduce the peak… | At fixed K and sufficiently small initial RMS |
 | NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY | Inherited density square alone is insufficient | Propagate the identical full initial fields |
 | NG-2026-12-14-GEO010-PERMANENT-GROWTH | A finite episode is not permanent growth | The all-path prominence in radial units |
+| NG-2026-12-14-STATE001-POINTWISE-CLOSURE | A spatial picture need not define its dynamics | A conjugate pair of mixed axial perturbations |
 
 ---
 

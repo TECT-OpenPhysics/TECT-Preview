@@ -683,3 +683,17 @@ attaining pass or the duration in Hamiltonian time. Use the
 R-597 definition and prove the exit inequality, optimizer
 switch and actual loss directly. No matching native lifetime
 certificate in the bounded legacy search. No priority claim.
+
+### 2026-12-14 -- T-055-STATE-001 / R-602: phase and momentum
+
+[Khesin, Misiolek and Modin, Theorem 2.4](https://arxiv.org/pdf/1807.07172#page=5)
+is a comparison, DOES-NOT-APPLY directly: compact connected base
+satisfied, scalar nowhere-zero projective wave function not the
+allowed weighted vector pair with nodes. No symplectic identification
+or global phase chart imported. The finite Fourier separation proof
+uses one nonzero patch and polynomial uniqueness. R-578 supplies
+the global finite flow and R-593 sections 2-3 the same stationary
+point, floors and full Hessian; the energy expansion is checked
+separately by direct substitution. The hostile tests cover weights,
+normalization, translation and zeros. No uniform inverse, physical
+state, legacy import or novelty priority.

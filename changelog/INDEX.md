@@ -5,7 +5,7 @@ Compact generated reader surface. The append-only authority is
 record 568 / commit `4db22f4e` and no longer grows.
 Post-cutover full bodies live exactly once in bounded pages under `pages/`.
 
-**1162 accepted events** · latest 25 shown below · machine locator: `index.json`
+**1163 accepted events** · latest 25 shown below · machine locator: `index.json`
 
 Search the complete authority without loading every page:
 
@@ -17,6 +17,7 @@ python verification/scripts/changelog.py search --text <phrase>
 
 | Date | Event | Claims | Full entry |
 |---|---|---|---|
+| 2026-12-14 | `20261214-r-602-t-055-state-001-phase-information-and-fin` — [R-602 / T-055-STATE-001: phase information and finite state separation] - 2026-12-14 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261214-r-602-t-055-state-001-phase-information-and-fin) |
 | 2026-12-14 | `20261214-research-continuity-review-the-first-unmet-evid` — [Research continuity: review the first unmet evidence prerequisite] - 2026-12-14 | — | [bounded page](pages/001119-001168.md#20261214-research-continuity-review-the-first-unmet-evid) |
 | 2026-12-14 | `20261214-r-601-t-055-geo-010-finite-lifetime-and-competi` — [R-601 / T-055-GEO-010: finite lifetime and competing escape saddles] - 2026-12-14 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261214-r-601-t-055-geo-010-finite-lifetime-and-competi) |
 | 2026-12-14 | `20261214-r-600-t-055-geo-009-first-extra-pair-without-a` — [R-600 / T-055-GEO-009: first extra pair without a seed] - 2026-12-14 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261214-r-600-t-055-geo-009-first-extra-pair-without-a) |
@@ -41,7 +42,6 @@ python verification/scripts/changelog.py search --text <phrase>
 | 2026-12-03 | `20261203-exch-013-finite-time-control-of-the-class-ii-co` — [EXCH-013: finite-time control of the Class-II correction pair] - 2026-12-03 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261203-exch-013-finite-time-control-of-the-class-ii-co) |
 | 2026-11-24 | `20261124-exch-012-combined-class-ii-correction-fails-the` — [EXCH-012: combined Class-II correction fails the instantaneous bound] - 2026-11-24 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261124-exch-012-combined-class-ii-correction-fails-the) |
 | 2026-11-21 | `20261121-exch-011-class-ii-uniqueness-estimate-audit-202` — [EXCH-011: Class-II uniqueness estimate audit] - 2026-11-21 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261121-exch-011-class-ii-uniqueness-estimate-audit-202) |
-| 2026-11-21 | `20261121-r-585-original-class-ii-variation-in-the-exch-w` — [R-585: original Class-II variation in the EXCH weak limit] - 2026-11-21 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261121-r-585-original-class-ii-variation-in-the-exch-w) |
 
 ## Post-cutover pages
 
@@ -49,7 +49,7 @@ Each full event body after the cutover occurs in exactly one page.
 
 | Ordinals | Events | Page |
 |---|---:|---|
-| 1119–1162 | 44 | [001119-001168.md](pages/001119-001168.md) |
+| 1119–1163 | 45 | [001119-001168.md](pages/001119-001168.md) |
 | 1069–1118 | 50 | [001069-001118.md](pages/001069-001118.md) |
 | 1019–1068 | 50 | [001019-001068.md](pages/001019-001068.md) |
 | 969–1018 | 50 | [000969-001018.md](pages/000969-001018.md) |

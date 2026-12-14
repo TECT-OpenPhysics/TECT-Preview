@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 100
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 101
 
 ## In progress
 
@@ -357,4 +357,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-14_
 - **T-119** T-055-GEO-010: verified prominence and survival on the R-600 orbit  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - Continue the same restored fields and original time. Distinguish persistence in a certified window from permanent stability or repeated losses.
+  - _updated 2026-12-14_
+- **T-120** T-055-STATE-001: does spatial invariant information determine the next density change?  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - One exact finite EXCH state test at R-593 levels. No change to dynamics, no physical or T-054 promotion.
   - _updated 2026-12-14_

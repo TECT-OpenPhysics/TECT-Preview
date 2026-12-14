@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-14-state001-pointwise-closure",
+      "branch": "T-055-STATE-001",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-001, C6-SPACETIME-SIGNATURE. One exact rule for all preparations using every derivative-free pointwise invariant plus the total canonical momentum.",
+        "consequence": "This excludes a universal autonomous law on the stated data, not laws with extra phase-gradient information, memory or restricted preparation. No physical no-go.",
+        "evidence": "[R-602](../claims/C6-SPACETIME-SIGNATURE/notes/spatial-state-261214-v1.0.tex.txt) sections 2-4, [contract](../strategy/physical-candidates/T-055-STATE-001-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-spatial-state.json).",
+        "failure_mode": "A conjugate pair of mixed axial perturbations on the exact R-593 charge and energy levels agrees on this whole register but has opposite strict rates of half the centered density variance. The rates are insensitive to translations."
+      },
+      "detail_title": "A spatial picture need not define its dynamics",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Pointwise orbit data and total momentum do not fix the next density change.",
+      "tag": "NG-2026-12-14-STATE001-POINTWISE-CLOSURE"
+    },
+    {
       "anchor": "ng-2026-12-14-geo010-permanent-growth",
       "branch": "T-055-GEO-010",
       "claim_ref_basis": {
@@ -2002,26 +2023,6 @@
       "kind": "no_go",
       "summary": "the kick sends `W_a(x)` to `W_a(x)exp(-ic delta a q_y/hbar)`; choosing `a=pi hbar/(c|delta|b)` leaves an order-one commutator with a fixed normalized `W_b(y)` test for every nonzero step. Retain a Weyl-frequency or analytic-rung hierarchy and prove its quartic onsite orbit closure",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-SINGLE-RUNG-ENERGY-CONSTRAINED-SITEWISE-INFLUENCE-RECURRENCE"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-sharp-time-os-gram-only-real-time-functoriality",
-      "branch": "infer common real-time or analytic-word intertwining from domination or equality of the sharp-time OS Gram form alone",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-r-167-v1-4-closes-the-fixed-beta-canonical-os-m"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "The fixed-beta canonical mixture theorem must use the full common positive-time cylinder module, its product/star structure and the common time-shift action. With those data the canonical cyclic-subspace intertwiner is valid and both phases become normal KMS states of the mixture group. This negative does not reject that theorem, phasewise OS reconstruction or common dynamics obtained from a stronger Hamiltonian identification.",
-        "evidence": "At `beta=hbar=1` on `C^2`, take `H_0=0` and `H_1=-(log 2)sigma_x`. The Gibbs densities are `rho_0=I/2` and `rho_1=(I+(3/5)sigma_x)/2`. Every diagonal `f=diag(a,b)` has the same sharp-time square expectation `(abs(a)^2+abs(b)^2)/2` in both systems. At `t=pi/(4 log 2)`, however, the two images of `sigma_z` are `sigma_z` and `plus-or-minus sigma_y`, at norm distance `sqrt(2)`. Their beta/2 Euclidean two-point functions are respectively `1` and `1/cosh(log 2)=4/5`.",
-        "failure_mode": "Infer real-time or full analytic-word intertwining between two periodic OS reconstructions solely from domination, or even equality, of their sharp-time Gram forms and agreement of their sharp-time multipliers."
-      },
-      "detail_title": "one reflection plane does not determine the real-time word system",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "two finite Gibbs systems have the same diagonal sharp-time Gram and multiplier action but distinct real-time rotations and midpoint Euclidean two-point functions `1` and `4/5`. Retain the full common positive-time cylinder module and translation action used by the canonical fixed-beta mixture theorem",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-SHARP-TIME-OS-GRAM-ONLY-REAL-TIME-FUNCTORIALITY"
     }
   ],
   "kind": "negative_records",
