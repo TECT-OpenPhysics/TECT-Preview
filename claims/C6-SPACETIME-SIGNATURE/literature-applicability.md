@@ -831,3 +831,31 @@ response minor, relative error estimate and fixed-grid transfer.
 Internal independent and hostile review tested these steps,
 including the unscaled norm, physical derivative factor and order
 of choices. No physical instrument or novelty claim.
+
+### 2026-12-15 -- T-055-STATE-010 / R-611: finite accuracy without momentum
+
+Target: a cutoff-independent number of equal-time collective responses
+for the entire low P, sigma and W history in the uniform absolute norm.
+R-578, R-585 section 2 and R-610 sections 1-3 apply to the real gradient,
+positive floors, boxes, level, native time and plane-wave energy repair
+(SATISFIED). R-585 common-data compactness is NOT an input. R-610's
+current lower bound DOES NOT APPLY to the reduced output. Bounded search
+for Koopman, analytic vectors, Gevrey, equicontinuity and observable
+closure under C6 notes, physical candidates and archive/legacy supplied
+no such fixed-width theorem. The Q3LOCK hit is a different model.
+
+APPLIES: [Veretennikov and Veretennikova, Theorem 4, cube](https://arxiv.org/pdf/1507.05235v2#page=7).
+Finite real dimension at each K, smooth global functions, affine box and
+finite derivative order are SATISFIED. Only simultaneous polynomial
+approximation through that order is used, not a rate uniform in dimension.
+The note independently derives it by binomial differences.
+DOES NOT APPLY: [Korda and Mezic, section 6, Theorem 5](https://arxiv.org/pdf/1703.04680v4#page=13).
+Finite-horizon L2 prediction as the approximation space grows does not
+provide a worst-case fixed scalar count across K. No sampled dictionary,
+invariant probability measure or convergence conclusion imported.
+
+Residual proof: hard-mask time modulus, static response selection,
+precision bound and exact one-point counterexample. Check projection
+sign and derivative factors, fixed-K smoothness versus uniform bounds,
+and the order of width, precision and cutoff. Internal review only.
+The information result is not an apparatus or novelty claim.

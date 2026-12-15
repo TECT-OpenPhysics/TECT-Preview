@@ -104,6 +104,7 @@ Tier profile: T6x4 T5x1 T1x1
 | NG-2026-12-15-STATE007-CUBIC-CLOSURE | The augmented initial record is insufficient | The two phase choices have the same initial |
 | NG-2026-12-15-STATE008-FIXED-WIDTH | No fixed continuous state for exact low prediction | Independent transverse phases give arbitrarily |
 | NG-2026-12-15-STATE009-EDGE-CURRENT | Fixed absolute accuracy | Two balanced reservoir carriers start with |
+| NG-2026-12-15-STATE010-LOCAL-BAND | Local records miss clipping | Two placements of the same reservoir pattern have |
 
 ---
 

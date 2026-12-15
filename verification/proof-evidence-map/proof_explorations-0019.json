@@ -5982,6 +5982,58 @@
       "task_id": "T-128",
       "title": "T-055-STATE-009: absolute tolerance and the hard-edge current",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "Collective kernels, degree, selection cost and microscopic access can grow with K. No implementation of the exhaustive certificate search or error bound for noisy raw fields. The local negative does not exclude edge measurements or address M=0. No exact closure, fixed sensor complexity, fixed moment degree, microscopic noise stability, autonomous reduced dynamics, physical detector, continuum, Pre-A, QFT, gravity or T-054 promotion. No automatic successor.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "The time modulus does not by itself yield initial data. Static generator tests and bounded rounding yield finite prediction from collective channels; an equal-energy pair rejects one-point low data alone. Auxiliary only.",
+      "evidence_refs": [
+        "strategy/physical-candidates/T-055-STATE-010-result-v1.json#statement",
+        "strategy/physical-candidates/T-055-STATE-010-contract-v1.json#test",
+        "claims/C6-SPACETIME-SIGNATURE/notes/bounded-band-261215-v1.0.tex.txt#Prediction-with-a-finite-precision-budget",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-bounded-band.json#checks",
+        "verification/lean/Tect/BoundedBand.lean#total_budget",
+        "strategy/research-idea-bank-v1.json#IDEA-008"
+      ],
+      "finding": "For every fixed M>=0, finite positive T and absolute epsilon>0, at most 38(2M+1)^3 n real equal-time polynomial correlations, n independent of K, with cutoff-independent final precision, suffice for the whole P,sigma,W band. For M>=1 even all derivative-free position-independent one-point functions of the fields after low projection can fail at small fixed positive tolerance.",
+      "formal_refs": {
+        "events": [
+          "20261215-r-611-t-055-state-010-bounded-band-2026-12-15"
+        ],
+        "negatives": [
+          "NG-2026-12-15-STATE010-LOCAL-BAND"
+        ],
+        "results": [
+          "R-611"
+        ]
+      },
+      "gate_ids": [
+        "C6-BCC-PREMISE-BLOCKED"
+      ],
+      "id": "EXP-001891",
+      "method": [
+        "Energy and exact shifted slices give a uniform time modulus. Static generator inequalities select charge-neutral, momentum-matched polynomial responses; n centered averages prove feasibility only. Taylor propagation and quantization have a uniform error budget. An exact edge versus interior pair defeats one-point input, with a true-flow remainder.",
+        "Analytic proof; 35 exact checks of charge, paired convolution, slices, scaling and synthetic controls. R-610 replay; five partial Lean lemmas for variance, scale, error and local gap algebra. Independent internal hostile review, ten rendered pages. Corrected m=3 synthetic test oracle by direct rational calculation. No full formalization or external review.",
+        "Use IDEA-008 conversion and IDEA-012 spatial contrast for bounded low outputs, not R-610 momentum. Test finite absolute accuracy via equal-time responses against all derivative-free local low readings. Defer IDEA-009 without a physical defect map. Revisit with a bounded-complexity sensor contract only."
+      ],
+      "next_action": "Only on a separate mandate, test whether a bounded correlation order independent of K suffices while allowing physically specified Fourier kernels and fixed readout precision.",
+      "provenance": "contemporaneous",
+      "question": "Can a cutoff-independent number of physically defined equal-time scalars predict the whole spatial band of P, sigma and W uniformly to fixed accuracy?",
+      "recorded_at": "2026-12-15T16:23:54Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001890",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-15",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-129",
+      "title": "T-055-STATE-010: collective versus one-point prediction",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",

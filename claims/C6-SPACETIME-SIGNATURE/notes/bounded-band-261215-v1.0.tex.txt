@@ -1,0 +1,416 @@
+% Title: Predicting the bounded EXCH band from instantaneous responses
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-15; this version issued 2026-12-15
+% Status: R-611; T-055-STATE-010; finite accuracy, not exact closure
+
+\section{Purpose and scope}
+
+\paragraph{Question.}
+At fixed accuracy can a fixed number of initial scalar readings
+predict the low densities and conversion, without using the
+momentum derivative of R-610? The answer depends on what can be
+read at the initial instant. Here is a sufficient class and an
+insufficient one.
+
+Keep the P1 reference and EXCH-001, $u=\Psi\in\mathbb C^3$,
+$b=\chi\in\mathbb C$, positive floors, periodic side 16 in three
+dimensions, normalized average and exact boxes $K, q=2K$, integer
+$K\ge2$. Keep the entire R-610 joint level
+\[
+ Q=4096\langle |u|^2/2+|b|^2\rangle=11008/27,\qquad H/4096=E_h
+\]
+with homogeneous minimum $E_h$ at this charge. Use original
+dimensionless Hamiltonian time. For fixed integer $M\ge0$ take
+the components of
+\[
+ \Pi_M(P,\sigma,W)=\Pi_M(uu^\dagger, |b|^2,\bar b uu^T).
+\]
+Products precede projection. Use maximum absolute error per
+complex Fourier coefficient over $0\le t\le T$, $0<T<\infty$.
+
+\paragraph{Result.}
+For each $\epsilon>0$ one can use at most
+$38(2M+1)^3 n$ real initial readings for some $n=n(M,T,\epsilon)$
+independent of $K$. Even precision per reading can be fixed before
+$K$. These are equal-time multipoint correlations with a specified
+charge and spatial character, chosen by static tests on the
+Hamiltonian generator. Their kernels, degrees, and costs may grow
+with $K$. No past or future value, trajectory integral, trained
+dictionary or encoded state identifier is an input.
+
+In contrast, for $M\ge1$ even the whole low band of all
+position-independent functions of the fields at one point
+(without derivatives) need not suffice at small fixed tolerance.
+A global correlation is not interchangeable with a local sensor.
+
+\newpage
+\section{Uniform time control from the original equations}
+
+Use the invariant compact set $\mathcal B_K$ given by $Q/4096\le1$
+and $H/4096\le1$. It contains our level: the constant test $u=0$,
+$|b|^2=43/432$ has energy density $|b|^2/2+|b|^4/4<1$.
+Finite smooth flows are complete by charge conservation (R-578).
+For $e=1/16$ the real gradient convention gives
+\[
+ i u_t=\Pi_K(R_{\rm P1}(u)-2e b\bar u),\qquad
+ i b_t=\Pi_q F,\quad F=(1+|b|^2)b-e u^Tu .
+\]
+Constants below are independent of $K$ and the preparation. Indeed
+\[
+ H/4096\ge c(\|\Delta u\|_2^2+\|u\|_6^6+\|b\|_4^4)-C.
+\]
+The fourth-order term has coefficient $1/2$, the sextic
+$1.62/6$, the reservoir quartic $1/4$. Absorb negative gradient
+by $k^2\le\eta k^4+1/(4\eta)$ in physical frequencies, exchange by
+$e|b||u|^2\le |b|^2/4+e^2|u|^4$, and lower powers by part of
+the sextic and a constant. The Class-II quadratic form is
+nonnegative by R-585 section 2 and R-610 section 7. Thus
+\[
+ \|u\|_{H^2}+\|u\|_\infty+\|b\|_4+
+ \|u_t\|_{H^{-2}}+\|F\|_{4/3}\le C.
+\]
+For the time bound test the fourth-order term by integrating twice.
+The Class-II flux $B(u)\nabla u$ is bounded in $L^2$ and its
+coefficient variation in $L^1$ since $B,DB$ are bounded on the
+amplitude ball. Pair with $H^2\subset L^\infty$. The other
+terms use the displayed powers. Fourier masks contract $H^s$.
+In particular for $\ell=|t-s|\le1$,
+\[
+ \|u(t)-u(s)\|_2\le C\sqrt\ell
+\]
+by duality with its bounded $H^2$ difference. No common initial
+field, reservoir derivatives or higher solution norms enter.
+All constants can be enlarged to rational bounds: the embedding
+uses Cauchy--Schwarz and the convergent sum of inverse squared
+Sobolev weights (bound the shell of radius $j$ by $O(j^{-2})$).
+
+\newpage
+\section{Why the box is harmless for this time modulus}
+
+Write $E_k(x)=\exp(2\pi i k\cdot x/16)$, $|k|_\infty\le M$.
+Each $P$ coefficient has bounded derivative by testing $u_t$
+against a modulated component of $u$, bounded in $H^2$ at fixed $M$.
+
+For $\sigma$ move $\Pi_q$ onto $E_{\pm k}b$. In each coordinate
+this product lies in a translated box. Truncation deletes at most
+$|k_j|$ slices along axis $j$. One such slice contracts $L^4$ by
+averaging the demodulated function along the axis, then remodulating.
+By successive subtraction along the three axes,
+\[
+ \|\Pi_q(E_{\pm k}b)\|_4
+ \le\prod_{j=1}^3(1+|k_j|)\|b\|_4 .
+\]
+Both product-rule terms thus cost at most a constant times
+$\|F\|_{4/3}\|b\|_4$. No $L^\infty$ mask bound is used.
+
+For $W$ freeze $b(s)$ while changing $u_i u_j$. The resulting
+coefficient difference costs at most
+$2\|b(s)\|_2\sup\|u\|_\infty\|u(t)-u(s)\|_2$.
+Pair the remaining increment of $b$ with the frozen modulated
+product at $t$. This test is uniformly bounded in $H^2$ even
+after projection ($H^2$ is an algebra in three dimensions).
+Integrating the reservoir equation costs $C_M\ell$.
+For the algebra estimate, assign the Fourier weight
+$1+|k|^2$ in a convolution to the two factors in turn and use
+the unweighted $\ell^1$ bound from the same embedding.
+
+Consequently there exist $B,C_M\ge1$ common to all tested
+complex coefficients $O$ such that, writing $\Phi_s$ for the flow,
+\[
+ \|O\|_{\mathcal B_K}\le B,\qquad
+ |O(\Phi_s X)-O(X)|\le C_M\sqrt{|s|}.
+\]
+Here the norm is a supremum, and for $|s|>1$ enlarge $C_M$ to at
+least $2B$. For the second inequality only, $P$ and $\sigma$
+even have a Lipschitz estimate. This modulus by itself would
+only justify a grid of \emph{future} readings, which is forbidden.
+
+\newpage
+\section{A static specification of physical initial data}
+
+Let $L A=\mathrm{d}A(X)\,\dot X$ denote differentiation by the original
+finite Hamiltonian vector field at $X$, not a difference of time
+samples. Choose rational upper bounds $B,C_M$ as above. Put
+$\eta=\min(1,\epsilon/4)$, or a smaller positive rational.
+Take rational $h>0$ with $C_M\sqrt h<\eta/2$. Choose an integer
+$m\ge1$, $n=m^2$, $D=m/h$, with
+\[
+ 2B(DT)^n/n!<\eta .
+\]
+Such $m$ exist: $\log n!\ge\int_1^n\log x\,dx$ gives
+$(DT)^n/n!\le (3T/(mh))^n$. Upper bounds on $T$ suffice.
+$h$ is a design parameter; the time in the flow is unchanged.
+
+\paragraph{Static calibration.}
+For each $O$ select a polynomial $A$ in the Fourier amplitudes
+and their conjugates with rational complex coefficients. Require
+the following inequalities on the entire $\mathcal B_K$:
+\[
+ \|A-O\|<\eta,\qquad \|L^jA\|<2B D^j\quad(0\le j\le n).
+ \tag{1}
+\]
+Use only monomials of total weighted charge zero (weights 1 and
+2 on $u,b$, opposite on conjugates) and total signed momentum
+$k$. These are equal-time multipoint correlations integrated
+against Fourier kernels. Require the same character for all
+reported channels. The rule selects a uniformly close version
+of each density or conversion with controlled instantaneous
+responses. It has no time samples or future coefficients as targets.
+
+The simplest inputs are $Y_j(X)=L^j A(X)/(2BD^j)$,
+$0\le j<n$. They are bounded by one and computable at the
+initial fields using only repeated differentiation of the
+static Hamiltonian. In fact one may read only polynomials:
+put $S=\sum_{j<n}(DT)^j/j!$ and choose rational
+$0<\xi<\eta/(4BS)$. Select polynomial channels $Z_j$ with
+$\|Z_j-Y_j\|<\xi$, with the same charge and momentum. All
+selections precede the preparation. Section 6 gives the rule.
+
+\newpage
+\section{Why the static test is feasible}
+
+This section constructs a witness for nonemptiness, not the measured
+quantity. In particular the operation below is \emph{not} an input
+rule and is never evaluated in the selection procedure.
+
+For this argument only let $U_s O=O\circ\Phi_s$ and average $U_s$
+over $[-a,a]$ with $a=h/m$, calling this operator $R$. It is a
+contraction on the invariant set. Set $A_*=R^n O$. If $Z$ is the
+sum of $n$ independent centered uniform variables on $[-a,a]$,
+\[
+ \mathbb E Z^2=na^2/3=h^2/3,\qquad
+ \|A_*-O\|\le C_M\mathbb E\sqrt{|Z|}
+ \le C_M(\mathbb E Z^2)^{1/4}<\eta/2 .
+\]
+This is ordinary quadrature as an existence proof, not a random
+state assumption. The generator commutes with the flow. By the
+fundamental theorem of calculus $LR=(U_a-U_{-a})/(2a)$ on
+smooth functions. Thus
+\[
+ L^j A_*=\left((U_a-U_{-a})/(2a)\right)^j R^{n-j}O,
+ \qquad \|L^j A_*\|\le B D^j\quad(j\le n).
+\]
+No derivative bound on the original output of order $n$ was used.
+In particular $D$ grows only as $\sqrt n/h$, not as $n/h$.
+The square-root gain is why the Taylor remainder can be made small.
+
+At each finite $K$ the witness is smooth on the ambient real
+coordinate space by smooth complete flow and finite integration
+intervals. On a cube containing the charge ball one can approximate
+it in $C^n$ by a polynomial. The coefficients of $L^j$ as a
+differential operator of order at most $j$ are bounded there
+for this $K$. Hence the approximation can preserve all strict
+margins in (1). This step makes no assertion of uniform degree.
+Averaging onto the target character for the weighted phase and
+translations commutes with $L$, since both the equations and
+boxes respect these actions. It simply discards wrong-character
+monomials and preserves the error bounds. Finally approximate
+the retained coefficients by rationals. The $Z_j$ follow by
+the same argument at order zero.
+
+\newpage
+\section{Selection without any sample of the flow}
+
+\paragraph{Independent check of polynomial approximation.}
+After affine scaling to a unit cube, apply tensor Bernstein
+polynomials to real and imaginary parts. For a fixed multi-index
+$\alpha$, differentiate the binomial weights. In each variable of
+degree $r$, each derivative replaces adjacent values by their
+forward difference at mesh $1/r$, multiplies by the current
+degree and lowers that degree by one. Thus the derivative is a
+binomial average of $\partial^\alpha f$ at shifted grid points
+by repeated integration over mesh intervals, times
+\[
+ \prod_i\prod_{j=0}^{\alpha_i-1}(1-j/r).
+\]
+The grid base in coordinate $i$ has law
+$\operatorname{Bin}(r-\alpha_i,x_i)/r$; mean error is at most
+$\alpha_i/r$, variance at most $1/(4r)$, and the integration
+shift is at most $\alpha_i/r$. Uniform continuity on the cube
+and the second moment bound give uniform convergence, including
+the boundary. There are finitely many derivatives through $n$.
+This also checks the cube case of Veretennikov and Veretennikova,
+arXiv:1507.05235v2, Theorem 4. It is not dimension-free.
+
+\paragraph{An algorithm in principle.}
+Fix a rational box containing $\mathcal B_K$ by Parseval and
+the charge bound. Enumerate rational coefficient lists of the
+specified character and finite interval certificates in order
+of total description length, breaking ties lexicographically.
+Certify (1) and the channel inequalities by subdividing the
+ambient box. Discard a cell only if its lower energy or charge
+bound exceeds the corresponding upper threshold. On the remaining
+cells require strict upper tests. This search interleaves candidates
+and refinements; it never waits on an infeasible list.
+
+All tests are static. For a finite box of modes the generator and
+its finitely many derivatives are sums, products, and compact
+spatial integrals of smooth expressions. Positive floors permit
+interval subdivision and differentiating under the integral.
+Enclose trigonometric factors and $\pi$ to increasing precision;
+use interval Riemann bounds, not an aliased collocation rule.
+For fixed $K$ on bounded coefficient boxes these enclosures
+converge under joint refinement, by continuity of the finite
+operations and separation from zero of denominators. Every
+point either strictly violates a sublevel inequality or passes
+all strict tests for a feasible tuple. Compactness therefore
+gives a finite certificate for such a tuple. No formal complexity
+bound or tractable search is claimed.
+
+\newpage
+\section{Prediction with a finite precision budget}
+
+At time zero read the selected polynomial correlations once.
+Round their real and imaginary parts so that
+$|\widetilde Z_j-Z_j|\le\xi$, for example on a square mesh of
+step $\xi$. The unrounded values have modulus at most $1+\xi$.
+Use the same decoder at every cutoff:
+\[
+ \widetilde O(t)=2B\sum_{j=0}^{n-1}
+                  \frac{(Dt)^j}{j!}\widetilde Z_j(X_0).
+\]
+The factor $D^j$ only reverses the normalization of a derivative.
+There is no modified generator, clock, or prediction sample in the
+input. Along the original trajectory the $j$th derivative of
+$A$ is $L^j A$. Taylor's theorem with the integral remainder gives
+\[
+ \begin{split}
+ |O(\Phi_t X_0)-\widetilde O(t)|
+ &\le \underbrace{\eta}_{\text{output approximation}}
+       +\underbrace{2B(DT)^n/n!}_{\text{remainder}}
+       +\underbrace{4B\xi S}_{\text{channel and rounding errors}}\\
+ &<3\eta<\epsilon .
+ \end{split}
+\]
+The same constants work for all $K$, preparations and retained
+coefficients. There are at most $9+1+9$ complex entries per
+label and two real readings per complex channel. This proves
+the stated bound without using Hermitian redundancies.
+The finite mesh in a bounded range prohibits a hidden code in
+unlimited digits. Neither the mesh nor $n$ depends on $K$.
+
+\paragraph{What the construction costs.}
+The price may be an enormous $S$, large correlation order,
+global kernels and access to many microscopic modes per reading.
+Each scalar is the value of an explicit type of equal-time field
+functional, not a promise that one local device can measure it.
+The estimate controls errors in the final scalar readings, not
+the sensitivity of those readings to errors in the underlying
+fields. An unbounded engineering cost could remain even when
+the information passed to the predictor has bounded length.
+No convergent family of autonomous equations for these readings
+is needed or inferred.
+
+\newpage
+\section{Control: all local point values after low projection can fail}
+
+Here $M\ge1$. Use angle coordinates $(x,y,z)$ and $q=2K$
+sufficiently large compared with $M$. With $p,r,v(s)$ from
+R-610 section 3 take $\lambda=q$ or $q-1$ and
+\[
+ u_0=e^{iz}\sqrt{p-4\delta^2}\,v(s),\quad
+ b_0=r e^{2iz}+\delta e^{i(qy+\lambda z)}
+                 +\delta e^{i(-qy+(3-\lambda)z)} .
+\]
+Both fields lie in the original boxes. The mean reservoir
+square increases by $2\delta^2$ and the order contribution to
+charge decreases by the same amount. For fixed $z$, changing
+$\lambda$ merely shifts the sampled $y$ phase. Thus the $y$
+averages of any identical integrable one-point function of
+$(u_0,b_0)$ agree, for almost every fixed $x,z$. All its nonconstant
+$y$ labels have magnitude at least $q$. This proves equality
+of all such low records, including the projected cubic. The
+integrated reservoir and coupling energies agree and depend on
+neither $q$ nor $\lambda$; $b$ has no gradient term. At zero
+$\delta$ the R-610 simple energy root applies. Hence the same
+$s=s(\delta)$ gives the exact energy for a fixed small
+$\delta>0$ independent of $q$.
+
+At time zero the $+1$ coefficient in $z$, with transverse
+mean, of $\dot\sigma$ is
+\[
+ i r^2\delta^2\quad(\lambda=q),\qquad 0\quad(\lambda=q-1).
+\]
+Indeed with labels $(y,z)$, $A=(0,2),D=(q,\lambda)$,
+$C=(-q,3-\lambda)$, the only cubic outputs at distance one
+in $z$ from an occupied mode with matching $y$ are
+$2A-C$, $2A-D$, $D+C-A$. Their density derivative contributions
+before masking are respectively $-i,-i,+2i$ times
+$r^2\delta^2$. Linear and exchange terms contribute nothing at
+this label. Only $2A-C=(q,\lambda+1)$ can be lost.
+
+\newpage
+\section{A fixed gap for true solutions and hostile review}
+
+Write $d=b(t)-b_0$. Pair $\dot d$ with $d$ in real $L^2$;
+the projection drops out. In the cubic, the pure $|d|^2d$
+term gives zero after multiplication by $-i$. The other
+terms use bounded $b_0,u$ and the uniform $L^4$ ball. Since
+$\langle |d|^3\rangle\le\|d\|_2\|d\|_4^2$,
+\[
+ |(\|d\|_2^2)'|\le C\|d\|_2,\qquad \|d\|_2\le Ct.
+\]
+Integrate first with a positive regularizer under the square root.
+The one-point expansion of $\sigma$ now has a quadratic error of
+order $t^2$ in each Fourier coefficient. In its linear part
+test $\dot b(t)-\dot b(0)$ against the modulated $b_0$. Its
+masked test has at most three bounded coefficients. The $L^1$
+change in the unprojected cubic is $O(t)$ by the $L^4$ bounds
+and $\|d\|_2$; the order source changes by $O(\sqrt t)$ in
+$L^1$ by section 2. Integrating gives
+\[
+ \widehat\sigma^{\,q}_{001}(t)-
+ \widehat\sigma^{\,q-1}_{001}(t)
+   =i r^2\delta^2t+O(t^{3/2})
+\]
+uniformly. Fix a small $0<t_*\le T$ before $K$ so that
+the error is at most half the linear term. Some prediction from
+the matching inputs errs by at least $r^2\delta^2t_*/4$.
+This rejects arbitrarily accurate prediction from one-point low
+records alone. It does not reject spectral edge readings.
+
+\paragraph{Devil's-advocate review.}
+The example needs no change of regulator, and a single edge
+occupation distinguishes the pair. The positive construction
+allows such nonlocal information. Its static test cannot use
+the orbit witness as an input or as a stored table; a selection
+by interval certificates uses only equal-time inequalities.
+It gives up any uniform bound on the complexity of the
+correlation kernel. At $M=0$ the positive proof remains valid;
+the local counterexample needs $+1$. As accuracy tends to zero
+or duration tends to infinity there is no fixed budget promised.
+Thus neither R-609 (exact prediction) nor R-610 (unscaled
+momentum) is contradicted.
+
+\newpage
+\section{Result footer}
+
+\begin{verbatim}
+Result ID: R-611 (C6-SPACETIME-SIGNATURE); T-055-STATE-010.
+Precise statement: section 1; constructions in sections 2--9.
+Scope: fixed M, finite T, positive absolute tolerance,
+  whole R-610 level, scalar count and readout precision only.
+Dependencies: P1 reference, R-578, R-585, R-593, R-609,
+  R-610, simultaneous cube approximation (also checked here).
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/bounded_band.py
+Expected output: BOUNDED-BAND: PASS.
+Falsification gate: nonuniform modulus or Taylor bound,
+  no strict static witness, future-dependent data, or failure
+  of the paired preparation, edge sign or true-flow gap.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no exact closure, fixed instrument,
+  microscopic noise guarantee, continuum, physical Pre-A,
+  spacetime, QFT, gravity or cross-project conclusion.
+Next required action: assess a bounded-order measurement
+  class before seeking a physical reduction. No auto-start.
+\end{verbatim}
+
+\paragraph{Verification boundary.}
+Independent internal checks include a shifted-slice argument,
+a separate phase-space approximation check and direct signed
+convolution with both placements. The finite fixtures and Lean
+lemmas do not execute the exhaustive polynomial selection on
+a production box or formalize the analytic proof. No detector
+or state reconstruction is asserted. External review is invited.

@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-611](#r-611) | T-055-STATE-010 | Fixed scalar count and precision for P, sigma and W via collective equal-time correlations. |
 | [R-610](#r-610) | T-055-STATE-009 | Fixed absolute tolerance fails for fixed continuous width on the full native spatial band. |
 | [R-609](#r-609) | T-055-STATE-008 | Exact EXCH prediction needs growing continuous scalar dimension. |
 | [R-608](#r-608) | T-055-STATE-007 | Adding the projected reservoir cubic does not close exact low-band prediction. |
@@ -21120,3 +21121,15 @@ See [proof](claims/C6-SPACETIME-SIGNATURE/notes/edge-current-261215-v1.0.tex.txt
 [obstruction](negative-results/registry.md#ng-2026-12-15-state009-edge-current).
 No ruling on mean conversion alone, restricted preparations, other
 norms, physical instruments or continuum limits.
+
+### R-611 -- Fixed-precision prediction from collective EXCH readings
+
+For fixed M, T and positive absolute tolerance on the whole R-610
+level, at most 38(2M+1)^3 n real scalar correlations suffice for
+the low P, sigma and W histories, with n and final precision fixed
+before K. Select by static tests; centered time averages prove
+existence only. No claim of cutoff-independent polynomial degree,
+microscopic access cost, detector or autonomous closure.
+See [proof](claims/C6-SPACETIME-SIGNATURE/notes/bounded-band-261215-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-010-result-v1.json) and
+[local obstruction](negative-results/registry.md#ng-2026-12-15-state010-local-band).
+No tier or physical promotion.

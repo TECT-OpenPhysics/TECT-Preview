@@ -691,3 +691,17 @@ See [proof](notes/edge-current-261215-v1.0.tex.txt),
 [certificate](../../strategy/physical-candidates/T-055-STATE-009-result-v1.json) and
 [negative record](../../negative-results/registry.md#ng-2026-12-15-state009-edge-current).
 Finite EXCH only. C6 T1 and T-054 unchanged.
+
+### R-611 / T-055-STATE-010: fixed accuracy and physical input scope
+
+On the unchanged R-610 joint level, a cutoff-independent number
+of equal-time multipoint correlations with fixed readout precision
+suffices for the low P, sigma and W history at fixed absolute
+tolerance and finite duration. Static generator tests select them;
+no trajectory is an input. Their microscopic complexity need not
+be uniform. For M >= 1 even all derivative-free one-point functions
+after low projection can fail at small positive tolerance.
+See [proof](notes/bounded-band-261215-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-010-result-v1.json) and
+[negative record](../../negative-results/registry.md#ng-2026-12-15-state010-local-band).
+No exact closure, detector or physical promotion. C6 T1 and T-054 unchanged.

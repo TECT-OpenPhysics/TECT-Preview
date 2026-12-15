@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-15-STATE010-LOCAL-BAND](#ng-2026-12-15-state010-local-band) | T-055-STATE-010 | One-point low records alone can miss a fixed density gap. |
 | [NG-2026-12-15-STATE009-EDGE-CURRENT](#ng-2026-12-15-state009-edge-current) | T-055-STATE-009 | A retained spatial current defeats cutoff-independent continuous width even at fixed absolute error. |
 | [NG-2026-12-15-STATE008-FIXED-WIDTH](#ng-2026-12-15-state008-fixed-width) | T-055-STATE-008 | No fixed number of continuous scalars closes the exact history across cutoffs. |
 | [NG-2026-12-15-STATE007-CUBIC-CLOSURE](#ng-2026-12-15-state007-cubic-closure) | T-055-STATE-007 | Matching the projected cubic does not close low prediction. |
@@ -11635,3 +11636,21 @@ momentum coefficient. The decoder cannot repair identical inputs.
 **Consequence.** Excludes uniform approximation in that norm only.
 No obstruction established here for a bounded detector, conversion
 alone, M=0 or a common initial field; no physical promotion.
+
+### NG-2026-12-15-STATE010-LOCAL-BAND -- Local records miss clipping
+
+**Branch / claim.** T-055-STATE-010 / C6: fixed-accuracy prediction
+from low projections of position-independent one-point functions of
+the initial fields without derivatives on the R-610 level, M >= 1.
+
+**Failure mode.** Two placements of the same reservoir pattern have
+the same one-point low statistics. Only the edge placement loses
+one conjugate partner. The +z density derivative differs by i r^2
+delta^2, and the uniform true-flow remainder is O(t^(3/2)).
+
+**Evidence.** [R-611](../claims/C6-SPACETIME-SIGNATURE/notes/bounded-band-261215-v1.0.tex.txt) sections 8-9,
+[contract](../strategy/physical-candidates/T-055-STATE-010-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-bounded-band.json).
+
+**Consequence.** Small fixed positive tolerances can fail. This does
+not apply to global multipoint measurements, edge occupations,
+derivative channels or the spatial mean alone.

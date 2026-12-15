@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 109
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 110
 
 ## In progress
 
@@ -384,4 +384,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-15_
 - **T-128** T-055-STATE-009: test fixed-tolerance whole-band EXCH prediction  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-610 / EXP-001890 / event 1171: the native low current defeats fixed accuracy at fixed continuous width for M>=1. No conclusion for mean conversion alone or physical adoption.
+  - _updated 2026-12-15_
+- **T-129** T-055-STATE-010: test fixed accuracy for P, sigma and W  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-611 / EXP-001891 / event 1172: uniform count and final precision for P, sigma and W via global correlations; one-point low records insufficient for M>=1. No detector.
   - _updated 2026-12-15_

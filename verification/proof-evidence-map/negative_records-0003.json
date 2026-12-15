@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-02-a13-canonical-covariance-automatic-scalar-cancellation",
+      "branch": "infer nonpositive scalar trace excess from a canonical endpoint covariance or shared Gaussian covariance alone",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "Canonical covariance removes only the strict-past fresh-noise scalar diagonal. The same-root coefficient must remain coupled to future variance, the R-063 forest, balanced cross terms, and returned low inside one signed residual. This fixture refutes automatic cancellation, not the complete production action, any physical phase, or T-050.",
+        "evidence": "For independent standard Gaussians g,zeta, take the bounded smooth coefficient A_t(g)=g exp(-t g^2/2), with U=A_t(g)zeta and Phi=A_t(g)g. Exact Gaussian moments give E|U|^2=(1+2t)^(-3/2), E|Phi|^2=3(1+2t)^(-5/2), and defect 2(t-1)/(1+2t)^(5/2)>0 for t>1. Its ratio to E|U|^2 is 2(t-1)/(1+2t), which tends to one. In contrast, if the coefficient and shift are strict-past measurable, conditional covariance matching gives the exact diagonal defect -|Au|^2<=0.",
+        "failure_mode": "Infer that the scalar trace-current defect is nonpositive merely because trace and current are represented with the same endpoint covariance, including when the coefficient depends on the contemporaneous Gaussian root."
+      },
+      "detail_title": "equal covariance does not control a same-root coefficient",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "the bounded same-root coefficient A_t(g)=g exp(-t g^2/2) has defect 2(t-1)/(1+2t)^(5/2)>0 for t>1, with trace-relative ratio tending to one; only the strict-past fresh-noise diagonal has the exact favourable sign",
+      "tag": "NG-2026-08-02-A13-CANONICAL-COVARIANCE-AUTOMATIC-SCALAR-CANCELLATION"
+    },
+    {
       "anchor": "ng-2026-08-02-a13-arbitrary-temporal-anisotropic-positive-suballocation",
       "branch": "split a positive terminal anisotropic covariance remainder into positive pieces dominated by arbitrary temporal covariance increments",
       "claim_ref_basis": {
@@ -2234,28 +2256,6 @@
       "kind": "no_go",
       "summary": "for `z=a sin(MG) cos(Nx)`, source energy and sextic are bounded in `M`, but `E||Pi_{+/-2N} d_G(zD_xz)||_2^2=a^4M^2N^2(1-e^-8M^2)/16`. The signed second jet cancels, so this is not a complete-action or Nelson counterexample",
       "tag": "NG-2026-07-28-A13-ABSOLUTE-FUTURE-FEEDBACK-CARTAN-CARLESON"
-    },
-    {
-      "anchor": "audit-2026-07-28-a13-r108-realized-covariance-filtration",
-      "branch": "R-108 realized-covariance square-first target schema",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "This is a filtration clarification of a target, not a withdrawal of any R-108 endpoint, quotient, covariance identity, or average- before-square no-go. The general adapted production-cluster normalizer remains open and must use a predictable conditioned covariance cost with every remainder declared in advance.",
-        "evidence": "If `S_(j,C)` is already strict-past measurable, the displayed R-108 form is legal. If `S_(j,C)^real` depends on the current root, the legal square-before-average cost is `(q^2/4)E[||S_(j,C)^real||_HS^2|F_(j-1)]` plus a predictable nonnegative remainder, or an explicitly proved predictable envelope. Revealing the root and applying the frozen auxiliary-copy determinant gives a bound with random cost `(q^2/4)||S_z||_HS^2`; returning to `F_(j-1)` generally produces the logarithm of its exponential moment, not its conditional mean. That determinant also normalizes the auxiliary decoupled packet, not the original diagonal current. R-109 separately proves the required conditioned cost for the exact one-pair diagonal cluster.",
-        "failure_mode": "Read the target schema R-108 (8.3) as permitting a covariance depending on the root currently being integrated to remain raw on the right-hand side of an `F_(j-1)` conditional log-Laplace estimate. Such a cost is not measurable at the conditioning step and cannot be iterated as a predictable normalizer."
-      },
-      "detail_title": "a realized covariance square must be conditioned before pre-root iteration",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "audit",
-      "summary": "a current-root-dependent `||S_real||_HS^2` cannot appear raw as an `F_(j-1)` conditional-normalizer cost; its square must first be formed and then conditionally averaged, or replaced by a proved predictable envelope. An auxiliary-copy determinant instead creates an outer exponential moment of the random cost. R-108's exact identities and covariance-order verdict remain valid",
-      "tag": "AUDIT-2026-07-28-A13-R108-REALIZED-COVARIANCE-FILTRATION"
     }
   ],
   "kind": "negative_records",
