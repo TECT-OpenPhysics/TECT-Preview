@@ -22,7 +22,7 @@ from pathlib import Path
 from typing import Any
 
 
-__version__ = "1.1.0"
+__version__ = "1.2.0"
 __first_issued__ = "2026-08-30"
 __version_issued__ = "2026-12-15"
 
@@ -1090,13 +1090,16 @@ def strict_live_state(checkpoint: dict[str, Any]) -> dict[str, Any]:
     """Observe the complete public input and live conditions at each endpoint."""
     from repo_inventory import snapshot
 
-    digest = snapshot(REPO)
+    from lane_timings import stage
+    with stage("strict_snapshot"):
+        digest = snapshot(REPO)
     if not isinstance(digest, str) or not re.fullmatch("[0-9a-f]{64}", digest):
         raise ValueError("invalid public input fingerprint")
     counts = current_authority_counts()
     remote = str(checkpoint["remote"])
     remote_ref = str(checkpoint["remote_ref"])
-    remote_code, output = run_git(["ls-remote", "--heads", remote, remote_ref], timeout=120)
+    with stage("strict_remote"):
+        remote_code, output = run_git(["ls-remote", "--heads", remote, remote_ref], timeout=120)
     fields = output.split()
     accessible = (remote_code == 0 and len(fields) == 2 and fields[1] == remote_ref
                   and bool(COMMIT_RE.fullmatch(fields[0])))
@@ -1126,9 +1129,12 @@ def strict_checks(no_share: bool):
     import uuid
     runtime = [sys.executable, "-B", "-X", "utf8", "-X",
                "pycache_prefix=" + str(REPO / "internal" / uuid.uuid4().hex)]
+    from lane_timings import annotate, stage
     if no_share:
-        doctor = run_command([*runtime, "verification/scripts/doctor.py"])
-        release = run_command([*runtime, "verification/scripts/release_check.py"])
+        with stage("doctor"):
+            doctor = run_command([*runtime, "verification/scripts/doctor.py"])
+        with stage("release"):
+            release = run_command([*runtime, "verification/scripts/release_check.py"])
         return doctor, release, 0, []
 
     code, output = run_command(
@@ -1139,6 +1145,10 @@ def strict_checks(no_share: bool):
         report = json.loads(output)
         doctor, release = report["doctor"], report["release"]
         hits, stale = report["hits"], report["stale"]
+        durations = report.get("worker_ns")
+        if (isinstance(durations, dict) and set(durations) == {"doctor", "release"}
+                and all(type(v) is int and v >= 0 for v in durations.values())):
+            annotate(worker_ns=durations)
         if (type(hits) is not int or hits < 0 or type(stale) is not bool
                 or any(not isinstance(row, list) or len(row) != 2 or type(row[0]) is not int
                        or not isinstance(row[1], str) for row in (doctor, release))
@@ -1150,7 +1160,9 @@ def strict_checks(no_share: bool):
 
 
 def strict_baseline(data: dict[str, Any], *, no_share: bool = False) -> int:
-    ordinary_errors = validate(data)
+    from lane_timings import annotate, stage
+    with stage("ordinary"):
+        ordinary_errors = validate(data)
     if ordinary_errors:
         print("RESEARCH-CONTINUITY STRICT: FAIL - ordinary contract invalid")
         for error in ordinary_errors:
@@ -1159,11 +1171,15 @@ def strict_baseline(data: dict[str, Any], *, no_share: bool = False) -> int:
 
     checkpoint = data["completion_checkpoint"]
     try:
-        before = strict_live_state(checkpoint)
+        with stage("strict_pre"):
+            before = strict_live_state(checkpoint)
+        annotate(head=before["local_head"], shared=not no_share)
         if load_json(MANIFEST) != data:
             raise ValueError("continuity manifest changed")
-        doctor, release, hits, errors = strict_checks(no_share)
-        after = strict_live_state(checkpoint)
+        with stage("strict_checks"):
+            doctor, release, hits, errors = strict_checks(no_share)
+        with stage("strict_post"):
+            after = strict_live_state(checkpoint)
         if load_json(MANIFEST) != data:
             raise ValueError("continuity manifest changed")
     except (OSError, RuntimeError, KeyError, TypeError, ValueError, subprocess.SubprocessError) as exc:
@@ -1363,7 +1379,10 @@ def main() -> int:
         help="post-commit/post-push audit; forbidden in gates.py",
     )
     parser.add_argument("--no-share", action="store_true", help="strict audit with two independent CLI processes")
+    parser.add_argument("--timings", action="store_true", help="private spans for strict mode only")
     args = parser.parse_args()
+    if args.timings and (not args.strict_baseline or args.self_test):
+        parser.error("--timings requires strict mode")
     if args.no_share and not args.strict_baseline:
         parser.error("--no-share requires --strict-baseline")
 
@@ -1379,7 +1398,11 @@ def main() -> int:
     if args.self_test:
         return self_test(data)
     if args.strict_baseline:
-        return strict_baseline(data, no_share=args.no_share)
+        from lane_timings import annotate, capture
+        with capture(REPO, "strict", args.timings):
+            code = strict_baseline(data, no_share=args.no_share)
+            annotate(exit_code=code)
+            return code
 
     errors = validate(data)
     if errors:

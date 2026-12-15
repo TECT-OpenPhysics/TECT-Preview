@@ -212,3 +212,40 @@ def test_interrupted_attempt_and_post_commit_receipt(repo, monkeypatch):
     (q / "second.json").write_bytes(b'{"message":"second"}')
     assert run("committed") == 1
     assert (q / ".in-flight").read_text() == verified
+
+def test_snapshot_metrics_and_serial_oracle(repo):
+    import hashlib
+
+    (repo / "mixed-\u03bb.bin").write_bytes(b"\x00\xff\n")
+    git(repo, "add", ".")
+    expected = hashlib.sha256()
+
+    def field(data):
+        expected.update(len(data).to_bytes(8, "big") + data)
+
+    field(b"tect-public-v1")
+    field(str(repo.resolve()).encode())
+    field(git(repo, "ls-files", "--stage", "-z"))
+    files = sorted(p for p in repo.iterdir() if p.is_file())
+    for path in files:
+        field(path.name.encode())
+        expected.update(path.lstat().st_mode.to_bytes(8, "big"))
+        expected.update(hashlib.sha256(path.read_bytes()).digest())
+    metrics = {}
+    assert inv.snapshot(repo, metrics=metrics) == expected.hexdigest()
+    assert metrics == {"files": len(files), "bytes": sum(p.stat().st_size for p in files)}
+    assert inv.snapshot_pair(repo, repo) == (expected.hexdigest(),) * 2
+
+
+def test_pair_read_failure(repo, monkeypatch):
+    old = inv.snapshot
+
+    def broken(root, **kwargs):
+        if root == "unreadable":
+            raise PermissionError("read denied")
+        return old(root, **kwargs)
+
+    monkeypatch.setattr(inv, "snapshot", broken)
+    for roots in ((repo, "unreadable"), ("unreadable", repo)):
+        with pytest.raises(PermissionError):
+            inv.snapshot_pair(*roots)

@@ -75,7 +75,7 @@ class StrictAst:
         return subprocess.CompletedProcess(cmd, code, output.getvalue(), "")
 
 
-def run_pair(timeout):
+def run_pair(timeout, *, durations=None):
     import doctor
     import release_check
 
@@ -84,11 +84,14 @@ def run_pair(timeout):
     for name, module in (("doctor", doctor), ("release", release_check)):
         output = io.StringIO()
         start = time.monotonic()
+        began = time.perf_counter_ns()
         with redirect_stdout(output), redirect_stderr(output):
             code = module.main(strict_ast=partial(memo.run, name))
         if time.monotonic() - start > timeout:
             code = 124
             output.write(name + " exceeded its strict time budget\n")
+        if durations is not None:
+            durations[name] = time.perf_counter_ns() - began
         outcomes[name] = [code, "\n".join(output.getvalue().splitlines()[-8:]) if code else ""]
     return {**outcomes, "hits": memo.hits, "stale": memo.stale}
 
@@ -100,6 +103,8 @@ if __name__ == "__main__":
         raise SystemExit(2)
     from check_research_continuity import COMMAND_TIMEOUT_SECONDS
 
-    outcome = run_pair(COMMAND_TIMEOUT_SECONDS)
+    durations = {}
+    outcome = run_pair(COMMAND_TIMEOUT_SECONDS, durations=durations)
+    outcome["worker_ns"] = durations
     print(json.dumps(outcome, ensure_ascii=True))
     raise SystemExit(int(bool(outcome["doctor"][0] or outcome["release"][0] or outcome["stale"])))

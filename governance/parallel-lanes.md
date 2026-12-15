@@ -330,3 +330,58 @@ Publication checks enumerate the Git-visible release surface. In particular,
 the path-length check uses the same inventory as release_check, so an ignored
 isolated checkout cannot cause a false central path-length failure. Public
 tracked/new files retain the original path budget.
+
+## Operational observations (SVA-007 through 012)
+
+The trusted controller remains the sole writer. These observations convey no
+authorization, scientific credit, successful deployment or permission to retry a
+push. Old requests and receipts remain immutable. No host configuration changes.
+
+* For an approved, outstanding request, run
+  `python -B verification/scripts/lane_control.py shadow --request <id>`
+  from the canonical checkout before promotion. The existing scope, linear
+  history and current base must pass the admission check. The extra report
+  reads raw per-commit path and mode changes, not candidate Python. It flags
+  collisions, repeated edits and sensitive surfaces. A single new calculation
+  shape is at most a prompt for manual review. It does not prove isolation of
+  imports, commands, evidence, discovery or generated readers. Keep unresolved
+  cases under full review. Never exempt scripts, change a grant or drop a gate
+  based on this report. The observation is optional, not part of authorization.
+* For an integrated request after an authorized push (or ambiguous response), run
+  `python -B verification/scripts/lane_control.py --timings observe-remote --request <id> --remote <name>`.
+  Pin a credential-free HTTPS endpoint or absolute local fixture path via
+  the existing private deployment configuration. Conflicting fetch/push
+  destinations, URL rewrites, drift or ambiguous responses are not success.
+  The controller releases its lock during network I/O and pins inputs again
+  before writing a fresh event under `internal/lane-control/deliveries/`.
+  MATCH means the exact observed main tip only. MISMATCH, UNVERIFIED, exit
+  failure or missing output requires fresh readback and owner review, never
+  blind retransmission. A lost response is not proof the push failed.
+  Match by request, validated digest, tree and expected commit. Require the
+  separate strict result for that commit. CI and deployed revision each need
+  their own evidence. A historical MATCH is not a live check.
+* `--timings` before a controller verb or beside the explicit strict
+  baseline switch on check_research_continuity.py records optional, private
+  monotonic intervals in `internal/lane-control/timings/`. Compare the UTC
+  submission and start stamps separately from execution (including manual
+  review and queue delay); do not subtract monotonic clocks across processes.
+  The union excludes lock-held wrappers. Child doctor/release times are inside
+  the parent interval. Keep network delivery, external waiting and missed spans
+  distinct. A trace is neither a validator nor a gate receipt. No result cache.
+* The two full snapshots before and after validation stay serial. Both roots
+  retain their own stage, path, mode, actual bytes and Git blob identity.
+  Measure experiments in alternating orders on fixed clean inputs, report
+  initial and repeated reads separately, and reject any per-root discrepancy.
+  No stat-only shortcut, cross-root fingerprint reuse or ABA protection claim.
+* `lane_timings.preview_batches` is a pure planning boundary, not a scheduler.
+  Only read-only requests already waiting at the same explicit pre-capture
+  barrier with identical host, authority, tool, policy, scope and generation
+  can form a group. Unknowns and late arrivals are separate. A host owner
+  would still have to enforce freshness, cancellation, invalidation, individual
+  responses and restart. There is no automatic joining, cleanup or replacement
+  of required start/end inspections, job registration or closeout here.
+
+To recover, leave diagnostics off and retain the original gates. Never retry
+failed validation as an optimization. Test in isolated repositories with
+`python -B -m pytest -p no:cacheprovider -q verification/tests/test_lane_delivery.py verification/tests/test_lane_shadow.py verification/tests/test_lane_timings.py verification/tests/test_sva_inventory.py verification/tests/test_strict_runtime.py`
+alongside the existing submission and impact suites.

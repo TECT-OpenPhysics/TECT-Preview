@@ -21,9 +21,10 @@ import uuid
 
 import lane_contract as contract
 import lane_impact as impact
-from repo_inventory import snapshot
+from repo_inventory import snapshot_pair
+from lane_timings import annotate, capture, stage
 
-__version__ = "1.3.0"
+__version__ = "1.4.0"
 GIT_TIMEOUT = 120  # Tooling timeout, not a research budget.
 
 
@@ -60,14 +61,16 @@ def lock(path):
             stream.write(b"0")
             stream.flush()
         stream.seek(0)
-        if os.name == "nt":
-            import msvcrt
-            msvcrt.locking(stream.fileno(), msvcrt.LK_NBLCK, 1)
-        else:
-            import fcntl
-            fcntl.flock(stream.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        with stage(path.stem + '.lock_attempt'):
+            if os.name == "nt":
+                import msvcrt
+                msvcrt.locking(stream.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(stream.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
         try:
-            yield
+            with stage(path.stem + ".lock_held"):
+                yield
         finally:
             stream.seek(0)
             if os.name == "nt":
@@ -574,9 +577,11 @@ class Controller:
                          str(self.root / "verification/scripts"), script, str(workspace)]
             else:
                 args += [str(workspace / "verification/scripts" / script)]
-            run = subprocess.run(args + flags, cwd=workspace, env=env, capture_output=True, encoding="utf-8",
-                                 errors="replace", timeout=900)
             label = ("base-" if baseline else "") + script
+            with stage(label) as timing:
+                run = subprocess.run(args + flags, cwd=workspace, env=env, capture_output=True,
+                                     encoding="utf-8", errors="replace", timeout=900)
+                timing["exit_code"] = run.returncode
             save(self.home / "checks" / (key + "-" + label + ".json"),
                  {"head": request["head"], "exit_code": run.returncode,
                   "output": run.stdout, "error": run.stderr, "checked_at": now()})
@@ -592,37 +597,48 @@ class Controller:
 
     def promote(self, key):
         with lock(self.home / "locks/release.lock"):
-            request = self.checked(key)
-            self.require_receipt_boundary(request["base"])
-            generation = self.registry()["lanes"][request["lane"]].get("revision", 0)
-            if git(self.root, "status", "--porcelain"):
-                raise ValueError("Canonical checkout is dirty")
-            workspace = Path(self.prepare(key)["workspace"])
-            source = snapshot(self.root)
-            candidate = snapshot(workspace)
+            with stage("eligibility"):
+                request = self.checked(key)
+                self.require_receipt_boundary(request["base"])
+                generation = self.registry()["lanes"][request["lane"]].get("revision", 0)
+                if git(self.root, "status", "--porcelain"):
+                    raise ValueError("Canonical checkout is dirty")
+            annotate(request=key, base=request["base"], head=request["head"], tree=request["tree"],
+                     contract=request["contract"])
+            with stage("prepare"):
+                workspace = Path(self.prepare(key)["workspace"])
+            with stage("pre") as timing:
+                before = snapshot_pair(self.root, workspace, metrics=timing)
             if self.authorization(request["lane"], request["contract"])["scope"]["kind"] == "tooling":
                 self.validation(key, workspace, request, baseline=True)
             self.validation(key, workspace, request)
-            if snapshot(self.root) != source or snapshot(workspace) != candidate:
+            with stage("post") as timing:
+                after = snapshot_pair(self.root, workspace, metrics=timing)
+            if after != before:
                 raise ValueError("Changed validation inputs; no promotion")
             # Serialize only the final comparison and fast-forward with submissions.
             with lock(self.home / "locks/controller.lock"):
-                if (self.checked(key) != request or git(self.root, "status", "--porcelain")
-                        or self.registry()["lanes"][request["lane"]].get("revision", 0) != generation
-                        or git(workspace, "branch", "--show-current")
-                        or commit(workspace, "HEAD") != request["head"]
-                        or git(workspace, "status", "--porcelain")):
-                    raise ValueError("Checkpoint changed; no promotion")
-                self.require_receipt_boundary(request["base"])
-                save(self.home / "validated" / (key + ".json"),
-                     {"request_sha256": digest(request), "validated_at": now()})
-                git(self.root, "merge", "--ff-only", request["head"])
-                return self.receipt(key)
+                with stage("final_recheck"):
+                    if (self.checked(key) != request or git(self.root, "status", "--porcelain")
+                            or self.registry()["lanes"][request["lane"]].get("revision", 0) != generation
+                            or git(workspace, "branch", "--show-current")
+                            or commit(workspace, "HEAD") != request["head"]
+                            or git(workspace, "status", "--porcelain")):
+                        raise ValueError("Checkpoint changed; no promotion")
+                    self.require_receipt_boundary(request["base"])
+                with stage("validation_intent"):
+                    save(self.home / "validated" / (key + ".json"),
+                         {"request_sha256": digest(request), "validated_at": now()})
+                with stage("fast_forward"):
+                    git(self.root, "merge", "--ff-only", request["head"])
+                with stage("receipt"):
+                    return self.receipt(key)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", default=str(Path(__file__).resolve().parents[2]))
+    parser.add_argument("--timings", action="store_true", help="write private timing spans only")
     sub = parser.add_subparsers(dest="command", required=True)
     reg = sub.add_parser("register")
     reg.add_argument("--lane", required=True)
@@ -649,6 +665,10 @@ def main():
     tool_review = sub.add_parser("review-tools")
     for field in ("request", "head", "tree", "evidence"):
         tool_review.add_argument("--" + field, required=True)
+    sub.add_parser("shadow").add_argument("--request", required=True)
+    delivery = sub.add_parser("observe-remote")
+    delivery.add_argument("--request", required=True)
+    delivery.add_argument("--remote", required=True)
     inspect = sub.add_parser("check-submission")
     inspect.add_argument("--request", required=True)
     submit = sub.add_parser("submit")
@@ -682,8 +702,22 @@ def main():
     ack.add_argument("--state", choices=["dispatching", "sent"], required=True)
     ack.add_argument("--note", required=True)
     args = parser.parse_args()
+    with capture(args.root, args.command, args.timings):
+        code = dispatch(args)
+        annotate(exit_code=code)
+        return code
+
+
+def dispatch(args):
     try:
         ctl = Controller(args.root, managed_validation=getattr(args, "managed_validation", False))
+        if args.command == "observe-remote":
+            from lane_delivery import observe
+            with stage("remote_observation"):
+                result = observe(ctl, args.request, args.remote)
+            annotate(request=args.request, head=result["expected_head"])
+            print(json.dumps(result, sort_keys=True))
+            return 0 if result["status"] == "MATCH" else 2
         if args.command == "promote":
             # Expensive validation must not hold the registry/submission lock.
             print(json.dumps(ctl.promote(args.request), ensure_ascii=True, indent=2))
@@ -706,6 +740,9 @@ def main():
                 result = ctl.authorize(args.lane, read(args.scope), replaces=args.replaces, writer=args.writer)
             elif args.command == "review-tools":
                 result = ctl.review_tools(args.request, args.head, args.tree, args.evidence)
+            elif args.command == "shadow":
+                from lane_shadow import shadow
+                result = shadow(ctl, args.request)
             elif args.command == "check-submission":
                 result = ctl.checked(args.request)
             elif args.command == "submit":

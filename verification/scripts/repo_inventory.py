@@ -4,7 +4,7 @@
 A missing checkout may use a diagnostic denylist. Git and access errors
 inside a checkout are never a reason to substitute a smaller inventory.
 """
-__version__ = "2.0.0"
+__version__ = "2.1.0"
 __first_issued__ = "2026-06-23"
 __version_issued__ = "2026-12-15"
 
@@ -110,7 +110,7 @@ def verify_blob(name, raw, oid):
         raise RuntimeError(f"index/worktree byte mismatch: {name}")
 
 
-def snapshot(repo):
+def snapshot(repo, *, metrics=None):
     """Frame index/path/mode/byte identities; never treat stat data as content."""
     tracked, paths, stage = inventory(repo)
     if len(paths) != len(tracked):
@@ -118,14 +118,37 @@ def snapshot(repo):
     digest = hashlib.sha256()
     for field in (b"tect-public-v1", str(Path(repo).resolve()).encode(), stage):
         digest.update(len(field).to_bytes(8, "big") + field)
+    size = 0
     for path in paths:
         name = path.relative_to(repo).as_posix().encode()
         digest.update(len(name).to_bytes(8, "big") + name)
         digest.update(_regular(path).to_bytes(8, "big"))
         raw = path.read_bytes()
+        size += len(raw)
         verify_blob(name.decode(), raw, tracked[name.decode()])
         digest.update(hashlib.sha256(raw).digest())
+    if metrics is not None:
+        metrics.update(files=len(paths), bytes=size)
     return digest.hexdigest()
+
+
+def snapshot_pair(source, candidate, *, metrics=None):
+    """Two independent full reads in a single pre- or post-validation barrier."""
+    from time import perf_counter_ns
+
+    def read(item):
+        role, root = item
+        start = perf_counter_ns()
+        detail = {}
+        value = snapshot(root, metrics=detail)
+        return value, role, dict(detail, elapsed_ns=perf_counter_ns() - start)
+
+    roots = (("canonical", source), ("candidate", candidate))
+    rows = list(map(read, roots))
+    if metrics is not None:
+        metrics.update(workers=1,
+                       roots={role: detail for _, role, detail in rows})
+    return tuple(value for value, _, _ in rows)
 
 
 def _raise(exc):
