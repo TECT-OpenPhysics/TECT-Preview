@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-15-state006-low-closure",
+      "branch": "T-055-STATE-006",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-006, C6-SPACETIME-SIGNATURE. Predict all later low readings from the entire initial R-602 band at any radius below 2K over the exact R-606 joint level.",
+        "consequence": "No exact single-valued deterministic closure on that record alone. This does not imply universal transfer, or exclude prediction with memory, extra inputs or a restricted class of preparations.",
+        "evidence": "[R-607](../claims/C6-SPACETIME-SIGNATURE/notes/triad-memory-261215-v1.0.tex.txt) sections 2-5, [contract](../strategy/physical-candidates/T-055-STATE-006-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-triad-memory.json).",
+        "failure_mode": "Opposite imaginary reservoir triads have matching initial bands but the cubic term creates opposite mean responses. A uniform quadratic remainder separates the actual readings on [1/10000,1/8000], even with absolute error 1e-8."
+      },
+      "detail_title": "Current low data are not a closed state",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "A hidden reservoir triad breaks exact prediction from the current low band.",
+      "tag": "NG-2026-12-15-STATE006-LOW-CLOSURE"
+    },
+    {
       "anchor": "ng-2026-12-15-state005-band-limit",
       "branch": "T-055-STATE-005",
       "claim_ref_basis": {
@@ -2006,26 +2027,6 @@
       "kind": "no_go",
       "summary": "translated bumps give `q^2K^(-s)~R^(2-4s)`, so both one-sided repairs remain unbounded below the critical exponent. The endpoint `s=1/2` survives this scalar power count, but the successor critical boundary-layer result rejects every fixed Weyl-containing one-sided-dominating C-star-Leibniz realization; non-Leibniz and state-weighted routes remain open",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-SUBCRITICAL-ENERGY-DAMPED-ONSITE-LIPSCHITZ-STABILITY"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-static-tail-only-projected-orbit-locality",
-      "branch": "infer projected real-time orbit locality from static coordinate-tail smallness, local normality and a vanishing first modular derivative alone",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-r-167-v1-6-closes-selected-raw-word-moments-and"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "The R-167 coordinate-cutoff route still requires a dynamic connected two-orientation tail or quasi-invariance estimate. Static Gaussian tails and their first modular derivative cannot replace it. This fixture is not a counterexample to ST8/Q3LOCK dynamics because `rho_n` is not an invariant Gibbs state of the displayed `H_n` or `K_n`; it rejects only the named proof inference.",
-        "evidence": "In the basis `(|00>,|01>,|10>,|11>)`, let `r_n=(2n+1)pi`, `epsilon_n=exp(-r_n^4)`, and `rho_n=diag(1,epsilon_n,epsilon_n,epsilon_n)/(1+3epsilon_n)`. Put `q_x=r_n diag(0,0,1,1)`, `q_y=r_n diag(0,1,0,1)`, `X_n=q_xq_y=r_n^2|11><11|`, and `W=diag(1,1,-1,-1)`. For `k=pi hbar/(4T)`, let `K_n` act as `k sigma_y` on the `|00>,|11>` block and put `H_n=K_n+X_n`. Every fixed Gaussian coordinate moment is uniformly bounded. Exact logarithmic-mean arithmetic gives `||X_n||_D^2=r_n^4 epsilon_n/(1+3epsilon_n)->0`, `[log rho_n,X_n]=0`, but, with `B_n=tau_T^(K_n)(W)`, `||[X_n,B_n]||_D^2=2(1-epsilon_n)/(1+3epsilon_n)->2`. The full-versus-cutoff orbit two-sided distance also tends to two. The v1.6 primary and non-importing independent engines recompute the matrices, the logarithmic mean and both limits.",
-        "failure_mode": "Infer a connected real-time cutoff-removal or boundary estimate from static coordinate-tail smallness, local normality and a vanishing first modular derivative alone."
-      },
-      "detail_title": "static tails do not control the projected real-time orbit",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "an exact four-dimensional q-only-tail fixture has all-coefficient Gaussian coordinate moments, `||X_n||_D->0` and `[log rho_n,X_n]=0`, while `||[X_n,tau_T^K(W)]||_D^2->2` and the full-versus-cutoff orbit two-sided distance tends to two. Require a connected two-orientation dynamic tail or quasi-invariance estimate; this is a route no-go, not a Q3LOCK dynamics counterexample",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-STATIC-TAIL-ONLY-PROJECTED-ORBIT-LOCALITY"
     }
   ],
   "kind": "negative_records",

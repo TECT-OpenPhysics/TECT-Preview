@@ -641,3 +641,14 @@ states. See [proof](notes/carrier-band-261215-v1.0.tex.txt),
 [negative record](../../negative-results/registry.md#ng-2026-12-15-state005-band-limit).
 The preparations vary with K; R-605 and C6 T1 are unchanged.
 No physical detector or T-054 promotion.
+
+### R-607 / T-055-STATE-006: native low-band prediction
+
+For every K >= 2 one pair on the R-606 joint level agrees initially
+in the whole R-602 record and raw fields below radius 2K. On a fixed
+later window the original dynamics gives opposite mean conversions
+despite errors up to 1e-8. A current-band-only deterministic predictor
+cannot be exact on the whole level. See [proof](notes/triad-memory-261215-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-006-result-v1.json) and
+[negative record](../../negative-results/registry.md#ng-2026-12-15-state006-low-closure).
+Not universal transfer, exclusion of memory, physical or T-054 promotion.

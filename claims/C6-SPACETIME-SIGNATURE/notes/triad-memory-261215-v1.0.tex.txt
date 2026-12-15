@@ -1,0 +1,289 @@
+% Title: Does the initial low band determine future EXCH readings?
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-15; this version issued 2026-12-15
+% Status: R-607; T-055-STATE-006; finite projected prediction
+
+\section{Purpose and scope}
+
+Let $\Phi_t$ be the original finite P1 and EXCH-001 Hamiltonian
+flow (R-578). Use dimensionless time, exact integrals on the
+periodic side-16 three-torus, $\theta=2\pi x/16$, volume $V=4096$,
+normalized averages and norms, and rectangular Fourier projections
+$\Pi_K,\Pi_{2K}$ for $u=\Psi\in\mathbb C^3,b=\chi\in\mathbb C$.
+Keep both positive regularizers. Use the entire R-606 joint level
+\[
+ Q=V\langle |u|^2/2+|b|^2\rangle=11008/27,\qquad H/V=E_h ,
+\]
+where $E_h$ is the homogeneous minimum at this charge. Define
+\[
+ {\cal O}_M=\Pi_M(P,\sigma,W,J),\quad P=uu^\dagger,\quad
+ \sigma=|b|^2,\quad W=\bar b uu^T,\quad
+ J=\tfrac12\Im(u^\dagger\nabla u+\bar b\nabla b).
+\]
+Form products \emph{before} reading the box. The scalar
+$c(t)=\langle\Re\operatorname{tr} W(t)\rangle$ is always retained.
+
+\paragraph{Closure test.}
+A single-valued exact prediction $F_t$ on this record requires
+\[
+ {\cal O}_M X={\cal O}_M Y \quad\Longrightarrow\quad
+ {\cal O}_M\Phi_t X={\cal O}_M\Phi_t Y .
+\]
+Conversely this implication on every fiber defines $F_t$ on the
+image by choosing any representative. If it holds for all times,
+the flow law descends by composition. Equal histories on selected
+fibers or for selected pairs, as in R-606, are not sufficient.
+
+\paragraph{Theorem.}
+For each integer $K\ge2$ a single pair violates this implication
+for every $0\le M<2K$. The initial records and even the two raw
+low fields agree. Yet for the two signs $\varepsilon=\pm1$,
+\[
+ \boxed{\varepsilon c_\varepsilon(t)>13\cdot10^{-9}
+ \quad(1/10000\le t\le1/8000).}
+\]
+The same bound holds for the normalized window average.
+An absolute reading error at most $10^{-8}$ leaves the signs
+distinct. A predictor given only the common initial record and $K,M,t,Q,H$
+has worst-case
+absolute error above $13\cdot10^{-9}$ on the two true scalars:
+one prediction must miss by at least half the gap.
+
+\newpage
+\section{A joint-level fiber with an unresolved triad}
+
+Use $r,p$ from R-593 as in R-603 section 2:
+$.117<r<.12$, $p=43/216-2r^2\in(.17,.18)$.
+Let $y=2K\theta_2,\ z=2K\theta_3$ and set
+\[
+ S=\cos y+\cos z+\cos(y+z),\qquad B=r\sqrt{2/3}\,S ,
+\]
+\[
+ u_0=U_0=\sqrt p\,v\cos^2\theta_1/\sqrt{3/8},\qquad
+ b_{0,\varepsilon}=i\varepsilon B .
+\]
+Here $v$ is a common real unit vector fixed below. All modes
+fit the rectangular boxes, including the diagonal. Orthogonality
+gives the first four moments of $S$ as $0,3/2,3/2,45/8$.
+The cubic has six permutations with mean $1/4$ each.
+The fourth moment is $3(3/8)+18(1/4)$; no unpaired term survives.
+Thus
+\[
+ \langle B^2\rangle=r^2,\quad
+ m=\langle B^3\rangle=\sqrt{2/3}\,r^3,\quad
+ \langle B^4\rangle=5r^4/2,\qquad pm>.00022,\quad m<.0015 .
+\]
+
+\paragraph{Exact repair.}
+Relative to the unnotched R-603 profile with $b=r$ the charge
+does not change. There is no reservoir gradient cost. The real
+conversion vanishes initially, so the energy per volume changes by
+$3r^4/8+epr<.0015$, $e=1/16$. R-603 section 2 bounds the old
+excess below $-.003$ at the positive lowest mass eigenvector
+and above $.0022$ at $e_3$. Choose the first zero of the shifted
+excess on the normalized segment joining them. It is common to
+both signs and all cutoffs. No reset or new constraint is needed.
+
+\paragraph{What is initially identical?}
+$P,\sigma$ agree everywhere, $J=0$, and $W=-i\varepsilon B U_0U_0^T$
+has no frequency in the observed box. The raw low reservoir also
+vanishes. For a global phase with cosine $a$, the squared distance
+in the R-603 comparison before minimization is
+\[
+ 2p(1-a)+4r^2a^2=4r^2+2(1-a)[p-2r^2(1+a)] .
+\]
+Its minimum is $4r^2$ since $p>4r^2$. Even allowing spatial
+isometries, the nonzero order mean would fix the phase and the
+nonzero third moment forbids sending $B$ to $-B$. Complex
+conjugation reverses time, not an allowed phase identification.
+
+\newpage
+\section{Exact transfer channel}
+
+Write $h=U^TU$ (not $U^\dagger U$). The original equations are
+\[
+ i u_t=\Pi_K(R_{\rm P1}(u)-2e b\bar u),\qquad
+ i b_t=\Pi_{2K}((1+|b|^2)b-e u^Tu).
+\]
+The transverse lattice $(2K\mathbb Z)^2$ is preserved: conjugate
+products stay on it, and the order box contains only the transverse
+zero there. Thus $u=U(x_1,t)$, all P1 terms remain axial, and the
+reservoir can use all nine transverse indices in
+$\{-2K,0,2K\}^2$, with the full axial projection. This invariant
+subspace follows by finite uniqueness. In particular we do not
+discard the generated $\cos(y-z)$ or fold high frequencies.
+
+Put $L(b)=(1+|b|^2)b$. For each time $t$, $h(t)$ is an axial
+test of degree at most $2K$. Since $\langle\bar b_0h(t)\rangle=0$,
+integration of the reservoir equation against this \emph{frozen}
+test gives, suppressing the sign,
+\[
+ c(t)=\Re\int_0^t\langle
+ [i\overline{L(b(\tau))}-ie\overline{h(\tau)}]h(t)
+ \rangle\,d\tau .
+\]
+This is exact at finite $K$. At the initial instant
+$i\overline{L(b_0)}=\varepsilon(B+B^3)$, whose transverse mean is
+$\varepsilon m$. The forcing paired with $h(0)$ contributes only
+an imaginary number at zero. Hence
+\[
+ c_\varepsilon'(0)=\varepsilon m p .
+\]
+The observable transfer at first order comes from the reservoir
+self-interaction, not a direct change of the order density or a
+fitted coupling. The exchange term and the full order evolution
+must still be controlled to use this slope at positive time.
+
+\paragraph{Estimates inherited and not inherited.}
+R-606 section 4 uses only the joint level, positivity and axiality
+for its energy estimate. In particular, dispersion and exchange
+completion give
+\[
+ \|U''\|_2^2+\|b\|_4^4\le4E_h<.2,\qquad
+ \|U\|_2,\|U'\|_2,\|U''\|_2<1/2 .
+\]
+Primes denote physical axial derivatives. The last bounds use
+charge and integration by parts. We do not import a short-time
+response from R-606, which had a different preparation.
+
+\newpage
+\section{Uniform control of order displacement}
+
+For any axial vector $w$, integrate $(|w|^2)'$ from a point
+at or below the mean to obtain
+\[
+ \|w\|_\infty^2\le\|w\|_2^2+32\|w\|_2\|w'\|_2 .
+\]
+Thus $\|U'\|_\infty<3$. Start on the interval where
+$\|U\|_\infty\le1$; initially it is below $.7$.
+Let $z$ denote the realification of $U$. For clarity write
+$\mathcal B(z)$ for the Class-II gradient matrix of R-585
+section 2, unrelated to the initial wave $B$.
+For each of the three generators, the raw and centered vectors
+have sizes at most $2|z|,4|z|$ and derivatives at most $2,12$
+(R-606 section 5, using the positive density floor).
+All mixed and diagonal coefficients are below $.005$ in modulus.
+Hence on this interval
+\[
+ \|\mathcal B\|\le3(.005)6^2=.54,\qquad
+ \|D\mathcal B\|\le3(.005)2(6)(14)=2.52 .
+\]
+The real variation is $-(\mathcal Bz')'$ plus the vector whose
+pairing with $v$ is $z'^T D\mathcal B[v]z'/2$. Thus its $L^2$
+norm is at most $.54/2+(3/2)(2.52)(3/2)$:
+one coefficient derivative from the divergence, half from the
+pointwise variation.
+
+Separate $\partial_1^4$ and denote the projected remaining
+order RHS by $N$. Use $\|R_0 I+M_{\rm mass}\|<1$,
+$|Z|<.93$, $|\lambda|=.43$, $\gamma=1.62$ and the $L^2$
+projection contraction. The exchange term costs at most $2e$
+by $\|b\|_2<1$. Hence
+\[
+ \|N\|_2\le(.93+1+.43+1.62)/2+2e+.54/2+
+                     (3/2)(2.52)(3/2)<8.5 .
+\]
+The initial axial frequencies $0,\pm2$ give
+$\|\partial_1^4 U_0\|_2\le(4\cdot.16)^2\sqrt p<1/2$.
+Unitarity of the finite Fourier propagator, applied to
+$U-U_0$ with forcing $N+\partial_1^4 U_0$, gives
+$d=\|U(t)-U_0\|_2\le9t$.
+By parts $\|(U-U_0)'\|_2^2\le d$ since
+$\|(U-U_0)''\|_2<1$. Up to $t=1/500$ the axial inequality yields
+$\|U-U_0\|_\infty^2\le d^2+32d^{3/2}<.09$. Continuity
+excludes a first exit. No higher norm of the evolving field
+was assumed.
+
+\newpage
+\section{Finite window, not a derivative test}
+
+Let $w=b(t)-b_0$. In the derivative of $\|w\|_2^2/2$,
+$w$ is in the reservoir box, so the projector drops. The term
+$\bar w(1+|b|^2)w$ is real and makes no contribution under
+multiplication by $-i$. Therefore
+\[
+ \tfrac12(\|w\|_2^2)'
+ \le\|w\|_2\big((1+\|b\|_4^2)\|b_0\|_\infty+e\|h\|_2\big)
+ \le .47\|w\|_2
+\]
+where only here the prime on the norm means a time derivative.
+Indeed $\|b\|_4^2<.45$, $\|b_0\|_\infty<.3$,
+$\|h\|_2<.5$. Integrating (or first regularizing the norm at
+zero) gives $\|w\|_2\le.47t$, not a bound on $\|b_t\|_2$.
+By factoring the cubic difference its $L^1$ norm is at most
+\[
+ (\|b\|_4^2+\|b\|_4\|b_0\|_4+\|b_0\|_4^2)\|w\|_2
+ \le .75\|w\|_2 .
+\]
+
+We have $\|h(t)\|_\infty\le1$, $\|h(0)\|_\infty<.5$ and
+$\|h(t)-h(0)\|_1\le9t$ by Cauchy--Schwarz.
+In the frozen test of section 3 replace $L(b(\tau))$ by $L(b_0)$:
+the linear part costs $.5(.47)\tau$, the cubic $.75(.47)\tau$.
+The remaining $B+B^3$ averages transversely to $m$;
+replacing $h(t)$ by $h(0)$ then costs $9mt$ in the integrand.
+Finally subtract $|h(0)|^2$ inside the imaginary forcing pairing:
+\[
+ \left|\Im\langle\overline{h(\tau)}h(t)\rangle\right|
+ \le9\tau+.5(9t).
+\]
+Integrating all three errors gives
+\[
+ |c_\varepsilon(t)-\varepsilon mpt|
+ \le \big[.47(.5+.75)/2+9(.0015)+9/16\big]t^2
+ \le .9t^2 .
+\]
+On the specified window the concave lower envelope
+$.00022t-.9t^2$ has endpoint values $13$ and $13.4375$ in
+units of $10^{-9}$. Since $mp>.00022$ this proves the strict
+claim throughout. At $1/500$ the envelope is negative: control
+up to a time does not certify a signal throughout that time.
+
+\newpage
+\section{Devil's-advocate review and boundary}
+
+\paragraph{Is the initial readout already different?}
+No for every specified box. At $M=2K$ the initial $W$ can see
+the imaginary sign: its axial zero coefficient contains the
+nonzero matrix $pvv^T$ multiplying the wave. No result for larger
+bands is inferred. The total charge and energy agree exactly.
+
+\paragraph{Is lack of closure the same as universal visibility?}
+No. R-606 has distinct pairs that remain indistinguishable for all
+times. Here a different pair in the same joint level has unequal
+future readings. Only the latter refutes exact deterministic
+prediction from the current band. Adding the low raw fields does
+not help this pair. A conditional distribution, a history, a more
+restricted preparation law or another state variable is a different
+question. The high cubic moment explains an initial slope; it is
+not proved sufficient for a closed evolution.
+
+\paragraph{Could a numerical or limiting assumption drive the sign?}
+No sampling, limit equation, detector model or change of time is
+used. Omitting the diagonal wave kills the cubic mean; assuming
+only three standing waves persist omits an allowed sideband.
+The cutoff-dependent preparations are not projections of one
+smooth datum. Internal independent and hostile checks compared
+the original variation, signed Fourier counts and error budget.
+External review is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-607 (C6-SPACETIME-SIGNATURE); T-055-STATE-006.
+Precise statement: section 1; proof in sections 2--5.
+Scope: original finite joint level, all K >= 2, 0 <= M < 2K.
+Dependencies: P1, EXCH-001, R-578, R-585, R-593, R-602--606.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/triad_memory.py
+Expected output: TRIAD-MEMORY: PASS.
+Falsification gate: initial leakage, wrong joint level, cubic
+  cancellation, invalid variation or nonuniform time remainder.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no universal transfer, physical readout,
+  Pre-A, continuum, spacetime, QFT or gravity conclusion.
+Next required action: independently justify a preparation class
+  or test a specified enriched predictor before claiming closure.
+\end{verbatim}
+The script checks exact algebra and numerical envelopes. Lean
+covers index and scalar lemmas, not the analytic flow argument.

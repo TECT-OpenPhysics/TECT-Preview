@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-607](#r-607) | T-055-STATE-006 | Equal initial low bands can give opposite future mean conversions in EXCH. |
 | [R-606](#r-606) | T-055-STATE-005 | All-time ambiguity below 2K and a robust matched readout on a separated family. |
 | [R-605](#r-605) | T-055-STATE-004 | Native order and real conversion histories expose the fixed R-604 reservoir sign uniformly in cutoff. |
 | [R-604](#r-604) | T-055-STATE-003 | A finite reference works with spatial interference, not as a fixed list of Fourier samples. |
@@ -21067,3 +21068,13 @@ readout cost for real conversion is of order K squared.
 See [proof](claims/C6-SPACETIME-SIGNATURE/notes/carrier-band-261215-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-005-result-v1.json) and
 [obstruction](negative-results/registry.md#ng-2026-12-15-state005-band-limit).
 No uniform inverse for general states, physical or tier promotion.
+
+### R-607 -- Initial low records need not predict later low records
+
+For every K >= 2 the signed triad pair has the same initial
+record below radius 2K but opposite future mean conversions
+throughout a fixed window even at absolute error 1e-8.
+See [proof](claims/C6-SPACETIME-SIGNATURE/notes/triad-memory-261215-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-006-result-v1.json) and
+[obstruction](negative-results/registry.md#ng-2026-12-15-state006-low-closure).
+This refutes exact deterministic prediction on the current band
+over the joint level, not laws with additional information.

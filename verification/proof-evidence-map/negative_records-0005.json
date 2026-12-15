@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-07-19-a4-verifier-tier-drift",
+      "branch": "A4 constructive one-command verifier",
+      "claim_ref_basis": {
+        "A4-SCALAR-SPECTRAL-CONSTRUCTIVE-MEASURE": "structured_unique_family:A4"
+      },
+      "claim_refs": [
+        "A4-SCALAR-SPECTRAL-CONSTRUCTIVE-MEASURE"
+      ],
+      "detail": {
+        "consequence": "verifier v1.1.0 changes only that boundary field to record the already enacted T6 theorem and retain the T7/excluded-scope prohibition. A fresh primary 17/17 plus non-importing independent 14/14 run passes 31/31 at `runs/2026-07-19-referee-preflight/result.json`, SHA-256 `bc953c71f13f464da2e7d3cf7355204a41f288ad8c500947abf04baa45aa1667`. The old artifacts remain historical evidence; no theorem or tier change results from this correction.",
+        "evidence": "direct source and result-JSON inspection during the 2026-07-19 publication preflight. The stale sentence was isolated to the `promotion_boundary` field; no formula, input, source-hash test, assertion, or verdict logic depended on it.",
+        "failure_mode": "after the A4 scalar constructive theorem was enacted at scoped T6 on 2026-07-18, `a4_scalar_constructive_measure_verify.py` v1.0.0 continued to write the earlier boundary sentence that T5 internal reproduction was complete and independent operator execution was still required before T6 review. The computed audits and 31/31 verdict were correct, but the machine-readable epistemic status contradicted the enacted claim card."
+      },
+      "detail_title": "stale pre-promotion boundary in the A4 verifier artifact",
+      "family_refs": [
+        "A4"
+      ],
+      "kind": "audit",
+      "summary": "v1.0.0 still emitted its pre-promotion T5-to-T6 boundary after T6 enactment",
+      "tag": "AUDIT-2026-07-19-A4-VERIFIER-TIER-DRIFT"
+    },
+    {
       "anchor": "audit-2026-07-19-a4-q0-zero-shell-boundary",
       "branch": "A4 constructive referee package v2.0",
       "claim_ref_basis": {

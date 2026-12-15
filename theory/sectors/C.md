@@ -100,6 +100,7 @@ Tier profile: T6x4 T5x1 T1x1
 | NG-2026-12-14-STATE002-UNIFORM-INVERSE | No common modulus for the R-602 inverse | Smooth separated lobes with one relative sign |
 | NG-2026-12-14-STATE003-FINITE-SAMPLES | Fixed Fourier supplements are insufficient | A notched reservoir and opposite transverse |
 | NG-2026-12-15-STATE005-BAND-LIMIT | Waiting cannot replace spatial resolution | Projected exchange removes a transverse carrier |
+| NG-2026-12-15-STATE006-LOW-CLOSURE | Current low data are not a closed state | Opposite imaginary reservoir triads have matching |
 
 ---
 

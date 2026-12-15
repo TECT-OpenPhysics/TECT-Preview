@@ -755,3 +755,16 @@ continuation is used here. The Fourier kernel derivative estimate
 and orthogonal probe bound are derived in sections 4 and 6 from
 finite sums, Cauchy--Schwarz and orthogonality. No external dynamics
 theorem, instrument evidence or priority claim.
+
+### 2026-12-15 -- T-055-STATE-006 / R-607: future low-band prediction
+
+R-606 sections 3-5 supply the blind control, axial energy bounds
+and Class-II coefficient estimates, not a prediction law or a time
+margin for the new triad. R-603 section 2 supplies the unnotched
+energy signs; R-585 section 2 supplies the variation only. Neither
+R-605 fixed-recipe visibility nor a free-wave triad estimate gives
+single-valued prediction on every joint-level fiber. Bounded searches
+of candidate records and legacy readers for triads and resolved
+prediction did not supply this step. We prove the projection lattice,
+signed cubic mean, finite time bounds and factorization criterion
+directly. No external closure theorem or priority claim.

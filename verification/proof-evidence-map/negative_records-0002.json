@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-static-tail-only-projected-orbit-locality",
+      "branch": "infer projected real-time orbit locality from static coordinate-tail smallness, local normality and a vanishing first modular derivative alone",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-r-167-v1-6-closes-selected-raw-word-moments-and"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "consequence": "The R-167 coordinate-cutoff route still requires a dynamic connected two-orientation tail or quasi-invariance estimate. Static Gaussian tails and their first modular derivative cannot replace it. This fixture is not a counterexample to ST8/Q3LOCK dynamics because `rho_n` is not an invariant Gibbs state of the displayed `H_n` or `K_n`; it rejects only the named proof inference.",
+        "evidence": "In the basis `(|00>,|01>,|10>,|11>)`, let `r_n=(2n+1)pi`, `epsilon_n=exp(-r_n^4)`, and `rho_n=diag(1,epsilon_n,epsilon_n,epsilon_n)/(1+3epsilon_n)`. Put `q_x=r_n diag(0,0,1,1)`, `q_y=r_n diag(0,1,0,1)`, `X_n=q_xq_y=r_n^2|11><11|`, and `W=diag(1,1,-1,-1)`. For `k=pi hbar/(4T)`, let `K_n` act as `k sigma_y` on the `|00>,|11>` block and put `H_n=K_n+X_n`. Every fixed Gaussian coordinate moment is uniformly bounded. Exact logarithmic-mean arithmetic gives `||X_n||_D^2=r_n^4 epsilon_n/(1+3epsilon_n)->0`, `[log rho_n,X_n]=0`, but, with `B_n=tau_T^(K_n)(W)`, `||[X_n,B_n]||_D^2=2(1-epsilon_n)/(1+3epsilon_n)->2`. The full-versus-cutoff orbit two-sided distance also tends to two. The v1.6 primary and non-importing independent engines recompute the matrices, the logarithmic mean and both limits.",
+        "failure_mode": "Infer a connected real-time cutoff-removal or boundary estimate from static coordinate-tail smallness, local normality and a vanishing first modular derivative alone."
+      },
+      "detail_title": "static tails do not control the projected real-time orbit",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "an exact four-dimensional q-only-tail fixture has all-coefficient Gaussian coordinate moments, `||X_n||_D->0` and `[log rho_n,X_n]=0`, while `||[X_n,tau_T^K(W)]||_D^2->2` and the full-versus-cutoff orbit two-sided distance tends to two. Require a connected two-orientation dynamic tail or quasi-invariance estimate; this is a route no-go, not a Q3LOCK dynamics counterexample",
+      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-STATIC-TAIL-ONLY-PROJECTED-ORBIT-LOCALITY"
+    },
+    {
       "anchor": "ng-2026-08-10-pre-a-st8-q3lock-static-modular-tail-arbitrary-bounded-multiplier",
       "branch": "multiply a small static cutoff tail by an arbitrary bounded evolved observable using only the tail's first modular derivative",
       "claim_ref_basis": {
@@ -2145,28 +2165,6 @@
       "kind": "audit",
       "summary": "A7 external centering and the R-104 zero-control law give a_pi=T_pi(0) and E Vren(Z_h)=-[T_pi(h)-T_pi(0)]; this removes the separate anchor only on the direct relative route and does not bound either term separately",
       "tag": "AUDIT-2026-08-02-A13-ZERO-CONTROL-RELATIVE-ANCHOR"
-    },
-    {
-      "anchor": "audit-2026-08-02-a13-radial-slice-negative-as-full-internal-owner",
-      "branch": "identify the real active-spectator radial saddle or its covariance contraction with the full internal or physical production owner",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "The radial calculation validly rejects global affine coefficient convexity, but it neither proves physical instability nor determines the full internal owner. Conversely, the adverse sign does not survive in the declared full co-synthesis, but that comparison changes both the rows and cross-synthesis rank and identifies no causal companion; it does not prove the production spatial owner without `K=S_xS_v*`, heat, projectors, incidence, feedback, complement/low leakage, source, and terminal sextic. No stability, phase, BCC, PDE-replacement, T-050, A13, Nelson, or Sector-A conclusion follows.",
-        "evidence": "The radial coefficient Hessian has `H_11>0`, `H_22<0`, and strictly negative determinant for every `R>0`, but its gradient is nonzero and a physical lift contributes the missing connection term `grad f . D^2z`. The radial plane is not invariant under the registered mass matrix. Independently, restoring all three complex components, all three realified Pauli generators, all six `P+L` rows, and the registered covariance `Gamma=diag(C(a),C(a))` gives the strictly positive declared same-root tensor `3N(a,rho)/[160P(2rho+1)^4d_den(a)^2]`, whose twenty-five numerator coefficients are positive.",
-        "failure_mode": "Promote the indefinite Hessian of the real active-spectator radial-column coefficient, or a contraction of that Hessian with an endpoint covariance, to the full six-real internal owner, a physical control Hessian, or a production instability."
-      },
-      "detail_title": "a radial coefficient saddle is not the full internal owner",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "audit",
-      "summary": "the radial Hessian is indefinite, but restoring all three complex components and all six rows gives a strictly positive A6/A7-normalized declared full-internal tensor; neither calculation supplies the physical spatial cross synthesis or complete owner",
-      "tag": "AUDIT-2026-08-02-A13-RADIAL-SLICE-NEGATIVE-AS-FULL-INTERNAL-OWNER"
     }
   ],
   "kind": "negative_records",
