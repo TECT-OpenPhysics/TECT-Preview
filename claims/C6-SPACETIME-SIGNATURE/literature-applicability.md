@@ -778,3 +778,29 @@ The new model-specific step is cancellation of the common order
 derivative while retaining the phase square in the measured
 conversion. No outside closure theorem, empirical detector or
 novelty claim is used.
+
+### 2026-12-15 -- T-055-STATE-008 / R-609: exact prediction rank
+
+Target: a cutoff-independent real dimension for exact low histories.
+R-578 sections 1-2 supply smooth finite flow and conservation. Use
+the P1 reference functional, not the mismatched executed residual.
+R-585 section 2 supplies the full static variation only. R-603
+section 2 supplies the unnotched energy formula on the R-593 level;
+R-608 section 1 fixes the record. Same periodic box, floors, exact
+projections, normalized observation, levels and native time: SATISFIED.
+The separate R-608 time margin is not inherited. Local implicit and
+inverse function theorems apply only at a nonzero energy derivative
+and an invertible finite minor, respectively (note sections 2, 5).
+
+APPLIES: [Hatcher, Algebraic Topology, Theorem 2B.3, p. 172](https://pi.math.cornell.edu/~hatcher/AT/AT.pdf#page=181).
+Use only openness of the image of a continuous injection of an
+open Euclidean set into the same dimension. Open N-cell, continuous
+encoder and zero padding: SATISFIED. Injectivity is conditional on
+the prediction hypothesis and contradicted by empty interior. This
+standard topology input is not re-proved or Lean-certified. A search
+of current claims, candidate and legacy readers for invariance of
+domain, Borsuk-Ulam and observability rank supplied no model-specific
+theorem. Generic rank tests alone do not establish this EXCH minor.
+Internal independent and hostile checks addressed the phase sign,
+regular energy repair, lower differential orders, clipped harmonics
+and nonuniform K dependence. No continuum import or priority claim.

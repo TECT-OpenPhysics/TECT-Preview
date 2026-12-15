@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-609](#r-609) | T-055-STATE-008 | Exact EXCH prediction needs growing continuous scalar dimension. |
 | [R-608](#r-608) | T-055-STATE-007 | Adding the projected reservoir cubic does not close exact low-band prediction. |
 | [R-607](#r-607) | T-055-STATE-006 | Equal initial low bands can give opposite future mean conversions in EXCH. |
 | [R-606](#r-606) | T-055-STATE-005 | All-time ambiguity below 2K and a robust matched readout on a separated family. |
@@ -21091,3 +21092,15 @@ See [proof](claims/C6-SPACETIME-SIGNATURE/notes/cubic-memory-261215-v1.0.tex.txt
 [obstruction](negative-results/registry.md#ng-2026-12-15-state007-cubic-closure).
 Uniform finite separation for moving data, not a detector claim
 or an exclusion of prediction with memory.
+
+### R-609 -- Exact EXCH history needs growing predictive dimension
+
+For K-M >= 2N+1, the future mean real conversion requires
+at least N continuous real coordinates in total. On the full
+R-608 joint level even d added continuous scalars fail when
+K >= (2d+9)(M+1). A phase chart gives independent time jets,
+not merely more terms in a formal hierarchy. No claim of
+a fixed gap, mandatory kernel or increasing field-product degree.
+See [proof](claims/C6-SPACETIME-SIGNATURE/notes/jet-rank-261215-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-008-result-v1.json) and
+[obstruction](negative-results/registry.md#ng-2026-12-15-state008-fixed-width).
+Finite joint-level data only; no physical or continuum conclusion.

@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-15-state008-fixed-width",
+      "branch": "T-055-STATE-008",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-008, C6-SPACETIME-SIGNATURE. Close the original EXCH low history by adding a cutoff-independent number of continuous scalar coordinates on the R-608 joint level.",
+        "consequence": "Exact fixed-width deterministic prediction fails. No exclusion of a growing record, approximation, discontinuous encoding or restricted preparation class. No unique memory law.",
+        "evidence": "[R-609](../claims/C6-SPACETIME-SIGNATURE/notes/jet-rank-261215-v1.0.tex.txt) sections 2-5, [contract](../strategy/physical-candidates/T-055-STATE-008-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-jet-rank.json).",
+        "failure_mode": "Independent transverse phases give arbitrarily many independent time derivatives of the scalar conversion. On spaced frequencies all initial low data factor through three reals. The d added scalars plus these three cannot separate a (d+4)-cell. The matching pair separates for all sufficiently small positive times."
+      },
+      "detail_title": "No fixed continuous state for exact low prediction",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "No fixed number of continuous scalars closes the exact history across cutoffs.",
+      "tag": "NG-2026-12-15-STATE008-FIXED-WIDTH"
+    },
+    {
       "anchor": "ng-2026-12-15-state007-cubic-closure",
       "branch": "T-055-STATE-007",
       "claim_ref_basis": {
@@ -2008,26 +2029,6 @@
       "kind": "no_go",
       "summary": "a translated compact bump forces every unweighted `q_x^3 A_x^(-3/4)` constant to grow at least as `f_x^(-3/4)`. Retain the proved weighted multiplier and the exact neighboring-center comparison; fixed-site boundedness and recentered product locality remain open",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-UNWEIGHTED-MOVING-SITE-CUBIC-GRAPH-UNIFORMITY"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-symmetric-sandwich-only-thermodynamic-cauchy",
-      "branch": "infer a thermodynamic automorphism from convergence only in a symmetric energy sandwich",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-exp-000794-r-167-exact-second-weighted-energy-m"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "A conditional energy-damped boundary estimate is useful only when it supplies both one-sided orientations, or an equivalent uniform energy-tail compactness statement. The counterexample does not rule out the thermodynamic dynamics; it fixes the minimum topology required to prove it.",
-        "evidence": "On `ell^2(N0)`, let `W e_n=(n+1)e_n` and `D_n=|e_n><e_0|`. Both symmetric sandwich norms equal `(n+1)^(-s)` and tend to zero; the same is true after taking adjoints. But `D_n e_0=e_n`, so the sequence is not strongly Cauchy. The exact boundary Duhamel reduction therefore targets both one-sided norms `||D_n W^-s||` and `||W^-s D_n||`, not a symmetric sandwich alone.",
-        "failure_mode": "Use only `||W^-s D_n W^-s||->0`, together with the same estimate for the adjoint, to infer strong-star convergence, multiplicativity, and a thermodynamic automorphism."
-      },
-      "detail_title": "symmetric graph convergence is too weak",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "rank-one shifts `D_n=|e_n><e_0|` satisfy both symmetric sandwich estimates tending to zero while `D_n e_0=e_n` is not strongly Cauchy. Two one-sided graph estimates, or an equivalent uniform energy-tail compactness theorem, are required",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-SYMMETRIC-SANDWICH-ONLY-THERMODYNAMIC-CAUCHY"
     }
   ],
   "kind": "negative_records",

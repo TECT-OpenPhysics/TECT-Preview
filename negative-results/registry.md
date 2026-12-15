@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-15-STATE008-FIXED-WIDTH](#ng-2026-12-15-state008-fixed-width) | T-055-STATE-008 | No fixed number of continuous scalars closes the exact history across cutoffs. |
 | [NG-2026-12-15-STATE007-CUBIC-CLOSURE](#ng-2026-12-15-state007-cubic-closure) | T-055-STATE-007 | Matching the projected cubic does not close low prediction. |
 | [NG-2026-12-15-STATE006-LOW-CLOSURE](#ng-2026-12-15-state006-low-closure) | T-055-STATE-006 | A hidden reservoir triad breaks exact prediction from the current low band. |
 | [NG-2026-12-15-STATE005-BAND-LIMIT](#ng-2026-12-15-state005-band-limit) | T-055-STATE-005 | Below 2K distinct carriers have identical full histories. |
@@ -11595,3 +11596,22 @@ conversion survives the uniform cubic error in the stated window.
 **Consequence.** No single exact prediction on the whole level.
 Neither general visibility nor failure of all extended states,
 restricted laws or memory-based prediction follows.
+
+### NG-2026-12-15-STATE008-FIXED-WIDTH -- No fixed continuous state for exact low prediction
+
+**Branch / claim.** T-055-STATE-008, C6-SPACETIME-SIGNATURE.
+Close the original EXCH low history by adding a cutoff-independent
+number of continuous scalar coordinates on the R-608 joint level.
+
+**Failure mode.** Independent transverse phases give arbitrarily
+many independent time derivatives of the scalar conversion. On
+spaced frequencies all initial low data factor through three reals.
+The d added scalars plus these three cannot separate a (d+4)-cell.
+The matching pair separates for all sufficiently small positive times.
+
+**Evidence.** [R-609](../claims/C6-SPACETIME-SIGNATURE/notes/jet-rank-261215-v1.0.tex.txt) sections 2-5,
+[contract](../strategy/physical-candidates/T-055-STATE-008-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-jet-rank.json).
+
+**Consequence.** Exact fixed-width deterministic prediction fails.
+No exclusion of a growing record, approximation, discontinuous
+encoding or restricted preparation class. No unique memory law.

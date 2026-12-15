@@ -2,6 +2,38 @@
   "data": [
     {
       "accepted_event_ids": [
+        "20260906-pah-omc-016-r-509-radial-tightness-and-uniform",
+        "20260906-operator-standing-authorization-for-release-gat",
+        "20260907-pah-omc-020-fixed-n-bridge-audit-exp-001616-202",
+        "20260907-pah-omc-020-r-514-fixed-n-stationary-semigroup"
+      ],
+      "anchor": "r-509",
+      "claim_ref_basis": {},
+      "claim_refs": [],
+      "co_recorded_negative_tags": [],
+      "detail": {
+        "boundary_and_next_question": "Only the preregistered tightness/uniform nondegeneracy gate is closed. PAH-OMC-014, outer Cauchy convergence, common limiting state, limiting stationarity and dynamics remain unproved. R-488/R-508 are not changed; old integer cylinders and C_sw=540 are not imported to this mesh. No Q3LOCK input, continuum, physical Pre-A, spacetime, QFT, gravity, Yang-Mills, mass gap or TOE conclusion. The next single question is whether nu_n is Cauchy on the same local bounded-amplitude cylinders as n grows. An exact source/measure/boundary/uniform-estimate defect reopens this verdict; changed definitions require a new version.",
+        "checkpoint": "One four-page synthesis note/PDF: `claims/C6-SPACETIME-SIGNATURE/notes/pah-omc016-uniform-260906-v1.0.tex.txt`. All rendered pages reviewed; zero overfull boxes. Runs are in `claims/C6-SPACETIME-SIGNATURE/runs/2026-09-06-pah-omc016-uniform/`.",
+        "date_and_host": "2026-09-06; C6-SPACETIME-SIGNATURE / T-054. Verdict `PASS` for the frozen candidate's static-state gate; `auxiliary_support` relative to the unchanged mainline gate. Evidence: ANALYTIC, EXACT, EXECUTED. The host remains T1; no physical promotion.",
+        "exact_scope": "OMC-004 anchored strip G_n, n>=2, all boundary/frontier interactions retained. K=2, M_s=1, epsilon=1/2, beta=nu=1, m2=theta=0, other source couplings one. R_j=2^j, M_psi,j=2^(2j), radial mesh 2^(-j). The j limit is taken only at each fixed n; no n limit is taken. The source functional, rates, mobility, projection and time scale are unchanged. Reference is full labelled counting with w_Q=Z_Q/Z and zero-amplitude phase labels retained. No Jacobian or quotient is inserted.",
+        "source_and_reproduction": "Immutable preregistration SHA-256: `1cebe3acff477175125c7abf2ebdfa2cd5b65089530ae3581bbaa69b23c161b7`. The result card, complete source pins, assumptions and coverage bridge are `strategy/pa-hyp/PAH-OMC-016-uniform-result-v1.json`; the full analytic and independent finite-box/tail proof is `PAH-OMC-016-uniform-certificate.md` in the same directory. Run `python -X utf8 verification/scripts/pah_omc016_uniform_verify.py --check`. Primary 30/30, independent 23/23, hostile 17/17 and integrated 29/29 pass; all stored JSONs match replay, with ten diagnostics-free Lean declarations. The independent code imports neither primary nor prior PAH implementations. Lean encodes algebra/barriers, not the entire measure-theoretic proof. No external signed referee report is claimed.",
+        "statement_and_proof": "The endpoint-inclusive lifted-cell identity gives the exact partition h_j^N Z_(n,j). A product sextic majorant and positive unit-cube denominator prove uniform-in-j fixed-n tightness and weak convergence to nu_n proportional to exp(-F(r,z)) dr with labelled z. At L>=4 the all-j tail is bounded by exp(C_n) N 5^(N-1) exp(-L), with C_n=25N/24+33E/8+4P; this part is not volume-uniform. Boundary-valid radial integration by parts gives 1=nu_n(r_v partial_v F). For the maximum local second moment, X^3<=1+10X, so nu_n(r_v^2)<=4 uniformly in n. The good-neighbor event has probability at least 11/16; the conditional radial polynomial has A<=11 and |H|<=80 there. Hence, for both b_v=min(1,r_v), v=a,d, `lim_j mu_(n,j)(b_v^2)=nu_n(b_v^2)>=(11/80)exp(-1550/3)>0` with one derived c for every n>=2 (indeed every vertex). This is a proof bound, not an estimate or fitted expectation."
+      },
+      "detail_title": "PAH-OMC-016 radial tightness and uniform matter nondegeneracy",
+      "family_refs": [],
+      "id": "R-509",
+      "normalized_detail": {
+        "boundary": "",
+        "proof_anchor": "",
+        "publication_target": "",
+        "reuse": "",
+        "statement": ""
+      },
+      "summary": "Fixed-n all-j tightness and radial weak limit; lim_j mu(b_v^2)>=(11/80)exp(-1550/3)>0 for both declared witnesses uniformly in n>=2. Analytic local-moment/conditional proof; primary 30, independent 23, hostile 17, integrated 29 and ten Lean theorems pass. Scoped PASS only; T-054 and host tier unchanged.",
+      "title": "PAH-OMC-016 radial tightness and uniform matter nondegeneracy"
+    },
+    {
+      "accepted_event_ids": [
         "20260905-pah-omc-015-r-508-counting-ensemble-fails-restr",
         "20260905-pah-omc-016-resolved-radial-counting-candidate"
       ],
@@ -3320,37 +3352,6 @@
       },
       "summary": "R-401 v1.0 is a T0 claim-nonbearing finite coordinate-metric diagnostic under EXP-001246. Replacing the truncation-level edge distance by the ordered oscillator coordinate spacing gives a worst finite conditional gap of 0.14052591590289856 versus the R-400 index value 0.03136900665147795 across 32 systems, 192 profiles and 180 ratios; primary/independent/hostile/integrated and Lean R401 pass. The metric is not pointwise larger at every low cutoff, and the Hamiltonian-form comparison, uniformity, common core, common alpha, OS/KMS/GNS, gap, continuum, C6, Sector-A and Pre-A remain open",
       "title": "Physical-coordinate metric for the conditional gap"
-    },
-    {
-      "accepted_event_ids": [
-        "20260830-increasing-cutoff-conditional-gap-stress-2026-0"
-      ],
-      "anchor": "r-400",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "proof_anchor_exact"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "co_recorded_negative_tags": [],
-      "detail": {
-        "boundary": "R-400 supplies no cutoff-, volume-, source- or phase-uniform gap, no gradient-decay theorem, no common form core, common alpha, OS/KMS/GNS reconstruction, mass gap, continuum, C6, Sector-A or Pre-A closure. No tier change, negative result or PDF is issued.",
-        "proven_in": "[R-400 certificate](strategy/pre-a-cp1-st8-q3lock-conditional-gap-cutoff-stress-certificate-260830.md), [Lean entrypoint](verification/lean/Tect/R400.lean), primary/independent/hostile scripts, integrated verifier, [scope note](claims/C6-SPACETIME-SIGNATURE/notes/conditional-gap-cutoff-stress-260830.md), and saved run artefacts.",
-        "result_id": "R-400 is a T0, claim-nonbearing finite static diagnostic under EXP-001245. It stresses only the finite Q3 Gibbs reference geometry behind R-399: every oriented-prefix conditional law uses the ordered-level birth-death Laplacian with conductance `min(pi_k,pi_(k+1))`.",
-        "verification": "The declared ladder contains volume-two dimensions 3--28 and volume-three dimensions 3--8, beta in `{1/2,1,2}`, both orientations, 32 systems, 192 conditional profiles and 180 adjacent ratios. The primary lane passes 519/519, the independent lane 614/614, the hostile lane 3/3, the integrated verifier 29/29, and Lean R400 compiles. The minimum finite conditional gap is `0.03136900665147795`, the maximum is `0.8039838752304234`, the minimum conditional atom is `7.164643893391813e-15`, and the adjacent gap-ratio range is `[0.2845843803693108,3.9052452930797186]`. The gap remains positive on this finite grid but its cutoff profile oscillates, so the first finite value cannot be reused as a uniform lower bound."
-      },
-      "detail_title": "Increasing-cutoff conditional birth-death gap stress",
-      "family_refs": [],
-      "id": "R-400",
-      "normalized_detail": {
-        "boundary": "R-400 supplies no cutoff-, volume-, source- or phase-uniform gap, no gradient-decay theorem, no common form core, common alpha, OS/KMS/GNS reconstruction, mass gap, continuum, C6, Sector-A or Pre-A closure. No tier change, negative result or PDF is issued.",
-        "proof_anchor": "[R-400 certificate](strategy/pre-a-cp1-st8-q3lock-conditional-gap-cutoff-stress-certificate-260830.md), [Lean entrypoint](verification/lean/Tect/R400.lean), primary/independent/hostile scripts, integrated verifier, [scope note](claims/C6-SPACETIME-SIGNATURE/notes/conditional-gap-cutoff-stress-260830.md), and saved run artefacts.",
-        "publication_target": "",
-        "reuse": "",
-        "statement": ""
-      },
-      "summary": "R-400 v1.0 is a T0 claim-nonbearing finite static Q3 Gibbs diagnostic under EXP-001245. The ordered birth-death conditional gap remains positive but oscillates across 32 systems, 192 profiles and 180 adjacent ratios; primary 519/519, independent 614/614, hostile 3/3, integrated 29/29 and Lean R400 pass. The minimum finite gap is 0.03136900665147795, so no cutoff/volume-uniform bound is inferred; gradient decay, common core, common alpha, OS/KMS/GNS, gap, continuum, C6, Sector-A and Pre-A remain open",
-      "title": "Increasing-cutoff conditional gap stress"
     }
   ],
   "kind": "reusable_results",

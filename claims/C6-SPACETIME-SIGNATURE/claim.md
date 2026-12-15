@@ -664,3 +664,16 @@ phase square. See [proof](notes/cubic-memory-261215-v1.0.tex.txt),
 [negative record](../../negative-results/registry.md#ng-2026-12-15-state007-cubic-closure).
 No ruling on richer or history-based predictors. No physical,
 continuum, tier or mainline change.
+
+### R-609 / T-055-STATE-008: predictive dimension
+
+For K-M >= 2N+1, the future mean real conversion requires
+at least N continuous real coordinates in total. On the full
+R-608 joint level even d added continuous scalars fail when
+K >= (2d+9)(M+1). A phase chart gives independent time jets,
+not merely more terms in a formal hierarchy. No claim of
+a fixed gap, mandatory kernel or increasing field-product degree.
+See [proof](notes/jet-rank-261215-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-008-result-v1.json) and
+[negative record](../../negative-results/registry.md#ng-2026-12-15-state008-fixed-width).
+Finite EXCH only. C6 T1 and T-054 unchanged.

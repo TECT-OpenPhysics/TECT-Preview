@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  66 proof units  ·  tier span T1
+## (all notes)/  ·  67 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -35,6 +35,7 @@
 | `geo009-crossing` | v1.0 | T1* | sections 1 and 7-8; first extra pair after a unique crossing in (18.16,18.18). | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only if separately authorized, test saddle separation and survival on this same orbit. |
 | `geo010-survival` | v1.0 | T1* | sections 1 and 4-7; one finite episode. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only if authorized, test persistence of the high-drop episode under symmetry breaking. |
 | `internal-exchange` | v1.0 | T1* | complete regulated charge-transfer flow; | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | physical input, or a precise |
+| `jet-rank` | v1.0 | T1* | section 1; proof in sections 2--5. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | specify resolution before using this for practical prediction. No automatic successor. |
 | `joint-mask` | v1.0 | T1* | joint quadratic bound on the R-586 mask for R-585 paths, with length gain and fixed finite volume. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | isolate the remaining difference terms. |
 | `labelled-finite-dynamics` | v1.0 | T1 | Five finite operator identities for pinned v2. | ANALYTIC, EXACT, EXECUTED; partial Lean. | Separate fixed comparison-map admission. |
 | `matched-reservoir-linear` | v1.0 | T1* | native order spectra classified; | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | new justified state/law input or exact error; |

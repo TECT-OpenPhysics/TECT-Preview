@@ -5,12 +5,13 @@
 
 Authorities: `negative-results/registry.md`.
 
-**419 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 343 · retraction: 5
+**420 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 344 · retraction: 5
 
 Latest 25 records:
 
 | ID | Type | Tested route |
 |---|---|---|
+| [`NG-2026-12-15-STATE008-FIXED-WIDTH`](registry.md#ng-2026-12-15-state008-fixed-width) | no_go | T-055-STATE-008 |
 | [`NG-2026-12-15-STATE007-CUBIC-CLOSURE`](registry.md#ng-2026-12-15-state007-cubic-closure) | no_go | T-055-STATE-007 |
 | [`NG-2026-12-15-STATE006-LOW-CLOSURE`](registry.md#ng-2026-12-15-state006-low-closure) | no_go | T-055-STATE-006 |
 | [`NG-2026-12-15-STATE005-BAND-LIMIT`](registry.md#ng-2026-12-15-state005-band-limit) | no_go | T-055-STATE-005 |
@@ -35,7 +36,6 @@ Latest 25 records:
 | [`NG-2026-11-15-ALT002-BOUNDED-LINEAR-RESERVOIR`](registry.md#ng-2026-11-15-alt002-bounded-linear-reservoir) | no_go | uniformly-in-time bounded full linear flow around a constant tensor reservoir |
 | [`NG-2026-11-12-PAH-STATE001-DISPLAY-MARKOV`](registry.md#ng-2026-11-12-pah-state001-display-markov) | no_go | exact displayed-only memoryless realization of PAH-v2 |
 | [`NG-2026-11-12-EXCH003-POPULATION-ONLY-CLOSURE`](registry.md#ng-2026-11-12-exch003-population-only-closure) | no_go | one population-only law reproducing all full EXCH Dirac preparations |
-| [`NG-2026-11-12-EXCH002-FULL-STATE-GROUND-ATTRACTION`](registry.md#ng-2026-11-12-exch002-full-state-ground-attraction) | no_go | outside full-state relaxation to fixed-sector minima under unchanged closed EXCH001 |
 
 Search without loading the full registry:
 

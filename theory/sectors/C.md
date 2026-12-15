@@ -102,6 +102,7 @@ Tier profile: T6x4 T5x1 T1x1
 | NG-2026-12-15-STATE005-BAND-LIMIT | Waiting cannot replace spatial resolution | Projected exchange removes a transverse carrier |
 | NG-2026-12-15-STATE006-LOW-CLOSURE | Current low data are not a closed state | Opposite imaginary reservoir triads have matching |
 | NG-2026-12-15-STATE007-CUBIC-CLOSURE | The augmented initial record is insufficient | The two phase choices have the same initial |
+| NG-2026-12-15-STATE008-FIXED-WIDTH | No fixed continuous state for exact low prediction | Independent transverse phases give arbitrarily |
 
 ---
 

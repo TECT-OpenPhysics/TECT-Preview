@@ -1,0 +1,281 @@
+% Title: How many phase coordinates predict one low reading?
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-15; this version issued 2026-12-15
+% Status: R-609; T-055-STATE-008; finite predictive dimension
+
+\section{Purpose and scope: exact prediction}
+
+Let $\Phi_t$ be the original finite EXCH-001 flow of R-578, with
+$u=\Psi\in\mathbb C^3$, $b=\chi\in\mathbb C$, both P1 regularizers,
+side 16 periodic in three dimensions, $V=4096$, normalized spatial
+average $\langle\cdot\rangle$ and exact rectangular projections
+$\Pi_K,\Pi_{2K}$, $K\ge2$. Keep the R-608 levels
+\[
+ Q=V\langle |u|^2/2+|b|^2\rangle=11008/27,\qquad H/V=E_h,
+\]
+where $E_h$ is the homogeneous minimum at this charge.
+Use the original dimensionless Hamiltonian time. There is no
+change of time, equation, spatial reference or state measure.
+
+Retain the R-608 initial record, even with raw low fields:
+\[
+ \Pi_M(P,\sigma,W,J,|b|^2b,u,b),\quad
+ P=uu^\dagger,\quad \sigma=|b|^2,\quad W=\bar b uu^T,
+ \quad J=\tfrac12\Im(u^\dagger\nabla u+\bar b\nabla b).
+\]
+Multiply before projection. Test just its old zero-mode reading
+$c=\langle\Re\operatorname{tr}W\rangle$. A predictor must return
+$c(\Phi_t X)$ for every preparation $X$ on this level and all
+$t\in[0,T]$, for any specified $T>0$. It may know $K,M,t$.
+
+\paragraph{Theorem.}
+For integers $N\ge1$, $M\ge0$, if $K-M\ge 2N+1$, every continuous
+real summary determining this history needs at least $N$ scalar
+coordinates in total. More specifically, add any continuous map
+of the initial state to $\mathbb R^d$ to the entire displayed record.
+If
+\[
+ \boxed{K\ge(2d+9)(M+1),}
+\]
+there are two states matching this extended record, even with the same
+full reservoir and order Fourier magnitudes, whose readings differ
+for all sufficiently small positive times. Encoder and decoder may
+depend on $K$; no regularity of the decoder is needed.
+This is about scalar count, not the number of names for functions.
+
+\newpage
+\section{An exact phase chart on the joint level}
+
+Write $\theta_j=2\pi x_j/16$, $h=(2\pi/16)^2$,
+$F=\cos^2\theta_1/\sqrt{3/8}$. Take the R-593 homogeneous constants
+$.117<r<.12$, $.17<p=43/216-2r^2<.18$.
+Let $v(s)=(\sin s/\sqrt2,\sin s/\sqrt2,\cos s)$ and
+$B_m=\operatorname{diag}(.15,.18,.22)-.05\,{\bf1}{\bf1}^T$,
+with lowest eigenvalue $m$. For $u=\sqrt p Fv(s), b=r$ the
+exact R-603 section 2 excess per volume divided by $p$ is
+\[
+ g(s)=d_4/6+q_4p+q_6p^2+(v^TB_mv-m)/2+(L_F/p)\sin^4s .
+\]
+Here $-.22<d_4<-.18$, $q_4=-.43(17/18)/4$,
+$q_6=1.62(59/18)/6$, $0\le L_F<.004p^2$.
+No term of the Class-II energy was discarded. Weighted
+Cauchy--Schwarz gives $m>.02$ since
+$.05(1/.13+1/.16+1/.20)<1$. Also $m\le1/30$ by the equal vector.
+The mass quotient is
+$.065\sin^2s+.17\cos^2s-.10\sqrt2\sin s\cos s$.
+Thus $g(0)>0$ by R-603, and
+\[
+ g(\pi/4)<-.18/6+q_4(.17)+q_6(.18)^2+
+ (.0475-.02)/2+.004(.18)<0 .
+\]
+On this arc $\sin 2s+\cos 2s\ge1$, whence
+$g'(s)\le-.105/2+4(.004)(.18)<0$. Fix the simple zero $s_*$.
+
+For a set $S\subset\{M+1,\ldots,K\}$ of $L$ distinct indices put
+\[
+ u_0=\sqrt{p-L\delta^2}\,Fv(s)
+  +\delta\sum_{n\in S}e^{i\phi_n}w\sqrt2\cos(n\theta_2),
+ \qquad b_0=r,\qquad w=(0,0,1)^T .
+\]
+Orthogonality gives the exact charge. Near $\delta=0$ and all
+$\phi_n=\pi/8$, the implicit function theorem gives a smooth
+$s=s(\delta,\phi)$ imposing the exact energy, with $s(0,\phi)=s_*$.
+Its first amplitude derivative vanishes by transverse averaging.
+Only initial states are chosen; conservation then follows from R-578.
+Smallness may depend on the finite box.
+
+\newpage
+\section{Differentiating the actual projected dynamics}
+
+Write $Y=(u,b)$, $Y_t=\mathcal V_K(Y)$. In the original convention
+\[
+ \begin{split}
+ i u_t&=\Pi_K\big(\Delta^2u-Z\Delta u+(R_0I+B_m)u+
+ (\lambda|u|^2+\gamma|u|^4)u+R_{\rm II}(u)-2e b\bar u\big),\\
+ i b_t&=\Pi_{2K}\big((1+|b|^2)b-e u^Tu\big),\qquad e=1/16 .
+ \end{split}
+\]
+Here $R_0=.4740336473$, $Z=-.9252754126,\ \lambda=-.43,\ \gamma=1.62$.
+The scalar mass cancels in the fixed-density comparison only.
+For $z$ the realification of $u$, the R-585 section 2 reference variation
+has divergence $-\sum_j\partial_j(B(z)\partial_j z)$ and a term
+paired with test $a$ as
+$\tfrac12\sum_j(\partial_jz)^T DB(z)[a]\partial_jz$.
+Both floors stay positive, so variations are smooth also at nodes.
+There are at most two spatial derivatives in each nonlinear term,
+including after any data differentiation.
+
+\paragraph{Which modes can return to the mean?}
+At zero amplitude the orbit $Y_*(t)$ remains axial by translation
+invariance and finite uniqueness. Work at fixed $K$. The first
+amplitude coefficient from index $n$ is a pair $X_n(t,x_1)$
+multiplying $\sqrt2\cos(n\theta_2)$, initially
+$(e^{i\phi_n}w,0)$. This follows from the transverse translation
+and reflection symmetries of the linearization, over real coordinates.
+The first variation of $c$ therefore vanishes.
+At second order the transverse mean receives no mixed contributions
+from distinct positive labels: a quadratic product needs opposite
+frequencies. The same rule applies in the initial energy repair.
+The generated $2n$ or $n\pm m$ modes, even when clipped, cannot feed
+the mean through the axial linearization. There is no modular aliasing.
+
+\paragraph{Polynomial dependence at fixed cutoff.}
+Set $y=n^2$. In each first variation block
+\[
+ \dot X_n=(y^2D+yL_1(t)+L_0(t))X_n,\qquad
+ D(a,b)=(-i h^2 a,0).
+\]
+Indeed $(\partial_1^2-hy)^2$ contributes the entire $y^2$ term.
+The remaining operators are real linear and independent of $n$:
+axial projections act on the same boxes for all $n\le K$ in
+both fields. Two transverse derivatives give a multiple of $y$;
+single transverse derivatives cannot survive alone since the
+gradient indices are paired and the background is axial.
+
+\newpage
+\section{The leading response cannot cancel}
+
+For $j\ge0$ write $X_n^{(j)}$ for time derivatives at zero.
+Induction by the product rule gives degree at most $2j$ in $y$,
+with coefficient $D^j(e^{i\phi_n}w,0)$ at $y^{2j}$.
+In particular the reservoir variation has no such coefficient.
+The same degree bounds hold after taking a phase derivative.
+
+Let $Z_n$ be the contribution of index $n$ to the transverse mean
+of the $\delta^2$ coefficient of $Y$, differentiated in $\phi_n$.
+At time zero $\deg_y Z_n(0)\le1$: the charge normalization
+is phase independent, as is the quadratic fourth-order energy,
+which uses the modulus squared of each mode. The remaining energy
+terms contribute degree at most one (paired gradients). The
+implicit repair divides their phase derivative by the fixed
+$p g'(s_*)\ne0$. This also handles the first time derivative
+where counting the unvaried fourth-order energy would be unsafe.
+
+The exact variational equation is
+\[
+ \dot Z_n=L_0(t)Z_n+
+ \partial_{\phi_n}\big\{(C_0(t)+yC_1(t))[X_n,X_n]\big\}.
+\]
+Here $C_i$ come from the transverse mean of half the second
+differential of the vector field on the normalized cosine.
+The fourth-order part is linear, hence absent; paired transverse
+gradients give at most one $y$. Differentiating $j-1$ times,
+a forcing product has degree at most $1+2a+2b\le 2j-1$ for
+$a+b\le j-1$. The homogeneous coefficients cost no degree.
+Thus $\deg_y Z_n^{(j)}(0)\le2j-1$ for $j\ge1$.
+
+In $c=\Re\langle\bar b\,u^Tu\rangle$, terms linear in the second
+variation use only that mean. Products with a first reservoir
+variation or a derivative on the background also lose degree.
+Only the two first order-field variations paired against $r$
+remain at the top degree. Since the cosine has unit mean square
+after normalization and $w^Tw=1$, the binomial sum gives
+\[
+ \begin{split}
+ P_j(n^2)&=[\delta^2]\partial_{\phi_n}
+                  ( \mathcal L_{\mathcal V_K}^{\,j} c)(Y(0)),\\
+ [y^{2j}]P_j&=r\Re\big[2i e^{2i\phi_n}(-2i h^2)^j\big]\ne0
+                     \qquad (\phi_n=\pi/8,\ j\ge1).
+ \end{split}
+\]
+Here $\mathcal L_{\mathcal V_K}c=Dc\,\mathcal V_K$; the nonzero
+real part follows by quarter turns of $i e^{i\pi/4}$. These are
+polynomials common to all labels at the base phases, not fitted
+asymptotic formulas.
+
+\newpage
+\section{From generator rank to distinct histories}
+
+Use $L\ge 2N+1$ frequencies. The rows $P_j$, $1\le j\le N$,
+are independent since their degrees $2j$ are distinct. Any nonzero
+row combination has degree at most $2N$ and cannot vanish at all
+$L$ distinct squares. Thus the sampled matrix has row rank $N$.
+
+For each fixed finite box the map from phases to the first $N$
+time derivatives of $c$ is smooth. Its phase Jacobian at the
+base phases is $\delta^2(P_j(n^2))_{j,n}+O_K(\delta^3)$ by Taylor
+expansion of the differentiated map. A nonzero $N$-minor therefore
+persists for sufficiently small \emph{nonzero} $\delta$ after
+division by $\delta^{2N}$. Freeze nonpivot phases. The inverse
+function theorem supplies a nonempty open $N$-cell of phases on
+which this jet map is injective. No infinite series is summed.
+
+If a continuous summary in fewer than $N$ reals determined every
+history, it would be injective on this cell. Pad by zeros to
+$\mathbb R^N$. Invariance of domain (Hatcher, \emph{Algebraic
+Topology}, Theorem 2B.3, p.~172) makes its image open, impossible
+in a proper coordinate plane. Use $S=\{M+1,\ldots,K\}$ for
+the total dimension bound. The map tested for continuity is the
+initial summary, never the decoder.
+
+\paragraph{Matching the full initial record at little cost.}
+Now set $N=d+4$, $L=2N+1$, and $S=\{j(M+1):1\le j\le L\}$.
+At fixed $\delta$ the initial record depends on at most three reals:
+\[
+ s,\qquad \Re A,\qquad\Im A,\qquad A=\sum_{n\in S}e^{2i\phi_n}.
+\]
+Indeed after transverse projection the high-high part of $P$
+is $\delta^2 Lww^T$, and of $W$ is $r\delta^2 Aww^T$.
+All mixed labels miss the box. Self currents are real before taking
+the imaginary part, so the low current is zero. The reservoir is
+constant and the remaining axial projection introduces no new data.
+Append these three reals to the proposed $d$ numbers. By the same
+dimension argument this continuous map identifies two different
+jets. Their initial records, full reservoir, axial fields and
+componentwise order Fourier magnitudes agree. Their first differing
+derivative gives a nonzero leading Taylor difference, so the
+actual readings separate throughout some punctured interval
+$(0,\eta)$, not just formally at time zero.
+
+\newpage
+\section{Devil's-advocate review and interpretation}
+
+\paragraph{Did a formal hierarchy replace an actual obstruction?}
+No. High time derivatives alone need not be independent. Here a
+rank minor on an exact energy chart, followed by non-injectivity
+in smaller dimension, forces a pair of different histories. A
+fixed number of additional time derivatives, moments or delay
+samples of continuous outputs is just another finite real record.
+R-606 blind families can coexist with this local rank lower bound.
+
+\paragraph{Is a particular memory term necessary?}
+Not established. At fixed cutoff the original coordinates already
+give a finite closed system. Across cutoffs a growing state or a
+richer source of information is required for exact prediction of
+the entire family. A function with ever more Fourier coefficients
+is not a bounded number of scalar coordinates. The leading
+obstruction already involves differently weighted \emph{quadratic}
+phase products, not necessarily increasing field-product degree.
+One can even store all Fourier coordinates relative to phase on
+a nonvanishing reference patch. No specific causal kernel, noisy
+prediction bound or physical mechanism is inferred.
+
+\paragraph{Did the examples give a uniform time or detector scale?}
+No. The argument needs no lower density assumption and takes no
+limit of solutions. $K$ is fixed before choosing the amplitude,
+the cell and the separation time. All three may shrink with $K$.
+The conversion is invariant under the global weighted phase;
+a difference is not a relabeling by that symmetry. No exclusion
+of discontinuous coding, approximation or a smaller state class.
+Independent and hostile internal checks address projection, energy
+repair and the leading degree. External review is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-609 (C6-SPACETIME-SIGNATURE); T-055-STATE-008.
+Precise statement: section 1; proof in sections 2--5.
+Scope: finite K, fixed M, original EXCH levels and time.
+Dependencies: P1 reference, R-578, R-585, R-593, R-603,
+  R-608 record; Hatcher 2B.3 for continuous compression.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/jet_rank.py
+Expected output: JET-RANK: PASS.
+Falsification gate: singular repair, lost leading term,
+  mean aliasing, invalid phase cell or dimension argument.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no unique kernel, resolution floor,
+  physical Pre-A, spacetime, QFT, gravity or continuum.
+Next required action: specify resolution before using this
+  for practical prediction. No automatic successor.
+\end{verbatim}
