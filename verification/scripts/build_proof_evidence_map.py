@@ -122,6 +122,8 @@ def redact_internal_file_references(value: object) -> object:
 
 
 def atomic_write(path: Path, text: str) -> None:
+    if path.is_file() and path.read_bytes() == text.encode("utf-8"):
+        return
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=str(path.parent), suffix=".tmp")
     os.close(fd)
@@ -796,23 +798,28 @@ def attach_negative_claim_references(
         record["family_refs"] = sorted(structural_families)
 
 
+def _note_stem(note: object) -> str:
+    name = Path(str(note)).name
+    return name.removesuffix(".tex.txt") if name.endswith(".tex.txt") else Path(name).stem
+
+
 def attach_result_event_links(
     results: list[dict[str, object]], events: list[dict[str, object]], known_negative_tags: set[str]
 ) -> None:
+    # Normalize each note once. Event order and the first matching stem are evidence.
+    event_notes = [
+        (event, [_note_stem(note) for note in event.get("notes", [])])
+        for event in events
+    ]
     for result in results:
         proof_anchor = collapse(result.get("normalized_detail", {}).get("proof_anchor", ""))
         related = []
-        for event in events:
+        for event, stems in event_notes:
             basis = ""
             if result["id"] in event.get("result_ids", []):
                 basis = "explicit_result_id"
             else:
-                for note in event.get("notes", []):
-                    name = Path(str(note)).name
-                    if name.endswith(".tex.txt"):
-                        stem = name.removesuffix(".tex.txt")
-                    else:
-                        stem = Path(name).stem
+                for stem in stems:
                     if len(stem) >= 12 and stem in proof_anchor:
                         basis = f"proof_anchor_note:{stem}"
                         break
@@ -1930,11 +1937,24 @@ def self_test() -> None:
     assert hangul_public["text"].isascii()
 
 
-def build_outputs() -> tuple[str, str, dict[str, object]]:
+def _build_outputs_and_shards() -> tuple[str, str, dict[str, object], dict[str, str]]:
     data = build_data()
     markdown = render_markdown(data)
-    index, _ = build_index_and_shards(data)
+    index, shard_texts = build_index_and_shards(data)
+    paths = [entry["path"] for entry in index["shards"]]
+    if (
+        index["shard_count"] != len(paths)
+        or len({Path(path) for path in paths}) != len(paths)
+        or set(paths) != shard_texts.keys()
+    ):
+        raise ValueError("duplicate or mismatched proof-evidence shard paths")
     machine = json.dumps(index, ensure_ascii=False, indent=2) + "\n"
+    return markdown, machine, data, shard_texts
+
+
+def build_outputs() -> tuple[str, str, dict[str, object]]:
+    """Keep the three-value API for callers that do not need shard bodies."""
+    markdown, machine, data, _ = _build_outputs_and_shards()
     return markdown, machine, data
 
 
@@ -1946,15 +1966,14 @@ def stale_targets(outputs: dict[Path, str]) -> list[Path]:
     ]
 
 
-def stale_shard_targets(shard_texts: dict[str, str]) -> tuple[list[Path], list[Path]]:
+def obsolete_shards(shard_texts: dict[str, str]) -> list[Path]:
     expected = {REPO / path for path in shard_texts}
-    stale = [
-        path
-        for path, text in ((REPO / name, body) for name, body in shard_texts.items())
-        if not path.exists() or path.read_text(encoding="utf-8") != text
-    ]
-    obsolete = [path for path in OUT_SHARD_DIR.glob("*.json") if path not in expected]
-    return stale, sorted(obsolete)
+    return sorted(path for path in OUT_SHARD_DIR.glob("*.json") if path not in expected)
+
+
+def stale_shard_targets(shard_texts: dict[str, str]) -> tuple[list[Path], list[Path]]:
+    targets = {REPO / path: text for path, text in shard_texts.items()}
+    return stale_targets(targets), obsolete_shards(shard_texts)
 
 
 def main() -> int:
@@ -1969,15 +1988,12 @@ def main() -> int:
         return 0
 
     try:
-        markdown, machine, data = build_outputs()
-        _, shard_texts = build_index_and_shards(data)
+        markdown, machine, data, shard_texts = _build_outputs_and_shards()
     except Exception as error:
         print(f"PROOF-EVIDENCE-MAP: FAIL: {error}")
         return 1
 
     outputs = {OUT_MD: markdown, OUT_JSON: machine}
-    _, shard_texts = build_index_and_shards(data)
-    outputs.update({REPO / path: text for path, text in shard_texts.items()})
     if args.check:
         stale = stale_targets(outputs)
         shard_stale, obsolete = stale_shard_targets(shard_texts)
@@ -2002,10 +2018,10 @@ def main() -> int:
         )
         return 0
 
+    outputs.update({REPO / path: text for path, text in shard_texts.items()})
     for path, text in outputs.items():
         atomic_write(path, text)
-    _, obsolete = stale_shard_targets(shard_texts)
-    for path in obsolete:
+    for path in obsolete_shards(shard_texts):
         path.unlink()
     coverage = data["coverage"]
     print(

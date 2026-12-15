@@ -17,6 +17,8 @@ from __future__ import annotations
 import argparse
 import ast
 import json
+import os
+import stat
 import re
 import sys
 from pathlib import Path
@@ -86,24 +88,49 @@ def _has_json_artifact(source: str) -> bool:
     return any(marker in source for marker in JSON_MARKERS)
 
 
-def scan(root: Path = CODE_ROOT, strict: bool = False) -> dict[str, object]:
-    files = sorted(root.rglob("*.py"), key=lambda path: path.as_posix())
+def _python_files(root: Path):
+    """Physical inputs including untracked/ignored code; never hide an I/O error."""
+    info = root.lstat()
+    if not stat.S_ISDIR(info.st_mode) or getattr(info, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT:
+        raise ValueError("invalid or linked code directory")
+    with os.scandir(root) as entries:
+        for entry in entries:
+            path = root / entry.name
+            info = entry.stat(follow_symlinks=False)
+            if stat.S_ISLNK(info.st_mode) or getattr(info, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT:
+                raise ValueError("linked code path")
+            if stat.S_ISDIR(info.st_mode):
+                yield from _python_files(path)
+            if path.match("*.py"):
+                if not stat.S_ISREG(info.st_mode):
+                    raise ValueError("non-file Python input")
+                yield path
+
+
+def analyze(path: Path, raw: bytes):
+    # Equivalent to read_text's universal newlines, *after* binding raw bytes.
+    source = raw.decode("utf-8").replace("\r\n", "\n").replace("\r", "\n")
+    tree = ast.parse(source, filename=str(path))
+    return tuple(_derived_literal_violations(tree)), _has_selftest(tree, source), _has_json_artifact(source)
+
+
+def scan(root: Path = CODE_ROOT, strict: bool = False, *, analysis=analyze) -> dict[str, object]:
+    files = sorted(_python_files(root), key=lambda path: path.as_posix())
     parse_errors: list[str] = []
     derived: list[str] = []
     missing_selftest: list[str] = []
     missing_artifact: list[str] = []
     for path in files:
         try:
-            source = path.read_text(encoding="utf-8")
-            tree = ast.parse(source, filename=str(path))
+            violations, has_selftest, has_artifact = analysis(path, path.read_bytes())
         except (OSError, UnicodeDecodeError, SyntaxError) as exc:
             parse_errors.append(f"{_relative(path)}: {exc}")
             continue
-        for item in _derived_literal_violations(tree):
+        for item in violations:
             derived.append(f"{_relative(path)}: {item}")
-        if not _has_selftest(tree, source):
+        if not has_selftest:
             missing_selftest.append(_relative(path))
-        if not _has_json_artifact(source):
+        if not has_artifact:
             missing_artifact.append(_relative(path))
     errors = parse_errors + derived
     if strict:
@@ -131,7 +158,7 @@ def _selftest() -> int:
     return 0
 
 
-def main(argv: list[str] | None = None) -> int:
+def main(argv: list[str] | None = None, *, analysis=analyze) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true", help="scan codes (default action)")
     parser.add_argument("--strict", action="store_true", help="fail legacy coverage diagnostics too")
@@ -139,7 +166,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     if args.selftest:
         return _selftest()
-    report = scan(strict=args.strict)
+    report = scan(strict=args.strict, analysis=analysis)
     print(
         "CODE-DISCIPLINE: "
         f"{'PASS' if not report['errors'] else 'FAIL'} "

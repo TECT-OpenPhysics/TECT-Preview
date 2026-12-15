@@ -16,9 +16,9 @@ verification-first workflow. No physics constants are hardcoded; the only
 literal is the minimum supported Python version (a tooling requirement, not a
 result).
 """
-__version__ = "1.4.0"
+__version__ = "1.5.0"
 __first_issued__ = "2026-06-07"
-__version_issued__ = "2026-07-28"
+__version_issued__ = "2026-12-15"
 
 import importlib.util
 import importlib.metadata
@@ -39,22 +39,24 @@ def record(ok, name, detail):
     print(f"  [{'OK ' if ok else 'XX '}] {name} -- {detail}")
 
 
-def run_check(label, rel_args):
+def run_check(label, rel_args, *, strict_ast=None):
     """Run a repo script in --check mode; OK iff exit 0."""
-    r = subprocess.run(
-        [sys.executable, str(SCRIPTS / rel_args[0])] + rel_args[1:],
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        cwd=str(REPO),
-    )
+    r = strict_ast(label, rel_args) if strict_ast else None
+    if r is None:
+        r = subprocess.run(
+            [sys.executable, str(SCRIPTS / rel_args[0])] + rel_args[1:],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            cwd=str(REPO),
+        )
     tail = (r.stdout.strip().splitlines() or [""])[-1]
-    record(r.returncode == 0, label, tail if r.returncode == 0
+    record(r.returncode == 0, label + "-sync", tail if r.returncode == 0
            else f"FAILED -- run: python verification/scripts/{' '.join(rel_args)}")
 
 
-def main() -> int:
+def main(*, strict_ast=None) -> int:
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--fix", action="store_true",
@@ -116,7 +118,7 @@ def main() -> int:
     # 5. generated surfaces in sync with their sources (single source: gates.py)
     from gates import SYNC_GATES
     for label, args in SYNC_GATES:
-        run_check(label + "-sync", args)
+        run_check(label, args, strict_ast=strict_ast)
 
     # advisory: every current note should have a fresh PDF (enforced at commit by the watcher)
     rp = subprocess.run([sys.executable, str(SCRIPTS / "verify_note_pdfs.py"), "--check"],

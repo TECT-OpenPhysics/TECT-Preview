@@ -1,6 +1,8 @@
 # =============================================================================
 # commit_watcher.ps1 - Windows-side auto-commit daemon for the TECT repository
-# Version: 1.8.0 -- isolated-lane checkpoint serialization, 2026-09-07
+# Version: 1.9.0 -- scoped staged-tree and recovery guard, 2026-12-15
+#   1.9.0: staged blob checks, raw input identity, queue freeze, in-flight
+#     receipt and post-commit parent/tree verification. Empty diff is a hold.
 #   1.8.0: per-worktree OS lock, source fingerprint recheck, fail on PDF build
 #     errors, bundled Python fallback. Canonical integration pushes separately.
 #   1.7.0 (2026-07-23): remove ambient-PATH dependence. Prefer the adjacent
@@ -56,7 +58,7 @@
 #   .\verification\scripts\commit_watcher.ps1 -Once      # drain queue once
 #
 # Request format: { "message": "<commit message>", "paths": ["-A"] }
-# (paths is intentionally ignored; the whole tree is staged.)
+# -A authorizes the current whole-tree batch. Explicit paths must match exactly.
 # SAFETY: refuses to run outside a git worktree; refuses empty messages;
 # never pushes (push stays a manual operator action).
 # =============================================================================
@@ -118,7 +120,7 @@ Write-Host "[commit-watcher] tools: python=$pythonExe; git=$gitExe"
 
 function Move-ToDone($file, $prefix) {
     $stamp = (Get-Date -Format "yyyyMMdd-HHmmss")
-    Move-Item $file.FullName (Join-Path $done "$stamp-$prefix$($file.Name)")
+    Move-Item -LiteralPath $file.FullName -Destination (Join-Path $done "$stamp-$prefix$($file.Name)") -ErrorAction Stop
 }
 
 function Process-Queue {
@@ -138,16 +140,26 @@ function Process-Queue {
 }
 
 function Process-QueueLocked {
-    $pending = @(Get-ChildItem -Path $queue -Filter *.json -File | Sort-Object Name)
-    if ($pending.Count -eq 0) { return }
+    $marker = Join-Path $queue ".in-flight"
+    if (Test-Path -LiteralPath $marker) {
+        Write-Warning "[commit-watcher] interrupted attempt; reconcile HEAD, pinned receipt and queue before retry."
+        return
+    }
+    if (-not @(Get-ChildItem -Path $queue -Filter *.json -File -Force -ErrorAction Stop).Count) { return }
 
+    $guard = "verification/scripts/staged_guard.py"
+    $queuePin = & $pythonExe -B $guard queue
+    if ($LASTEXITCODE -ne 0 -or -not $queuePin) { return }
+    $pending = @(Get-ChildItem -Path $queue -Filter *.json -File -Force -ErrorAction Stop | Sort-Object Name)
+    & $pythonExe -B $guard preflight
+    if ($LASTEXITCODE -ne 0) { return }
     # collect (file, message) pairs; drop empty-message requests (left in queue)
     $items = @()
     foreach ($f in $pending) {
-        $req = Get-Content $f.FullName -Raw | ConvertFrom-Json
+        $req = Get-Content -LiteralPath $f.FullName -Raw -Encoding UTF8 -ErrorAction Stop | ConvertFrom-Json -ErrorAction Stop
         if (-not $req.message -or $req.message.Trim().Length -eq 0) {
             Write-Warning "[commit-watcher] skip (empty message): $($f.Name) -- left in queue."
-            continue
+            return
         }
         $items += [pscustomobject]@{ File = $f; Message = $req.message }
     }
@@ -160,6 +172,9 @@ function Process-QueueLocked {
         Write-Warning "[commit-watcher] PDF build failed; queue remains pending."
         return
     }
+
+    $prospective = & $pythonExe -B $guard scope
+    if ($LASTEXITCODE -ne 0 -or $prospective -ne $queuePin) { return }
 
     # stage the whole tree; resilient to Google-Drive sync races. Drive briefly
     # creates then deletes temp files (e.g. .tmp.driveupload/*) during sync; if one
@@ -177,32 +192,25 @@ function Process-QueueLocked {
         return
     }
 
-    # pre-commit JSON-integrity gate: refuse if any staged .json fails to parse
-    $bad = @()
-    & $gitExe diff --cached --name-only --diff-filter=ACM | Where-Object { $_ -match '\.json$' } | ForEach-Object {
-        if (Test-Path $_) {
-            & $pythonExe -c "import json,sys; json.load(open(sys.argv[1],encoding='utf-8'))" $_ 2>$null
-            if ($LASTEXITCODE -ne 0) { $bad += $_ }
-        }
-    }
-    if ($bad.Count -gt 0) {
-        Write-Warning "[commit-watcher] BLOCKED: invalid JSON staged -> $($bad -join ', '). Fix and re-run; queue left intact."
+    $liveQueue = & $pythonExe -B $guard queue
+    if ($LASTEXITCODE -ne 0 -or $queuePin -ne $liveQueue) {
+        Write-Warning "[commit-watcher] queue changed during staging; review required."
         return
     }
 
     # is there anything to commit?
     & $gitExe diff --cached --quiet
-    $hasDiff = ($LASTEXITCODE -ne 0)
+    if ($LASTEXITCODE -notin @(0, 1)) { return }
+    $hasDiff = ($LASTEXITCODE -eq 1)
     if (-not $hasDiff) {
-        # content already committed by an earlier run; these are empty-diff
-        # leftovers -- move them to done/ (do NOT strand them).
-        foreach ($it in $items) { Move-ToDone $it.File "EMPTYDIFF-" }
-        Write-Host "[commit-watcher] no staged diff; moved $($items.Count) empty-diff request(s) to done/ (content already committed)."
+        Write-Warning "[commit-watcher] empty diff: verify prior commit and reconcile the pending request."
         return
     }
 
     # pre-commit RELEASE gate (single source: release_check.py = the publication
     # gate; gate list in gates.py). Refuse to commit a stale/broken tree.
+    $verified = & $pythonExe -B $guard pin
+    if ($LASTEXITCODE -ne 0 -or -not $verified -or $verified.Split(':')[2] -ne $queuePin) { return }
     $sourceFingerprint = & $pythonExe verification/scripts/lane_control.py fingerprint
     if ($LASTEXITCODE -ne 0) {
         Write-Warning "[commit-watcher] cannot pin source snapshot; queue remains pending."
@@ -217,6 +225,12 @@ function Process-QueueLocked {
     $afterFingerprint = & $pythonExe verification/scripts/lane_control.py fingerprint
     if ($LASTEXITCODE -ne 0 -or $sourceFingerprint -ne $afterFingerprint) {
         Write-Warning "[commit-watcher] source/index changed during verification; retry this checkpoint after its writer settles."
+        return
+    }
+
+    $recheck = & $pythonExe -B $guard pin
+    if ($LASTEXITCODE -ne 0 -or $verified -ne $recheck) {
+        Write-Warning "[commit-watcher] changed inputs, queue or staged tree; request preserved."
         return
     }
 
@@ -235,11 +249,19 @@ function Process-QueueLocked {
     # robust against quotes/newlines. Temp file is P0 (inside internal/).
     $msgFile = Join-Path $queue ".commit-msg.tmp"
     [System.IO.File]::WriteAllText($msgFile, $msg, (New-Object System.Text.UTF8Encoding($false)))
+    & $pythonExe -B $guard begin --expected $verified
+    if ($LASTEXITCODE -ne 0) { return }
     & $gitExe -c user.email="jtkor@outlook.com" -c user.name="Jusang Lee" commit -F $msgFile
     $rc = $LASTEXITCODE
     Remove-Item $msgFile -ErrorAction SilentlyContinue
     if ($rc -eq 0) {
+        & $pythonExe -B $guard committed --expected $verified
+        if ($LASTEXITCODE -ne 0) {
+            Write-Warning "[commit-watcher] commit exists but receipt failed. Inspect HEAD before retry."
+            return
+        }
         foreach ($it in $items) { Move-ToDone $it.File "" }
+        Move-ToDone (Get-Item -LiteralPath $marker -Force) "VERIFIED-"
         $head = $items[0].Message.Substring(0, [Math]::Min(72, $items[0].Message.Length))
         Write-Host "[commit-watcher] committed $($items.Count) change set(s) in one commit: $head..."
     } else {
@@ -247,5 +269,9 @@ function Process-QueueLocked {
     }
 }
 
-if ($Once) { Process-Queue; exit 0 }
+if ($Once) {
+    Process-Queue
+    if ((Test-Path -LiteralPath (Join-Path $queue ".in-flight")) -or @(Get-ChildItem -Path $queue -Filter *.json -File -Force -ErrorAction Stop).Count) { exit 1 }
+    exit 0
+}
 while ($true) { Process-Queue; Start-Sleep -Seconds 10 }

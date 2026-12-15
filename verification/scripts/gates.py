@@ -13,7 +13,12 @@ Each entry is (label, [script, *args]) with a BARE script name; each caller
 prefixes the path it needs (doctor: SCRIPTS/<name>; release_check:
 verification/scripts/<name>).
 """
-__version__ = "1.10.0"
+__version__ = "1.11.0"
+
+# Strict-only calculation metadata: share *only* the pure AST analysis of a
+# freshly read Python source. Both consumers enumerate all physical inputs,
+# build diagnostics and decide independently. Everything else always runs.
+STRICT_AST_GATE = ("code-discipline", ("check_code_discipline.py", "--check"))
 
 # --check sync gates (generated surface == its source). Order is display-only.
 SYNC_GATES = [
@@ -39,7 +44,7 @@ SYNC_GATES = [
     ("aggregate-consumers", ["check_aggregate_consumers.py"]),
     ("protocol-single-source", ["check_protocol_single_source.py"]),
     ("lean-toolchain", ["lean_toolchain_check.py", "--metadata"]),
-    ("code-discipline", ["check_code_discipline.py", "--check"]),
+    (STRICT_AST_GATE[0], list(STRICT_AST_GATE[1])),
     ("website-smoke", ["check_website.py"]),
 ]
 

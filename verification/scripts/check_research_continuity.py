@@ -15,15 +15,16 @@ import json
 import os
 import re
 import runpy
+import stat
 import subprocess
 import sys
 from pathlib import Path
 from typing import Any
 
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 __first_issued__ = "2026-08-30"
-__version_issued__ = "2026-08-30"
+__version_issued__ = "2026-12-15"
 
 REPO = Path(__file__).resolve().parents[2]
 MANIFEST = REPO / "strategy" / "main-proof-program-v1.json"
@@ -1017,6 +1018,10 @@ def run_command(
 ) -> tuple[int, str]:
     environment = dict(os.environ)
     environment["PYTHONUTF8"] = "1"
+    for arg in args:
+        if arg.startswith("pycache_prefix="):
+            environment["PYTHONPYCACHEPREFIX"] = arg.partition("=")[2]
+            environment["PYTHONDONTWRITEBYTECODE"] = "1"
     try:
         process = subprocess.run(
             args,
@@ -1030,7 +1035,7 @@ def run_command(
             check=False,
             env=environment,
         )
-    except (OSError, subprocess.TimeoutExpired) as exc:
+    except (OSError, UnicodeError, subprocess.TimeoutExpired) as exc:
         return 127, str(exc)
     return process.returncode, process.stdout
 
@@ -1041,9 +1046,16 @@ def run_git(args: list[str], timeout: int = 60) -> tuple[int, str]:
 
 def queue_count() -> int:
     queue = REPO / "internal" / "commit-queue"
-    if not queue.is_dir():
-        return 0
-    return sum(1 for path in queue.glob("*.json") if path.is_file())
+    for directory in (queue.parent, queue):
+        try:
+            info = directory.lstat()
+        except FileNotFoundError:
+            return 0  # Fresh checkout with no queue.
+        if not stat.S_ISDIR(info.st_mode) or getattr(info, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT:
+            raise ValueError("unsafe commit queue directory")
+    with os.scandir(queue) as entries:
+        return sum(entry.name.lower().endswith(".json") or entry.name == ".in-flight"
+                   for entry in entries)
 
 
 def strict_observation_errors(
@@ -1074,7 +1086,70 @@ def strict_observation_errors(
     return errors
 
 
-def strict_baseline(data: dict[str, Any]) -> int:
+def strict_live_state(checkpoint: dict[str, Any]) -> dict[str, Any]:
+    """Observe the complete public input and live conditions at each endpoint."""
+    from repo_inventory import snapshot
+
+    digest = snapshot(REPO)
+    if not isinstance(digest, str) or not re.fullmatch("[0-9a-f]{64}", digest):
+        raise ValueError("invalid public input fingerprint")
+    counts = current_authority_counts()
+    remote = str(checkpoint["remote"])
+    remote_ref = str(checkpoint["remote_ref"])
+    remote_code, output = run_git(["ls-remote", "--heads", remote, remote_ref], timeout=120)
+    fields = output.split()
+    accessible = (remote_code == 0 and len(fields) == 2 and fields[1] == remote_ref
+                  and bool(COMMIT_RE.fullmatch(fields[0])))
+    status_code, porcelain = run_git(["status", "--porcelain=v1", "--untracked-files=all"])
+    head_code, head = run_git(["rev-parse", "HEAD"])
+    branch_code, branch = run_git(["branch", "--show-current"])
+    work_code, _ = run_git(["diff", "--check"])
+    staged_code, _ = run_git(["diff", "--cached", "--check"])
+    if head_code or branch_code or not COMMIT_RE.fullmatch(head.strip()):
+        raise ValueError("cannot resolve live Git branch and HEAD")
+    return {
+        "snapshot": digest,
+        "clean": status_code == 0 and not porcelain,
+        "queue_count": queue_count(),
+        "local_head": head.strip(),
+        "branch": branch.strip(),
+        "diff_check": work_code == staged_code == 0,
+        "authority_counts": counts,
+        "remote_accessible": accessible,
+        "remote_head": fields[0] if accessible else None,
+    }
+
+
+def strict_checks(no_share: bool):
+    # Ignore timestamp-valid bytecode from any previous invocation. With -B
+    # the unique prefix remains virtual; children inherit the same policy.
+    import uuid
+    runtime = [sys.executable, "-B", "-X", "utf8", "-X",
+               "pycache_prefix=" + str(REPO / "internal" / uuid.uuid4().hex)]
+    if no_share:
+        doctor = run_command([*runtime, "verification/scripts/doctor.py"])
+        release = run_command([*runtime, "verification/scripts/release_check.py"])
+        return doctor, release, 0, []
+
+    code, output = run_command(
+        [*runtime, "verification/scripts/strict_runtime.py"],
+        timeout=2 * COMMAND_TIMEOUT_SECONDS,
+    )
+    try:
+        report = json.loads(output)
+        doctor, release = report["doctor"], report["release"]
+        hits, stale = report["hits"], report["stale"]
+        if (type(hits) is not int or hits < 0 or type(stale) is not bool
+                or any(not isinstance(row, list) or len(row) != 2 or type(row[0]) is not int
+                       or not isinstance(row[1], str) for row in (doctor, release))
+                or code != int(bool(doctor[0] or release[0] or stale))):
+            raise ValueError("inconsistent worker status")
+    except (ValueError, TypeError, KeyError):
+        return (1, ""), (1, ""), 0, ["strict worker incomplete; inspect or rerun with --no-share"]
+    return doctor, release, hits, ["STALE: strict AST inputs changed"] if stale else []
+
+
+def strict_baseline(data: dict[str, Any], *, no_share: bool = False) -> int:
     ordinary_errors = validate(data)
     if ordinary_errors:
         print("RESEARCH-CONTINUITY STRICT: FAIL - ordinary contract invalid")
@@ -1083,82 +1158,40 @@ def strict_baseline(data: dict[str, Any]) -> int:
         return 1
 
     checkpoint = data["completion_checkpoint"]
-    status_code, porcelain = run_git(
-        ["status", "--porcelain=v1", "--untracked-files=all"]
-    )
-    clean = status_code == 0 and not porcelain.strip()
-    _, local_head_raw = run_git(["rev-parse", "HEAD"])
-    _, branch_raw = run_git(["branch", "--show-current"])
-    local_head = local_head_raw.strip()
-    branch = branch_raw.strip()
-
-    diff_work_code, _ = run_git(["diff", "--check"])
-    diff_cached_code, _ = run_git(["diff", "--cached", "--check"])
-    diff_check = diff_work_code == 0 and diff_cached_code == 0
-
-    remote = str(checkpoint.get("remote", ""))
-    remote_ref = str(checkpoint.get("remote_ref", ""))
-    remote_code, remote_output = run_git(
-        ["ls-remote", "--heads", remote, remote_ref], timeout=120
-    )
-    remote_accessible = remote_code == 0
-    remote_head: str | None = None
-    if remote_accessible and remote_output.strip():
-        remote_head = remote_output.split()[0]
-    elif remote_accessible:
-        remote_accessible = False
-
-    doctor_code, doctor_output = run_command(
-        [sys.executable, "-X", "utf8", "verification/scripts/doctor.py"]
-    )
-    release_code, release_output = run_command(
-        [sys.executable, "-X", "utf8", "verification/scripts/release_check.py"]
-    )
     try:
-        counts = current_authority_counts()
-        count_error = None
-    except (OSError, KeyError, TypeError, ValueError, json.JSONDecodeError) as exc:
-        counts = {}
-        count_error = str(exc)
+        before = strict_live_state(checkpoint)
+        if load_json(MANIFEST) != data:
+            raise ValueError("continuity manifest changed")
+        doctor, release, hits, errors = strict_checks(no_share)
+        after = strict_live_state(checkpoint)
+        if load_json(MANIFEST) != data:
+            raise ValueError("continuity manifest changed")
+    except (OSError, RuntimeError, KeyError, TypeError, ValueError, subprocess.SubprocessError) as exc:
+        print(f"RESEARCH-CONTINUITY STRICT: FAIL - INCOMPLETE live audit ({type(exc).__name__})")
+        return 1
 
-    observation = {
-        "clean": clean,
-        "queue_count": queue_count(),
-        "local_head": local_head,
-        "branch": branch,
-        "diff_check": diff_check,
-        "authority_counts": counts,
-        "doctor_pass": doctor_code == 0,
-        "release_pass": release_code == 0,
-        "remote_accessible": remote_accessible,
-        "remote_head": remote_head,
-    }
-    errors = strict_observation_errors(checkpoint, observation)
-    if count_error:
-        errors.append(f"cannot derive authority counts: {count_error}")
-    if not COMMIT_RE.fullmatch(local_head):
-        errors.append("cannot resolve local HEAD")
-    if remote_accessible and not COMMIT_RE.fullmatch(str(remote_head or "")):
-        errors.append("live remote returned no valid branch head")
-
+    for observed in (before, after):
+        checks = dict(observed, doctor_pass=doctor[0] == 0, release_pass=release[0] == 0)
+        errors.extend(strict_observation_errors(checkpoint, checks))
+    changed = sorted(key for key in before if before[key] != after[key])
+    if changed:
+        errors.append("STALE: changed during audit: " + ", ".join(changed))
+    print(f"  strict AST reuse: {'off' if no_share else 'pair only'}; files={hits}")
     if errors:
         print("RESEARCH-CONTINUITY STRICT: FAIL")
-        for error in errors:
+        for error in dict.fromkeys(errors):
             print(f"  - {error}")
-        if doctor_code:
-            print("  doctor tail:")
-            for line in doctor_output.splitlines()[-8:]:
-                print(f"    {line}")
-        if release_code:
-            print("  release tail:")
-            for line in release_output.splitlines()[-8:]:
-                print(f"    {line}")
+        for name, (code, output) in (("doctor", doctor), ("release", release)):
+            if code:
+                print(f"  {name} tail:")
+                for line in output.splitlines()[-8:]:
+                    print(f"    {line}")
         return 1
 
     print(
         "RESEARCH-CONTINUITY STRICT: PASS "
-        f"(head={local_head}; remote={remote_head}; queue=0; clean=true; "
-        f"counts={json.dumps(counts, sort_keys=True)})"
+        f"(head={after['local_head']}; remote={after['remote_head']}; queue=0; clean=true; "
+        f"counts={json.dumps(after['authority_counts'], sort_keys=True)})"
     )
     return 0
 
@@ -1329,7 +1362,10 @@ def main() -> int:
         action="store_true",
         help="post-commit/post-push audit; forbidden in gates.py",
     )
+    parser.add_argument("--no-share", action="store_true", help="strict audit with two independent CLI processes")
     args = parser.parse_args()
+    if args.no_share and not args.strict_baseline:
+        parser.error("--no-share requires --strict-baseline")
 
     try:
         data = load_json(MANIFEST)
@@ -1343,7 +1379,7 @@ def main() -> int:
     if args.self_test:
         return self_test(data)
     if args.strict_baseline:
-        return strict_baseline(data)
+        return strict_baseline(data, no_share=args.no_share)
 
     errors = validate(data)
     if errors:

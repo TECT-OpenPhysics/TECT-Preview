@@ -14,9 +14,9 @@ import sys
 from pathlib import Path
 from repo_inventory import real_files
 
-__version__ = "1.2.0"
+__version__ = "1.3.0"
 __first_issued__ = "2026-08-22"
-__version_issued__ = "2026-08-22"
+__version_issued__ = "2026-12-15"
 MAX_PATH_CHARS = 256
 
 
@@ -26,16 +26,17 @@ def scan(
     absolute_root: Path | None = None,
 ) -> list[tuple[int, str]]:
     """Return repository-relative offenders and optional deployment-root offenders."""
-    offenders: list[tuple[int, str]] = []
     repo = repo.resolve()
+    return scan_paths(repo, real_files(repo), max_chars, absolute_root)
+
+
+def scan_paths(repo, paths, max_chars=MAX_PATH_CHARS, absolute_root=None):
+    offenders: list[tuple[int, str]] = []
     root = absolute_root.resolve() if absolute_root is not None else None
     # Same public-file inventory as release_check: isolated ignored worktrees
     # are independent checkouts, not part of this repository's release payload.
-    for path in real_files(repo):
-        try:
-            rel = path.relative_to(repo)
-        except ValueError:
-            continue
+    for path in paths:
+        rel = path.relative_to(repo)
         if ".git" in rel.parts:
             continue
         relative_text = rel.as_posix()

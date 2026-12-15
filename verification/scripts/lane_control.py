@@ -18,7 +18,7 @@ import subprocess
 import sys
 import tempfile
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 GIT_TIMEOUT = 120  # Tooling timeout, not a research budget.
 
 
@@ -157,7 +157,8 @@ def inherit_pdf_freshness(destination, reference):
 
 
 class Controller:
-    def __init__(self, root):
+    def __init__(self, root, *, managed_validation=False):
+        self.managed_validation = managed_validation
         self.root = repo_root(root)
         self.home = self.root / "internal/lane-control"
         self.db = self.home / "registry.json"
@@ -291,11 +292,17 @@ class Controller:
         request = self.request(key)
         if commit(self.root, "HEAD") != request["base"]:
             raise ValueError("REBASE_REVIEW_REQUIRED for this request only")
-        destination = self.root / "internal/lane-workspaces" / ("validation-" + key)
+        if self.managed_validation:
+            destination = (Path.home() / ".codex" / "worktrees"
+                           / ("tect-check-" + key) / self.root.name)
+        else:
+            destination = self.root / "internal/lane-workspaces" / ("validation-" + key)
         if not destination.exists():
             destination.parent.mkdir(parents=True, exist_ok=True)
             git(self.root, "worktree", "add", "--detach", str(destination), request["head"])
         repo_root(destination)
+        if git(destination, "branch", "--show-current"):
+            raise ValueError("Validation requires a detached checkout")
         if common(destination) != common(self.root) or commit(destination, "HEAD") != request["head"]:
             raise ValueError("Validation snapshot identity changed")
         if git(destination, "status", "--porcelain"):
@@ -403,6 +410,9 @@ def main():
     for command in ("prepare", "receipt", "promote"):
         request = sub.add_parser(command)
         request.add_argument("--request", required=True)
+        if command != "receipt":
+            request.add_argument("--managed-validation", action="store_true",
+                                 help="use the local managed worktree root for detached validation")
     resubmit = sub.add_parser("resubmit")
     resubmit.add_argument("--request", required=True)
     resubmit.add_argument("--head", required=True)
@@ -422,7 +432,7 @@ def main():
     ack.add_argument("--note", required=True)
     args = parser.parse_args()
     try:
-        ctl = Controller(args.root)
+        ctl = Controller(args.root, managed_validation=getattr(args, "managed_validation", False))
         if args.command == "promote":
             # Expensive validation must not hold the registry/submission lock.
             print(json.dumps(ctl.promote(args.request), ensure_ascii=True, indent=2))

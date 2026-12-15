@@ -43,9 +43,9 @@ Changelog:
   1.5.1 (2026-08-14) replace the duplicate raw-object layer with readable,
         selectively preserved reference copies and compact source metadata.
 """
-__version__ = "1.5.2"
+__version__ = "1.6.0"
 __first_issued__ = "2026-06-05"
-__version_issued__ = "2026-09-28"
+__version_issued__ = "2026-12-15"
 
 import argparse
 import datetime as _dt
@@ -59,7 +59,7 @@ import subprocess
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from repo_inventory import real_files, StatCache  # noqa: E402
+from repo_inventory import real_files  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 CATALOG_MD = REPO / "CATALOG.md"
@@ -198,10 +198,10 @@ def iso(yymmdd):
     return f"20{yymmdd[0:2]}-{yymmdd[2:4]}-{yymmdd[4:6]}" if yymmdd else None
 
 
-CACHE_PATH = REPO / "verification" / ".cache" / "catalog-stat-v2.json"
-
 
 def atomic_write(path: Path, text: str):
+    if path.is_file() and path.read_bytes() == text.encode("utf-8"):
+        return
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=str(path.parent)); os.close(fd)
     with Path(tmp).open("w", encoding="utf-8", newline="") as stream:
@@ -226,8 +226,7 @@ def canonical_bytes(data: bytes) -> bytes:
 
 def _intrinsic(rel, f, data):
     """Per-file intrinsic catalog fields (everything except `claims`, which
-    depends on status.json and is re-attached each run). Computed only on a
-    StatCache miss; `data` is the full file bytes."""
+    depends on status.json and is re-attached each run). Computed from current bytes; `data` is the full file bytes."""
     data = canonical_bytes(data)
     m = VER_RE.search(f.name)
     first, cur, ver = None, None, None
@@ -276,15 +275,14 @@ def _intrinsic(rel, f, data):
 
 def scan():
     """Enumerate real artefacts via git (junk-excluded, ADR-0001) and build
-    catalog entries, re-reading only files whose (size, mtime_ns) changed."""
+    catalog entries, without trusting timestamps or cache payloads."""
     links = claim_links()
-    cache = StatCache(CACHE_PATH)
     entries = []
     for f in real_files(REPO, skip_names=SKIP_NAMES):
         rel = str(f.relative_to(REPO)).replace("\\", "/")
         if rel in SKIP_PATHS or rel.startswith("verification/catalog/"):
             continue
-        intr = cache.get_or_compute(REPO, f, lambda ff, data, _r=rel: _intrinsic(_r, ff, data))
+        intr = _intrinsic(rel, f, f.read_bytes())
         # preserve original key order (no diff churn) and re-attach claims fresh
         entries.append({
             "path": rel,
@@ -298,8 +296,6 @@ def scan():
             "bytes": intr["bytes"],
             "sha256_12": intr["sha256_12"],
         })
-    cache.prune()
-    cache.save()
     entries.sort(key=lambda e: (KIND_ORDER.get(e["kind"], 99), e["path"]))
     return entries
 

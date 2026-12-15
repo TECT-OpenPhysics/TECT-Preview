@@ -32,9 +32,9 @@ Changelog:
   1.3.0 (2026-07-24) shared gates verify the append-only proof-exploration
         ledger before checking its complete evidence-map projection.
 """
-__version__ = "1.3.0"
+__version__ = "1.4.0"
 __first_issued__ = "2026-06-05"
-__version_issued__ = "2026-07-24"
+__version_issued__ = "2026-12-15"
 
 import ast
 import json
@@ -44,7 +44,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from repo_inventory import real_files  # noqa: E402
+from staged_guard import preflight  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 SKIP_DIRS = {".git", "internal", "__pycache__", ".pytest_cache", "build", ".cache"}
@@ -56,75 +56,97 @@ CLAIM_ID = re.compile(r"\b([A-F]\d+-[A-Z0-9-]{3,})\b")
 
 
 def files():
-    # ADR-0001: enumerate real artefacts via git (honors .gitignore, including
-    # files committed by mistake -- e.g. the 8047 .tmp.driveupload/* junk),
-    # instead of rglob+SKIP_DIRS which read ~450 MB of Drive sync junk per pass.
-    return iter(real_files(REPO))
+    return iter(preflight(REPO))
 
 
-def run(label, cmd, errors):
-    r = subprocess.run(
-        [sys.executable, "-X", "utf8"] + cmd,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        cwd=REPO,
-    )
+def run(label, cmd, errors, *, strict_ast=None):
+    r = strict_ast(label, cmd) if strict_ast else None
+    if r is None:
+        r = subprocess.run(
+            [sys.executable, "-X", "utf8"] + cmd, capture_output=True,
+            text=True, encoding="utf-8", errors="replace", cwd=REPO,
+        )
     print(f"  [{label}] {'PASS' if r.returncode == 0 else 'FAIL'}")
     if r.returncode != 0:
-        errors.append(f"{label}: {r.stdout.strip()[:300]}")
+        errors.append(f"{label}: {(r.stdout.strip() or r.stderr.strip())[:300]}")
 
 
-def main():
+def publication_checks(paths, errors, warnings):
+    """One content pass, one file at a time. Keep separate physical selectors below."""
+    from check_path_lengths import scan_paths
+    text_types = {".md", ".py", ".json", ".jsonl", ".yml", ".txt", ".tex", ".html", ".js", ".css"}
+    fence = re.compile(r"internal/[A-Za-z0-9_./-]*\.[A-Za-z0-9]+")
+    phrases = [(p, re.compile(r"(?<![A-Za-z])" + re.escape(p) + r"(?![A-Za-z])")) for p in FORBIDDEN]
+    if REPO / ".gitignore" not in paths:
+        errors.append("P0 fence: missing .gitignore")
+    for f in paths:
+        rel = f.relative_to(REPO)
+        name = rel.as_posix()
+        suffix = f.suffix.lower()
+        b = f.read_bytes()
+        if len(b) > 5 * 1024 * 1024:
+            warnings.append(f"large file (>5MB): {rel} ({len(b)//1024} KB)")
+        if suffix not in text_types and name != ".gitignore":
+            continue
+        try:
+            text = b.decode("utf-8")
+        except UnicodeError as exc:
+            errors.append(f"hygiene: UTF-8 {rel}: {exc}")
+            continue
+        if name == ".gitignore" and not re.search(r"^internal/\r?$", text, re.M):
+            errors.append("P0 fence: 'internal/' missing from .gitignore")
+        if (suffix in (".md", ".json", ".py", ".yml")
+                and name != "verification/scripts/release_check.py" and fence.search(text)):
+            errors.append(f"P0 fence: {rel} cites a FILE under internal/ "
+                          "(folder mentions in policy prose are allowed)")
+        if suffix in text_types and HANGUL.search(text):
+            errors.append(f"english-only: Hangul found in {rel}")
+        if name.startswith(PHRASE_SCOPE) and suffix == ".md":
+            low = text.lower()
+            for ph, pattern in phrases:
+                if pattern.search(low):
+                    errors.append(f"no-overclaim: '{ph}' in {name}")
+        if b"\x00" in b and suffix in (".md", ".py", ".json", ".yml", ".txt"):
+            errors.append(f"hygiene: NUL bytes in {rel}")
+        if suffix == ".json":
+            try:
+                json.loads(text)
+            except ValueError as exc:
+                errors.append(f"hygiene: JSON parse {rel}: {exc}")
+        if suffix == ".py" and "archive/legacy" not in str(rel):
+            try:
+                ast.parse(text)
+            except (SyntaxError, ValueError) as exc:
+                errors.append(f"hygiene: python parse {rel}: {exc}")
+    for label in ("p0-fence", "english-only", "no-overclaim"):
+        print(f"  [{label}] done")
+    return scan_paths(REPO, paths, 256)
+
+
+def main(*, strict_ast=None):
     errors, warnings = [], []
     print("RELEASE-CHECK: pre-publication gate")
 
     # 1+2. generated surfaces in sync (single source: gates.py)
     from gates import SYNC_GATES
     for label, args in SYNC_GATES:
-        run(label, ["verification/scripts/" + args[0]] + list(args[1:]), errors)
+        run(label, ["verification/scripts/" + args[0]] + list(args[1:]), errors, strict_ast=strict_ast)
 
     # note-PDF presence/freshness (advisory; enforced by commit_watcher --build)
     rp = subprocess.run([sys.executable, "-X", "utf8", "verification/scripts/verify_note_pdfs.py", "--check"],
                         capture_output=True, text=True, encoding="utf-8",
                         errors="replace", cwd=REPO)
-    npass = "NOTE-PDF: PASS" in rp.stdout
+    npass = rp.returncode == 0 and "NOTE-PDF: PASS (" in rp.stdout
     print(f"  [note-pdf] {'PASS' if npass else 'WARN'}")
     if not npass:
         warnings.append("note-pdf: current notes lack fresh PDFs -- commit_watcher --build fixes "
                         "(or run: python verification/scripts/verify_note_pdfs.py --build)")
 
-    # 3. P0 fence
-    gi = (REPO / ".gitignore").read_text(encoding="utf-8")
-    if not re.search(r"^internal/$", gi, re.M):
-        errors.append("P0 fence: 'internal/' missing from .gitignore")
-    fence = re.compile(r"internal/[A-Za-z0-9_./-]*\.[A-Za-z0-9]+")
-    for f in files():
-        if f.suffix in (".md", ".json", ".py", ".yml") and f.name != "release_check.py":
-            if fence.search(f.read_text(encoding="utf-8", errors="replace")):
-                errors.append(f"P0 fence: {f.relative_to(REPO)} cites a FILE under internal/ "
-                              "(folder mentions in policy prose are allowed)")
-    print("  [p0-fence] done")
-
-    # 4. English-only
-    for f in files():
-        if f.suffix in (".md", ".py", ".json", ".jsonl", ".yml", ".txt", ".tex", ".html", ".js", ".css"):
-            if HANGUL.search(f.read_text(encoding="utf-8", errors="replace")):
-                errors.append(f"english-only: Hangul found in {f.relative_to(REPO)}")
-    print("  [english-only] done")
-
-    # 5. no-overclaim phrases (definition sites in governance/ are exempt)
-    for f in files():
-        rel = str(f.relative_to(REPO)).replace("\\", "/")
-        if rel.startswith(PHRASE_SCOPE) and f.suffix == ".md":
-            low = f.read_text(encoding="utf-8", errors="replace").lower()
-            for ph in FORBIDDEN:
-                # Match standalone phrases only. A phrase such as "near closure"
-                # must not fire inside the legitimate word "nonlinear closure".
-                if re.search(r"(?<![A-Za-z])" + re.escape(ph) + r"(?![A-Za-z])", low):
-                    errors.append(f"no-overclaim: '{ph}' in {rel}")
-    print("  [no-overclaim] done")
+    try:
+        offenders = publication_checks(list(files()), errors, warnings)
+    except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as exc:
+        print(f"RELEASE-CHECK: FAIL (incomplete inventory)\n  ERR inventory: {exc}")
+        return 1
 
     # 6. P2 may only cite migration-clean claims
     cards = {}
@@ -154,35 +176,12 @@ def main():
             errors.append(f"verification baseline: unstamped repo_commit in {manifest.relative_to(REPO)}")
     print("  [verification-baseline] done")
 
-    # 8. hygiene
-    for f in files():
-        b = f.read_bytes()
-        rel = f.relative_to(REPO)
-        if b"\x00" in b and f.suffix in (".md", ".py", ".json", ".yml", ".txt"):
-            errors.append(f"hygiene: NUL bytes in {rel}")
-        if f.suffix == ".json":
-            try:
-                json.loads(b.decode("utf-8"))
-            except Exception as e:
-                errors.append(f"hygiene: JSON parse {rel}: {e}")
-        if f.suffix == ".py" and "archive/legacy" not in str(rel):
-            try:
-                ast.parse(b.decode("utf-8"))
-            except Exception as e:
-                errors.append(f"hygiene: python parse {rel}: {e}")
-        if len(b) > 5 * 1024 * 1024:
-            warnings.append(f"large file (>5MB): {rel} ({len(b)//1024} KB)")
     print("  [hygiene] done")
-
-    # 9. Windows path-length budget
-    path_gate = subprocess.run(
-        [sys.executable, "-X", "utf8", "verification/scripts/check_path_lengths.py", "--max", "256"],
-        capture_output=True, text=True, encoding="utf-8", errors="replace",
-        cwd=REPO,
-    )
-    if path_gate.returncode != 0:
-        errors.append(f"path-length: {path_gate.stdout.strip()[:300]}")
-    print(f"  [path-length] {'PASS' if path_gate.returncode == 0 else 'FAIL'}")
+    if offenders:
+        report = f"PATH-LENGTH: FAIL ({len(offenders)} paths > 256 characters)"
+        report += "".join(f"\n{length}\t{rel}" for length, rel in offenders)
+        errors.append(f"path-length: {report[:300]}")
+    print(f"  [path-length] {'FAIL' if offenders else 'PASS'}")
 
     for w in warnings:
         print(f"  WARN {w}")
