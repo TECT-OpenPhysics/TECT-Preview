@@ -1,0 +1,483 @@
+% Title: Fixed accuracy for the EXCH low band
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-15; this version issued 2026-12-15
+% Status: R-610; T-055-STATE-009; absolute error in the full native record
+
+\section{Purpose and scope}
+
+Does the exact obstruction R-609 survive a fixed nonzero tolerance?
+Keep the finite EXCH-001 Hamiltonian with the P1 reference functional,
+both positive floors, the periodic side-16 three-torus and the entire
+R-609 joint level
+\[
+ Q=4096\langle |u|^2/2+|b|^2\rangle=11008/27,\qquad
+ H/4096=E_h .
+\]
+Here $E_h$ is the homogeneous minimum at this charge. The order
+field $u=\Psi$ and reservoir $b=\chi$ have exact rectangular
+cutoffs $K$ and $q=2K$. Use the original dimensionless Hamiltonian
+time and normalized averages. Put $\kappa=2\pi/16$, $h=\kappa^2$;
+$x,y,z$ below are angles. A physical spatial derivative is $\kappa$
+times the angular derivative. Compare at the same positions.
+
+\paragraph{Test.}
+Use integer cutoffs $M\ge1$, $K\ge2$. Fix $M$, $T>0$ and absolute tolerance $\epsilon>0$.
+Use the maximum of the absolute errors of retained Fourier
+coefficients (component by component), uniformly on $[0,T]$, for
+\[
+ \Pi_M(P,\sigma,W,J),\quad
+ P=uu^\dagger,\quad \sigma=|b|^2,\quad W=\bar b uu^T,\quad
+ J=\tfrac12\Im(u^\dagger\nabla u+\bar b\nabla b).
+\]
+Products precede projection. Supply these initial values, even the
+raw low fields and projected reservoir cubic. Permit any additional
+$d$ continuous real numbers from initial data, with $d$ depending
+on $M,T,\epsilon$ but not $K$. Allow the encoder to depend on $K$
+and the decoder to be arbitrary. This includes rounding or
+thresholding a fixed number of continuous readings: absorb
+that step into the decoder. No future samples are inputs.
+
+\paragraph{Theorem.}
+For each such $d$ there is $a_*>0$ independent of the encoder
+and $K$ such that for every sufficiently large $K$, two matching
+inputs have
+\[
+ \sup_{0\le t\le T}
+ |\widehat J_y^{\, +}(0,0,1;t)-\widehat J_y^{\, -}(0,0,1;t)|
+ \ \ge\ a_* q .
+\]
+Thus worst-case absolute error is at least $a_*q/2$.
+The superscripts distinguish preparations. This is a statement
+about the full record, not about mean conversion alone.
+
+\newpage
+\section{Three exact transverse bands}
+
+Use $e=1/16$ and the real variational gradient of the reference
+energy (R-578, R-585 and R-609):
+\[
+ \begin{split}
+ i u_t&=\Pi_K\big(\Delta^2 u-Z\Delta u+(R_0 I+B_m)u+
+ (\lambda|u|^2+\gamma|u|^4)u+R_{\rm II}(u)-2e b\bar u\big),\\
+ i b_t&=\Pi_q\big((1+|b|^2)b-e u^T u\big).
+ \end{split}
+\]
+Here $Z=-.9252754126$, $R_0=.4740336473$, $\lambda=-.43$,
+$\gamma=1.62$ and $B_m=\operatorname{diag}(.15,.18,.22)-
+.05\,{\bf1}{\bf1}^T$. Take
+\[
+ u=u(x,z),\qquad b=A(x,z)+e^{iq(y+z)}D(x,z)+e^{-iq(y+z)}C(x,z).
+\]
+Only $A$ enters the projected order equation. The reservoir
+cubic has transverse labels in $q\mathbb Z$; only $0,\pm q$
+survive. Uniqueness of the finite flow makes this subspace exact.
+The envelope masks are the original boxes translated in $z$:
+\[
+ \begin{array}{c|ccc}
+ &A&D&C\\ \hline
+ x&[-q,q]&[-q,q]&[-q,q]\\
+ z&[-q,q]&[-2q,0]&[0,2q].
+ \end{array}
+\]
+Each label shift in $y$ carries the same shift in $z$. Therefore
+the cubic before masking is ordinary multiplication of envelopes
+with conjugate label subtraction. No derivative falls on a rapid
+reservoir factor in the equations. This is not true in $J$.
+
+\paragraph{One existing low coefficient.}
+Define a proof variable
+\[
+ R(t)=\frac{2}{\kappa q}\widehat J_y(0,0,1;t)
+     =\big\langle e^{-iz}(|D|^2-|C|^2)\big\rangle_{x,z}.
+\]
+Indeed $u$ is independent of $y$, and the transverse integral
+keeps only self terms. The $q$ in the denominator is reversed in
+the final error bound. The harmonic $+1$ in $z$ is essential:
+the spatial mean of total momentum is conserved by translations.
+
+\newpage
+\section{Matching preparations without a large initial low current}
+
+Fix $N=d+1$, $L=2N-1$. Take $L$ distinct frequencies
+$n=(2k-1)(M+1)$, $1\le k\le L$, and $K$ sufficiently large.
+Set $f_n=\sqrt2\cos(nx)$, $n_*=2L(M+1)$ and
+$g=(L+1)^{-1/2}(f_{n_*}+\sum_n f_n)$,
+$w=(0,0,1)^T$, $v(s)=(\sin s/\sqrt2,\sin s/\sqrt2,\cos s)$.
+Use the R-593 homogeneous constants $.117<r<.12$ and
+$p=43/216-2r^2$. For small real $\delta$ and $a=(a_n)$ choose
+\[
+ \begin{split}
+ u_0&=e^{iz}\big(\sqrt{p-4\delta^2-|a|^2}\ v(s)
+                         +\sum_n a_n f_n w\big),\\
+ A_0&=r e^{2iz},\qquad D_0=\delta,\qquad C_0=\delta e^{3iz}g .
+ \end{split}
+\]
+Both rapid bands carry mean square $\delta^2$. The charge is exact.
+At $\delta=a=0$ the Class-II currents vanish: all bilinears entering them are constant. The energy excess per
+volume over $E_h$ is
+\[
+ \frac p2\{h(h+Z)+v(s)^TB_mv(s)-m\},
+\]
+where $.02<m\le1/30$ is the lowest eigenvalue (R-609).
+With $.15<h<.16$, the bracket is positive at $s=0$ and negative
+at $\pi/4$ since the mass quotients are $.17$ and below $.0475$.
+Its derivative $-.105\sin(2s)-.10\sqrt2\cos(2s)$ is strictly
+negative there and throughout. The simple root $s_*$ gives a smooth
+local energy repair $s(a,\delta)$. It is independent of $K$: the
+rapid factors cancel in each surviving integrated term and $b$
+has no gradient energy. It is even in $\delta$ by transverse
+translation, and even under $a\mapsto-a$ since the order part
+is translated by $\pi/(M+1)$ in $x$ and only $A_0$ couples.
+
+\paragraph{Antipodes.}
+The reservoir is identical. All odd order-field differences in
+the initial raw and quadratic data miss the band; the other terms
+of $W$ have $y$ frequency $\pm q$. Order current in $x,y$ vanishes
+and its $z$ component is proportional to order density.
+Moreover $\Pi_M g^2=1$. The opposite rapid $y$ currents cancel
+in the entire band; the rapid $z$ indices $q$ and $3-q$ add to
+three, and the reservoir self current in $x$ vanishes. Thus the
+initial low record agrees and stays bounded as $K$ grows.
+
+\newpage
+\section{One missing sideband}
+
+Work first at $\delta=0$ with $a$ variable. The background remains
+$u=e^{iz}U(x,t)$, $A=e^{2iz}B(x,t)$, $D=C=0$. This follows by
+the combined $z$ translation and weighted phase symmetry. There
+is no first-order slow perturbation in $\delta$. Write
+$D=\delta D_1+\cdots$, $C=\delta C_1+\cdots$. Linearizing the
+reservoir cubic with respect to the rapid bands gives diagonal
+factor $G=1+2|B|^2$ and conjugate coupling $e^{4iz}B^2$.
+
+The $D$ label 0 pairs with $C$ label 4. Label 3 of $C$ would pair
+with label 1 of $D$, which is outside the exact shifted box.
+Consequently
+\[
+ D_1=d_0(x,t),\qquad C_1=e^{4iz}c_4(x,t)+e^{3iz}\ell(x,t)
+\]
+and with $P_q^x$ the usual axial mask,
+\[
+ \begin{aligned}
+ i\dot d_0&=P_q^x(G d_0+B^2\bar c_4),& d_0(0)&=1,\\
+ i\dot c_4&=P_q^x(G c_4+B^2\bar d_0),& c_4(0)&=0,\\
+ i\dot\ell&=P_q^x(G\ell),& \ell(0)&=g .
+ \end{aligned}
+\]
+Here $q$ is large enough to admit label 4 on the $C$ side.
+No change of projection or rotating-wave approximation is involved.
+For $R_2=[\delta^2]R$,
+\[
+ R_2=-\langle c_4\bar\ell\rangle_x,\qquad
+ \dot R_2=i\langle B^2\bar d_0\bar\ell\rangle_x .
+\]
+The real diagonal terms cancel by self-adjoint projection, since
+both test factors are in the axial box. Without clipping the
+missing partner, a compensating $D$ beat would occur. The edge
+rather than a uniform momentum drift matters here.
+
+\paragraph{Role of the perturbation.}
+The identity for $\dot R_2$ is not itself a finite-tolerance
+result. We next extract independent derivatives in the $a_n$
+directions, fix a nonzero $\delta$ and a sphere radius independently
+of cutoff, and compare actual histories with their time polynomials.
+
+\newpage
+\section{Unbounded rank in the normalized response}
+
+Let $j=0,\ldots,N-1$. At $\delta=a=0$ the slow background has no
+$x$ dependence. In a direction $a_n$, the variation starts at
+$(f_n w,0)$ in $(U,B)$ since the repair is even. The linearized
+system preserves the cosine by translation and reflection in $x$.
+With $y_*=n^2$ the real-linear generator on that block is
+\[
+ y_*^2 D_*+y_*L_1(t)+L_0(t),\qquad
+ D_*(v,b)=(-ih^2 v,0).
+\]
+Indeed the order multiplier has principal term $h^2(n^2+1)^2$;
+the Class-II variation has at most two paired spatial derivatives
+and the reservoir has none. The lower operators are independent
+of $n$; the masks retain the whole linear block.
+
+The $j$th time derivative at zero of the $U$ variation has
+degree at most $2j$ in $y_*$, with top vector
+$(-ih^2)^jw$ after suppressing $f_n$. Differentiating
+$i B_t=P_q^x((1+|B|^2)B-e U^TU)$, the $(j+1)$st derivative
+of the $B$ variation has top vector
+$2ie\sqrt p(v(s_*)^Tw)(-ih^2)^j$ at the same degree. These
+statements follow inductively by the product rule; a derivative
+on any background factor loses one generator step.
+Variations of $d_0,c_4,\ell$ start at zero and need at least
+one more step after the $B$ variation. For $\ell$ the forcing
+contains $f_n g$; its mean selects just the matching label with
+weight $1/\sqrt{L+1}$. At zero data the coefficients in these
+linearizations are $x$-constant, apart from the explicit factor
+$g$ in $\ell$. Projection cannot fold other labels to the mean.
+
+Hence $\partial_{a_n}R_2^{(j+2)}(0)$ at $a=0$ is a polynomial
+in $y_*$ with leading term
+\[
+ -\frac{4er\sqrt p\,v(s_*)^Tw}{\sqrt{L+1}}
+   (-ih^2)^j y_*^{2j}.
+\]
+Only the differentiated $B^2$ contributes at that degree, also
+for $j=0$. Take real parts for even $j$ and imaginary parts for
+odd $j$. The $N$ rows have distinct degrees through $2N-2$;
+$L=2N-1$ samples force full rank by root count. Fix $N$ pivot
+labels, freezing all other $a_n$ at zero but keeping $g$ unchanged.
+
+\newpage
+\section{A cutoff-independent sphere and comparison path}
+
+Fix $m=N+1$. Let $F_K(a,\delta)\in\mathbb R^N$ be the selected
+real components of derivatives $2,\ldots,m$ of $R$ at time zero,
+computed by the original vector field. The crucial issue is that
+a radius shrinking with $K$ could defeat any fixed tolerance.
+
+\paragraph{Uniform finite jets.}
+In the four slow profiles $u,A,D,C$ every mask contracts every
+isotropic Sobolev norm in $x,z$. Products and smooth floor
+compositions are bounded on bounded sets of sufficiently high
+integer Sobolev spaces, uniformly before masking. For example
+one can bound each differentiated product using the product rule
+and higher integer norms for the factors; the positive floors
+keep all derivatives bounded on bounded ranges. The vector field
+uses at most four derivatives and has no explicit $q$ multiplier
+in these profiles. Starting with the fixed smooth chart, induction
+therefore bounds each fixed time jet, with any fixed number of
+chart derivatives, in every fixed integer Sobolev norm independently
+of $K$. Only finitely many higher norms of the \emph{chosen initial
+trigonometric data} enter. No smoothness bound on actual solutions
+is used here.
+
+The derivative matrix at zero satisfies
+\[
+ \partial_a F_K(0,\delta)=\delta^2 V_*+O(\delta^3)
+\]
+uniformly for all sufficiently large $K$, with the same invertible
+pivot matrix $V_*$ from section 5. The constant and linear terms
+vanish because $R$ is quadratic in the rapid profiles, initially
+zero for all $a$ at $\delta=0$ and then identically zero by
+invariance. Fix a sufficiently small $\delta>0$. Uniform bounds
+on the second $a$ derivatives now give a radius $\rho>0$ and
+$\gamma_*>0$ such that
+\[
+ |F_K(a,\delta)-F_K(-a,\delta)|\ge\gamma_*
+       \qquad (|a|=\rho)
+\]
+by comparison with $2\delta^2 V_*a$. These choices precede $K$.
+
+\paragraph{Comparison path.}
+Let $X$ be the exact solution and $Y$ its degree-$m$ polynomial
+in time at zero, with all four profiles projected as above.
+Write $\mathcal J=-i$, $G$ for the projected real energy gradient
+and $S=Y'-\mathcal J G(Y)$. By cancellation through order $m-1$
+and the same bounds applied to the polynomial on a common short
+interval,
+\[
+ \|S_u\|_{H^2}+\|S_b\|_\infty\le C t^m .
+\]
+Here and below the energy is per volume, with normalized real
+pairing. Rapid carriers have modulus one. The residual is not
+yet a bound on $X-Y$.
+
+\newpage
+\section{Relative Hamiltonian estimate for the true solution}
+
+Write $Y=(U,\beta)$, $X-Y=\xi=(v,d_b)$ and $H_*=H/4096$.
+Use the auxiliary error and shifted remainder
+\[
+ E=\|v\|_{H^2}^2+\|d_b\|_2^2+\|d_b\|_4^4,\qquad
+ \mathcal F=H_*(X)-H_*(Y)-\langle G(Y),\xi\rangle
+                 +\Lambda\|\xi\|_2^2/2 .
+\]
+This shift is only a norm estimate, not a Hamiltonian change.
+Bootstrap $E\le1$ from zero, so $v$ is bounded in supremum
+by the fixed-torus $H^2$ embedding. $U,U'$ are smooth with
+uniform spatial bounds and $\beta,\beta'$ uniformly bounded;
+primes here are time derivatives.
+
+\paragraph{Coercivity.}
+For the reservoir quartic put $s=|d_b|^2$,
+$a_b=\Re(\bar\beta d_b)$ and $p_b=|\beta|^2$. Its pointwise
+remainder is
+\[
+ s^2/4+s a_b+p_b s/2+a_b^2\ge s^2/8-p_b s/2,
+\]
+by $(s+4a_b)^2/8+p_b s-a_b^2\ge0$.
+The exchange remainder is
+$-e\Re(\bar\beta v^Tv+2\bar d_b U^Tv+\bar d_b v^Tv)$,
+bounded in integral by $C\|\xi\|_2^2$ as are lower local
+order-field remainders.
+
+For each spatial direction write the real Class-II density as
+$\frac12 p^TB(u)p$, $p=\partial u$, as in R-585 section 2.
+The symmetric matrix is positive semidefinite by the original
+two-current coefficient matrix ($.018\cdot.009375>.0075^2$
+before the common positive denominator). Its derivatives through
+order three are bounded on our ball. With $P=\partial U$,
+$w_1=\partial v$, its exact remainder is
+\[
+ \tfrac12 w_1^TB(u)w_1+w_1^T(B(u)-B(U))P+
+ \tfrac12P^T(B(u)-B(U)-DB(U)[v])P .
+\]
+The possible loss costs $C(\|v\|_2^2+\|\nabla v\|_2^2)$.
+The same lower-order bound covers the negative $Z$ term.
+Absorb gradients by Fourier interpolation against
+$\|\Delta v\|_2^2/2$ and then choose a large fixed $\Lambda$.
+Thus $cE\le\mathcal F\le CE$, with $c>0$ independent of cutoff.
+
+\newpage
+\section{Uniform time remainder without high solution norms}
+
+Let $\Delta G=G(X)-G(Y)$ (a difference, not a Laplacian).
+The symmetry of the Hessian, orthogonality of projection and
+skew symmetry of $\mathcal J$ give exactly
+\[
+ \mathcal F'=
+ \langle Y',\Delta G-G'(Y)\xi\rangle
+ -\langle S,\Delta G\rangle
+ +\Lambda\langle\xi,\mathcal J\Delta G-S\rangle .
+\]
+Indeed the unshifted derivative is
+$\langle\Delta G,X'\rangle-\langle G'(Y)Y',\xi\rangle$;
+insert $X'=Y'-S+\mathcal J\Delta G$.
+All test fields lie in their boxes. Move any output projection
+to the test, never estimate an $L^\infty$ Fourier projector.
+
+\paragraph{Bounds on the three terms.}
+In the first pairing linear terms vanish. Reservoir powers cost
+$C\langle |d_b|^2+|d_b|^3\rangle\le CE$, exchange and local
+order terms at most $CE$. The Class-II gradient remainder tested
+against $U'$ is bounded by integrating the third variation along
+$U+\tau v$, $0\le\tau\le1$. With $w_1=\partial v$, bounded
+$U,U'$ and their spatial first derivatives, the integrand is
+bounded by a constant times
+\[
+ (1+|w_1|^2)|v|^2+(1+|w_1|)|v||w_1|+|w_1|^2 .
+\]
+Its integral is $O(E)$ by the supremum bound on $v$.
+
+The gradient difference in the order field tested against any
+order test $f$ costs $C\sqrt E\|f\|_{H^2}$. Indeed the Class-II
+first variation contains a flux difference bounded in $L^2$
+by $C(\|w_1\|_2+\|v\|_2)$ and a zeroth-order difference
+bounded in $L^1$ by $C(\|v\|_2+\|w_1\|_2+\|w_1\|_2^2)$.
+Use $H^2\subset L^\infty$ and integrate the linear dispersion
+twice. Exchange uses $\|d_b\|_2$ and bounded order fields.
+The unprojected reservoir gradient difference costs $C\sqrt E$
+in $L^1$ by the $L^4$ ball and Cauchy--Schwarz.
+For the shifted term paired with $d_b$ use instead the integral
+of $C(|d_b|^2+|d_b|^4+|d_b||v|)$. Consequently
+\[
+ \mathcal F'\le C\mathcal F+C t^m\sqrt{\mathcal F}.
+\]
+Integrate first with $\sqrt{\mathcal F+\eta}$ and let $\eta$
+decrease to zero. Then $\sqrt E\le C t^{m+1}$ on a common short
+interval by continuity, closing the bootstrap.
+
+\newpage
+\section{Fixed time sampling and a worst-case lower bound}
+
+The envelope differences are bounded in $L^2$ by $\|d_b\|_2$
+by orthogonality. Hence Cauchy--Schwarz on the quadratic reading
+$R$ transfers the same uniform $O(t^{m+1})$ error to its value
+on $Y$. Expand this last polynomial through degree $m$; its
+discarded terms have bounded coefficients. This yields the
+Taylor polynomial of $R$ on the actual flow, with a uniform
+remainder. This estimate goes beyond a derivative test.
+
+For antipodal preparations on the fixed sphere write $P(t)$
+for the difference of those polynomials. Some coefficient
+has magnitude at least $\gamma_*/(\sqrt N\,m!)$ by section 6.
+At the $m+1$ times $t_j=\tau j/m$ the evaluation matrix factors
+as $V\,\operatorname{diag}(1,\tau,\ldots,\tau^m)$ with
+$V_{jk}=(j/m)^k$, $0\le j,k\le m$. It is invertible by
+distinct nodes. For $0<\tau\le1$ this implies
+\[
+ \max_j |P(t_j)|\ge
+ \frac{\gamma_* \tau^m}{\sqrt N\,m!\,\|V^{-1}\|_\infty}
+ =c_*\tau^m .
+\]
+Choose $\tau$ within the common comparison interval, at most
+$T$ and 1, so that the two remainder costs together are at
+most $c_*\tau^m/2$. This positive $\tau$ is fixed before $K$;
+the sampling grid certifies an output error, not an encoder.
+The original current difference is therefore at least
+$\kappa q c_*\tau^m/4$ somewhere on this grid for every
+antipodal pair.
+
+Now restrict any proposed extra $d$ initial coordinates to
+$|a|=\rho$ in the pivot space. This is a continuous map
+$S^d\to\mathbb R^d$ after scaling the sphere. Borsuk--Ulam
+(Hatcher, \emph{Algebraic Topology}, Corollary 2B.7)
+identifies antipodes; for $d=0$ use the two points directly.
+Section 3 already matches the entire initial low record.
+One prediction must err by at least half their separation,
+exceeding $\epsilon$ for all sufficiently large $K$. This
+order of quantifiers allows $d$ to be arbitrarily large but
+fixed before removing the cutoff. All constructed states are
+solutions of finite original systems. There is no infinite-volume
+or continuum passage.
+
+\newpage
+\section{Devil's-advocate review and boundary}
+
+\paragraph{Is this only an unbounded initial observable?}
+No. The two initial records agree and the leading rapid
+currents cancel initially across the full low band. The
+subsequent beat requires the original hard edge and the
+asymmetric partner test. A different regulator or a
+restriction to uniformly bounded reservoir gradients is
+outside the theorem.
+
+\paragraph{A change of origin?}
+The extra even label $n_*$ in $g$ prevents it. The order mean
+in $x,y$ fixes the combined phase and $z$ translation; its unique
+lowest mode fixes the positive $z$ axis under signed permutations.
+The unique $b$ mode at $z$ index $q$ fixes the positive $y$ axis.
+Preserving $C_0$ then requires a translated (possibly reflected)
+$g$ to equal a scalar multiple of itself. The first cosine forces
+that scalar to be a sign; the even multiple forces plus. Every
+odd order cosine is therefore unchanged, excluding $a\to-a$
+on the sphere. No spatial quotient is needed in the theorem.
+
+\paragraph{Does this also disprove approximate prediction of $c$?}
+No. R-609 concerned exact prediction of mean conversion.
+The new witness is a different, already registered component
+of the same low record. There is no such amplification in
+the proof for $c$, for $M=0$, or for density alone.
+The case of bounded or filtered physical readouts needs
+its own contract. Neither a failure at each fixed cutoff
+nor a failure of every effective theory is asserted.
+
+\paragraph{What hypotheses matter?}
+The comparison uses native absolute error including the
+first spatial harmonic of canonical momentum. It does not
+identify $J$ with an instrument, stress tensor or gravitational
+source. No conclusion for rescaled or relative errors, noisy
+measurements, discontinuous encoding or a single common initial
+field follows. The constants in the proof need not give useful
+laboratory scales. Internal independent and hostile checks
+addressed the clipped partner, time jets and comparison energy.
+External review is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-610 (C6-SPACETIME-SIGNATURE); T-055-STATE-009.
+Precise statement: section 1; proof in sections 2--9.
+Scope: all fixed M >= 1, positive time and tolerance.
+Dependencies: P1 reference, R-578, R-585, R-593, R-602,
+  R-603, R-608, R-609 and Hatcher 2B.7.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/edge_current.py
+Expected output: EDGE-CURRENT: PASS.
+Falsification gate: charge or energy mismatch, mask or sign
+  error, rank loss or a cutoff-dependent comparison bound.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no detector, physical Pre-A,
+  spacetime, QFT, gravity or continuum conclusion.
+Next required action: before physical use, justify a
+  readout or preparation class. No automatic successor.
+\end{verbatim}

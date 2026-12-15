@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 108
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 109
 
 ## In progress
 
@@ -381,4 +381,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-15_
 - **T-127** T-055-STATE-008: test continuous predictive dimension of the EXCH low history  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-609 / EXP-001889 / event 1170: no cutoff-independent continuous finite summary predicts the exact native history. No specific memory-law or physical conclusion.
+  - _updated 2026-12-15_
+- **T-128** T-055-STATE-009: test fixed-tolerance whole-band EXCH prediction  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-610 / EXP-001890 / event 1171: the native low current defeats fixed accuracy at fixed continuous width for M>=1. No conclusion for mean conversion alone or physical adoption.
   - _updated 2026-12-15_

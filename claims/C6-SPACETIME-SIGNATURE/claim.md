@@ -677,3 +677,17 @@ See [proof](notes/jet-rank-261215-v1.0.tex.txt),
 [certificate](../../strategy/physical-candidates/T-055-STATE-008-result-v1.json) and
 [negative record](../../negative-results/registry.md#ng-2026-12-15-state008-fixed-width).
 Finite EXCH only. C6 T1 and T-054 unchanged.
+
+### R-610 / T-055-STATE-009: fixed accuracy for the native low band
+
+On the R-609 level, for fixed M >= 1 and T > 0, no fixed number
+of extra continuous real initial readings suffices even at a
+positive absolute tolerance. Two preparations with matching
+initial data in the record have a first harmonic of J_y differing
+by at least a times 2K at a common grid time, with a > 0
+independent of cutoff and encoder. This tests the full record,
+not conversion alone or the zero mode.
+See [proof](notes/edge-current-261215-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-009-result-v1.json) and
+[negative record](../../negative-results/registry.md#ng-2026-12-15-state009-edge-current).
+Finite EXCH only. C6 T1 and T-054 unchanged.

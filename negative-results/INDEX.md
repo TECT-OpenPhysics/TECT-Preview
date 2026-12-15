@@ -5,12 +5,13 @@
 
 Authorities: `negative-results/registry.md`.
 
-**420 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 344 · retraction: 5
+**421 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 345 · retraction: 5
 
 Latest 25 records:
 
 | ID | Type | Tested route |
 |---|---|---|
+| [`NG-2026-12-15-STATE009-EDGE-CURRENT`](registry.md#ng-2026-12-15-state009-edge-current) | no_go | T-055-STATE-009 |
 | [`NG-2026-12-15-STATE008-FIXED-WIDTH`](registry.md#ng-2026-12-15-state008-fixed-width) | no_go | T-055-STATE-008 |
 | [`NG-2026-12-15-STATE007-CUBIC-CLOSURE`](registry.md#ng-2026-12-15-state007-cubic-closure) | no_go | T-055-STATE-007 |
 | [`NG-2026-12-15-STATE006-LOW-CLOSURE`](registry.md#ng-2026-12-15-state006-low-closure) | no_go | T-055-STATE-006 |
@@ -35,7 +36,6 @@ Latest 25 records:
 | [`NG-2026-11-15-EXCH006-AUGMENTED-CLOSURE`](registry.md#ng-2026-11-15-exch006-augmented-closure) | no_go | exact autonomous drift of the named population/coherence vector for all full EXCH initial points |
 | [`NG-2026-11-15-ALT002-BOUNDED-LINEAR-RESERVOIR`](registry.md#ng-2026-11-15-alt002-bounded-linear-reservoir) | no_go | uniformly-in-time bounded full linear flow around a constant tensor reservoir |
 | [`NG-2026-11-12-PAH-STATE001-DISPLAY-MARKOV`](registry.md#ng-2026-11-12-pah-state001-display-markov) | no_go | exact displayed-only memoryless realization of PAH-v2 |
-| [`NG-2026-11-12-EXCH003-POPULATION-ONLY-CLOSURE`](registry.md#ng-2026-11-12-exch003-population-only-closure) | no_go | one population-only law reproducing all full EXCH Dirac preparations |
 
 Search without loading the full registry:
 

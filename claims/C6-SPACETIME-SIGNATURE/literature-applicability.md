@@ -804,3 +804,30 @@ theorem. Generic rank tests alone do not establish this EXCH minor.
 Internal independent and hostile checks addressed the phase sign,
 regular energy repair, lower differential orders, clipped harmonics
 and nonuniform K dependence. No continuum import or priority claim.
+
+### 2026-12-15 -- T-055-STATE-009 / R-610: finite tolerance
+
+Target: uniformly approximate all native low histories in absolute
+coefficient error from fixed-width continuous initial information.
+The R-578 reference Hamiltonian, R-585 section 2 real variation,
+R-593 level, R-602 momentum convention and R-609 data definitions
+apply unchanged (same three-torus, floors, boxes, reference and
+native time; SATISFIED). R-609's exact rank alone DOES NOT APPLY
+as an accuracy obstruction. The R-606 axial cosine reduction does
+not include the needed second hard edge. Bounded local searches
+of the C6 notes, strategy and legacy readers for Borsuk, modulated
+energy and relative Hamiltonian supplied no whole-history estimate.
+
+APPLIES: [Hatcher, Algebraic Topology, Corollary 2B.7](https://pi.math.cornell.edu/~hatcher/AT/AT.pdf#page=185).
+Only the antipodal coincidence for a continuous map from a real
+d-sphere into d real coordinates is used. Hypotheses SATISFIED
+on the pivot sphere at each finite cutoff; d=0 direct. No decoder
+regularity or external PDE theorem. Standard finite implicit
+function theory applies by the strict energy derivative; Sobolev
+product bounds apply to smooth comparison profiles, not assumed
+uniformly smooth solutions. Topology is not Lean-certified.
+New work: the sign, exact missing partner and balanced marker,
+response minor, relative error estimate and fixed-grid transfer.
+Internal independent and hostile review tested these steps,
+including the unscaled norm, physical derivative factor and order
+of choices. No physical instrument or novelty claim.

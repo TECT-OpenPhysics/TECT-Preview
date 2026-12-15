@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-610](#r-610) | T-055-STATE-009 | Fixed absolute tolerance fails for fixed continuous width on the full native spatial band. |
 | [R-609](#r-609) | T-055-STATE-008 | Exact EXCH prediction needs growing continuous scalar dimension. |
 | [R-608](#r-608) | T-055-STATE-007 | Adding the projected reservoir cubic does not close exact low-band prediction. |
 | [R-607](#r-607) | T-055-STATE-006 | Equal initial low bands can give opposite future mean conversions in EXCH. |
@@ -21104,3 +21105,18 @@ a fixed gap, mandatory kernel or increasing field-product degree.
 See [proof](claims/C6-SPACETIME-SIGNATURE/notes/jet-rank-261215-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-008-result-v1.json) and
 [obstruction](negative-results/registry.md#ng-2026-12-15-state008-fixed-width).
 Finite joint-level data only; no physical or continuum conclusion.
+
+### R-610 -- The hard edge defeats fixed accuracy for the native low band
+
+At fixed M >= 1, positive finite T and any fixed number d of extra
+continuous initial scalars, matching initial low records can differ
+in a first harmonic of J_y by at least a*(2K) on a common finite grid
+within [0,T] for all sufficiently large cutoffs, a > 0 independent
+of K and encoder. The balanced edge carriers cost no reservoir
+gradient energy. A clipped conjugate beat, independent response jets,
+relative Hamiltonian remainder and antipodal coincidence give the
+bound for true solutions. R-609 alone would not imply it.
+See [proof](claims/C6-SPACETIME-SIGNATURE/notes/edge-current-261215-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-009-result-v1.json) and
+[obstruction](negative-results/registry.md#ng-2026-12-15-state009-edge-current).
+No ruling on mean conversion alone, restricted preparations, other
+norms, physical instruments or continuum limits.

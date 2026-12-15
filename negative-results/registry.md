@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-15-STATE009-EDGE-CURRENT](#ng-2026-12-15-state009-edge-current) | T-055-STATE-009 | A retained spatial current defeats cutoff-independent continuous width even at fixed absolute error. |
 | [NG-2026-12-15-STATE008-FIXED-WIDTH](#ng-2026-12-15-state008-fixed-width) | T-055-STATE-008 | No fixed number of continuous scalars closes the exact history across cutoffs. |
 | [NG-2026-12-15-STATE007-CUBIC-CLOSURE](#ng-2026-12-15-state007-cubic-closure) | T-055-STATE-007 | Matching the projected cubic does not close low prediction. |
 | [NG-2026-12-15-STATE006-LOW-CLOSURE](#ng-2026-12-15-state006-low-closure) | T-055-STATE-006 | A hidden reservoir triad breaks exact prediction from the current low band. |
@@ -11615,3 +11616,22 @@ The matching pair separates for all sufficiently small positive times.
 **Consequence.** Exact fixed-width deterministic prediction fails.
 No exclusion of a growing record, approximation, discontinuous
 encoding or restricted preparation class. No unique memory law.
+
+### NG-2026-12-15-STATE009-EDGE-CURRENT -- Fixed absolute accuracy
+
+**Branch / claim.** T-055-STATE-009 / C6: predict the unscaled
+low EXCH record (M >= 1) to fixed positive absolute error on the
+entire R-609 level from fixed-width continuous initial information.
+
+**Failure mode.** Two balanced reservoir carriers start with
+matching bounded low currents. The original box removes one
+conjugate partner. Uniform time comparison and antipodal matching
+give a pair separated at least linearly in cutoff in a retained
+momentum coefficient. The decoder cannot repair identical inputs.
+
+**Evidence.** [R-610](../claims/C6-SPACETIME-SIGNATURE/notes/edge-current-261215-v1.0.tex.txt) sections 2-9,
+[contract](../strategy/physical-candidates/T-055-STATE-009-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-edge-current.json).
+
+**Consequence.** Excludes uniform approximation in that norm only.
+No obstruction established here for a bounded detector, conversion
+alone, M=0 or a common initial field; no physical promotion.
