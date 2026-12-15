@@ -185,6 +185,92 @@ Do not run unreviewed third-party code as an integration owner.
   verification/tests/test_lane_control.py verification/tests/test_lane_contract.py`.
   Use isolated synthetic fixtures; do not mutate active checkouts for a test.
 
+## TECT-LANE-001 to 005: before work and after a pause (2026-12-15)
+
+Use the existing controller and private registry. There is no second scheduler,
+public manifest, new research role, or automatic change of project ownership.
+Examples below use `python verification/scripts/lane_control.py` at the
+canonical root; the integration owner controls mutations. A scope may also
+include `"depends_on": ["other-lane"]` for declared operational prerequisites.
+Leave this optional list out for independent work. It neither imports a theorem
+nor replaces hash-pinned inputs. Use a new scope for a changed dependency.
+
+### 001: preflight before spending work
+
+- Run `preflight --lane <id> --scope <private-json>` after registration and
+  provisioning but before writing. Supply the same replay arguments as for
+  authorization. This check takes the short controller lock, returns no grant
+  and creates neither a request nor a validation checkout. Exit 2 means
+  conflict or review required. Resolve named collisions with their owners.
+  `authorize` repeats the check under that lock; it is the reservation, not
+  preflight. A successful report is not an enduring all-clear.
+- A second writer on the same current-base original, case alias or file/subpath
+  conflict must wait, change scope or coordinate one writer. The same replay
+  workspace cannot serve separate live grants. Independent replication may
+  use a different output. Identical normalized task or question text is only
+  a hint, not semantic deduplication. Stale path overlaps are reported;
+  a moved base cannot be submitted or promoted without owner replay.
+- Only exact, named generated readers or the bounded shard patterns in
+  `lane_impact.py` are reported as shared rather than exclusively reserved.
+  Append-only authorities and original evidence are not exceptions. Each
+  checkpoint still supplies its full exact delta. Regenerate common readers
+  from the new base during replay, never concatenate them or skip release.
+  Already outstanding pre-contract work stays under its own review hold;
+  no writes are inferred from old submissions.
+
+### 002 and 004: select declared impact, not a smaller release gate
+
+Use `impact --lane <producer>` or `impact --changed <relative-path>`; repeat
+or combine selectors. The query follows declared downstream links, matching
+local output/input paths and known external roots by registered identity.
+It reports roles and phases. An external source is a reference, never a local
+writer. Unknown IDs and declared cycles require correction. Frozen prerequisites
+appear in `revisit` for owner review; no automatic thaw. A changed source can
+require checking a reader even when that reader's own bytes are unchanged.
+
+This is one pass over registry metadata and active grants, not constant time.
+No discovery of other repositories, polling of old receipt bodies or rechecking
+of unrelated working files is needed. Only the latest declared selectors
+survive release in the registry. Earlier versions, pre-upgrade rows without
+selectors, unregistered aliases, hidden references, dynamic dependencies and
+in-flight changes may be missing. An empty answer is not proof of isolation.
+Use the original authorities and full review on incomplete coverage. Actual
+input checks, accepted history, release and fresh PDF gates stay mandatory.
+
+### 003: owner-controlled transitions
+
+`transition --lane <id> --event <event> --reason <text>` changes operational
+state only. The default is ready. Registration, an active grant, submission
+and a validated receipt remain separate facts. Receipt releases the matching
+reservation, not the workspace. A legacy stored grant from an earlier base
+does not grant permission on the current base.
+
+- `pause` retains the grant and any outstanding submission; `resume` restores
+  eligibility for fresh checks, not a previous PASS. A pause/resume during
+  validation invalidates that pass. Scheduler reminders and recovery of a
+  confirmed integration remain distinct from new validation.
+- `complete` from ready or paused requires no outstanding submission. Confirm
+  the writer has stopped and retained its work before releasing its scope.
+  `freeze` from completed retains history. `reopen` from completed or frozen
+  needs fresh authorization before writing. Neither completion nor freezing
+  deletes a worktree, alters a claim or closes a research gate.
+- If a validated fast-forward lost its receipt, a later submission can still
+  be prepared but must not advance past the exact recovery HEAD. Resolve
+  `RECONCILE_RECEIPT` with the original request's `receipt` first. Missing
+  intent or dirty/mismatched Git state requires manual review, never a forced
+  receipt. A stale submission alone does not trigger this barrier.
+- Do not transition an external writer or a writer reserved for another
+  lane's replay. Resolve the owner request first. After ambiguous interruptions
+  inspect the existing request, approval and receipt before acting.
+
+### 005: regression boundary
+
+Run the two submission suites above plus `verification/tests/test_lane_impact.py`.
+Use isolated Git fixtures for racing CLI calls, replay and interruptions.
+Synthetic 1/10/100/1000-lane tests compare selected reachability with an
+independent fixed point and count active contract reads versus frozen selectors.
+These are not throughput guarantees or live multi-host tests.
+
 ## Commands
 
 `python verification/scripts/lane_control.py register --lane <slug> --thread <id>

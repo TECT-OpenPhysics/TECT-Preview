@@ -20,9 +20,10 @@ import tempfile
 import uuid
 
 import lane_contract as contract
+import lane_impact as impact
 from repo_inventory import snapshot
 
-__version__ = "1.2.0"
+__version__ = "1.3.0"
 GIT_TIMEOUT = 120  # Tooling timeout, not a research budget.
 
 
@@ -268,12 +269,64 @@ class Controller:
     def pending(self, lane):
         return {r["id"] for r in self.outstanding() if r["lane"] == lane}
 
-    def authorize(self, lane, scope, *, replaces=None, writer=None):
-        """Integration owner only. Never derive authorization from a submitted diff."""
+    def index(self, data, base):
+        """Read active contract pins only, never another lane's working files."""
+        grants = {}
+        for name, row in data["lanes"].items():
+            key = row.get("authorization")
+            if key is None:
+                continue
+            if not isinstance(key, str) or not re.fullmatch(r"[0-9a-f]{64}", key):
+                raise ValueError("Invalid active contract locator: " + name)
+            value = read(self.home / "contracts" / (key + ".json"))
+            if (not value or digest(value) != key or value["lane"] != name
+                    or value["thread"] != row["thread"] or row["external"]):
+                raise ValueError("Cannot establish active scope: " + name)
+            grants[name] = value
+        return impact.Index(self.root, data["lanes"], grants, base)
+
+    def affected(self, lanes, paths):
+        if not lanes and not paths:
+            raise ValueError("Name changed paths or lanes")
+        data = self.registry()
+        index = self.index(data, commit(self.root, "HEAD"))
+        targets = index.affected(lanes, paths)
+        return {"base": index.base, "authority": "none", "coverage": "declared-only",
+                "affected": [{"lane": name, "role": data["lanes"][name]["role"],
+                              "phase": impact.phase(data["lanes"][name]),
+                              "external": data["lanes"][name]["external"]}
+                             for name in targets]}
+
+    def transition(self, lane, event, reason):
+        data = self.registry()
+        row = data["lanes"][lane]
+        state = impact.phase(row)
+        new = impact.TRANSITIONS[state].get(event)
+        if not new or row["external"] or not row["workspace"] or not reason.strip():
+            raise ValueError("Invalid lane transition or missing owner reason")
+        index = self.index(data, commit(self.root, "HEAD"))
+        if index.writers.get(lane, set()) - {lane}:
+            raise ValueError("Registered replay writer is still reserved")
+        if new in ("completed", "frozen"):
+            if self.pending(lane):
+                raise ValueError("Reconcile the outstanding submission first")
+            if row.get("authorization"):
+                row["previous_contract"] = row.pop("authorization")
+        row["phase"] = new
+        row["revision"] = row.get("revision", 0) + 1
+        change = {"lane": lane, "from": state, "to": new, "reason": reason, "at": now()}
+        row["transition"] = change
+        save(self.db, data)
+        return change
+
+    def preflight(self, lane, scope, *, replaces=None, writer=None):
+        """Same checks as authorization, but no reservation or worktree change."""
         data = self.registry()
         row = data["lanes"][lane]
         if row["external"] or not row["workspace"]:
             raise ValueError("External or unprovisioned lane")
+        impact.available(row)
+        impact.available(data["lanes"][writer or lane])
         who = self.writer(data, writer or lane)
         if replaces:
             if self.request(replaces)["lane"] != lane:
@@ -289,6 +342,17 @@ class Controller:
             raise ValueError("Review the actual branch and current base before authorization")
         value = {"version": 1, "lane": lane, "thread": row["thread"], "writer": who,
                  "replaces": replaces, "scope": scope}
+        value["revision"] = row.get("revision", 0)
+        plan = self.index(data, scope["base"]).inspect(lane, who["lane"], scope)
+        return value, plan
+
+    def authorize(self, lane, scope, *, replaces=None, writer=None):
+        """Integration owner only. Never derive authorization from a submitted diff."""
+        value, report = self.preflight(lane, scope, replaces=replaces, writer=writer)
+        if report["conflicts"]:
+            raise ValueError("Active lane conflict: " + str(report["conflicts"]))
+        data = self.registry()
+        row = data["lanes"][lane]
         key = digest(value)
         path = self.home / "contracts" / (key + ".json")
         if not path.exists():
@@ -296,8 +360,12 @@ class Controller:
         if read(path) != value:
             raise ValueError("Conflicting contract; preserve and reconcile")
         row["authorization"] = key
+        row["lineage"] = sorted(scope.get("depends_on", []))
+        row["selectors"] = {"paths": scope["paths"],
+                            "inputs": [{"repo": item["repo"], "path": item["path"]}
+                                       for item in scope["inputs"]]}
         save(self.db, data)
-        return {"lane": lane, "contract": key, "kind": scope["kind"]}
+        return {"lane": lane, "contract": key, "kind": scope["kind"], "impact": report}
 
     def authorization(self, lane, key):
         data = self.registry()
@@ -309,6 +377,8 @@ class Controller:
         if not value or digest(value) != key or value["lane"] != lane or value["thread"] != row["thread"]:
             raise ValueError("Contract identity mismatch")
         who = value["writer"]
+        impact.available(row)
+        impact.available(data["lanes"][who["lane"]])
         if who != self.writer(data, who["lane"]) or who["branch"] != value["scope"]["branch"]:
             raise ValueError("Writer registration changed")
         contract.validate_scope(value["scope"])
@@ -318,6 +388,11 @@ class Controller:
         authority = self.authorization(lane, approval)
         writer = authority["writer"]
         scope = authority["scope"]
+        base = commit(self.root, "HEAD")
+        if base != scope["base"] or contract.branch(self.root) != "main":
+            raise ValueError("REBASE_REVIEW_REQUIRED for this submission")
+        if self.index(self.registry(), base).inspect(lane, writer["lane"], scope)["conflicts"]:
+            raise ValueError("Active lane conflict at submission")
         head = commit(writer["workspace"], head)
         if not contract.ancestor(self.root, head, "refs/heads/" + writer["branch"]):
             raise ValueError("Not on the registered writer branch")
@@ -391,13 +466,15 @@ class Controller:
         actions = []
         target = commit(self.root, "HEAD")
         for lane in data["lanes"].values():
-            if not lane["workspace"]:
+            if not lane["workspace"] and impact.phase(lane) == "ready":
                 actions.append({"kind": "PROVISION", "lane": lane["id"]})
         for request in sorted(self.outstanding(), key=lambda r: (r["created_at"], r["id"])):
             if not request.get("contract"):
                 kind = "CONTRACT_REVIEW_REQUIRED"
             elif target == request["head"]:
                 kind = "RECONCILE_RECEIPT"
+            elif impact.phase(data["lanes"][request["lane"]]) == "paused":
+                continue
             elif target != request["base"]:
                 kind = "REBASE_REVIEW_REQUIRED"
             else:
@@ -469,7 +546,10 @@ class Controller:
         record = {"request": key, "integrated_at": now(), "canonical_head": head,
                   "contract": request["contract"], "tree": request["tree"], "push_verified": False}
         data = self.registry()
-        data["lanes"][request["lane"]]["base"] = head
+        row = data["lanes"][request["lane"]]
+        row["base"] = head
+        if row.get("authorization") == request["contract"]:
+            row["previous_contract"] = row.pop("authorization")
         save(self.db, data)
         save(self.home / "receipts" / (key + ".json"), record)
         return record
@@ -503,9 +583,18 @@ class Controller:
             if run.returncode or not any(line.startswith(marker) for line in run.stdout.splitlines()):
                 raise ValueError("Checkpoint failed: " + label + "; see internal/lane-control/checks")
 
+    def require_receipt_boundary(self, head):
+        # Do not move past the only HEAD at which an interrupted fast-forward
+        # can be reconciled. Merely stale and legacy requests are not barriers.
+        for prior in self.outstanding():
+            if prior.get("contract") and prior["head"] == head:
+                raise ValueError("RECONCILE_RECEIPT before next promotion: " + prior["id"])
+
     def promote(self, key):
         with lock(self.home / "locks/release.lock"):
             request = self.checked(key)
+            self.require_receipt_boundary(request["base"])
+            generation = self.registry()["lanes"][request["lane"]].get("revision", 0)
             if git(self.root, "status", "--porcelain"):
                 raise ValueError("Canonical checkout is dirty")
             workspace = Path(self.prepare(key)["workspace"])
@@ -519,10 +608,12 @@ class Controller:
             # Serialize only the final comparison and fast-forward with submissions.
             with lock(self.home / "locks/controller.lock"):
                 if (self.checked(key) != request or git(self.root, "status", "--porcelain")
+                        or self.registry()["lanes"][request["lane"]].get("revision", 0) != generation
                         or git(workspace, "branch", "--show-current")
                         or commit(workspace, "HEAD") != request["head"]
                         or git(workspace, "status", "--porcelain")):
                     raise ValueError("Checkpoint changed; no promotion")
+                self.require_receipt_boundary(request["base"])
                 save(self.home / "validated" / (key + ".json"),
                      {"request_sha256": digest(request), "validated_at": now()})
                 git(self.root, "merge", "--ff-only", request["head"])
@@ -542,11 +633,19 @@ def main():
     reg.add_argument("--external", action="store_true")
     prov = sub.add_parser("provision")
     prov.add_argument("--lane", required=True)
-    approve = sub.add_parser("authorize")
-    approve.add_argument("--lane", required=True)
-    approve.add_argument("--scope", type=Path, required=True)
-    approve.add_argument("--replaces")
-    approve.add_argument("--writer")
+    for verb in ("authorize", "preflight"):
+        approve = sub.add_parser(verb)
+        approve.add_argument("--lane", required=True)
+        approve.add_argument("--scope", type=Path, required=True)
+        approve.add_argument("--replaces")
+        approve.add_argument("--writer")
+    query = sub.add_parser("impact")
+    query.add_argument("--lane", action="append", default=[])
+    query.add_argument("--changed", action="append", default=[])
+    change = sub.add_parser("transition")
+    change.add_argument("--lane", required=True)
+    change.add_argument("--event", required=True)
+    change.add_argument("--reason", required=True)
     tool_review = sub.add_parser("review-tools")
     for field in ("request", "head", "tree", "evidence"):
         tool_review.add_argument("--" + field, required=True)
@@ -594,6 +693,15 @@ def main():
                 result = ctl.register(args.lane, args.thread, args.role, args.repo, args.workspace, args.external)
             elif args.command == "provision":
                 result = ctl.provision(args.lane)
+            elif args.command == "impact":
+                result = ctl.affected(args.lane, args.changed)
+            elif args.command == "transition":
+                result = ctl.transition(args.lane, args.event, args.reason)
+            elif args.command == "preflight":
+                _, result = ctl.preflight(args.lane, read(args.scope),
+                                          replaces=args.replaces, writer=args.writer)
+                print(json.dumps(result, ensure_ascii=True, indent=2))
+                return 2 if result["conflicts"] else 0
             elif args.command == "authorize":
                 result = ctl.authorize(args.lane, read(args.scope), replaces=args.replaces, writer=args.writer)
             elif args.command == "review-tools":

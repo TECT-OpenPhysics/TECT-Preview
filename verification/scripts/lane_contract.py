@@ -9,7 +9,7 @@ from pathlib import Path, PureWindowsPath
 
 from repo_inventory import git_bytes, records, verify_blob
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 __first_issued__ = "2026-12-15"
 __version_issued__ = "2026-12-15"
 
@@ -89,7 +89,12 @@ def check_inputs(inputs):
 
 def validate_scope(scope):
     fields = {"task", "question", "stop", "base", "branch", "kind", "paths", "inputs"}
-    check(isinstance(scope, dict) and set(scope) == fields, "Incomplete or unknown contract fields")
+    check(isinstance(scope, dict) and set(scope) - {"depends_on"} == fields,
+          "Incomplete or unknown contract fields")
+    deps = scope.get("depends_on", [])
+    check(isinstance(deps, list) and all(isinstance(k, str) and
+          re.fullmatch(r"[a-z0-9][a-z0-9-]{0,63}", k) for k in deps)
+          and len(set(deps)) == len(deps), "Invalid lane dependencies")
     check(all(isinstance(scope[k], str) and scope[k].strip() for k in fields - {"paths", "inputs"})
           and scope["kind"] in ("research", "tooling"), "Invalid scope")
     paths = scope["paths"]
