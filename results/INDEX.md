@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**429 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**430 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-605`](../RESULTS-LEDGER.md#r-605) | Native visibility of a hidden reservoir sign | See authority |
 | [`R-604`](../RESULTS-LEDGER.md#r-604) | A finite phase reference is not a finite list of readings | See authority |
 | [`R-603`](../RESULTS-LEDGER.md#r-603) | No cutoff-uniform inverse on the R-602 joint levels | See authority |
 | [`R-602`](../RESULTS-LEDGER.md#r-602) | Momentum completes the spatial register at finite cutoff | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-583`](../RESULTS-LEDGER.md#r-583) | uniform low-energy charge fractions | See authority |
 | [`R-582`](../RESULTS-LEDGER.md#r-582) | matched reservoir order spectrum versus full linear evolution | See authority |
 | [`R-581`](../RESULTS-LEDGER.md#r-581) | pair-coherence-augmented exchange state is not autonomous | See authority |
-| [`R-580`](../RESULTS-LEDGER.md#r-580) | conserved exchange diagnostics and the physical state boundary | See authority |
 
 Search without loading the full ledger:
 

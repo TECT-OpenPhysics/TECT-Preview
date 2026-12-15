@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-605](#r-605) | T-055-STATE-004 | Native order and real conversion histories expose the fixed R-604 reservoir sign uniformly in cutoff. |
 | [R-604](#r-604) | T-055-STATE-003 | A finite reference works with spatial interference, not as a fixed list of Fourier samples. |
 | [R-603](#r-603) | T-055-STATE-002 | Uniform inversion fails on the exact EXCH levels even for full local data. |
 | [R-602](#r-602) | T-055-STATE-001 | Opposite contrast rates at identical local orbit data; momentum density completes the finite state. |
@@ -21046,3 +21047,12 @@ to R-602 do not. See [proof](claims/C6-SPACETIME-SIGNATURE/notes/phase-reference
 [certificate](strategy/physical-candidates/T-055-STATE-003-result-v1.json) and
 [obstruction](negative-results/registry.md#ng-2026-12-14-state003-finite-samples).
 No native detector, compression, physical or mainline conclusion.
+
+### R-605 -- Native visibility of a hidden reservoir sign
+
+On each fixed R-604 preparation, every fixed positive window
+from zero contains a signed difference in a native P or C
+coordinate on a common space-time box for all sufficiently
+large K. See [proof](claims/C6-SPACETIME-SIGNATURE/notes/native-visibility-261215-v1.0.tex.txt)
+and [certificate](strategy/physical-candidates/T-055-STATE-004-result-v1.json).
+No numerical sensitivity, general reconstruction or physical promotion.

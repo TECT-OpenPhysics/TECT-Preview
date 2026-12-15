@@ -726,3 +726,20 @@ The normalized Fourier bank, weighted interference bounds and exact
 two-harmonic obstruction are proved here. Rational and hostile review
 cover sign, normalization, nodes, odd moments and fixed list before K.
 No empirical or priority claim.
+
+### 2026-12-15 -- T-055-STATE-004 / R-605: native histories
+
+[Huang, arXiv:1707.08548v5, Theorem 1.2 and Lemma 2.1](https://arxiv.org/pdf/1707.08548v5)
+is a hyperplane unique-continuation comparison. DOES-NOT-APPLY
+verbatim: fourth order and local derivatives through four are
+satisfied on the regular interval; global transverse Euclidean L2
+is not given for periodic fields. No external bound is imported.
+Instead section 6 proves a uniform complex-root estimate on the
+cut torus; a separate commutator check tests signs. Bounded legacy
+and strategy search (Carleman / unique continuation) gave no direct
+native observability result. R-585 supplies only the variational
+identity, not compactness for these repaired data. R-604 sections
+4-5 supply the joint levels and the sign support; R-603 supplies
+the real polarization factor. Common time, real-channel work,
+slab propagation and the uniform return are checked anew.
+No priority or experimental claim.

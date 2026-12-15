@@ -619,3 +619,14 @@ adding a fixed finite Fourier list to R-602 misses a reservoir sign.
 See [proof](notes/phase-reference-261214-v1.0.tex.txt) and
 [certificate](../../strategy/physical-candidates/T-055-STATE-003-result-v1.json).
 No detector, compression, evolution stability, C6 or T-054 closure.
+
+### R-605 / T-055-STATE-004: native visibility of a reservoir sign
+
+For each fixed R-604 recipe and each fixed finite positive time
+window starting at zero, the original finite EXCH solutions have
+a positive cutoff-independent integrated separation in the pair
+of native order matrix and real conversion. Even a common signed
+space-time patch exists. See [proof](notes/native-visibility-261215-v1.0.tex.txt)
+and [certificate](../../strategy/physical-candidates/T-055-STATE-004-result-v1.json).
+No calibrated threshold, density-only claim, general inverse,
+energy-class uniqueness, physical or T-054 promotion.

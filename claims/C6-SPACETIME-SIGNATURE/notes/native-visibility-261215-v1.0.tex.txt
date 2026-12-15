@@ -1,0 +1,360 @@
+% Title: Can the EXCH flow reveal a hidden reservoir sign?
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-15; this version issued 2026-12-15
+% Status: R-605; T-055-STATE-004; fixed preparations, native observation history
+
+\section{Purpose and scope}
+
+At time zero the R-604 pair defeats cutoff-uniform stable inversion
+from the full local register even
+when supplemented by any preselected finite list of Fourier samples.
+Must one add interferometry to distinguish that pair? We use only
+two existing fields, at the same coordinates, over time:
+\[
+ P(u)=uu^\dagger,\qquad C(u,b)=\Re(\bar b\,u^Tu).
+\]
+Here $u=\Psi\in\mathbb C^3$, $b=\chi\in\mathbb C$. The Hermitian
+matrix contains all internal order coordinates, not just its trace.
+The real scalar is the native conversion energy channel before its
+factor $-e$, with $e=1/16$. No momentum, reservoir density, imaginary
+conversion, external source or reference intensities are needed.
+
+\paragraph{Theorem.}
+Fix one R-604 recipe (sections 4--5 there) before increasing $K$.
+Use the actual two projected solutions with their prescribed initial
+energy repair. Write $\delta P_K=P(u_K^+)-P(u_K^-)$ and likewise
+$\delta C_K$. For every fixed finite $T>0$,
+\[
+ \boxed{\liminf_{K\to\infty}
+ \int_0^T\left(\|\delta P_K(t)\|_2^2+\|\delta C_K(t)\|_2^2\right)dt>0 .}
+\]
+The norms are spatial RMS with Frobenius norm on matrices.
+In fact there exist a single real coordinate of $(P,C)$, a sign,
+a spatial box of positive volume, a time interval of positive length
+inside $(0,T)$ and a positive lower bound for that signed difference
+on the box and interval, common to all sufficiently large $K$.
+These witnesses may depend on $T$ and the recipe. The proof is
+existential: it does not calibrate a detector or give numerical
+thresholds. It makes no claim about total density alone.
+
+\paragraph{Fixed model.}
+Keep the periodic side-16 three-torus, $V=16^3$, exact integration,
+positive P1 regularizers, dimensionless Hamiltonian time $t=\tau$,
+rectangular projections $\Pi_K,\Pi_{2K}$ and the R-593 levels
+\[
+ Q=V\langle |u|^2/2+|b|^2\rangle=11008/27,\quad H/V=E_h .
+\]
+Angle brackets denote volume averages. $E_h$ is the homogeneous
+minimum at that charge. Both full finite flows exist by R-578.
+All estimates below concern a common short interval; no assumption
+of global smooth limiting evolution is needed.
+
+\newpage
+\section{No new seed or phase convention}
+
+Use the fixed real smooth functions of R-604. In angles
+$\theta=2\pi x/16$, the order profile $F(\theta_1)$ has RMS one
+and an open zero interval. The axial reservoir background $B$
+is notched inside that interval. For a fixed nonnegative smooth
+RMS-one bump $g$ supported strictly inside $\{B=F=0\}$ set
+\[
+ h=g(\theta_1)(\cos(m_0\theta_2)+\cos(4m_0\theta_2)),
+\]
+where $m_0>0$ is the fixed integer of the recipe. With the same
+fixed $\delta>0$, write $F_K$ for its order profile projected and
+RMS-normalized, $B_K=\Pi_{2K} B$, $h_K=\Pi_{2K} h$. Then
+\[
+ b_K^\pm(0)=B_K\pm\delta h_K,\qquad
+ u_K^\pm(0)=\sqrt{p_K}\,v_K F_K,\qquad
+ p_K=43/216-2\langle B_K^2+\delta^2 h_K^2\rangle .
+\]
+The transverse odd moments through degree three vanish, including
+after projection; $p_K\to p>0$. R-604 gives both exact levels,
+opposite strict signs of the energy excess at $u_*$ and $e_3$
+and vanishing initial register difference faster than every inverse
+power. Here $u_*$ is the positive real unit lowest eigenvector of the
+P1 family matrix $M$ with simple eigenvalue $\mu_*$; $e_3$ is the
+third basis vector.
+
+\paragraph{Why the preparations converge without selecting roots.}
+Write $v=(u_*+s e_3)/\sqrt D$, $D=1+2ds+s^2$, $d=(u_*)_3>0$.
+This parametrizes the original normalized segment, $0\le s<\infty$
+and its endpoint. By R-603 sections 2--3, the energy excess times
+$D^2$ is
+\[
+ A D^2+L s^2D+J_0,\qquad
+ L=p_K(M_{33}-\mu_*)/2>0,\qquad J_0\ge0.
+\]
+Indeed $v^TMv=\mu_*+(M_{33}-\mu_*)s^2/D$; the real Class-II
+factor is $(v_1^2+v_2^2)^2=(1-d^2)^2/D^2$. All reservoir terms,
+including conversion, are independent of real unit $v$; constancy
+of $B_K$ is not needed. The signs say $A+J_0<0<A+L$ also at
+the smooth limit. The coefficient list in ascending order is
+\[
+ (A+J_0,\ 4dA,\ (2+4d^2)A+L,\ 2d(2A+L),\ A+L).
+\]
+Since $A<0$, a nonnegative middle entry forces the next one
+positive. Exactly one sign change and the endpoint signs give one
+simple positive root by Descartes' rule. Smooth projection tails give
+coefficient convergence. Bracketing the limiting root on both sides
+gives convergence of the full sequence $v_K$. Thus each sign has
+convergent initial data in every fixed Sobolev norm. This is a
+property of the original pair, not a new assumption on the energy level.
+
+\newpage
+\section{A common time from the restricted Hessian}
+
+Write $X=(u,b)$, $\mathcal J=-i$ and use real $L^2$ pairing
+normalized along with $H$ by $V$. On the Fourier subspace the exact
+gradient is projected, so (suppressing $K$)
+\[
+ i u_t=\Pi_K(R_{\rm P1}(u)-2e b\bar u),\qquad
+ i b_t=\Pi_{2K}((1+|b|^2)b-e u^Tu).
+\]
+Use R-585 sections 2--3 for the variational formula only, not its
+different preparation hypothesis. In real coordinates the lower
+derivative energy is a sum of smooth coefficients of $u$ times
+two first derivatives of $u$. This includes the mixed Class-II
+term and the $Z$ term. All other lower terms are algebraic.
+
+Bootstrap $\|X\|_{H^2}\le R$ with a unit of initial slack.
+Set $z=X_t$ and let $A$ be the real Hessian restricted to this linear
+Fourier space, not the Hessian on an energy shell. Then
+\[
+ z_t=\mathcal J A z,\quad A=\operatorname{diag}(\Delta^2,0)+B_X .
+\]
+By the reservoir equation $\|z_b\|_{H^2}\le C_R$. In three dimensions
+$H^2$ is an algebra and $H^{15/8}$ embeds into $L^\infty\cap W^{1,4}$.
+With $N(w)=\|w_u\|_{H^{15/8}}+\|w_b\|_2$,
+\[
+ |\langle B_X w,v\rangle|\le C_R N(w) N(v).
+\]
+Indeed the two differentiated factors contribute gradients in $L^4$;
+the remaining variations are bounded in supremum norm. Reservoir
+variations occur only in the potential, at most two in $L^2$.
+A third variation on three $H^2$ arguments is bounded by $C_R$
+times the product of their norms by the same rule.
+
+By interpolation absorb the lower form into half the principal
+term plus $C_R\|w\|_2^2$. Choose $a=a(R)$ large and fixed so
+\[
+ E=\tfrac12\langle z,(A+aI)z\rangle
+ \asymp_R \|z_u\|_{H^2}^2+\|z_b\|_2^2 .
+\]
+Differentiation gives exactly
+\[
+ E'=\tfrac12 H'''[z,z,z]+a\langle z,\mathcal J A z\rangle,\qquad
+ |E'|\le C_R(1+E)^{3/2}.
+\]
+Here $H$ denotes the normalized functional. The Hessian term
+$\langle Az,\mathcal J Az\rangle$ and the fourth-order part of the
+shift term vanish by skew symmetry. The bound uses the separate
+$H^2$ estimate for $z_b$, not coercivity in its derivatives.
+
+\newpage
+\section{Compactness and selection of one regular branch}
+
+The initial $E$ is bounded independently of $K$ by section 2 and
+the equations. If $1+E(0)\le D_0$, differentiating $(1+E)^{-1/2}$
+gives $1+E\le4D_0$ up to $1/(C_R\sqrt{D_0})$ within the bootstrap.
+Now $\|X_t\|_{H^2}\le M_R$ uniformly there. Intersect with
+$[0,1/(2M_R)]$ to preserve the slack. This gives a positive
+common time, with constants allowed to depend on the fixed profiles.
+
+\paragraph{Gain derivatives before taking a limit.}
+The lower order gradient maps bounded $H^2$ pairs to bounded
+$L^2$: it has at most one second derivative or two first derivatives
+in $L^4$, with smooth coefficients on bounded ranges. Therefore
+$\Delta^2u$ is bounded in $L^2$ by the first equation, giving
+$u$ bounded in $H^4$ by the Fourier multiplier and control of the
+mean. Now all lower terms are bounded in $H^2$ by the algebra property,
+so $u$ is bounded in $H^6$. All projections contract these norms.
+The second equation gives
+$\|b_t\|_{H^6}\le C(1+\|b\|_{H^6}^3)$ on this interval. Integrating
+on a possibly shorter common $[0,S]$ gives a uniform $H^6$ bound for
+both fields, since the initial norms are bounded.
+
+Interpolation of the $H^2$ time modulus and compact Sobolev
+embedding give subsequential convergence in $C_t H^{23/4}_x$,
+hence in $C_t C_x^4$. The gradients converge in $C_t H^{7/4}_x$
+by multiplication and smooth composition. The orthogonal projectors
+approach identity uniformly on compact subsets there. The limiting
+equations are thus unprojected, with $X_t\in C_t H^{7/4}_x$.
+The uniform $H^6$ bound passes at each time by lower semicontinuity,
+so the equations also bound $X_t$ in $L^\infty_t H^2_x$.
+
+\paragraph{Uniqueness only here.}
+For two such limits with the same data let $w$ be their difference
+and $\bar A$ the full Hessian averaged on their straight segment.
+Then $w_t=\mathcal J\bar A w$. The same shifted energy for $w$
+has derivative
+$\tfrac12\langle w,\bar A_t w\rangle+a\langle w,\mathcal J\bar A w\rangle$.
+The first form is bounded by $C N(w)^2$: the extra argument
+is the segment velocity bounded in $H^2$, and the reservoir variations
+of $w$ still occur only algebraically. This differentiation is valid
+almost everywhere by absolute continuity in $H^2$ and $\bar A w\in L^2$.
+The second form has the same lower order bound. Gronwall gives $w=0$.
+Thus both sign sequences converge without subselection on $[0,S]$.
+This argument does not cover arbitrary energy-class weak solutions.
+
+\newpage
+\section{If the two native histories agreed}
+
+Use only the limiting equations on $[0,T_0]$, $T_0=\min(T,S)$.
+Write $(u,b),(v,c)$ for the two limits. Suppose $P$ and $C$
+agree throughout. Set $\rho=|u|^2$. The full variational gradient is
+\[
+ R_{\rm P1}(u)=(\Delta^2-Z\Delta)u+G[P]u,
+ \qquad Z=-.9252754126 ,
+\]
+with a bounded Hermitian matrix field $G[P]$ common to both.
+Indeed, besides the constant family, mass and density terms, the
+Class-II density is a real smooth function $f(m,\nabla m)$ with
+$m_j=\operatorname{tr}(T_jP)$ for the Pauli generators and $T_0=I$.
+It uses $\nabla m_j$ and
+$\nabla m_j-m_j\nabla\rho/(\rho+d_\rho)$ with both original floors.
+Its contribution is precisely
+\[
+ 2\sum_j(f_{m_j}-\operatorname{div} f_{\nabla m_j})T_j u .
+\]
+This includes the denominator variation. Equality of the full
+matrices, not traces alone, identifies all coefficients.
+
+\paragraph{Only the real conversion is needed.}
+Let $w=v-u$ and $D=c\bar v-b\bar u$. Pointwise where $\rho>0$,
+$v=z u$ for some $|z|=1$. No derivative of $z$ is taken. Put
+$U=b\overline{u^Tu}$, $V_1=c\overline{v^Tv}$. Then
+\[
+ w^\dagger D=(1-z)V_1+(1-\bar z)U,\qquad \Re V_1=\Re U .
+\]
+Consequently
+\[
+ |\Im(w^\dagger D)|=(1-\Re z)|\Im(V_1+U)|
+ \le (|b|+|c|)|w|^2/2 .
+\]
+The inequality holds also at $\rho=0$ since both order fields
+vanish. Neither $u^Tu$ nor a density was divided out. The common
+self-adjoint part gives no work; the remaining equation yields
+\[
+ \left|\frac{d}{dt}\|w\|_2^2\right|
+ \le 4e\langle|\Im(w^\dagger D)|\rangle
+ \le 2e(\|b\|_\infty+\|c\|_\infty)\|w\|_2^2 .
+\]
+Since $w(0)=0$, $v=u$. Subtracting the two unprojected order
+equations now gives $(c-b)\bar u=0$ since $e\ne0$.
+
+With the same order forcing, the two pointwise reservoir ODEs have
+locally Lipschitz right sides. By backward uniqueness $c-b$ cannot
+vanish wherever $h\ne0$ initially. On an open interval where $g>0$
+the transverse cosine sum is nonzero on a dense set. Continuity
+therefore forces $u=0$ on a full transverse slab for the entire window.
+
+\newpage
+\section{Why a nonzero order field cannot leave the slab empty}
+
+Set $\mathcal L=-i\partial_t+\Delta^2-Z\Delta$. On the short
+interval $|\mathcal L u|\le M|u|$ for a finite $M$ by section 5
+and boundedness of the reservoir. Cut the torus in the interior
+of the zero slab and extend through both ends by zero in the axial
+coordinate $x$. This produces compact axial support, say $|x|\le L$,
+without commutator or boundary distributions. The transverse
+directions remain periodic.
+
+\paragraph{A direct weighted estimate.}
+Let $\phi=x^2/2$, $\lambda>0$. For any complex number $r+i s$
+and compactly supported smooth $f$,
+\[
+ \|(\partial_x-\lambda x-r-i s)f\|^2
+ =\|(\partial_x-i s)f\|^2+\|(\lambda x+r)f\|^2+\lambda\|f\|^2 .
+\]
+This is integration by parts in $x$. Fourier transform in time
+and Fourier series in the transverse variables give the monic polynomial
+\[
+ p(X)=(X^2-k)^2-Z(X^2-k)+\omega
+\]
+in $\partial_x$, with $k$ the squared transverse wave number and
+$\omega$ the symbol of $-i\partial_t$. Factor over the complex numbers.
+After conjugating by $e^{\lambda\phi}$ each factor gains at least
+$\sqrt\lambda$ in norm, even for repeated roots. Intermediate
+functions retain compact support. By Plancherel,
+\[
+ \lambda^2\|e^{\lambda\phi}f\|\le\|e^{\lambda\phi}\mathcal L f\|
+\]
+in spacetime $L^2$, componentwise. Mollification on a fixed enlarged
+compact support extends the estimate to $H_t^1L_x^2\cap L_t^2 H_x^4$
+with compact time and axial support for each fixed $\lambda$.
+
+\paragraph{Time edges.}
+For an interior $t_0$ cut off smoothly by $\eta=1$ on $|t-t_0|\le d$,
+zero beyond $2d$, supported inside the window. Take $\beta d^2>L^2$.
+Apply the estimate to $f=e^{-\lambda\beta(t-t_0)^2}\eta u$.
+Writing $\Phi=\phi-\beta(t-t_0)^2$ gives
+\[
+ (\lambda^2-M-4\lambda\beta d)\|e^{\lambda\Phi}\eta u\|
+ \le e^{\lambda(L^2/2-\beta d^2)}\|\eta' u\| .
+\]
+On $|t-t_0|\le d/2$ the weight exponent is at least
+$-\beta d^2/4>L^2/2-\beta d^2$. Sending $\lambda$ to infinity
+forces $u$ to vanish there. Every interior $t_0$ works. This
+contradicts the nonzero initial order field by continuity.
+
+\newpage
+\section{Returning to the finite trajectories}
+
+The two limiting histories therefore differ somewhere in
+$(0,T_0)$. By continuity one real coordinate (real or imaginary
+entry of $P$, or $C$) differs with one sign by at least $2a_0>0$
+on some spatial box $U$ and closed interior interval $I$ of
+positive length. These are properties of the fixed limiting pair.
+Full sequence convergence gives the same sign and at least $a_0$
+there for every sufficiently large $K$. The integral in section 1
+is thus at least
+\[
+ |I|\,\frac{|U|}{V}\,a_0^2>0 .
+\]
+In particular a single fixed time inside $I$ suffices, and averaging
+on this box and interval preserves the signed separation. The proof
+does not select the coordinate, box, interval or numerical margin
+in advance. It does not require convergence after $T_0$.
+
+\section{Devil's-advocate review}
+
+\paragraph{Could a projection artifact mimic transfer?}
+No pointwise reservoir equation is used at finite $K$. The compact
+limit comes first, on a uniform smooth time derived for the fixed
+preparations. The signed lower bound then returns to the finite
+flows. Neither analytic continuation of finite polynomials nor an
+initial Taylor coefficient supplies it.
+
+\paragraph{Could hidden phase data have been assumed?}
+No. Section 5 estimates only the imaginary work using equality
+of the real conversions. The exchange coefficient must be nonzero.
+The argument would break if only total density were available or
+the order profiles were not initially identical.
+
+\paragraph{Could the continuation estimate lose transverse modes?}
+The first-factor estimate is uniform in every complex root.
+Compare T. Huang, arXiv:1707.08548v5, Theorem 1.2 and Lemma 2.1.
+We prove the torus estimate directly, without importing a Euclidean
+integrability assumption. Independent checks include a polynomial
+commutator fixture; they do not prove the analytic steps.
+Internal independent and hostile reviews tested the Hessian shift,
+projection order, phase and slab arguments. External review invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-605 (C6-SPACETIME-SIGNATURE); T-055-STATE-004.
+Precise statement: sections 1 and 7.
+Scope: fixed R-604 recipes, every fixed window from zero.
+Dependencies: P1, EXCH-001, R-578, R-585 formula, R-593, R-603/604.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean only.
+Reproduction command: python -B -X utf8
+  verification/scripts/native_visibility.py
+Expected output: NATIVE-VISIBILITY: PASS.
+Falsification gate: loss of common time, wrong work or slab estimate.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no general inverse, physical observation,
+  Pre-A, continuum dynamics, spacetime, QFT or gravity claim.
+Next required action: separate approval and a fixed readout with
+  a quantitative error budget before any detectability claim.
+\end{verbatim}

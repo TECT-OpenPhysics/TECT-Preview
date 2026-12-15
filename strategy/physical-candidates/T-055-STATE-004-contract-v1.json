@@ -1,0 +1,45 @@
+{
+  "id": "T-055-STATE-004-CONTRACT-v1",
+  "date": "2026-12-15",
+  "base": "97c81312b6acd841e949a3ddf6dfa4d2f3f93c2e",
+  "task_id": "T-123",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "strategy/physical-candidates/TECT-EXCH-001-result-v1.json": "e932c9a837af12538109490358042f113447d4ed1efa838aebab2f6d7ff8c7cf",
+    "claims/A1-PRODUCTION-FUNCTIONAL-REALISATION/production_functional_manifest.json": "88da7764302b20b0dde6e10902e94b1e26ec3c5274759c7fa51ca6302868b565",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo002-growth-261213-v1.0.tex.txt": "6efa9ea9b4e3ba81c1b92ed5822b30a13aa68c5a5969f596f713fe8b24ea89b3",
+    "claims/C6-SPACETIME-SIGNATURE/notes/internal-exchange-261112-v1.0.tex.txt": "5dbdb69615cbe46b78dab1eb0db39da5346c997af5ecefad7286e284edae515f",
+    "strategy/physical-candidates/T-055-STATE-001-contract-v1.json": "50fcfc03046a0044798f5a528848c81b5460b652df0574a5fcb59a10b250d3c3",
+    "strategy/physical-candidates/T-055-STATE-001-result-v1.json": "39712300e0ef1e558211ea0baa6f70453be8d340fcef3863e8981ebb6c8baab2",
+    "claims/C6-SPACETIME-SIGNATURE/notes/spatial-state-261214-v1.0.tex.txt": "d478ddfca4690c1cdb4c834faa9adc14e6ec5398d00e00ecfa12ef83418bfdce",
+    "verification/scripts/geo002_growth.py": "0500cdff9fb8f512e106f851eb059f67816abbdb94b3fb3972d13e34025191be",
+    "verification/scripts/geo002_independent.py": "8f6e1faa154823a059ef2b89ac25d7df30e7d661920bef9a3c598f967a4fdcb4",
+    "strategy/physical-candidates/T-055-STATE-002-contract-v1.json": "40accf0fc3c9c1d633fc68fc87842fd7ba2e708d0786b7be12a7a222fe26cfc8",
+    "strategy/physical-candidates/T-055-STATE-002-result-v1.json": "ca96d3cb853c6e06a7582657b9a1177f0a68ccde317f392cb47f192ec1aaeacc",
+    "claims/C6-SPACETIME-SIGNATURE/notes/spatial-stability-261214-v1.0.tex.txt": "9ee6770234576ab838fba3af391952f1b619981df3596f7b0f25db83f1161a53",
+    "verification/scripts/spatial_stability.py": "6bdf3022557f23ef79910c86bfe7193f9ec399d322f3a0aa95706f6643399398",
+    "strategy/physical-candidates/T-055-STATE-003-contract-v1.json": "0e13627d031a2d7b6f221f3851469a73da1ba1cbc10b61005e40e09e203a85bb",
+    "strategy/physical-candidates/T-055-STATE-003-result-v1.json": "bbf3588125454bfc560f3c5ee04d48b164ec1a2b9320d953e38cc3d0ae0755d7",
+    "claims/C6-SPACETIME-SIGNATURE/notes/phase-reference-261214-v1.0.tex.txt": "2e6b96fda516c260b6cf046d006558fa4fcbcfde7c258ae3d66b8522cd6f101d",
+    "verification/scripts/phase_reference.py": "061fdd5a6c10d7ca8b3668605719c0bf5b0ac90eee4f6132a2efac30f8460136",
+    "claims/C6-SPACETIME-SIGNATURE/notes/classii-weak-limit-261121-v1.0.tex.txt": "3c6919102f666d1d1f436f9500c6728166685a5afff0c81dc06ee2b463e3bdc1",
+    "codes/foundations/n001_variational_backend.py": "e2b55702d48198b933968f002e3d7e3781075927fe9b2684047d585ed56f70fc",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo001-order-261213-v1.0.tex.txt": "dcff5a8ae9f2403bf5bac633204efbb3ef24c3eb8b9a07fe356ffa2376546c9e"
+  },
+  "question": "Does the original EXCH evolution expose the reservoir sign hidden at the R-604 initial instant in a native observation history, with a strictly positive cutoff-independent margin?",
+  "scope": "R-604 sections 4-5, fixed smooth F, B, b, integer m0, delta>0 and notch before K; common polarization on the normalized u-to-e3 segment. Keep exact H/V=E_h, Q=11008/27, original dimensionless Hamiltonian time, three-dimensional periodic side 16, rectangular K/2K, exact integrals, original P1 with both floors and EXCH-001. No new preparation, coupling, reference or post-projection reset.",
+  "register": "Use unprojected native P=Psi Psi* (all internal Hermitian coordinates) and C=Re(conj(chi) Psi^T Psi), part of R-602. Fixed coordinates. No interference channels or time derivatives as input. Do not identify the pair of readouts with density alone.",
+  "target": "For each fixed R-604 recipe and each finite T>0 fixed before K, decide whether liminf as K grows of the integral from 0 to T of the sum of normalized spatial L2 differences squared (Frobenius for P) is strictly positive. Positive implies a sup-in-time gap. Seek also a single interval and spatial patch with a signed scalar difference, independent of K. No common margin over changing recipes or shrinking windows.",
+  "tests": [
+    "One analytic attempt after review of R-604. Check a common regular interval using the true constrained Fourier restriction of the Hessian, not a weak uniqueness premise. Pass projected products before using local equations.",
+    "Test phase cancellation at equality, reservoir persistence, planar unique continuation for the original quartic dispersion and the role of the real conversion. Compare Huang arXiv:1707.08548v5; no black-box theorem transfer. Reject a nonzero finite derivative or a finite table as a uniform lower bound."
+  ],
+  "ideas": [
+    "IDEA-008",
+    "IDEA-009",
+    "IDEA-012"
+  ],
+  "non_claims": "No explicit detection threshold, density-only verdict, general inverse, weak uniqueness, infinite-volume dynamics, production owner, physical Pre-A, spacetime, QFT or gravity."
+}

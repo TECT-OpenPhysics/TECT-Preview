@@ -58,13 +58,13 @@ flowchart LR
 |---|---:|---|
 | Status cards | 49 | 48 active; 1 refuted |
 | Reference-only interface pointers | 1 | External locators only; no claim, gate, obligation, or theorem authority |
-| Reusable result records | 429 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
+| Reusable result records | 430 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
 | Negative/audit records | 416 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
-| Proof explorations | 1884 | Route decisions: advanced 1370, failed 270, inconclusive 177, parked 67; non-tier-bearing |
-| Accepted chronological events | 1165 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
-| Tasks | 122 | 19 live; 103 completed |
+| Proof explorations | 1885 | Route decisions: advanced 1371, failed 270, inconclusive 177, parked 67; non-tier-bearing |
+| Accepted chronological events | 1166 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
+| Tasks | 123 | 19 live; 104 completed |
 | Current route gates | 18 | 15 claim-card gates plus live-task child targets, deduplicated |
-| Proof evidence inventory | 458 lineage notes / 439 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3224 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
+| Proof evidence inventory | 459 lineage notes / 440 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3225 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
 
 ## Coverage diagnostics
 
@@ -76,7 +76,7 @@ These are visible migration or metadata debts, not silently dropped records.
 | Historical/superseded notes without sibling PDF | 19 | Paths remain in machine inventory; current-note PDF enforcement is unchanged |
 | Grandfathered notes with incomplete standard footer | 118 | Kept visible; notes first issued on/after 2026-07-24 fail the map gate if any mandatory footer label is absent |
 | Claim cards listing a gate whose registered status begins `CLOSED` | 0 | Exposed as reconciliation debt; the map does not silently flip claim cards |
-| Claim-unbound reusable results / negative records | 169 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
+| Claim-unbound reusable results / negative records | 170 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
 | Completed-task references to retired gate identifiers | 5 | Preserved as `historical_gate_reference` nodes anchored to `todo/todo.json`, never mislinked to the current gate registry |
 | Changelog tokens that are not current claim-card IDs | 480 | Preserved in event metadata but never promoted to claim edges; many are historical proof-unit IDs from the legacy extractor |
 | Changelog negative tags absent from the indexed registry | 4 | Preserved as historical event text, rendered without a false registry anchor, and excluded from negative graph edges |
@@ -28726,6 +28726,21 @@ This table is a review aid, not a substitute for the live TODO order.
 - **Formal authorities:** [R-604](../RESULTS-LEDGER.md#r-604), [NG-2026-12-14-STATE003-FINITE-SAMPLES](../negative-results/registry.md#ng-2026-12-14-state003-finite-samples), `event:20261214-r-604-t-055-state-003-phase-reference-versus-fi`
 - **Located evidence:** [`strategy/physical-candidates/T-055-STATE-003-result-v1.json`](../strategy/physical-candidates/T-055-STATE-003-result-v1.json) (statement); [`strategy/physical-candidates/T-055-STATE-003-contract-v1.json`](../strategy/physical-candidates/T-055-STATE-003-contract-v1.json) (tests); [`claims/C6-SPACETIME-SIGNATURE/notes/phase-reference-261214-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/phase-reference-261214-v1.0.tex.txt) (The-energy-forces-a-reference); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-phase-reference.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-14-phase-reference.json) (checks); [`verification/lean/Tect/PhaseReference.lean`](../verification/lean/Tect/PhaseReference.lean) (forced_band); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-008)
 
+<a id="exp-001885"></a>
+#### EXP-001885 — T-055-STATE-004: native histories reveal a fixed R-604 reservoir sign
+
+- **Review metadata:** reviewed 2026-12-15; recorded 2026-12-15T02:24:18Z; `contemporaneous`; verdict **advanced**.
+- **Structured scope:** claim [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md); gate [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked); task `T-123`.
+- **Question:** Does the original EXCH evolution expose the reservoir sign hidden at the R-604 initial instant in a native observation history, with a strictly positive cutoff-independent margin?
+- **Finite checks:** (1) Prove convergence of the exact polarization and a short common regular interval via the shifted restricted Hamiltonian Hessian. Equality of P makes the order coefficients common; equality of C cancels the linear relative-phase work. Equal order trajectories would force an empty transverse slab by reservoir backward uniqueness. A four-factor weighted estimate excludes this. Return the signed box to the full finite sequence. (2) Analytic and inherited. 24 exact controls including real-gradient factors, relative-phase work, normal factor and independent commutator fixture. R-604 (27), R-603 (22), R-593 (37) checks replayed. Eleven Lean algebra lemmas only. Independent internal and hostile review of the regular branch, phase identity and slab. Seven rendered pages reviewed. No external peer review. (3) IDEA-008: test actual exchange in real conversion rather than an imposed phase reference. IDEA-012: spatial observation on fixed coordinates, not a new geometry. IDEA-009 deferred pending a physical defect. New input: R-604 notch, original history with no interferences and a signed finite window test. No observational holdout.
+- **Finding:** For every fixed R-604 recipe and finite T>0, the liminf over K of the time integral on [0,T] of the sum of squared spatial RMS differences in P and real conversion C is strictly positive. On a common spatial box and interior interval, one real coordinate has a fixed signed gap for all sufficiently large K.
+- **Decision reason:** The real conversion equality removes first-order relative-phase work. Preservation of a distinct reservoir value under the same forcing would require a persistent empty slab, impossible for nonzero order by the weighted quartic estimate. Full regular-branch convergence keeps the sign on a fixed patch.
+- **Boundary:** Fixed smooth profiles, fixed nonzero reservoir perturbation before K, same coordinates. Not uniform in recipes or shrinking windows. No selection of a specific component, density-only inference, or physical readout. Short regular limit used as a proof device only. No explicit detection threshold, density-only verdict, general inverse, weak uniqueness, infinite-volume dynamics, production owner, physical Pre-A, spacetime, QFT or gravity.
+- **Next / revisit condition:** Only on separate approval, freeze one explicit R-604 preparation and finite-resolution native readout, then bound the signed window response against certified cutoff and readout errors. Stop if the lower bound is not distinguishable; do not add a detector.
+- **Related explorations:** continues [EXP-001884](#exp-001884)
+- **Formal authorities:** [R-605](../RESULTS-LEDGER.md#r-605), `event:20261215-r-605-t-055-state-004-native-visibility-of-a-hi`
+- **Located evidence:** [`strategy/physical-candidates/T-055-STATE-004-result-v1.json`](../strategy/physical-candidates/T-055-STATE-004-result-v1.json) (statement); [`strategy/physical-candidates/T-055-STATE-004-contract-v1.json`](../strategy/physical-candidates/T-055-STATE-004-contract-v1.json) (tests); [`claims/C6-SPACETIME-SIGNATURE/notes/native-visibility-261215-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/native-visibility-261215-v1.0.tex.txt) (Returning-to-the-finite-trajectories); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-native-visibility.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-native-visibility.json) (checks); [`verification/lean/Tect/NativeVisibility.lean`](../verification/lean/Tect/NativeVisibility.lean) (four_factors); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-008)
+
 
 ## Claim evidence matrix
 
@@ -28780,7 +28795,7 @@ canonical registries; a dash means no unambiguous registry link, not proof absen
 | [C3-EP](../claims/C3-EP/claim.md)<br/>Equivalence principle via Fermi-frame ODE lemma | T6 / ACTIVE | ANALYTIC | [LINEAGE](../claims/C3-EP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824) | - | - | - |
 | [C4-GRAVITY-1LOOP](../claims/C4-GRAVITY-1LOOP/claim.md)<br/>Gravity sector closure at 1-loop | T5 / ACTIVE | ANALYTIC, EXECUTED | [LINEAGE](../claims/C4-GRAVITY-1LOOP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824), [EXP-000859](#exp-000859), +1 | [SCHEME-2LOOP](../claims/GATES.md#scheme-2loop) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
 | [C5-NEWTON-G](../claims/C5-NEWTON-G/claim.md)<br/>Newton-constant relation (T6/T7-SPLIT management) | T6 / ACTIVE | ANALYTIC, MATCHED | [LINEAGE](../claims/C5-NEWTON-G/LINEAGE.md) (0 notes; 0 runs) | - | [R-2026-legacy-newtonG-label](../negative-results/registry.md#r-2026-legacy-newtong-label) | [EXP-000859](#exp-000859), [EXP-000863](#exp-000863) | [GAP-3](../claims/GATES.md#gap-3), [PRED-G-FREEZE](../claims/GATES.md#pred-g-freeze) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
-| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (62 notes; 2462 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-14-STATE003-FINITE-SAMPLES](../negative-results/registry.md#ng-2026-12-14-state003-finite-samples), [NG-2026-12-14-STATE002-UNIFORM-INVERSE](../negative-results/registry.md#ng-2026-12-14-state002-uniform-inverse), +158 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +931 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-604 / T-055-STATE-003: phase reference versus finite samples] - 2026-12-14 | - |
+| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (63 notes; 2463 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-14-STATE003-FINITE-SAMPLES](../negative-results/registry.md#ng-2026-12-14-state003-finite-samples), [NG-2026-12-14-STATE002-UNIFORM-INVERSE](../negative-results/registry.md#ng-2026-12-14-state002-uniform-inverse), +158 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +932 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-605 / T-055-STATE-004: native visibility of a hidden reservoir sign] - 2026-12-15 | - |
 
 ### Sector D
 
@@ -28819,6 +28834,7 @@ entries are no-go lemmas, partial reductions, or conditional consolidations.
 
 | Result | Host claim(s) / same-event route history | Core verified content | Honest boundary |
 |---|---|---|---|
+| [R-605](../RESULTS-LEDGER.md#r-605) T-055-STATE-004 | - | Native order and real conversion histories expose the fixed R-604 reservoir sign uniformly in cutoff. | See the detailed result record. |
 | [R-604](../RESULTS-LEDGER.md#r-604) T-055-STATE-003 | -; same event: [NG-2026-12-14-STATE003-FINITE-SAMPLES](../negative-results/registry.md#ng-2026-12-14-state003-finite-samples) | A finite reference works with spatial interference, not as a fixed list of Fourier samples. | See the detailed result record. |
 | [R-603](../RESULTS-LEDGER.md#r-603) T-055-STATE-002 | -; same event: [NG-2026-12-14-STATE002-UNIFORM-INVERSE](../negative-results/registry.md#ng-2026-12-14-state002-uniform-inverse) | Uniform inversion fails on the exact EXCH levels even for full local data. | See the detailed result record. |
 | [R-602](../RESULTS-LEDGER.md#r-602) T-055-STATE-001 | -; same event: [NG-2026-12-14-STATE001-POINTWISE-CLOSURE](../negative-results/registry.md#ng-2026-12-14-state001-pointwise-closure), [NG-2026-12-14-STATE003-FINITE-SAMPLES](../negative-results/registry.md#ng-2026-12-14-state003-finite-samples) | Opposite contrast rates at identical local orbit data; momentum density completes the finite state. | See the detailed result record. |
@@ -29685,6 +29701,7 @@ The newest 20 entries are shown here. All accepted events, including their notes
 
 | Date | Accepted change | Claims | Negative-result links |
 |---|---|---|---|
+| 2026-12-15 | [R-605 / T-055-STATE-004: native visibility of a hidden reservoir sign] - 2026-12-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-14 | [R-604 / T-055-STATE-003: phase reference versus finite samples] - 2026-12-14 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-14-STATE003-FINITE-SAMPLES](../negative-results/registry.md#ng-2026-12-14-state003-finite-samples) |
 | 2026-12-14 | [R-603 / T-055-STATE-002: no cutoff-uniform inverse] - 2026-12-14 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-14-STATE002-UNIFORM-INVERSE](../negative-results/registry.md#ng-2026-12-14-state002-uniform-inverse) |
 | 2026-12-14 | [R-602 / T-055-STATE-001: phase information and finite state separation] - 2026-12-14 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-14-STATE001-POINTWISE-CLOSURE](../negative-results/registry.md#ng-2026-12-14-state001-pointwise-closure) |
@@ -29704,7 +29721,6 @@ The newest 20 entries are shown here. All accepted events, including their notes
 | 2026-12-13 | [R-589 EXCH-019: reduce the full Class-II difference to a signed band] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-13 | [R-588 EXCH-018B: joint quadratic variation through small input ratios] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-13 | [EXCH-018: joint variation on comparable radii; low ratio unresolved] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
-| 2026-12-13 | [R-587 EXCH-017: actual Duhamel variation and separated obstruction] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-13-EXCH017-SPLIT-PROFILE](../negative-results/registry.md#ng-2026-12-13-exch017-split-profile) |
 
 ## Coverage and maintenance contract
 
