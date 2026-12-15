@@ -3,19 +3,21 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+permissions: {}
 concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+      actions: read
+    env:
+      PAGES_ARTIFACT: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+    outputs:
+      artifact_name: ${{ steps.ready.outputs.artifact_name }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,7 +35,7 @@ jobs:
           set -o pipefail
           python -X utf8 verification/scripts/release_check.py 2>&1 | tee "$RUNNER_TEMP/release-check.log"
       - name: Annotate release gate errors
-        if: failure()
+        if: failure() && steps.release-check.outcome == 'failure'
         shell: bash
         run: |
           while IFS= read -r line; do
@@ -46,8 +48,36 @@ jobs:
       - name: Parse website JavaScript
         run: node --check publish/website/app.js
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Upload validated website
+        id: upload
+        uses: actions/upload-pages-artifact@v4
         with:
+          name: ${{ env.PAGES_ARTIFACT }}
           path: publish/website
+      - name: Confirm exact artifact before deployment
+        id: ready
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAGES_ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+        run: python -B verification/scripts/pages_artifact.py --confirm
+
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      # A deploy-only retry must reuse the successful build's attempt, not its own.
+      - name: Require the validated build output
+        env:
+          ARTIFACT: ${{ needs.build.outputs.artifact_name }}
+        run: '[[ "$ARTIFACT" =~ ^github-pages-${GITHUB_RUN_ID}-[1-9][0-9]*$ ]]'
+        shell: bash
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact_name }}
