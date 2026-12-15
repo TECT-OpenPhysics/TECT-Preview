@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-15-STATE005-BAND-LIMIT](#ng-2026-12-15-state005-band-limit) | T-055-STATE-005 | Below 2K distinct carriers have identical full histories. |
 | [NG-2026-12-14-STATE003-FINITE-SAMPLES](#ng-2026-12-14-state003-finite-samples) | T-055-STATE-003 | A fixed list of coefficients misses a reservoir sign even with R-602. |
 | [NG-2026-12-14-STATE002-UNIFORM-INVERSE](#ng-2026-12-14-state002-uniform-inverse) | T-055-STATE-002 | Opposite parities defeat cutoff-independent recovery even with local momentum. |
 | [NG-2026-12-14-STATE001-POINTWISE-CLOSURE](#ng-2026-12-14-state001-pointwise-closure) | T-055-STATE-001 | Pointwise orbit data and total momentum do not fix the next density change. |
@@ -11536,3 +11537,22 @@ yet the orbit distance stays positive after exact energy repair.
 **Consequence.** Fixed scalar supplements fail even with all
 order interference channels. This does not exclude spatially
 resolved reservoir interference, growing lists or time histories.
+
+### NG-2026-12-15-STATE005-BAND-LIMIT -- Waiting cannot replace spatial resolution
+
+**Branch / claim.** T-055-STATE-005, C6-SPACETIME-SIGNATURE.
+Recover the original initial phase orbit on the R-603 levels from
+arbitrarily long Fourier-box histories of the full R-602 register.
+
+**Failure mode.** Projected exchange removes a transverse carrier
+with second index 2K from the order equation. The two reservoir
+sidebands have common axial dynamics for 2K+1 different labels.
+All lower bands agree at every time, yet squared distance is .02.
+
+**Evidence.** [R-606](../claims/C6-SPACETIME-SIGNATURE/notes/carrier-band-261215-v1.0.tex.txt) sections 2-5,
+[contract](../strategy/physical-candidates/T-055-STATE-005-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-carrier-band.json).
+
+**Consequence.** No uniform whole-level recovery with a fixed band.
+Fixed finite spatial L2 probes lose stability, not necessarily exact
+injectivity. The 2K classifier only resolves these labels. This is
+not a counterexample to R-605 or a physical no-go.

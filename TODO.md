@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 104
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 105
 
 ## In progress
 
@@ -369,4 +369,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-14_
 - **T-123** T-055-STATE-004: test native finite-time visibility of the R-604 reservoir sign  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-605 / EXP-001885 / event 1166: fixed R-604 pairs have a positive native observation gap on every fixed window from zero. No quantitative detector, physical or T-054 promotion.
+  - _updated 2026-12-15_
+- **T-124** T-055-STATE-005: test the native history bandwidth needed on the R-603 joint level  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-606 / EXP-001886 / event 1167: all-time ambiguity below 2K, robust classifier on these labels only. No general inverse or T-054 promotion.
   - _updated 2026-12-15_

@@ -1,0 +1,302 @@
+% Title: Can longer observation replace spatial resolution in EXCH?
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-15; this version issued 2026-12-15
+% Status: R-606; T-055-STATE-005; native histories on a joint level
+
+\section{Purpose and scope}
+
+R-602 separates finite orbits with full spatial fields. R-603
+rules out a uniform static modulus; R-604 distinguishes spatial
+interference from a finite list of raw samples. R-605 separates
+two signs for each fixed smooth recipe using native fields over
+time. Does waiting remove the need for spatial resolution over
+the \emph{whole} joint level? No. The quantifier on initial data
+matters even for observation of all band-limited register components over all time.
+
+Keep P1 with both floors and EXCH-001, dimensionless Hamiltonian
+time, the periodic side-16 three-torus ($V=4096$), exact integration,
+angles $\theta=2\pi x/16$, and rectangular cutoffs $K,2K$ on
+$u=\Psi\in\mathbb C^3,b=\chi\in\mathbb C$. Brackets and $L^p$
+norms use normalized volume. Require the exact R-593 levels
+\[
+ Q=V\langle |u|^2/2+|b|^2\rangle=11008/27,\qquad H/V=E_h
+\]
+where $E_h$ is the homogeneous minimum at this charge.
+At fixed coordinates form the unprojected register before reading:
+\[
+ P=uu^\dagger,\quad \sigma=|b|^2,\quad W=\bar b uu^T,\quad
+ J=\tfrac12\Im(u^\dagger\nabla u+\bar b\nabla b),\quad
+ C=\Re\operatorname{tr}W .
+\]
+
+\paragraph{Theorem.}
+For every integer $K\ge2$ there are $N=3K(K+1)/2$ labels
+on this level, pairwise squared initial orbit distance $.02$.
+\begin{enumerate}
+\item At Fourier box radius $M<2K$, at least $2K+1$ labels have
+identical in-band histories for all real times. Even an arbitrary
+fixed finite list of spatial $L^2$ linear probes has pairs (depending on the list and $K$) whose
+supremum-in-time discrepancy tends to zero (not necessarily zero).
+\item On these labels alone, radius $2K$ suffices. Averaged cosine
+readings of $C$ over $[0,1/5000]$ tolerate absolute error $1/400$
+per coordinate. For predetermined scalar spacetime linear probes of
+$C$ with kernel RMS at most one and Euclidean noise radius $1/400$,
+the minimum count allowing a choice of interval is of order $K^2$.
+\end{enumerate}
+The data may vary with $K$. This is not a counterexample to R-605.
+
+\newpage
+\section{One energy repair for all labels}
+
+Write $s=2Q/V=43/216$, $e=1/16$. Use the positive homogeneous
+reservoir $r$ from R-593 and its order density $p=s-2r^2$:
+$.117<r<.12$, $.17<p<.18$. Take the \emph{unnotched} R-603
+section 2 test, and set
+\[
+ F_0=\cos^2\theta_1/\sqrt{3/8},\quad
+ u_0=\sqrt p\,vF_0,\quad
+ b_0=a+D_0\cos\phi,\quad
+ \phi=j\theta_2+q\theta_3 ,
+\]
+\[
+ \delta=1/10,\qquad a=\sqrt{r^2-\delta^2}>.05,\qquad
+ D_0=\sqrt2\delta,\qquad K<j\le2K,\quad 0\le q\le j .
+\]
+The integer pairs $\kappa=(j,q)$ count $\sum_{j=K+1}^{2K}(j+1)=N$.
+All fields already fit their boxes. Take a real unit polarization
+$v$ and note that $\langle b_0^2\rangle=r^2$. The initial current
+vanishes. There is no reservoir gradient energy. Relative to $b=r$,
+the exact change of energy per volume is
+\[
+ \Delta E=\tfrac14(a^4+6a^2\delta^2+3\delta^4/2-r^4)
+               +ep(r-a)
+ =a^2\delta^2+\delta^4/8+ep(r-a)\in(0,.0015).
+\]
+Indeed the carrier is transverse to $F_0$ and its mean is zero.
+The sign tests of R-603 use the original mixed term and both
+floors, with no smoothing here. Before the shift the excess over
+$E_h$ is below $-.003$ at the real positive lowest mass
+eigenvector and above $.0022$ at $e_3$. Thus take the first zero
+of the shifted excess on the normalized segment joining them.
+Continuity gives the same choice for every label and cutoff.
+No unknown numerical fit enters the initial data.
+
+\paragraph{Separation is not a phase convention.}
+For distinct labels the two cosine supports are disjoint. Thus
+\[
+ \min_{|z|=1}\langle |u_0-z u_0|^2+|b_{0,\kappa}-z^2 b_{0,\lambda}|^2\rangle
+ =\min_{|z|=1}\{p|1-z|^2+a^2|1-z^2|^2+2\delta^2\}=.02.
+\]
+Even translations and signed coordinate permutations cannot
+reduce this value: the sorted absolute reservoir indices are
+different. Equal squared lengths alone would not align them.
+
+\newpage
+\section{Exact projected evolution}
+
+Write $\Pi_m$ for the rectangular projection, $P_m^1$ for its
+axial version. The original real-gradient equations are
+\[
+ i u_t=\Pi_K(R_{\rm P1}(u)-2e b\bar u),\qquad
+ i b_t=\Pi_{2K}((1+|b|^2)b-e u^Tu).
+\]
+For $u=U(x_1)$ and $b=A(x_1)+D(x_1)\cos\phi$ with time-dependent
+coefficients, all P1 terms remain axial. The factor $\cos\phi$
+in the order equation is removed since $j>K$. The reservoir
+retains the fundamental but removes $\cos(2\phi)$ and $\cos(3\phi)$
+since $2j>2K$. In $b^2\bar b$ the second and third cosine powers
+therefore contribute $1/2$ and $(3/4)\cos\phi$, respectively.
+Thus the full system restricts exactly to
+\[
+\begin{aligned}
+ i U_t &= P_K^1(R_{\rm P1}(U)-2e A\bar U),\\
+ i A_t &= P_{2K}^1((1+|A|^2+|D|^2)A+D^2\bar A/2-e U^TU),\\
+ i D_t &= P_{2K}^1((1+2|A|^2+3|D|^2/4)D+A^2\bar D).
+\end{aligned}
+\]
+The axial projections are essential. By finite uniqueness and
+global existence (R-578, conserved charge), the same $U,A,D$
+apply at fixed $K$ to every label at all times. This is an
+invariant subspace, not a linearization or a grid calculation.
+
+The transverse means of $P,\sigma,W$ are respectively
+$UU^\dagger, |A|^2+|D|^2/2,\bar A UU^T$.
+For primes denoting physical axial derivatives,
+\[
+ \overline{J_1}^{\,\perp}
+  =\tfrac12\Im(U^\dagger U'+\bar A A'+\bar D D'/2),\qquad
+ J_\perp=-\tfrac{\pi}{16}\kappa\Im(\bar A D)\sin\phi .
+\]
+All nonconstant transverse frequencies of the register belong to
+$\{\pm\kappa,\pm2\kappa\}$. Even if only the second coordinate
+is band limited, $j=2K$ makes all $2K+1$ histories identical for
+$M<2K$. In fact $P$ is identical without filtering. Neither
+more time samples nor low raw field modes remove the ambiguity.
+
+\newpage
+\section{Uniform bounds and fixed spatial sensors}
+
+Here and below the estimates are for these finite solutions.
+R-604 section 2 gives $E_h<.05$ by a homogeneous trial.
+With $\rho=|U|^2$, $Z=-.9252754126$, $R_0=.4740336473$,
+\[
+ \tfrac12 k(k+Z)\ge k^2/4-Z^2/4,\quad
+ -e|b|\rho\ge-|b|^2/4-e^2\rho^2,\quad k=|\xi|^2 .
+\]
+Complete the square in $.27\rho^3-(.1075+e^2)\rho^2$.
+The remaining coefficient of $\rho$ is bounded below by
+$R_0/2-Z^2/4-(.1075+e^2)^2/1.08>0$. The mass matrix and full
+Class-II form are nonnegative. Consequently
+\[
+ \tfrac14(\|U''\|_2^2+\|b\|_4^4)\le E_h,\qquad
+ \|U\|_2,\|U'\|_2,\|U''\|_2<1/2,\quad\|b\|_4<1
+\]
+by charge and integration by parts. Axiality gives
+$\|U\|_\infty^2\le s+32\|U\|_2\|U'\|_2<9$ by integrating
+the derivative of $\rho$ from a point below its mean.
+
+\paragraph{Fixed probes need not be band limited.}
+Each nonzero transverse coefficient of the register has axial
+$L^2$ norm $O(K)$ uniformly in time. Indeed $A,D$ have bounded
+$L^4$ norms by transverse averaging against $1,2\cos\phi$.
+Their derivatives cost $O(K)$ in $L^4$, so even $\bar b\nabla b$
+obeys this estimate by H\"older. To see the axial derivative cost,
+$F_m=|\sum_{l=0}^{m-1}e^{il\theta}|^2/m$ has
+$\|F'_m\|_1\le2m$ by Cauchy--Schwarz and orthogonality.
+Convolution with $2F_{2m}-F_m$ reproduces degree $m$ by counting
+pairs. Differentiate the kernel with $m=2K$, keeping the fixed
+angle scale.
+
+For finitely many fixed spatial $L^2$ kernels let $b_\kappa^2$
+sum the squared axial $L^2$ norms of their coefficients at the four
+nonzero possible frequencies, over all components. These frequency
+sets are disjoint since $2j>2K$. Hence $\sum_\kappa b_\kappa^2=o(1)$
+by the transverse Parseval tail. At least half the labels have
+$b_\kappa^2\le2\sum b_\lambda^2/N$. For two such labels the
+difference of all readings is $O(K)(b_\kappa+b_\lambda)=o(1)$
+uniformly in time. This includes any fixed finite list of box
+averages, not adaptive moving kernels or a growing-time
+integral of errors.
+
+\newpage
+\section{Resolving the labels with the original conversion}
+
+Use $f_\lambda(t)=\langle C(t)\cos\phi_\lambda\rangle$ on label
+$\kappa$. It vanishes identically for $\lambda\ne\kappa$.
+The matched score starts at $pD_0/2>.0119$. We prove
+$|f_\kappa(t)-f_\kappa(0)|\le26t$ for $t\ge0$.
+
+First vary $b$ holding $U(t)$ fixed. The test
+$U(t)^TU(t)\cos\phi$ fits the $2K$ box exactly and has modulus
+below nine. Integrate the original projected reservoir equation
+against it (conjugating as needed). Section 4 bounds this change
+by $9(1+1+e)t<19t$.
+
+For the remaining change with $b_0$ fixed, transverse averaging
+leaves $D_0/2$ times the real axial mean of
+$(U(t)+U(0))^T(U(t)-U(0))$. Integrate $U_t$ in real duality,
+using the frozen conjugate of the sum, rotated by the Hamiltonian
+factor. This test $h$ fits the order box; its first three norms
+of orders $0,1,2$ are below one and $\|h\|_\infty<6$.
+
+\paragraph{Class-II cost.}
+Use the real gradient matrix $B$ of R-585 section 2, not a solver
+residual. For $z$ the realification of $U$, $R=|z|$, each of the
+three norm-one generators gives raw and centered vectors
+$p_l=2A_lz$, $s_l=2(A_l-q_l I)z$, $q_l=z^TA_lz/(R^2+\epsilon)$.
+Since $|q_l|\le1$ and $R\|Dq_l\|\le4$, their norms are bounded
+by $2R,4R$ and derivative norms by $2,12$. All three coefficients
+in the symmetric outer-product form have modulus below $.005$.
+Thus $\|B\|\le3(.005)6^2R^2<5$ and
+$\|DB\|\le3(.005)2(6)(14)R<8$. No lower bound on $R$ is used.
+
+Integrate dispersion by parts, use $\|R_0 I+M\|<1$, and test
+Class-II as $Bz'\cdot h'+z'^T DB[h]z'/2$. The absolute work is at most
+\[
+ \tfrac12(1+.93+1+.43\cdot9+1.62\cdot81)
+ +2e\cdot3+5/2+8\cdot6/8<80 .
+\]
+As $D_0<.15$, the total drift is below $26t$ for $t>0$.
+Throughout $[0,1/5000]$ the matched reading exceeds $.006$.
+Its normalized time average is above $.003$ even after error
+$1/400$, while every false coordinate stays below $.003$.
+
+\newpage
+\section{Cost of scalar readouts}
+
+Fix a common finite interval of positive length, even depending on
+$K$, with normalized time and volume. Write
+$C_\kappa=C_0+G\cos\phi_\kappa$, $G=\Re(\bar D U^TU)$.
+The differences from this common background are orthogonal, with
+squared spacetime norm at most $81s/2<9$ by section 4 and charge
+($\|D\|_2^2\le s$). For $L$ predetermined scalar real linear
+measurements of $C$ with each spacetime kernel of RMS at most one,
+let $y_\kappa,y_0$ be the vectors for the label and background.
+Project each kernel onto the normalized nonzero differences.
+Pythagoras then gives
+\[
+ \sum_\kappa\|y_\kappa-y_0\|^2\le9L,\qquad
+ \sum_{\kappa<\lambda}\|y_\kappa-y_\lambda\|^2
+ =N\sum_\kappa\|y_\kappa-\bar y\|^2\le9NL ,
+\]
+where $\bar y$ is the label mean (expand both squares).
+Some pair has squared separation at most $18L/(N-1)$. Robust
+classification with closed Euclidean noise balls of radius $\eta$
+requires distance strictly greater than $2\eta$ (test the midpoint).
+Thus $L>2\eta^2(N-1)/9$. At $\eta=1/400$ the $N$ cosine kernels
+of section 5 meet the norm constraint on the stated short window
+and suffice, even for the larger coordinatewise noise box.
+This proves the order in $K$, not the optimal constant.
+A scalar is not an entire time series. No such count is claimed
+for adaptive probes, momentum channels or nonlinear detectors.
+
+\section{Devil's-advocate review}
+
+\paragraph{What if the cutoff includes the carrier?}
+At $j=K$ the order equation sees the carrier and the reservoir
+retains its second harmonic. Discarding either, using a spherical
+cutoff or aliasing sampled products invalidates the argument.
+The cubic has a conjugate sideband even with a real initial wave.
+
+\paragraph{Does this rule out observability?}
+Only the stated uniform objectives fail. These preparations move
+reservoir mass to the cutoff; they are not projections of a single
+smooth datum. R-605 is untouched. The positive classifier uses an
+existing mathematical channel but requires increasing resolution;
+it is not an instrument, an inverse on the whole level, or a
+selection law for physical states. External review is invited.
+
+\newpage
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-606 (C6-SPACETIME-SIGNATURE); T-055-STATE-005.
+Precise statement: sections 1, 3--6.
+Scope: original finite boxes and time, exact joint level.
+Dependencies: P1, EXCH-001, R-578, R-585 formula, R-593,
+  R-602 register, R-603 signs and R-604 trial.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/carrier_band.py
+Expected output: CARRIER-BAND: PASS.
+Falsification gate: incorrect energy signs, projection leakage,
+  invalid derivative estimates, or overlapping score intervals.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no physical detector, general inverse,
+  Pre-A, continuum, spacetime, QFT or gravity conclusion.
+Next required action: independent preparation or resolution law
+  before using the register as a cutoff-independent state.
+\end{verbatim}
+
+\paragraph{Verification boundary.}
+The reproducible run checks exact Fourier algebra, including
+independent signed convolution, margins, hostile endpoints and
+inequalities. Lean checks scalar and index identities, not the
+flow or analytic theorem. A finite table would not establish the
+all-time equality or the fixed-kernel tail.
+
+\paragraph{Why this affects the state question.}
+A microscopic distinction may survive in the state metric while
+being invisible to every Fourier history below $2K$. A proposed effective
+state therefore needs either a justified restriction on preparations
+or a proof that the unresolved information is immaterial to its
+predictions. Neither restriction is imposed here.

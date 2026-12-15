@@ -630,3 +630,14 @@ space-time patch exists. See [proof](notes/native-visibility-261215-v1.0.tex.txt
 and [certificate](../../strategy/physical-candidates/T-055-STATE-004-result-v1.json).
 No calibrated threshold, density-only claim, general inverse,
 energy-class uniqueness, physical or T-054 promotion.
+
+### R-606 / T-055-STATE-005: resolution cannot be traded for time
+
+At the R-603 levels, distinct initial states can have the same
+entire R-602 history below Fourier radius 2K. The matched real
+conversion at 2K resolves the constructed family, not general
+states. See [proof](notes/carrier-band-261215-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-005-result-v1.json) and
+[negative record](../../negative-results/registry.md#ng-2026-12-15-state005-band-limit).
+The preparations vary with K; R-605 and C6 T1 are unchanged.
+No physical detector or T-054 promotion.

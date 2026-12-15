@@ -5,12 +5,13 @@
 
 Authorities: `negative-results/registry.md`.
 
-**416 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 340 · retraction: 5
+**417 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 341 · retraction: 5
 
 Latest 25 records:
 
 | ID | Type | Tested route |
 |---|---|---|
+| [`NG-2026-12-15-STATE005-BAND-LIMIT`](registry.md#ng-2026-12-15-state005-band-limit) | no_go | T-055-STATE-005 |
 | [`NG-2026-12-14-STATE003-FINITE-SAMPLES`](registry.md#ng-2026-12-14-state003-finite-samples) | no_go | T-055-STATE-003 |
 | [`NG-2026-12-14-STATE002-UNIFORM-INVERSE`](registry.md#ng-2026-12-14-state002-uniform-inverse) | no_go | T-055-STATE-002 |
 | [`NG-2026-12-14-STATE001-POINTWISE-CLOSURE`](registry.md#ng-2026-12-14-state001-pointwise-closure) | no_go | T-055-STATE-001 |
@@ -35,7 +36,6 @@ Latest 25 records:
 | [`NG-2026-11-12-EXCH002-FULL-STATE-GROUND-ATTRACTION`](registry.md#ng-2026-11-12-exch002-full-state-ground-attraction) | no_go | outside full-state relaxation to fixed-sector minima under unchanged closed EXCH001 |
 | [`NG-2026-11-12-EXCH001-EXACT-R158-INHERITANCE`](registry.md#ng-2026-11-12-exch001-exact-r158-inheritance) | no_go | exact old R158 coexistence under the new parent |
 | [`NG-2026-10-14-PAH-V2-RD001-DISPLAYED-FREEZING`](registry.md#ng-2026-10-14-pah-v2-rd001-displayed-freezing) | no_go | nontrivial original-time dynamics of fixed source-displayed readouts |
-| [`NG-2026-10-14-PAH-TIME002-DECLARED-CLOCK-FREEZING`](registry.md#ng-2026-10-14-pah-time002-declared-clock-freezing) | no_go | use declared local clocks alone to restore W motion |
 
 Search without loading the full registry:
 

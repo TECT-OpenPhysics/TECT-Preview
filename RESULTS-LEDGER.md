@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-606](#r-606) | T-055-STATE-005 | All-time ambiguity below 2K and a robust matched readout on a separated family. |
 | [R-605](#r-605) | T-055-STATE-004 | Native order and real conversion histories expose the fixed R-604 reservoir sign uniformly in cutoff. |
 | [R-604](#r-604) | T-055-STATE-003 | A finite reference works with spatial interference, not as a fixed list of Fourier samples. |
 | [R-603](#r-603) | T-055-STATE-002 | Uniform inversion fails on the exact EXCH levels even for full local data. |
@@ -21056,3 +21057,13 @@ coordinate on a common space-time box for all sufficiently
 large K. See [proof](claims/C6-SPACETIME-SIGNATURE/notes/native-visibility-261215-v1.0.tex.txt)
 and [certificate](strategy/physical-candidates/T-055-STATE-004-result-v1.json).
 No numerical sensitivity, general reconstruction or physical promotion.
+
+### R-606 -- Resolution of reservoir carriers in native histories
+
+At the R-603 levels, every Fourier box below 2K misses distinct
+initial states even given all times. On the constructed labels
+radius 2K suffices, and the fixed-noise normalized scalar linear
+readout cost for real conversion is of order K squared.
+See [proof](claims/C6-SPACETIME-SIGNATURE/notes/carrier-band-261215-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-005-result-v1.json) and
+[obstruction](negative-results/registry.md#ng-2026-12-15-state005-band-limit).
+No uniform inverse for general states, physical or tier promotion.

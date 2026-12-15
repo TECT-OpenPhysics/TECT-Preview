@@ -1,0 +1,49 @@
+{
+  "id": "T-055-STATE-005-CONTRACT-v1",
+  "date": "2026-12-15",
+  "base": "79e8bad50e3e4984d92745138d485aca28e72d85",
+  "task_id": "T-124",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "strategy/physical-candidates/TECT-EXCH-001-result-v1.json": "e932c9a837af12538109490358042f113447d4ed1efa838aebab2f6d7ff8c7cf",
+    "claims/A1-PRODUCTION-FUNCTIONAL-REALISATION/production_functional_manifest.json": "88da7764302b20b0dde6e10902e94b1e26ec3c5274759c7fa51ca6302868b565",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo002-growth-261213-v1.0.tex.txt": "6efa9ea9b4e3ba81c1b92ed5822b30a13aa68c5a5969f596f713fe8b24ea89b3",
+    "claims/C6-SPACETIME-SIGNATURE/notes/internal-exchange-261112-v1.0.tex.txt": "5dbdb69615cbe46b78dab1eb0db39da5346c997af5ecefad7286e284edae515f",
+    "strategy/physical-candidates/T-055-STATE-001-contract-v1.json": "50fcfc03046a0044798f5a528848c81b5460b652df0574a5fcb59a10b250d3c3",
+    "strategy/physical-candidates/T-055-STATE-001-result-v1.json": "39712300e0ef1e558211ea0baa6f70453be8d340fcef3863e8981ebb6c8baab2",
+    "claims/C6-SPACETIME-SIGNATURE/notes/spatial-state-261214-v1.0.tex.txt": "d478ddfca4690c1cdb4c834faa9adc14e6ec5398d00e00ecfa12ef83418bfdce",
+    "verification/scripts/geo002_growth.py": "0500cdff9fb8f512e106f851eb059f67816abbdb94b3fb3972d13e34025191be",
+    "verification/scripts/geo002_independent.py": "8f6e1faa154823a059ef2b89ac25d7df30e7d661920bef9a3c598f967a4fdcb4",
+    "strategy/physical-candidates/T-055-STATE-002-contract-v1.json": "40accf0fc3c9c1d633fc68fc87842fd7ba2e708d0786b7be12a7a222fe26cfc8",
+    "strategy/physical-candidates/T-055-STATE-002-result-v1.json": "ca96d3cb853c6e06a7582657b9a1177f0a68ccde317f392cb47f192ec1aaeacc",
+    "claims/C6-SPACETIME-SIGNATURE/notes/spatial-stability-261214-v1.0.tex.txt": "9ee6770234576ab838fba3af391952f1b619981df3596f7b0f25db83f1161a53",
+    "verification/scripts/spatial_stability.py": "6bdf3022557f23ef79910c86bfe7193f9ec399d322f3a0aa95706f6643399398",
+    "strategy/physical-candidates/T-055-STATE-003-contract-v1.json": "0e13627d031a2d7b6f221f3851469a73da1ba1cbc10b61005e40e09e203a85bb",
+    "strategy/physical-candidates/T-055-STATE-003-result-v1.json": "bbf3588125454bfc560f3c5ee04d48b164ec1a2b9320d953e38cc3d0ae0755d7",
+    "claims/C6-SPACETIME-SIGNATURE/notes/phase-reference-261214-v1.0.tex.txt": "2e6b96fda516c260b6cf046d006558fa4fcbcfde7c258ae3d66b8522cd6f101d",
+    "verification/scripts/phase_reference.py": "061fdd5a6c10d7ca8b3668605719c0bf5b0ac90eee4f6132a2efac30f8460136",
+    "claims/C6-SPACETIME-SIGNATURE/notes/classii-weak-limit-261121-v1.0.tex.txt": "3c6919102f666d1d1f436f9500c6728166685a5afff0c81dc06ee2b463e3bdc1",
+    "codes/foundations/n001_variational_backend.py": "e2b55702d48198b933968f002e3d7e3781075927fe9b2684047d585ed56f70fc",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo001-order-261213-v1.0.tex.txt": "dcff5a8ae9f2403bf5bac633204efbb3ef24c3eb8b9a07fe356ffa2376546c9e",
+    "strategy/physical-candidates/T-055-STATE-004-contract-v1.json": "502f2d53ae3f20bd08fa28b554fab80102394bb59646fdfa2f3f005c028501aa",
+    "strategy/physical-candidates/T-055-STATE-004-result-v1.json": "23dc8e24eb92fc4bc8bc8c8d546bce30f333b7d9007481e3cdfc6251b07c7862",
+    "claims/C6-SPACETIME-SIGNATURE/notes/native-visibility-261215-v1.0.tex.txt": "0a89169d72a4b692427f94abb10d6076aa838a617431b44f909bb4a843aaf6f1",
+    "verification/scripts/native_visibility.py": "050a698b01eb696cef324b81a9839a4bb83ba98c7819aeb1b91e738f1c60e54b"
+  },
+  "question": "On the whole R-603 joint level, can arbitrarily long fixed spatial band histories of the native R-602 register distinguish initial states uniformly in K? Determine a sharp band and a calibrated short readout if a separated blind family exists.",
+  "scope": "Keep P1 with both floors, EXCH-001, periodic side 16, V=4096, exact averages, dimensionless Hamiltonian time, K/2K boxes, K>=2, Q=11008/27, H/V=E_h. Initial R-603 phase-orbit distance. Vary preparations with K, unlike R-605. No new dynamics, detector coupling, aliasing, extra regularity or density floor.",
+  "register": "R-602 full unprojected P, sigma, W, momentum, at fixed coordinates followed by Fourier box |n_i|<=M. Compare even complete time histories. Also test fixed finite L2 spatial linear readings with sup time error. For the converse use C=Re tr W.",
+  "target": "Test R-603 unnotched F0 with a real standing reservoir carrier (0,j,q), K<j<=2K, 0<=q<=j, RMS amplitude 1/10. Repair by one common polarization. Test M=2K-1 versus 2K on these labels. Average matched C cosines on [0,1/5000], per-coordinate absolute error <=1/400, threshold 3/1000. Compare the number of nonadaptive scalar spacetime RMS-unit C probes at fixed Euclidean error 1/400.",
+  "tests": [
+    "Exact projected invariant system or reject; independently convolve the cubic and check energy, cutoff endpoints, current, finite-time drift and worst-case errors. Test fixed L2 kernels separately from Fourier equality.",
+    "Reject a classification claim outside the constructed labels, a finite table as proof, a fixed-recipe objection to R-605, or zeroing the original projection or Class-II terms."
+  ],
+  "ideas": [
+    "IDEA-008",
+    "IDEA-009",
+    "IDEA-012"
+  ],
+  "non_claims": "No inverse for general states at growing bandwidth, arbitrary nonlinear detector limitation, smooth fixed-data counterexample, physical measurement law, continuum, production owner, Pre-A, spacetime, QFT or gravity."
+}

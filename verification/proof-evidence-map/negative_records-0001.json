@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-15-state005-band-limit",
+      "branch": "T-055-STATE-005",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-005, C6-SPACETIME-SIGNATURE. Recover the original initial phase orbit on the R-603 levels from arbitrarily long Fourier-box histories of the full R-602 register.",
+        "consequence": "No uniform whole-level recovery with a fixed band. Fixed finite spatial L2 probes lose stability, not necessarily exact injectivity. The 2K classifier only resolves these labels. This is not a counterexample to R-605 or a physical no-go.",
+        "evidence": "[R-606](../claims/C6-SPACETIME-SIGNATURE/notes/carrier-band-261215-v1.0.tex.txt) sections 2-5, [contract](../strategy/physical-candidates/T-055-STATE-005-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-carrier-band.json).",
+        "failure_mode": "Projected exchange removes a transverse carrier with second index 2K from the order equation. The two reservoir sidebands have common axial dynamics for 2K+1 different labels. All lower bands agree at every time, yet squared distance is .02."
+      },
+      "detail_title": "Waiting cannot replace spatial resolution",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Below 2K distinct carriers have identical full histories.",
+      "tag": "NG-2026-12-15-STATE005-BAND-LIMIT"
+    },
+    {
       "anchor": "ng-2026-12-14-state003-finite-samples",
       "branch": "T-055-STATE-003",
       "claim_ref_basis": {
@@ -2005,26 +2026,6 @@
       "kind": "no_go",
       "summary": "an exact four-dimensional q-only-tail fixture has all-coefficient Gaussian coordinate moments, `||X_n||_D->0` and `[log rho_n,X_n]=0`, while `||[X_n,tau_T^K(W)]||_D^2->2` and the full-versus-cutoff orbit two-sided distance tends to two. Require a connected two-orientation dynamic tail or quasi-invariance estimate; this is a route no-go, not a Q3LOCK dynamics counterexample",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-STATIC-TAIL-ONLY-PROJECTED-ORBIT-LOCALITY"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-static-modular-tail-arbitrary-bounded-multiplier",
-      "branch": "multiply a small static cutoff tail by an arbitrary bounded evolved observable using only the tail's first modular derivative",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-exp-000798-r-167-v1-2-modular-cutoff-and-unitar"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "Static position tails and even a zero modular derivative do not control arbitrary contractions. The equilibrium route must prove a structured half-strip multiplier bound for the truncated evolution, or direct projected Duhamel estimates for both `D` and `delta D`. The exact arithmetic/logarithmic-mean theorem still converts those estimates into a two-sided GNS topology; KMS states and common dynamics are not rejected.",
-        "evidence": "Let `H_n=diag(0,n)`, `rho_n=diag(1,exp(-beta n))/(1+exp(-beta n))`, `W_n=exp(beta n/4)|1><1|`, and `B_n=|1><0|`. Then `W_n` is self-adjoint, `[H_n,W_n]=0`, and `phi_n(W_n^2)=exp(-beta n/2)/(1+exp(-beta n))->0`. Nevertheless `||[W_n,B_n]||_D^2` equals `exp(beta n/2)(1-exp(-beta n))/[(1+exp(-beta n))beta n]` and diverges. The dual term `phi_n(B_n^*W_n^2B_n)` diverges as well. The half-modular-strip norm of `B_n` grows as `exp(beta n/2)`, exposing the missing hypothesis.",
-        "failure_mode": "Infer two-sided cutoff locality by multiplying a small static Gibbs tail by any bounded evolved observable, using only smallness of the tail and its first modular derivative."
-      },
-      "detail_title": "static modular tails do not form an arbitrary multiplier ideal",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "a two-level Gibbs fixture has a self-adjoint tail whose square expectation tends to zero and whose modular derivative vanishes, yet its commutator with a contraction has divergent Duhamel norm and dual expectation. Require a structured half-modular-strip multiplier bound or direct projected `D,delta D` locality",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-STATIC-MODULAR-TAIL-ARBITRARY-BOUNDED-MULTIPLIER"
     }
   ],
   "kind": "negative_records",

@@ -743,3 +743,15 @@ identity, not compactness for these repaired data. R-604 sections
 the real polarization factor. Common time, real-channel work,
 slab propagation and the uniform return are checked anew.
 No priority or experimental claim.
+
+### 2026-12-15 -- T-055-STATE-005 / R-606: observation bandwidth
+
+R-605 section 1 is a fixed-recipe comparison, not a uniform theorem
+for moving reservoir support. Its comparison with Huang does not
+supply a finite spatial readout. R-603 section 2 supplies the exact
+two energy signs, R-604 section 2 the homogeneous trial, R-585
+section 2 the real variation only. No limiting equation or unique
+continuation is used here. The Fourier kernel derivative estimate
+and orthogonal probe bound are derived in sections 4 and 6 from
+finite sums, Cauchy--Schwarz and orthogonality. No external dynamics
+theorem, instrument evidence or priority claim.

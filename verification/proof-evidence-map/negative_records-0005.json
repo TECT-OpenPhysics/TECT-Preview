@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-07-19-a4-q0-zero-shell-boundary",
+      "branch": "A4 constructive referee package v2.0",
+      "claim_ref_basis": {
+        "A4-SCALAR-SPECTRAL-CONSTRUCTIVE-MEASURE": "structured_unique_family:A4"
+      },
+      "claim_refs": [
+        "A4-SCALAR-SPECTRAL-CONSTRUCTIVE-MEASURE"
+      ],
+      "detail": {
+        "consequence": "v2.1 treats the zero Fourier mode in the finite inner set and defines `m0=max(1,ceil(sqrt(2)q0/alpha))`. Primary audit v1.1.0 and the non-importing audit v1.1.0 add separate `q0=0`, `m0=1` assertions; verifier v1.2.0 passes 18/18 + 15/15 = 33/33 at `runs/2026-07-19-referee-preflight-v2.1/result.json`, SHA-256 `85da0df0d2b96dbfc98f2ea8a0787bf1bd711228505c671c06cb9d3e036836d8`. The T6 theorem and scope are unchanged. v2.0 remains approved review provenance but is superseded as the publication entry. Jusang Lee confirmed exact v2.1 on 2026-07-19; the PUBLISHED bundle `A4-Scalar-Constructive-T6-260719` passes standalone 33/33, all 18 file hashes, and digest `b1a215465956443ce22a7dcf42caaa9a3dfb61305759f4be4f55eab630cd3162`.",
+        "evidence": "line-by-line adversarial review after the exact v2.0 approval on 2026-07-19, followed by direct comparison with `weighted_trace_tail_upper`, which already required a start shell of at least one. The defect is load-bearing for the declared endpoint and therefore blocks publication of v2.0 even though the positive production anchors have `q0>0`.",
+        "failure_mode": "the operator-confirmed integrated v2.0 referee package declared `q0>=0` but wrote `m0=ceil(sqrt(2)q0/alpha)` and then applied the nonzero max-norm shell count `24m^2+2` and inverse-power tail from `m=m0`. At `q0=0` this gives `m0=0`; the shell formula is valid only for `m>=1`, and the displayed `m^-2`/`m^-4` sum is undefined at zero. The executable primary implementation already guarded its tail with `max(1,shell_threshold)`, so this was a proof-note endpoint defect rather than a failed numerical result or false theorem."
+      },
+      "detail_title": "zero-mode endpoint omitted from the v2.0 shell notation",
+      "family_refs": [
+        "A4"
+      ],
+      "kind": "audit",
+      "summary": "max-shell trace notation did not isolate the zero mode at the declared q0=0 endpoint",
+      "tag": "AUDIT-2026-07-19-A4-Q0-ZERO-SHELL-BOUNDARY"
+    },
+    {
       "anchor": "audit-2026-07-19-a3-shared-bundle-integrity",
       "branch": "A3 shared renormalisation bundle",
       "claim_ref_basis": {
