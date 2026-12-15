@@ -22,7 +22,7 @@ These are operational records, never scientific evidence. Loss of runtime state
 requires re-registration and reconciliation with Git and actual task states;
 never infer that a lost receipt means a checkpoint was integrated.
 
-New lanes use exactly the same registration/provision/submit procedure. The
+New lanes use exactly the same registration/provision/authorization/submit procedure. The
 recurring controller discovers new tasks in this project, verifies their actual
 purpose and repository, and registers writers; ambiguous or read-only tasks are
 not silently turned into proof workers. Registering a lane does not create a
@@ -100,20 +100,105 @@ controller, unresolved conflict or failed check is a real blocker; an idle
 paper task or an untriggered heartbeat alone is not. This clarification grants
 no force push, hidden source-hash replacement or scientific promotion.
 
+## Submission contracts (2026-12-15)
+
+A workspace is not a grant to merge. All new internal checkpoints, including
+new lanes and replacements, require a private integration-owner authorization.
+Use the controller from the trusted canonical checkout, not one selected by
+the submitting writer. As with the existing lane registry, this is a local
+cooperative control: P0 is trusted. Digests bind records and detect drift;
+they are not signatures, OS access controls, or a sandbox for untrusted code.
+Do not run unreviewed third-party code as an integration owner.
+
+### Before a checkpoint
+
+1. Prefer bounded work in an existing lane when ownership and scope coincide.
+   Read-only investigations do not create writers. For a new writer use
+   `register` and `provision`, or provide an already isolated workspace on
+   `codex/lane-<id>`. Only previously reconciled adopted branches are exceptions.
+   Do not use another checkout's branch, index or active workspace for replay.
+2. Agree on one task, testable question, stop/review condition and literal path
+   list before changing the approved scope. Include generated outputs that
+   really change. Preserve all claim, evidence-role, direction, portability,
+   ledger and publication rules. Store the contract locally, outside published
+   files. Example schema (replace placeholders, including the base SHA):
+
+```json
+{
+  "task": "bounded review", "question": "Does the stated input meet the gate?",
+  "stop": "Hold on inconsistent inputs or exhaustion of the review budget",
+  "base": "<full current main commit>", "branch": "codex/lane-example",
+  "kind": "research", "paths": ["reviews/example.md"], "inputs": []
+}
+```
+
+3. Each declared dependency is an object with `repo` (approved absolute local
+   checkout), `commit` (full HEAD), `path` (literal relative file), `sha256`
+   (raw working bytes) and `role` (e.g. reference_only). The file must match
+   the committed and indexed blob and mode. Do not grant publication or
+   scientific authority from role text. Use only trusted local checkouts.
+   An empty list declares no such dependencies; undeclared or dynamically
+   discovered inputs require owner review, not an inference of completeness.
+   Shared folders never imply write permission in another research project.
+4. The controller runs `authorize --lane <id> --scope <local-json>`. The
+   printed contract digest pins the lane, registered writer and scope. A
+   revised scope needs a new authorization. A pending checkpoint cannot be
+   silently replaced. Use the existing watcher with an exact queue path list.
+5. `submit --lane <id> --contract <digest> --head <sha>` checks reachability
+   from the registered branch. Earlier commits remain admissible while work
+   continues on that branch. Base-to-head history must be linear, with no
+   unlisted intermediate paths; the final changed set must match exactly.
+   Both ends of renames are required. A Gitlink or symlink cannot enter a
+   proposed tree. This establishes membership, not individual authorship.
+
+### Review, promotion and recovery
+
+- `check-submission --request <id>` checks eligibility without building a
+  worktree, running a candidate gate, or changing a research record. A
+  missing legacy contract is CONTRACT_REVIEW_REQUIRED. Never infer a grant
+  from old diffs or promote a historical request by adding metadata to it.
+- Verifier, policy and automation changes (see `lane_contract.protected`)
+  require a separate `tooling` scope. After independent review and hostile
+  fixtures, record `review-tools --request <id> --head <sha> --tree <tree>
+  --evidence <review-locator>`. The locator is a human disposition, not
+  machine proof of review. Review before executing a new validator. The
+  controller replays the base revision's outer release policy and PDF reader
+  on the candidate, then the candidate's own release and strict PDF checks.
+  Nested gate scripts are candidate code: compare changed implementations
+  independently. A policy incompatibility requires a separately reviewed
+  transition. Never relax a gate just to make both versions pass.
+- Preparation and final promotion recheck eligibility. Only one integrator
+  holds the release lock. Submissions serialize on the controller lock and
+  can continue during validation. On busy locks, read the existing request
+  before retrying; never steal a lock. Do not poll old receipt bodies or
+  materialize a detached checkout for a blocked request.
+- On a new base or a legacy request, review and replay on the owning branch
+  or an explicitly named registered replay writer. Run `authorize` with the
+  new scope and `--replaces <old-id> [--writer <writer-lane>]`, then use
+  `resubmit` with the new digest. Preserve the original record. A superseded
+  receipt is not a successful integration. Do not reuse a prior tool review.
+- An interruption after fast-forward can be reconciled by `receipt` only
+  when the validated request digest, current clean main HEAD and tree still
+  agree. Otherwise stop that request for manual reconciliation. A successful
+  integration receipt does not certify a remote push or deployment.
+- Regression suite: `python -B -m pytest -p no:cacheprovider -q
+  verification/tests/test_lane_control.py verification/tests/test_lane_contract.py`.
+  Use isolated synthetic fixtures; do not mutate active checkouts for a test.
+
 ## Commands
 
 `python verification/scripts/lane_control.py register --lane <slug> --thread <id>
 --role proof --repo <path>` registers a same-repo writer for provisioning.
 Add `--workspace <path> --external` only for an independently governed repo.
 `provision --lane <slug>` creates an isolated worktree at a pinned committed base.
-`submit --lane <slug> --head <commit>` submits that fixed checkpoint.
+`submit --lane <slug> --contract <digest> --head <commit>` submits that fixed checkpoint.
 `tick` writes a compact operational status and pending actions.
 `prepare --request <id>` makes a detached validation snapshot.
 `promote --request <id>` runs release and strict PDF checks in that snapshot,
 rechecks both HEADs and clean trees, and fast-forwards under the release lock.
 Push/remote verification is the coordinating task's next explicit operation.
 After bounded owner replay on a fresh base, `resubmit --request <old-id>
---head <replacement-commit>` preserves the original request and marks it
+--contract <digest> --head <replacement-commit>` preserves the original request and marks it
 superseded, without reporting integration. Never rebase a busy worker's index;
 replay a fixed checkpoint in another worktree or coordinate its local checkpoint.
 `block --lane <slug> --key <slug> --input <path> --review-at <UTC-ISO>
@@ -121,7 +206,7 @@ replay a fixed checkpoint in another worktree or coordinate its local checkpoint
 `review --key <lane:key> --review-at <UTC-ISO> --reason <evidence-and-budget>`
 acknowledges review and pins the next input snapshot.
 `ack --action <id> --state dispatching|sent --note <text>` records delivery.
-`receipt --request <id>` verifies ancestry before marking a checkpoint integrated.
+`receipt --request <id>` checks the validation intent and exact main HEAD before marking a checkpoint integrated.
 `python -m unittest discover -s verification/tests -p test_lane_control.py`
 reproduces the tooling regression suite.
 

@@ -17,8 +17,12 @@ import re
 import subprocess
 import sys
 import tempfile
+import uuid
 
-__version__ = "1.1.0"
+import lane_contract as contract
+from repo_inventory import snapshot
+
+__version__ = "1.2.0"
 GIT_TIMEOUT = 120  # Tooling timeout, not a research budget.
 
 
@@ -185,6 +189,10 @@ class Controller:
             raise ValueError("Canonical checkout is reserved for integration")
         data = self.registry()
         existing = data["lanes"].get(lane)
+        if workspace and not external:
+            expected = (existing or {}).get("adopted_branch", "codex/lane-" + lane)
+            if contract.branch(workspace) != expected:
+                raise ValueError("Register only the designated lane branch")
         if existing:
             if (existing["thread"] == thread and existing["repo"] == str(repo)
                     and existing["role"] == role and existing["external"] == external
@@ -217,6 +225,12 @@ class Controller:
             return record
         destination = self.root / "internal/lane-workspaces" / slug(lane)
         branch = "codex/lane-" + lane
+        for other in data["lanes"].values():
+            if other["workspace"]:
+                prior = canonical(other["workspace"])
+                target = canonical(destination)
+                if target == prior or target in prior.parents or prior in target.parents:
+                    raise ValueError("Provisioning destination overlaps an existing writer")
         if destination.exists():
             # Recover a crash between successful worktree creation and receipt.
             repo_root(destination)
@@ -232,30 +246,145 @@ class Controller:
         save(self.db, data)
         return record
 
-    def submit(self, lane, head):
+    def writer(self, data, lane):
+        row = data["lanes"][lane]
+        if row["external"] or not row["workspace"]:
+            raise ValueError("A provisioned internal writer is required")
+        workspace = repo_root(row["workspace"])
+        expected = row.get("adopted_branch", "codex/lane-" + lane)
+        if (workspace == self.root or common(workspace) != common(self.root)
+                or contract.branch(workspace) != expected):
+            raise ValueError("Writer branch or repository identity changed")
+        return {"lane": lane, "workspace": str(workspace), "branch": expected,
+                "thread": row["thread"], "role": row["role"]}
+
+    def outstanding(self):
+        # Enumerate filenames; terminal history is not a per-poll parsing cost.
+        closed = {p.stem for p in (self.home / "receipts").glob("*.json")}
+        for path in (self.home / "requests").glob("*.json"):
+            if path.stem not in closed:
+                yield self.request(path.stem)
+
+    def pending(self, lane):
+        return {r["id"] for r in self.outstanding() if r["lane"] == lane}
+
+    def authorize(self, lane, scope, *, replaces=None, writer=None):
+        """Integration owner only. Never derive authorization from a submitted diff."""
         data = self.registry()
-        record = data["lanes"][lane]
-        if record["external"]:
-            raise ValueError("External repository checkpoints use their own release/push policy")
-        workspace = repo_root(record["workspace"])
-        if common(workspace) != common(self.root):
-            raise ValueError("Repository identity changed")
-        head = commit(workspace, head)
-        base = record["base"]
-        git(workspace, "merge-base", "--is-ancestor", base, head)
-        if base == head:
-            raise ValueError("No committed checkpoint beyond the registered base")
-        key = digest([lane, base, head])[:24]
+        row = data["lanes"][lane]
+        if row["external"] or not row["workspace"]:
+            raise ValueError("External or unprovisioned lane")
+        who = self.writer(data, writer or lane)
+        if replaces:
+            if self.request(replaces)["lane"] != lane:
+                raise ValueError("Wrong replay owner")
+        elif writer and writer != lane:
+            raise ValueError("Separate writer requires an explicit replacement")
+        if self.pending(lane) != ({replaces} if replaces else set()):
+            raise ValueError("Outstanding checkpoint requires explicit reconciliation")
+        contract.validate_scope(scope)
+        if (contract.branch(self.root) != "main" or scope["branch"] != who["branch"]
+                or commit(self.root, "HEAD") != scope["base"]
+                or not contract.ancestor(self.root, scope["base"], "refs/heads/" + who["branch"])):
+            raise ValueError("Review the actual branch and current base before authorization")
+        value = {"version": 1, "lane": lane, "thread": row["thread"], "writer": who,
+                 "replaces": replaces, "scope": scope}
+        key = digest(value)
+        path = self.home / "contracts" / (key + ".json")
+        if not path.exists():
+            save(path, value)
+        if read(path) != value:
+            raise ValueError("Conflicting contract; preserve and reconcile")
+        row["authorization"] = key
+        save(self.db, data)
+        return {"lane": lane, "contract": key, "kind": scope["kind"]}
+
+    def authorization(self, lane, key):
+        data = self.registry()
+        row = data["lanes"][lane]
+        if (not isinstance(key, str) or not re.fullmatch("[0-9a-f]{64}", key)
+                or row["external"] or row.get("authorization") != key):
+            raise ValueError("Missing, superseded or unapproved submission contract")
+        value = read(self.home / "contracts" / (key + ".json"))
+        if not value or digest(value) != key or value["lane"] != lane or value["thread"] != row["thread"]:
+            raise ValueError("Contract identity mismatch")
+        who = value["writer"]
+        if who != self.writer(data, who["lane"]) or who["branch"] != value["scope"]["branch"]:
+            raise ValueError("Writer registration changed")
+        contract.validate_scope(value["scope"])
+        return value
+
+    def proposal(self, lane, head, approval):
+        authority = self.authorization(lane, approval)
+        writer = authority["writer"]
+        scope = authority["scope"]
+        head = commit(writer["workspace"], head)
+        if not contract.ancestor(self.root, head, "refs/heads/" + writer["branch"]):
+            raise ValueError("Not on the registered writer branch")
+        proposal = {"lane": lane, "contract": approval, "base": scope["base"],
+                    "head": head, "tree": contract.tree(self.root, head),
+                    "paths": contract.delta(self.root, scope, head)}
+        if authority["replaces"]:
+            proposal["supersedes"] = authority["replaces"]
+        return dict(proposal, id=digest(proposal)[:24])
+
+    def submit(self, lane, head, approval=None, *, replaces=None):
+        candidate = self.proposal(lane, head, approval)
+        if candidate.get("supersedes") != replaces:
+            raise ValueError("Use resubmit with the authorized predecessor")
+        key = candidate["id"]
         path = self.home / "requests" / (key + ".json")
-        if path.exists():
-            return read(path)
-        if any(r["lane"] == lane and not (self.home / "receipts" / (r["id"] + ".json")).exists()
-               for r in self.requests()):
+        pending = self.pending(lane)
+        if pending - {key, replaces}:
             raise ValueError("One pending checkpoint per lane; research may continue")
-        record = {"id": key, "lane": lane, "base": base, "head": head, "created_at": now(),
-                  "paths": git(workspace, "diff", "--name-only", base, head).splitlines()}
-        save(path, record)
+        if path.exists():
+            record = self.request(key)
+            if {k: v for k, v in record.items() if k != "created_at"} != candidate:
+                raise ValueError("Existing checkpoint differs")
+        else:
+            record = dict(candidate, created_at=now())
+            save(path, record)
+        if replaces and replaces in pending:
+            save(self.home / "receipts" / (replaces + ".json"),
+                 {"state": "superseded", "replacement": key, "at": now(), "integrated": False})
         return record
+
+    def checked(self, key, *, reviewed=True):
+        record = self.request(key)
+        if not record.get("contract"):
+            raise ValueError("Legacy checkpoint: explicit owner replay required")
+        if (contract.branch(self.root) != "main"
+                or commit(self.root, "HEAD") != record["base"]):
+            raise ValueError("REBASE_REVIEW_REQUIRED for this request only")
+        candidate = self.proposal(record["lane"], record["head"], record["contract"])
+        if ({k: v for k, v in record.items() if k != "created_at"} != candidate
+                or candidate["id"] != key or self.pending(record["lane"]) != {key}):
+            raise ValueError("Changed or terminal checkpoint")
+        if reviewed and self.needs_review(record):
+            raise ValueError("Separate tooling review is required")
+        return record
+
+    def needs_review(self, record):
+        if not re.fullmatch("[a-f0-9]{64}", record["contract"]):
+            raise ValueError("Invalid contract locator")
+        value = read(self.home / "contracts" / (record["contract"] + ".json"))
+        if not value or digest(value) != record["contract"]:
+            raise ValueError("Missing or changed contract")
+        if value["scope"]["kind"] != "tooling":
+            return False
+        review = read(self.home / "reviews" / (record["id"] + ".json"))
+        return not (review and review.get("request_sha256") == digest(record)
+                    and review.get("evidence") and review.get("tree") == record["tree"])
+
+    def review_tools(self, key, head, tree, evidence):
+        record = self.checked(key, reviewed=False)
+        if (record["head"] != head or record["tree"] != tree or not evidence.strip()
+                or not self.needs_review(record)):
+            raise ValueError("Review must identify an outstanding tooling tree and independent evidence")
+        result = {"request_sha256": digest(record), "tree": tree, "evidence": evidence,
+                  "reviewed_at": now()}
+        save(self.home / "reviews" / (key + ".json"), result)
+        return result
 
     def tick(self):
         data = self.registry()
@@ -264,15 +393,19 @@ class Controller:
         for lane in data["lanes"].values():
             if not lane["workspace"]:
                 actions.append({"kind": "PROVISION", "lane": lane["id"]})
-        for request in sorted(self.requests(), key=lambda r: (r["created_at"], r["id"])):
-            if (self.home / "receipts" / (request["id"] + ".json")).exists():
-                continue
-            # Also recover an interrupted receipt after a successful promotion.
-            try:
-                git(self.root, "merge-base", "--is-ancestor", request["head"], target)
+        for request in sorted(self.outstanding(), key=lambda r: (r["created_at"], r["id"])):
+            if not request.get("contract"):
+                kind = "CONTRACT_REVIEW_REQUIRED"
+            elif target == request["head"]:
                 kind = "RECONCILE_RECEIPT"
-            except ValueError:
-                kind = "VALIDATE_CHECKPOINT" if target == request["base"] else "REBASE_REVIEW_REQUIRED"
+            elif target != request["base"]:
+                kind = "REBASE_REVIEW_REQUIRED"
+            else:
+                try:
+                    kind = ("TOOLING_REVIEW_REQUIRED" if self.needs_review(request)
+                            else "VALIDATE_CHECKPOINT")
+                except (KeyError, OSError, ValueError, TypeError):
+                    kind = "CONTRACT_REVIEW_REQUIRED"
             actions.append({"kind": kind, "lane": request["lane"],
                             "request": request["id"], "target": target})
         for key, blocker in data["blockers"].items():
@@ -289,9 +422,7 @@ class Controller:
         return status
 
     def prepare(self, key):
-        request = self.request(key)
-        if commit(self.root, "HEAD") != request["base"]:
-            raise ValueError("REBASE_REVIEW_REQUIRED for this request only")
+        request = self.checked(key)
         if self.managed_validation:
             destination = (Path.home() / ".codex" / "worktrees"
                            / ("tect-check-" + key) / self.root.name)
@@ -308,8 +439,8 @@ class Controller:
         if git(destination, "status", "--porcelain"):
             raise ValueError("Validation snapshot is dirty; owner review required")
         inherit_pdf_freshness(destination, self.root)
-        source_lane = self.registry()["lanes"][request["lane"]]
-        inherit_pdf_freshness(destination, Path(source_lane["workspace"]))
+        writer = self.authorization(request["lane"], request["contract"])["writer"]
+        inherit_pdf_freshness(destination, Path(writer["workspace"]))
         from portable_evidence import hydrate
         hydrate(destination, self.root, restore=True)
         return {"request": key, "workspace": str(destination), "head": request["head"],
@@ -319,8 +450,8 @@ class Controller:
         if not re.fullmatch(r"[a-f0-9]{24}", key):
             raise ValueError("Invalid request ID")
         value = read(self.home / "requests" / (key + ".json"))
-        if not value:
-            raise ValueError("Unknown request")
+        if not value or value.get("id") != key:
+            raise ValueError("Unknown or misidentified request")
         return value
 
     def receipt(self, key):
@@ -328,64 +459,73 @@ class Controller:
         existing = read(self.home / "receipts" / (key + ".json"))
         if existing:
             return existing
+        intent = read(self.home / "validated" / (key + ".json"))
         head = commit(self.root, "HEAD")
-        git(self.root, "merge-base", "--is-ancestor", request["head"], head)
+        if (not intent or intent.get("request_sha256") != digest(request)
+                or contract.branch(self.root) != "main" or head != request["head"]
+                or contract.tree(self.root, head) != request["tree"]
+                or git(self.root, "status", "--porcelain")):
+            raise ValueError("No matching validation and fast-forward; reconcile this request")
         record = {"request": key, "integrated_at": now(), "canonical_head": head,
-                  "push_verified": False}
-        save(self.home / "receipts" / (key + ".json"), record)
+                  "contract": request["contract"], "tree": request["tree"], "push_verified": False}
         data = self.registry()
-        data["lanes"][request["lane"]]["base"] = request["head"]
+        data["lanes"][request["lane"]]["base"] = head
         save(self.db, data)
+        save(self.home / "receipts" / (key + ".json"), record)
         return record
 
-    def resubmit(self, key, head):
-        """Replace a reviewed stale checkpoint without editing its history."""
+    def resubmit(self, key, head, approval=None):
         previous = self.request(key)
-        data = self.registry()
-        lane = data["lanes"][previous["lane"]]
-        base = commit(self.root, "HEAD")
-        head = commit(self.root, head)
-        git(self.root, "merge-base", "--is-ancestor", base, head)
-        if base == head:
-            raise ValueError("Replacement must contain a reviewed change")
-        if (self.home / "receipts" / (key + ".json")).exists():
-            raise ValueError("Original request is already terminal; inspect its receipt")
-        replacement = digest([previous["lane"], base, head])[:24]
-        if replacement == key:
-            raise ValueError("Replacement is unchanged")
-        record = {"id": replacement, "lane": previous["lane"], "base": base, "head": head,
-                  "created_at": now(), "supersedes": key,
-                  "paths": git(self.root, "diff", "--name-only", base, head).splitlines()}
-        save(self.home / "requests" / (replacement + ".json"), record)
-        save(self.home / "receipts" / (key + ".json"),
-             {"state": "superseded", "replacement": replacement, "at": now(), "integrated": False})
-        lane["base"] = base
-        save(self.db, data)
-        return record
+        if ((self.home / "receipts" / (key + ".json")).exists()
+                or contract.ancestor(self.root, previous["head"], "HEAD")):
+            raise ValueError("Reconcile the terminal or integrated checkpoint first")
+        return self.submit(previous["lane"], head, approval, replaces=key)
+
+    def validation(self, key, workspace, request, *, baseline=False):
+        for script, flags, marker in (("release_check.py", [], "RELEASE-CHECK: PASS"),
+                                      ("verify_note_pdfs.py", ["--check", "--strict"], "NOTE-PDF: PASS (")):
+            prefix = str(self.home / "checks" / uuid.uuid4().hex)
+            env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", PYTHONPYCACHEPREFIX=prefix)
+            args = [sys.executable, "-B", "-X", "utf8", "-X", "pycache_prefix=" + prefix]
+            if baseline:
+                # Run the approved release policy and PDF reader against the proposed
+                # tree. Nested gate entrypoints remain candidate code, not a sandbox.
+                args += ["-I", "-c", contract.BASE_READER,
+                         str(self.root / "verification/scripts"), script, str(workspace)]
+            else:
+                args += [str(workspace / "verification/scripts" / script)]
+            run = subprocess.run(args + flags, cwd=workspace, env=env, capture_output=True, encoding="utf-8",
+                                 errors="replace", timeout=900)
+            label = ("base-" if baseline else "") + script
+            save(self.home / "checks" / (key + "-" + label + ".json"),
+                 {"head": request["head"], "exit_code": run.returncode,
+                  "output": run.stdout, "error": run.stderr, "checked_at": now()})
+            if run.returncode or not any(line.startswith(marker) for line in run.stdout.splitlines()):
+                raise ValueError("Checkpoint failed: " + label + "; see internal/lane-control/checks")
 
     def promote(self, key):
-        # Source lanes keep running; validation sees only the immutable commit.
         with lock(self.home / "locks/release.lock"):
-            snapshot = self.prepare(key)
-            request = self.request(key)
-            workspace = Path(snapshot["workspace"])
-            for script, flags in (("release_check.py", []),
-                                  ("verify_note_pdfs.py", ["--check", "--strict"])):
-                run = subprocess.run([sys.executable, "-B", "-X", "utf8",
-                                      str(workspace / "verification/scripts" / script), *flags],
-                                     cwd=workspace, capture_output=True, encoding="utf-8",
-                                     errors="replace", timeout=900)  # Tooling limit.
-                save(self.home / "checks" / (key + "-" + script + ".json"),
-                     {"head": request["head"], "exit_code": run.returncode,
-                      "output": run.stdout, "error": run.stderr, "checked_at": now()})
-                if run.returncode or (script == "verify_note_pdfs.py" and "NOTE-PDF: PASS (" not in run.stdout):
-                    raise ValueError("Checkpoint check failed: " + script + "; see internal/lane-control/checks")
-            if commit(self.root, "HEAD") != request["base"] or git(self.root, "status", "--porcelain"):
-                raise ValueError("Canonical base/index changed; no promotion")
-            if commit(workspace, "HEAD") != request["head"] or git(workspace, "status", "--porcelain"):
-                raise ValueError("Validation snapshot changed; no promotion")
-            git(self.root, "merge", "--ff-only", request["head"])
+            request = self.checked(key)
+            if git(self.root, "status", "--porcelain"):
+                raise ValueError("Canonical checkout is dirty")
+            workspace = Path(self.prepare(key)["workspace"])
+            source = snapshot(self.root)
+            candidate = snapshot(workspace)
+            if self.authorization(request["lane"], request["contract"])["scope"]["kind"] == "tooling":
+                self.validation(key, workspace, request, baseline=True)
+            self.validation(key, workspace, request)
+            if snapshot(self.root) != source or snapshot(workspace) != candidate:
+                raise ValueError("Changed validation inputs; no promotion")
+            # Serialize only the final comparison and fast-forward with submissions.
             with lock(self.home / "locks/controller.lock"):
+                if (self.checked(key) != request or git(self.root, "status", "--porcelain")
+                        or git(workspace, "branch", "--show-current")
+                        or commit(workspace, "HEAD") != request["head"]
+                        or git(workspace, "status", "--porcelain")):
+                    raise ValueError("Checkpoint changed; no promotion")
+                save(self.home / "validated" / (key + ".json"),
+                     {"request_sha256": digest(request), "validated_at": now()})
+                git(self.root, "merge", "--ff-only", request["head"])
                 return self.receipt(key)
 
 
@@ -402,9 +542,20 @@ def main():
     reg.add_argument("--external", action="store_true")
     prov = sub.add_parser("provision")
     prov.add_argument("--lane", required=True)
+    approve = sub.add_parser("authorize")
+    approve.add_argument("--lane", required=True)
+    approve.add_argument("--scope", type=Path, required=True)
+    approve.add_argument("--replaces")
+    approve.add_argument("--writer")
+    tool_review = sub.add_parser("review-tools")
+    for field in ("request", "head", "tree", "evidence"):
+        tool_review.add_argument("--" + field, required=True)
+    inspect = sub.add_parser("check-submission")
+    inspect.add_argument("--request", required=True)
     submit = sub.add_parser("submit")
     submit.add_argument("--lane", required=True)
     submit.add_argument("--head", default="HEAD")
+    submit.add_argument("--contract", required=True)
     sub.add_parser("tick")
     sub.add_parser("fingerprint")
     for command in ("prepare", "receipt", "promote"):
@@ -416,6 +567,7 @@ def main():
     resubmit = sub.add_parser("resubmit")
     resubmit.add_argument("--request", required=True)
     resubmit.add_argument("--head", required=True)
+    resubmit.add_argument("--contract", required=True)
     block = sub.add_parser("block")
     block.add_argument("--lane", required=True)
     block.add_argument("--key", required=True)
@@ -442,10 +594,16 @@ def main():
                 result = ctl.register(args.lane, args.thread, args.role, args.repo, args.workspace, args.external)
             elif args.command == "provision":
                 result = ctl.provision(args.lane)
+            elif args.command == "authorize":
+                result = ctl.authorize(args.lane, read(args.scope), replaces=args.replaces, writer=args.writer)
+            elif args.command == "review-tools":
+                result = ctl.review_tools(args.request, args.head, args.tree, args.evidence)
+            elif args.command == "check-submission":
+                result = ctl.checked(args.request)
             elif args.command == "submit":
-                result = ctl.submit(args.lane, args.head)
+                result = ctl.submit(args.lane, args.head, args.contract)
             elif args.command == "resubmit":
-                result = ctl.resubmit(args.request, args.head)
+                result = ctl.resubmit(args.request, args.head, args.contract)
             elif args.command == "tick":
                 result = ctl.tick()
             elif args.command == "fingerprint":
@@ -479,7 +637,7 @@ def main():
                 save(ctl.db, data)
         print(json.dumps(result, ensure_ascii=True, indent=2))
         return 0
-    except (OSError, ValueError, KeyError, subprocess.SubprocessError) as error:
+    except (OSError, ValueError, KeyError, RuntimeError, TypeError, subprocess.SubprocessError) as error:
         print("LANE-CONTROL: REVIEW_REQUIRED: " + str(error), file=sys.stderr)
         return 2
 

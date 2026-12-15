@@ -25,6 +25,12 @@ class LaneTests(unittest.TestCase):
         (self.root / ".gitignore").write_bytes(b"internal/\n")
         (self.root / ".gitattributes").write_bytes(b"* -text\n")
         (self.root / "source.txt").write_bytes(b"base\n")
+        scripts = self.root / "verification/scripts"
+        scripts.mkdir(parents=True)
+        (scripts / "release_check.py").write_bytes(
+            b"from pathlib import Path\nprint('RELEASE-CHECK: PASS')\n"
+            b"raise SystemExit(int(Path('reject.txt').exists()))\n")
+        (scripts / "verify_note_pdfs.py").write_bytes(b"print('NOTE-PDF: PASS (0 current notes)')\n")
         mod.git(self.root, "add", ".")
         mod.git(self.root, "commit", "-m", "fixture")
         self.ctl = mod.Controller(self.root)
@@ -36,6 +42,12 @@ class LaneTests(unittest.TestCase):
         self.ctl.register(name, "task-" + name, "proof", self.root)
         return Path(self.ctl.provision(name)["workspace"])
 
+    def permit(self, name, *paths, replaces=None, writer=None):
+        scope = {"task": "fixture", "question": "What changes?", "stop": "On mismatch",
+                 "kind": "research", "paths": list(paths), "inputs": [],
+                 "base": mod.commit(self.root, "HEAD"), "branch": "codex/lane-" + (writer or name)}
+        return self.ctl.authorize(name, scope, replaces=replaces, writer=writer)["contract"]
+
     def checkpoint(self, workspace, name="result.txt"):
         (workspace / name).write_bytes(b"checkpoint\n")
         mod.git(workspace, "add", name)
@@ -44,10 +56,11 @@ class LaneTests(unittest.TestCase):
 
     def test_isolation_dirty_writer_and_duplicate_submission(self):
         a, b = self.lane("a"), self.lane("b")
+        approval = self.permit("a", "result.txt")
         head = self.checkpoint(a)
         (a / "source.txt").write_bytes(b"continuous next work\n")
-        request = self.ctl.submit("a", head)
-        self.assertEqual(request, self.ctl.submit("a", head))
+        request = self.ctl.submit("a", head, approval)
+        self.assertEqual(request, self.ctl.submit("a", head, approval))
         frozen = Path(self.ctl.prepare(request["id"])["workspace"])
         self.assertEqual((frozen / "source.txt").read_bytes(), b"base\n")
         self.assertEqual((b / "source.txt").read_bytes(), b"base\n")
@@ -56,16 +69,15 @@ class LaneTests(unittest.TestCase):
 
     def test_outdated_request_does_not_hide_other_lanes(self):
         a, b = self.lane("a"), self.lane("b")
-        one = self.ctl.submit("a", self.checkpoint(a))
-        self.ctl.submit("b", self.checkpoint(b, "second.txt"))
-        mod.git(self.root, "merge", "--ff-only", one["head"])
-        self.ctl.receipt(one["id"])
+        one = self.ctl.submit("a", self.checkpoint(a), self.permit("a", "result.txt"))
+        self.ctl.submit("b", self.checkpoint(b, "second.txt"), self.permit("b", "second.txt"))
+        self.ctl.promote(one["id"])
         actions = self.ctl.tick()["actions"]
         self.assertEqual([(v["kind"], v["lane"]) for v in actions], [("REBASE_REVIEW_REQUIRED", "b")])
         with self.assertRaises(ValueError):
             self.ctl.receipt(self.ctl.requests()[1]["id"] if self.ctl.requests()[1]["lane"] == "b" else self.ctl.requests()[0]["id"])
         c = self.lane("c")
-        self.ctl.submit("c", self.checkpoint(c, "third.txt"))
+        self.ctl.submit("c", self.checkpoint(c, "third.txt"), self.permit("c", "third.txt"))
         self.assertIn("VALIDATE_CHECKPOINT", [v["kind"] for v in self.ctl.tick()["actions"]])
 
     def test_registration_rejects_shared_root_duplicate_task_and_traversal(self):
@@ -130,13 +142,8 @@ class LaneTests(unittest.TestCase):
 
     def test_promote_is_release_gated_and_rejects_dirty_canonical(self):
         a = self.lane("a")
-        scripts = a / "verification/scripts"
-        scripts.mkdir(parents=True)
-        (scripts / "release_check.py").write_bytes(b"import sys; sys.exit(1)\n")
-        (scripts / "verify_note_pdfs.py").write_bytes(b"print('NOTE-PDF: PASS (0 current notes)')\n")
-        mod.git(a, "add", "verification")
-        mod.git(a, "commit", "-m", "failing-check fixture")
-        req = self.ctl.submit("a", "HEAD")
+        grant = self.permit("a", "reject.txt")
+        req = self.ctl.submit("a", self.checkpoint(a, "reject.txt"), grant)
         baseline = mod.commit(self.root, "HEAD")
         with self.assertRaises(ValueError):
             self.ctl.promote(req["id"])
@@ -163,13 +170,8 @@ class LaneTests(unittest.TestCase):
 
     def test_successful_promotion_and_dirty_canonical_refusal(self):
         a = self.lane("a")
-        scripts = a / "verification/scripts"
-        scripts.mkdir(parents=True)
-        for name in ("release_check.py", "verify_note_pdfs.py"):
-            (scripts / name).write_bytes(b"print('NOTE-PDF: PASS (0 current notes)')\n")
-        mod.git(a, "add", "verification")
-        mod.git(a, "commit", "-m", "passing checks fixture")
-        req = self.ctl.submit("a", "HEAD")
+        grant = self.permit("a", "result.txt")
+        req = self.ctl.submit("a", self.checkpoint(a), grant)
         (self.root / "source.txt").write_bytes(b"busy integration workspace\n")
         with self.assertRaises(ValueError):
             self.ctl.promote(req["id"])
@@ -183,13 +185,14 @@ class LaneTests(unittest.TestCase):
 
     def test_reviewed_resubmission_preserves_old_request(self):
         a = self.lane("a")
-        old = self.ctl.submit("a", self.checkpoint(a))
+        old = self.ctl.submit("a", self.checkpoint(a), self.permit("a", "result.txt"))
         (self.root / "later.txt").write_bytes(b"other lane\n")
         mod.git(self.root, "add", "later.txt")
         mod.git(self.root, "commit", "-m", "other lane")
         replacement_tree = self.lane("replay")
         head = self.checkpoint(replacement_tree)
-        new = self.ctl.resubmit(old["id"], head)
+        grant = self.permit("a", "result.txt", replaces=old["id"], writer="replay")
+        new = self.ctl.resubmit(old["id"], head, grant)
         self.assertEqual(self.ctl.request(old["id"]), old)
         self.assertEqual(new["supersedes"], old["id"])
         self.assertEqual(len(self.ctl.tick()["actions"]), 1)
