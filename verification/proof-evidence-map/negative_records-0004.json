@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-07-27-a13-scale-dependent-fraction-absolute-closure",
+      "branch": "repair of the fractional feedback allocation by a root-decaying schedule `theta_j` under the presently proved absolute ledgers",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "There is no scale-dependent allocation closing both debts from the currently accepted absolute estimates. This does not exclude signed cancellation in the complete heat--Wick--forest packet or a genuinely new root-local estimate. The successor must keep the full square through the perspective reconstruction or prove the complete signed packet directly.",
+        "evidence": "The proved prefix estimate is `E||x_j||^2 <= C 2^(-j) E||H_j||_2^2`, with `H_j=sum_(k<=j) Da_k`; it is not a root-local `2^(-3j)X` bound. The nonorthogonal triangular calculation makes `sum theta_j^(-1)E||x_j||^2` cutoff-uniform only for `alpha<1`. Even the optimistic absolute root envelope `q_j^T Abar_j^(-1)q_j <= C 2^j` makes the resolvent gaps summable only for `alpha>1`. At `alpha=1`, the two per-root weights `2^(-j)/theta_j` and `theta_j 2^j` are both constant and their product is exactly one. Both R-095 executables verify finite truncations of this criticality.",
+        "failure_mode": "Choose `theta_j=theta_* 2^(-alpha(j-j0))` and separately sum the R-094 moving-prefix payment and the R-095 conditional mean/covariance resolvent loss, expecting a nonempty exponent window."
+      },
+      "detail_title": "the two current root weights meet critically",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "the actual moving-prefix estimate requires decay exponent `alpha<1`, whereas the crude root mean/covariance debt requires `alpha>1`; at the critical exponent their two weights have product one, so no absolute schedule closes both sums without a new signed packet estimate",
+      "tag": "NG-2026-07-27-A13-SCALE-DEPENDENT-FRACTION-ABSOLUTE-CLOSURE"
+    },
+    {
       "anchor": "ng-2026-07-27-a13-progressive-revisit-cartan-mixed-payload",
       "branch": "arbitrary-progressive extension of the R-085 Cartan one-use ledger using only the terminal `X^(1/2)Y^(1/2)` payload",
       "claim_ref_basis": {
@@ -2198,28 +2220,6 @@
       "kind": "audit",
       "summary": "A3/A4 publication work made the frozen component hashes and four-bundle count stale",
       "tag": "AUDIT-2026-07-19-A5-DEPENDENCY-PIN-DRIFT"
-    },
-    {
-      "anchor": "audit-2026-07-19-a5-bundle-note-pdf-completeness",
-      "branch": "A5 scoped T5 capstone initial bundle build",
-      "claim_ref_basis": {
-        "A5-SECTOR-A-SYNTHESIS": "structured_unique_family:A5"
-      },
-      "claim_refs": [
-        "A5-SECTOR-A-SYNTHESIS"
-      ],
-      "detail": {
-        "consequence": "The A5 bundle was rebuilt once with the original-path A4 v2.1 PDF included. It passes standalone 16/16 + 16/16 = 32/32, all 155 final file hashes, content digest `5cf4397c38fb316ec108447404531e649e628d6fcc62d67e613d060b70b24ea5`, and `NOTE-PDF: PASS (190 current notes, all have fresh PDFs)`. No claim tier, proof statement, or approved A5 entry source changed.",
-        "evidence": "`verification/scripts/verify_note_pdfs.py` reported exactly one missing pair inside the initial A5 bundle. The bundle was still uncommitted and was not retained as tier history.",
-        "failure_mode": "The first A5 capstone bundle copied the confirmed A4 v2.1 source at its original claim path because the A5 audit reads that source hash, but copied the A4 PDF only inside the nested A4 support-bundle tree. The A5 entry scripts and all 154 initial file hashes passed, yet the repository-wide note-PDF check correctly reported that the original-path A4 source inside the A5 bundle had no adjacent PDF."
-      },
-      "detail_title": "paired A4 PDF omitted from initial A5 bundle",
-      "family_refs": [
-        "A5"
-      ],
-      "kind": "audit",
-      "summary": "original-path A4 v2.1 source was copied without its paired PDF",
-      "tag": "AUDIT-2026-07-19-A5-BUNDLE-NOTE-PDF-COMPLETENESS"
     }
   ],
   "kind": "negative_records",

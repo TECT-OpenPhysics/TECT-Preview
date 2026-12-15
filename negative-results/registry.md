@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-15-STATE007-CUBIC-CLOSURE](#ng-2026-12-15-state007-cubic-closure) | T-055-STATE-007 | Matching the projected cubic does not close low prediction. |
 | [NG-2026-12-15-STATE006-LOW-CLOSURE](#ng-2026-12-15-state006-low-closure) | T-055-STATE-006 | A hidden reservoir triad breaks exact prediction from the current low band. |
 | [NG-2026-12-15-STATE005-BAND-LIMIT](#ng-2026-12-15-state005-band-limit) | T-055-STATE-005 | Below 2K distinct carriers have identical full histories. |
 | [NG-2026-12-14-STATE003-FINITE-SAMPLES](#ng-2026-12-14-state003-finite-samples) | T-055-STATE-003 | A fixed list of coefficients misses a reservoir sign even with R-602. |
@@ -11576,3 +11577,21 @@ A uniform quadratic remainder separates the actual readings on
 on that record alone. This does not imply universal transfer,
 or exclude prediction with memory, extra inputs or a restricted
 class of preparations.
+
+### NG-2026-12-15-STATE007-CUBIC-CLOSURE -- The augmented initial record is insufficient
+
+**Branch / claim.** T-055-STATE-007, C6-SPACETIME-SIGNATURE.
+Predict the old low observations from their initial values and
+the projected reservoir cubic on the R-607 joint level.
+
+**Failure mode.** The two phase choices have the same initial
+low data and zero projected cubic. The response to the common
+drive depends on D squared. The quadratic split of mean real
+conversion survives the uniform cubic error in the stated window.
+
+**Evidence.** [R-608](../claims/C6-SPACETIME-SIGNATURE/notes/cubic-memory-261215-v1.0.tex.txt) sections 2-6,
+[contract](../strategy/physical-candidates/T-055-STATE-007-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-cubic-memory.json).
+
+**Consequence.** No single exact prediction on the whole level.
+Neither general visibility nor failure of all extended states,
+restricted laws or memory-based prediction follows.

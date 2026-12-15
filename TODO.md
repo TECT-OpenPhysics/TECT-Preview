@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 106
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 107
 
 ## In progress
 
@@ -375,4 +375,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-15_
 - **T-125** T-055-STATE-006: test single-valued native prediction on the R-606 joint level  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-607 / EXP-001887 / event 1168: equal low records can predict different future mean conversions. No universal visibility, physical or T-054 promotion.
+  - _updated 2026-12-15_
+- **T-126** T-055-STATE-007: test exact low prediction with the projected reservoir cubic  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-608 / EXP-001888 / event 1169: a hidden phase square defeats exact prediction on the enlarged initial record. No physical or T-054 promotion.
   - _updated 2026-12-15_

@@ -652,3 +652,15 @@ cannot be exact on the whole level. See [proof](notes/triad-memory-261215-v1.0.t
 [certificate](../../strategy/physical-candidates/T-055-STATE-006-result-v1.json) and
 [negative record](../../negative-results/registry.md#ng-2026-12-15-state006-low-closure).
 Not universal transfer, exclusion of memory, physical or T-054 promotion.
+
+### R-608 / T-055-STATE-007: projected cubic insufficiency
+
+On the R-607 joint level, one pair per K >= 2 matches even the
+added projected reservoir cubic for every radius below 2K.
+The mean real conversion differs by more than 6e-20 throughout
+[5e-8,1e-7] because the conjugate response samples the hidden
+phase square. See [proof](notes/cubic-memory-261215-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-007-result-v1.json) and
+[negative record](../../negative-results/registry.md#ng-2026-12-15-state007-cubic-closure).
+No ruling on richer or history-based predictors. No physical,
+continuum, tier or mainline change.

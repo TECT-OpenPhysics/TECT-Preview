@@ -1,0 +1,309 @@
+% Title: Does adding the reservoir cubic close the low band?
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-15; this version issued 2026-12-15
+% Status: R-608; T-055-STATE-007; finite projected prediction
+
+\section{Purpose and scope}
+
+Let $\Phi_t$ be the original finite P1 and EXCH-001 Hamiltonian
+flow (R-578). Use dimensionless time, exact integrals on the
+periodic side-16 three-torus, $\theta=2\pi x/16$, volume $V=4096$,
+normalized averages and norms, and rectangular Fourier projections
+$\Pi_K,\Pi_{2K}$ for $u=\Psi\in\mathbb C^3,b=\chi\in\mathbb C$.
+Keep both positive regularizers. Use the entire R-606 joint level
+\[
+ Q=V\langle |u|^2/2+|b|^2\rangle=11008/27,\qquad H/V=E_h ,
+\]
+where $E_h$ is the homogeneous minimum at this charge. Define
+\[
+ {\cal O}_M=\Pi_M(P,\sigma,W,J),\quad P=uu^\dagger,\quad
+ \sigma=|b|^2,\quad W=\bar b uu^T,\quad
+ J=\tfrac12\Im(u^\dagger\nabla u+\bar b\nabla b).
+\]
+Form products \emph{before} reading the box. The scalar
+$c(t)=\langle\Re\operatorname{tr} W(t)\rangle$ is always retained.
+
+\paragraph{Enlarged input.}
+Does the initial record
+$\mathcal R_M=(\mathcal O_M,\Pi_M(|b|^2b))$ determine the
+subsequent \emph{old} readings $\mathcal O_M$ on this joint level,
+even given $K,M,t,Q,H$? The extra cubic is phase covariant. Use
+a common phase convention. Its projection vanishes for both
+preparations below.
+
+\paragraph{Theorem.}
+For each integer $K\ge2$ one pair matches the entire initial
+$\mathcal R_M$ and even the raw low fields for all $0\le M<2K$.
+Nevertheless, for the original scalar above,
+\[
+ \boxed{c_{\rm imag}(t)-c_{\rm real}(t)>6\cdot10^{-20}
+ \qquad (5\cdot10^{-8}\le t\le10^{-7}).}
+\]
+Thus no such deterministic predictor exists. Any single prediction
+misses at least one reading by more than $3\cdot10^{-20}$.
+The same holds for the normalized window average. This is a
+mathematical separation, not a claim about instrument resolution.
+
+\newpage
+\section{Common level and equal initial record}
+
+Use the unnotched R-603 profile with the parameters of R-607:
+\[
+ .117<r<.12,\quad .17<p=43/216-2r^2<.18,\quad e=1/16 .
+\]
+Write $\phi=2K\theta_2$. Set
+\[
+ U_0=\sqrt p\,v\cos^2\theta_1/\sqrt{3/8},\qquad
+ u_0=U_0,\qquad b_0=D_0\cos\phi,\qquad
+ D_0\in\{\sqrt2\,r,\ i\sqrt2\,r\}
+\]
+with one real unit vector $v$. The cosine has second, fourth
+and eighth moments $1/2,3/8,35/128$ by the central binomial
+coefficients. In particular
+\[
+ \langle |b_0|^2\rangle=r^2,\quad
+ \langle |b_0|^4\rangle=3r^4/2,\quad
+ h_0=U_0^TU_0,\quad \langle h_0^2\rangle=35p^2/18 .
+\]
+
+\paragraph{Exact level repair.}
+Relative to the constant reservoir $r$ at this axial profile the
+charge is unchanged. There is no reservoir gradient cost. The
+real conversion now averages to zero, so the energy shift per
+volume is $r^4/8+epr<.0015$. R-603 section 2 brackets the old
+excess over $E_h$ below $-.003$ and above $.0022$ at the positive
+lowest mass eigenvector and $e_3$, respectively. Choose the first
+zero of the shifted excess on the normalized segment joining them.
+This fixes $v$ independently of cutoff and phase. Both levels
+are conserved, not imposed again during evolution.
+
+\paragraph{The initial fiber.}
+$P,\sigma$ agree pointwise and $J=0$ since each field is real
+up to a constant phase. The initial $b,W$ use only transverse
+frequencies $\pm 2K$, and $|b|^2b$ uses $\pm2K,\pm6K$, not
+zero. No folding is allowed. These identities match all resolved
+modes, not merely spatial means. The nonzero mean of $U_0$ fixes
+the global charge phase; a spatial isometry cannot transform a
+nonzero real wave into an imaginary one. At $M=2K$ the wave is
+already resolved and the argument no longer applies.
+
+\newpage
+\section{Conjugate channel of the exact flow}
+
+With $h=U^TU$ and axial projectors $P_j^1$, the fields
+$u=U(x_1,t)$ and $b=A(x_1,t)+D(x_1,t)\cos\phi$ obey
+\[
+\begin{aligned}
+ i U_t &= P_K^1(R_{\rm P1}(U)-2e A\bar U),\\
+ i A_t &= P_{2K}^1((1+|A|^2+|D|^2)A+D^2\bar A/2-e h),\\
+ i D_t &= P_{2K}^1((1+2|A|^2+3|D|^2/4)D+A^2\bar D).
+\end{aligned}
+\]
+This is the exact R-606 section 3 reduction: $2K>K$ removes
+the transverse interaction from the order equation. Squared
+and cubed cosines project to $1/2$ and $(3/4)\cos\phi$;
+the discarded harmonics are outside the original box.
+The subspace is invariant by finite uniqueness, not by
+approximating the nonlinearity. In particular
+$c=\Re\langle\bar A h\rangle$.
+
+Since $A_0=0$, the order derivative and $\dot h_0$ are common,
+as is $\dot A_0=ie h_0$ (degree at most $2K$). But
+\[
+ \ddot A_0=e\alpha h_0+ie\dot h_0,\qquad
+ \alpha=1+2r^2-D_0^2/2 .
+\]
+The minus sign comes from conjugating $\dot A_0$. Thus
+$\alpha_{\rm imag}-\alpha_{\rm real}=2r^2$.
+The cubic initially has no resolved component; its response to
+the common drive depends on $D_0^2$, not just $|D_0|^2$.
+The following estimates make this mechanism uniform in $K$.
+
+\paragraph{Inherited estimates.}
+For $0\le t\le1/500$, R-606 section 4 and the axial bootstrap
+of R-607 section 4 apply without the old triad: only the joint
+level, axiality, initial profile and charge bound on $b$ enter.
+Writing $X=U-U_0$, $d=\|X\|_2$, with physical spatial primes,
+\[
+ \|U\|_2,\|U'\|_2,\|U''\|_2<1/2,\quad
+ \|U\|_\infty\le1,\quad\|U'\|_\infty<3,\quad
+ d\le9t,\quad\|X'\|_2^2\le d .
+\]
+In particular $\|h\|_2\le1/2$, $\|h-h_0\|_2\le18t$.
+
+\newpage
+\section{Reservoir expansion without a cutoff loss}
+
+Use the axial Fourier coefficient sum norm $\|\cdot\|_{\cal A}$
+(Euclidean norm on vectors). Products contract by convolution
+and projection only removes terms. By Cauchy--Schwarz, using
+$(2\pi/16)^2>.15$ and $\sum_{n\ge1}n^{-4}<4/3$,
+\[
+ \|U\|_{\cal A}\le\tfrac12+\tfrac{1}{2(.15)}\sqrt{8/3}<6,
+ \qquad \|h\|_{\cal A}\le36 .
+\]
+Bootstrap $\|A\|_{\cal A},\|D\|_{\cal A}\le1$: the two right
+sides then have norms at most $3.5+36e<6$ and $4.75<5$.
+Since $|D_0|<.17$, integration precludes a first exit up to
+$1/500$. In particular
+\[
+ \|A\|_\infty\le6t\le.012,\quad
+ \|D-D_0\|_\infty\le5t,\quad\|D\|_\infty<.2 .
+\]
+
+Write $L_t a=(1+|A|^2+|D|^2)a+D^2\bar a/2$, real linear.
+Its $L^2$ norm is bounded by $3.5$ and
+\[
+ \|L_0\|\le1+3r^2<1.06,\qquad
+ \|L_t-L_0\|\le[.012(6)+1.5(.4)5]t<3.1t\quad(t>0).
+\]
+Integrating the $A$ equation gives
+\[
+ \|A\|_2\le[3.5(.012)+e/2]t\le.08t,\qquad
+ \|A-ie h_0t\|_2\le[3.5(.08)+18e]t^2/2\le.71t^2 .
+\]
+Keep the exact drive. Replace $L_s A(s)$ by $L_0(ie h_0s)$
+only inside the integral. This test fits the axial box and
+$-iL_0(ie h_0s)=e\alpha h_0s$. Hence
+\[
+ A(t)=ie\int_0^t h(s)\,ds+\tfrac e2\alpha h_0t^2+R(t),
+ \quad
+ \|R\|_2\le[1.06(.71)+3.1(.08)]t^3/3<.34t^3
+\]
+for positive time in this range. Nothing here assumes regularity
+of a separate infinite-cutoff reservoir.
+
+\newpage
+\section{A uniform weak derivative of the order field}
+
+The common drive still contains the evolving $h$. We only need
+its pairing with $h_0$. Take $G=P_K^1(h_0U_0)$ even for $K<6$.
+The Fourier sum of $U_0$ is below $.7$, so $G$ has sum below
+$.7^3$ and physical frequencies below $2.4$. Supremum bounds
+for derivatives $0,1,2,4$ are $1,1,2,12$. The first two spatial
+derivatives of $U_0$ are bounded by one. Realify $U$ as $z$;
+allow every constant unit phase rotation of the test, so taking
+the supremum controls a complex pairing without a factor of two.
+
+\paragraph{Class-II coefficients.}
+Use the matrix $B$ from R-585 section 2. For each of the three
+symmetric generators $T$ of norm at most one let
+$R=|z|$, $q=z^TTz/(R^2+\epsilon)$,
+$a=2Tz$, $s=2(T-qI)z$, with the original $\epsilon>0$.
+By R-606 section 5, $|q|\le1$, $R\|Dq\|\le4$.
+Differentiating the quotient identity twice gives
+$R^2\|D^2q\|\le2+2+4(4)=20$, hence
+$R\|D^2s\|\le2(8+20)=56$.
+For $R\le1$ the full symmetric outer products therefore give
+\[
+ \|B\|\le.54,\quad \|DB\|\le2.52,\quad
+ \|D^2B\|\le3(.005)[2(6)56+2(14)^2]<16 .
+\]
+Here $|a|+|s|\le6R$ and $\|Da\|+\|Ds\|\le14$.
+Continuity covers $R=0$; no density floor was added.
+
+\paragraph{Variation against the rotated test $g$.}
+For the drift of $\langle Bz'\cdot g'\rangle$ vary $B$ first,
+then integrate the frozen $B_0X'$ term by parts. This costs
+$[3(2.52)+2.52+2(.54)]d<12d$ if $d>0$.
+For $\langle z'^T DB[g]z'/2\rangle$ freeze $DB$ first
+(cost $16(9)d/2$). Integrate the linear term in $X'$ by parts
+onto $DB_0[g]z_0'$ (cost $[16+2(2.52)]d$).
+The quadratic term costs $2.52d/2$. Total for this second
+variation term: at most $95d$. All drifts vanish if $d=0$.
+
+\newpage
+\section{Closing the time remainder}
+
+Move dispersion onto $G$ (cost $(12+.93(2))d$).
+Mass and local powers cost $[1+3(.43)+5(1.62)]d<11d$
+for $d>0$ by differentiation on the unit ball.
+Exchange costs $2e\|A\|_2$ since $A_0=0$. Consequently
+\[
+ |\langle G^T(\dot U-\dot U_0)\rangle|
+ \le132d+\|A\|_2/8 .
+\]
+Using $h-h_0=2U_0^TX+X^TX$, integrate this bound:
+\[
+ |\langle h_0(h(t)-h_0-t\dot h_0)\rangle|
+ \le[132(9)+.08/8+81/2]t^2<1300t^2
+\]
+for $t>0$. The last term uses $\|h_0\|_\infty<.5$.
+No bound on a strong second time derivative was used.
+
+\paragraph{Readout.}
+In $c=\Re\langle\bar A h\rangle$ the drive contributes
+$e\int_0^t\Im\langle\overline{h(s)}h(t)\rangle ds$.
+Subtract the constant and linear parts of the product around
+$h_0$. Its imaginary part is
+\[
+ (t-s)\Im\langle h_0\dot h_0\rangle+\delta,\qquad
+ |\delta|\le1300(t^2+s^2)+18^2st .
+\]
+The remaining quadratic term may use $h_0$ instead of $h(t)$
+at cost $e(1.06)(.5)(18)t^3/2$, and $R$ costs $.34t^3/2$.
+Thus for each solution
+\[
+ c(t)=\tfrac e2 t^2
+ [\Im\langle h_0\dot h_0\rangle+\alpha\langle h_0^2\rangle]+E(t),
+ \quad |E(t)|\le120t^3 ,
+\]
+since $e[1300(4/3)+162]+e(1.06)(18)/4+.17<120$.
+Subtracting cancels the entire common order derivative:
+\[
+ c_{\rm imag}-c_{\rm real}
+ \ge t^2\left[\tfrac{35}{18}er^2p^2-240t\right].
+\]
+The leading coefficient exceeds $.000048$, so throughout the
+claimed window the bracket exceeds $.000024$. Multiplication
+by $(5\cdot10^{-8})^2$ proves the strict gap.
+
+\newpage
+\section{Devil's-advocate review and boundary}
+
+\paragraph{Did the cubic already give away the phase?}
+Not here: the new resolved input is zero for both states, unlike
+R-607. The hidden $D_0^2/2$ is the transverse mean of $b_0^2$.
+Its effect is tested through the original conversion, without
+postulating a detector or modifying the equations. Dropping
+$D^2\bar A/2$ erases the computed gap and is not permitted.
+
+\paragraph{Is this just an ambiguity of representation?}
+The fixed order mean removes global phase freedom. The
+time-dependent separation uses the invariant scalar itself.
+It is a difference, not a claim of opposite signs.
+The R-606 examples with different carrier labels still match
+this enlarged initial record and remain blind for the old outputs.
+One separating pair disproves deterministic closure; not every
+hidden distinction is transmitted.
+
+\paragraph{What has not been tested?}
+The construction moves with $K$. It says nothing about
+fixed-data continuum convergence, practical detectability,
+a law with memory or a statistical predictor. The phase-sensitive moment
+$\langle b_0^2\rangle$ here distinguishes the pair but has not
+been proved sufficient. Any proposed replacement must justify
+its phase convention and test the full fiber again.
+Internal independent and hostile review checked projections,
+variation and time constants. External review is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-608 (C6-SPACETIME-SIGNATURE); T-055-STATE-007.
+Precise statement: section 1; proof in sections 2--6.
+Scope: finite rectangular K >= 2, all 0 <= M < 2K.
+Dependencies: P1, EXCH-001, R-578, R-585, R-593, R-602--607.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/cubic_memory.py
+Expected output: CUBIC-MEMORY: PASS.
+Falsification gate: initial leakage, changed level, missing
+  conjugation, incorrect variation or nonuniform remainder.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no universal visibility, physical
+  Pre-A, spacetime, QFT, continuum or gravity conclusion.
+Next required action: justify a predictive state independently
+  before asserting a closed dynamics; no automatic successor.
+\end{verbatim}
+Lean checks scalar identities and implications conditional on the
+analytic estimates, not the full Hamiltonian evolution.

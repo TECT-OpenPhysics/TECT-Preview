@@ -768,3 +768,13 @@ of candidate records and legacy readers for triads and resolved
 prediction did not supply this step. We prove the projection lattice,
 signed cubic mean, finite time bounds and factorization criterion
 directly. No external closure theorem or priority claim.
+
+### 2026-12-15 -- T-055-STATE-007 / R-608: conjugate response
+
+The R-606 rectangular projection and R-607 axial bootstrap are
+reused in their finite domains only. The Fourier sum inequality,
+integration by parts and testing a fixed projection are elementary.
+The new model-specific step is cancellation of the common order
+derivative while retaining the phase square in the measured
+conversion. No outside closure theorem, empirical detector or
+novelty claim is used.

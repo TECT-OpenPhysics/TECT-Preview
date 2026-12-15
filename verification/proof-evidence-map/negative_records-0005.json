@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-07-19-a5-bundle-note-pdf-completeness",
+      "branch": "A5 scoped T5 capstone initial bundle build",
+      "claim_ref_basis": {
+        "A5-SECTOR-A-SYNTHESIS": "structured_unique_family:A5"
+      },
+      "claim_refs": [
+        "A5-SECTOR-A-SYNTHESIS"
+      ],
+      "detail": {
+        "consequence": "The A5 bundle was rebuilt once with the original-path A4 v2.1 PDF included. It passes standalone 16/16 + 16/16 = 32/32, all 155 final file hashes, content digest `5cf4397c38fb316ec108447404531e649e628d6fcc62d67e613d060b70b24ea5`, and `NOTE-PDF: PASS (190 current notes, all have fresh PDFs)`. No claim tier, proof statement, or approved A5 entry source changed.",
+        "evidence": "`verification/scripts/verify_note_pdfs.py` reported exactly one missing pair inside the initial A5 bundle. The bundle was still uncommitted and was not retained as tier history.",
+        "failure_mode": "The first A5 capstone bundle copied the confirmed A4 v2.1 source at its original claim path because the A5 audit reads that source hash, but copied the A4 PDF only inside the nested A4 support-bundle tree. The A5 entry scripts and all 154 initial file hashes passed, yet the repository-wide note-PDF check correctly reported that the original-path A4 source inside the A5 bundle had no adjacent PDF."
+      },
+      "detail_title": "paired A4 PDF omitted from initial A5 bundle",
+      "family_refs": [
+        "A5"
+      ],
+      "kind": "audit",
+      "summary": "original-path A4 v2.1 source was copied without its paired PDF",
+      "tag": "AUDIT-2026-07-19-A5-BUNDLE-NOTE-PDF-COMPLETENESS"
+    },
+    {
       "anchor": "audit-2026-07-19-a4-verifier-tier-drift",
       "branch": "A4 constructive one-command verifier",
       "claim_ref_basis": {

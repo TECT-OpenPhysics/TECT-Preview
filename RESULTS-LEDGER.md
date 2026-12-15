@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-608](#r-608) | T-055-STATE-007 | Adding the projected reservoir cubic does not close exact low-band prediction. |
 | [R-607](#r-607) | T-055-STATE-006 | Equal initial low bands can give opposite future mean conversions in EXCH. |
 | [R-606](#r-606) | T-055-STATE-005 | All-time ambiguity below 2K and a robust matched readout on a separated family. |
 | [R-605](#r-605) | T-055-STATE-004 | Native order and real conversion histories expose the fixed R-604 reservoir sign uniformly in cutoff. |
@@ -21078,3 +21079,15 @@ See [proof](claims/C6-SPACETIME-SIGNATURE/notes/triad-memory-261215-v1.0.tex.txt
 [obstruction](negative-results/registry.md#ng-2026-12-15-state006-low-closure).
 This refutes exact deterministic prediction on the current band
 over the joint level, not laws with additional information.
+
+### R-608 -- The projected cubic misses a conjugate response
+
+For every K >= 2 the real and imaginary standing waves match the
+entire R-607 input and projected reservoir cubic below radius 2K.
+The imaginary case exceeds the real in mean Re tr W by more than
+6e-20 on [5e-8,1e-7]. The axial drive is common to first order;
+its conjugate response depends on the unresolved phase square.
+See [proof](claims/C6-SPACETIME-SIGNATURE/notes/cubic-memory-261215-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-007-result-v1.json) and
+[obstruction](negative-results/registry.md#ng-2026-12-15-state007-cubic-closure).
+Uniform finite separation for moving data, not a detector claim
+or an exclusion of prediction with memory.

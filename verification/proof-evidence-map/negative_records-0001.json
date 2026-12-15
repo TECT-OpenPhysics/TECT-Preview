@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-15-state007-cubic-closure",
+      "branch": "T-055-STATE-007",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-007, C6-SPACETIME-SIGNATURE. Predict the old low observations from their initial values and the projected reservoir cubic on the R-607 joint level.",
+        "consequence": "No single exact prediction on the whole level. Neither general visibility nor failure of all extended states, restricted laws or memory-based prediction follows.",
+        "evidence": "[R-608](../claims/C6-SPACETIME-SIGNATURE/notes/cubic-memory-261215-v1.0.tex.txt) sections 2-6, [contract](../strategy/physical-candidates/T-055-STATE-007-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-cubic-memory.json).",
+        "failure_mode": "The two phase choices have the same initial low data and zero projected cubic. The response to the common drive depends on D squared. The quadratic split of mean real conversion survives the uniform cubic error in the stated window."
+      },
+      "detail_title": "The augmented initial record is insufficient",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Matching the projected cubic does not close low prediction.",
+      "tag": "NG-2026-12-15-STATE007-CUBIC-CLOSURE"
+    },
+    {
       "anchor": "ng-2026-12-15-state006-low-closure",
       "branch": "T-055-STATE-006",
       "claim_ref_basis": {
@@ -2007,26 +2028,6 @@
       "kind": "no_go",
       "summary": "rank-one shifts `D_n=|e_n><e_0|` satisfy both symmetric sandwich estimates tending to zero while `D_n e_0=e_n` is not strongly Cauchy. Two one-sided graph estimates, or an equivalent uniform energy-tail compactness theorem, are required",
       "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-SYMMETRIC-SANDWICH-ONLY-THERMODYNAMIC-CAUCHY"
-    },
-    {
-      "anchor": "ng-2026-08-10-pre-a-st8-q3lock-subcritical-energy-damped-onsite-lipschitz-stability",
-      "branch": "repair the onsite `q/p` Lipschitz class with a fixed one-sided graph power `K^(-s)`, `s<1/2`",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260810-advance-r-167-to-v1-3-and-reject-the-fixed-crit"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "Subcritical energy damping does not stabilize the onsite Lipschitz class. At `s=1/2` the scalar exponent is neutral, but the successor `NG-2026-08-10-PRE-A-ST8-Q3LOCK-CRITICAL-ONE-SIDED-ENERGY-DAMPED-LEIBNIZ-ONSITE-STABILITY` rejects every fixed Weyl-containing one-sided-dominating C-star-Leibniz realization. Non-Leibniz analytic/Frechet, symmetric or state-weighted routes remain open.",
-        "evidence": "On compact bumps translated to amplitude `R`, the quartic energy scales as `K~gamma R^4`, while the leading multiplier in the exact onsite derivative scales as `R^2`. Hence `q^2K^(-s)~R^(2-4s)` is unbounded for every `s<1/2`; the adjoint fixture gives the opposite orientation.",
-        "failure_mode": "Repair the preceding onsite seminorm by placing a fixed one-sided graph factor `K^(-s)` with `s<1/2` next to the commutator."
-      },
-      "detail_title": "every fixed s below one half misses the onsite quadratic derivative",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "translated bumps give `q^2K^(-s)~R^(2-4s)`, so both one-sided repairs remain unbounded below the critical exponent. The endpoint `s=1/2` survives this scalar power count, but the successor critical boundary-layer result rejects every fixed Weyl-containing one-sided-dominating C-star-Leibniz realization; non-Leibniz and state-weighted routes remain open",
-      "tag": "NG-2026-08-10-PRE-A-ST8-Q3LOCK-SUBCRITICAL-ENERGY-DAMPED-ONSITE-LIPSCHITZ-STABILITY"
     }
   ],
   "kind": "negative_records",

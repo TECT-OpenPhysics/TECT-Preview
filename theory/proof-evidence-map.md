@@ -58,13 +58,13 @@ flowchart LR
 |---|---:|---|
 | Status cards | 49 | 48 active; 1 refuted |
 | Reference-only interface pointers | 1 | External locators only; no claim, gate, obligation, or theorem authority |
-| Reusable result records | 432 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
-| Negative/audit records | 418 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
-| Proof explorations | 1887 | Route decisions: advanced 1373, failed 270, inconclusive 177, parked 67; non-tier-bearing |
-| Accepted chronological events | 1168 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
-| Tasks | 125 | 19 live; 106 completed |
+| Reusable result records | 433 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
+| Negative/audit records | 419 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
+| Proof explorations | 1888 | Route decisions: advanced 1374, failed 270, inconclusive 177, parked 67; non-tier-bearing |
+| Accepted chronological events | 1169 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
+| Tasks | 126 | 19 live; 107 completed |
 | Current route gates | 18 | 15 claim-card gates plus live-task child targets, deduplicated |
-| Proof evidence inventory | 461 lineage notes / 442 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3227 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
+| Proof evidence inventory | 462 lineage notes / 443 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3228 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
 
 ## Coverage diagnostics
 
@@ -76,7 +76,7 @@ These are visible migration or metadata debts, not silently dropped records.
 | Historical/superseded notes without sibling PDF | 19 | Paths remain in machine inventory; current-note PDF enforcement is unchanged |
 | Grandfathered notes with incomplete standard footer | 118 | Kept visible; notes first issued on/after 2026-07-24 fail the map gate if any mandatory footer label is absent |
 | Claim cards listing a gate whose registered status begins `CLOSED` | 0 | Exposed as reconciliation debt; the map does not silently flip claim cards |
-| Claim-unbound reusable results / negative records | 172 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
+| Claim-unbound reusable results / negative records | 173 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
 | Completed-task references to retired gate identifiers | 5 | Preserved as `historical_gate_reference` nodes anchored to `todo/todo.json`, never mislinked to the current gate registry |
 | Changelog tokens that are not current claim-card IDs | 480 | Preserved in event metadata but never promoted to claim edges; many are historical proof-unit IDs from the legacy extractor |
 | Changelog negative tags absent from the indexed registry | 4 | Preserved as historical event text, rendered without a false registry anchor, and excluded from negative graph edges |
@@ -28771,6 +28771,21 @@ This table is a review aid, not a substitute for the live TODO order.
 - **Formal authorities:** [R-607](../RESULTS-LEDGER.md#r-607), [NG-2026-12-15-STATE006-LOW-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state006-low-closure), `event:20261215-r-607-t-055-state-006-unresolved-triad-and-nati`
 - **Located evidence:** [`strategy/physical-candidates/T-055-STATE-006-result-v1.json`](../strategy/physical-candidates/T-055-STATE-006-result-v1.json) (statement); [`strategy/physical-candidates/T-055-STATE-006-contract-v1.json`](../strategy/physical-candidates/T-055-STATE-006-contract-v1.json) (tests); [`claims/C6-SPACETIME-SIGNATURE/notes/triad-memory-261215-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/triad-memory-261215-v1.0.tex.txt) (Exact-transfer-channel); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-triad-memory.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-triad-memory.json) (checks); [`verification/lean/Tect/TriadMemory.lean`](../verification/lean/Tect/TriadMemory.lean) (deterministic_gap); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-008)
 
+<a id="exp-001888"></a>
+#### EXP-001888 — T-055-STATE-007: a hidden phase square survives the cubic augmentation
+
+- **Review metadata:** reviewed 2026-12-15; recorded 2026-12-15T09:49:39Z; `contemporaneous`; verdict **advanced**.
+- **Structured scope:** claim [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md); gate [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked); task `T-126`.
+- **Question:** On the R-607 joint level, does equality of the initial native low record enlarged by the projected reservoir cubic imply equality of all later native low readings?
+- **Finite checks:** (1) R-606 projected cosine system. Real and imaginary carriers have equal energy repair and zero resolved cubic, but D0 squared rotates the conjugate response. Axial Fourier control and a weak order test cancel common terms with a uniform cubic error. (2) Analytic, inherited, 25 exact checks including independent signed Fourier convolution and inherited R-607 replay. Six partial Lean lemmas. Internal independent and hostile checks of projections, phase sign, Class-II bounds and arithmetic. Seven pages rendered. No external peer review. (3) IDEA-008: test conversion with the extra cubic held fixed. IDEA-012: distinguish equal spatial records and prediction using a phase-rotated carrier, not the R-607 triad. IDEA-009 deferred until a physical defect map exists. Revisit on a specified state or memory criterion only.
+- **Finding:** For each K>=2 one pair matches all initial low records including the projected cubic and the raw low fields for every M<2K. The imaginary-carrier solution exceeds the real-carrier solution in mean Re tr W by more than 6e-20 throughout [5e-8,1e-7]. No deterministic exact prediction on the whole joint level from these data.
+- **Decision reason:** Matching the cubic at time zero does not match its response to the exchange source. The common order drift cancels and the uniform remainder controls the full interval.
+- **Boundary:** The physical reading need not resolve this tiny gap. No opposite sign assertion. Input equality fails at M=2K. Preparations move with cutoff. R-606 blind pairs persist. The extra phase square is not proved sufficient. No model adjustment, physical detector, universal visibility, fixed-data continuum failure, production owner, physical Pre-A, spacetime, QFT or gravity conclusion. No ruling on memory, probability laws or a further enlargement.
+- **Next / revisit condition:** No automatic successor. On separate approval, test whether the original phase-sensitive reservoir square and ordinary moments give an invariant predictive state or require a nonlocal memory variable; require a specific closure criterion first.
+- **Related explorations:** continues [EXP-001887](#exp-001887)
+- **Formal authorities:** [R-608](../RESULTS-LEDGER.md#r-608), [NG-2026-12-15-STATE007-CUBIC-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state007-cubic-closure), `event:20261215-r-608-t-055-state-007-cubic-prediction-2026-12`
+- **Located evidence:** [`strategy/physical-candidates/T-055-STATE-007-result-v1.json`](../strategy/physical-candidates/T-055-STATE-007-result-v1.json) (statement); [`strategy/physical-candidates/T-055-STATE-007-contract-v1.json`](../strategy/physical-candidates/T-055-STATE-007-contract-v1.json) (tests); [`claims/C6-SPACETIME-SIGNATURE/notes/cubic-memory-261215-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/cubic-memory-261215-v1.0.tex.txt) (Closing-the-time-remainder); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-cubic-memory.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-cubic-memory.json) (checks); [`verification/lean/Tect/CubicMemory.lean`](../verification/lean/Tect/CubicMemory.lean) (deterministic_gap); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-008)
+
 
 ## Claim evidence matrix
 
@@ -28825,7 +28840,7 @@ canonical registries; a dash means no unambiguous registry link, not proof absen
 | [C3-EP](../claims/C3-EP/claim.md)<br/>Equivalence principle via Fermi-frame ODE lemma | T6 / ACTIVE | ANALYTIC | [LINEAGE](../claims/C3-EP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824) | - | - | - |
 | [C4-GRAVITY-1LOOP](../claims/C4-GRAVITY-1LOOP/claim.md)<br/>Gravity sector closure at 1-loop | T5 / ACTIVE | ANALYTIC, EXECUTED | [LINEAGE](../claims/C4-GRAVITY-1LOOP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824), [EXP-000859](#exp-000859), +1 | [SCHEME-2LOOP](../claims/GATES.md#scheme-2loop) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
 | [C5-NEWTON-G](../claims/C5-NEWTON-G/claim.md)<br/>Newton-constant relation (T6/T7-SPLIT management) | T6 / ACTIVE | ANALYTIC, MATCHED | [LINEAGE](../claims/C5-NEWTON-G/LINEAGE.md) (0 notes; 0 runs) | - | [R-2026-legacy-newtonG-label](../negative-results/registry.md#r-2026-legacy-newtong-label) | [EXP-000859](#exp-000859), [EXP-000863](#exp-000863) | [GAP-3](../claims/GATES.md#gap-3), [PRED-G-FREEZE](../claims/GATES.md#pred-g-freeze) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
-| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (65 notes; 2465 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-15-STATE006-LOW-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state006-low-closure), [NG-2026-12-15-STATE005-BAND-LIMIT](../negative-results/registry.md#ng-2026-12-15-state005-band-limit), +160 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +934 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-607 / T-055-STATE-006: unresolved triad and native prediction] - 2026-12-15 | - |
+| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (66 notes; 2466 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-15-STATE007-CUBIC-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state007-cubic-closure), [NG-2026-12-15-STATE006-LOW-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state006-low-closure), +161 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +935 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-608 / T-055-STATE-007: cubic prediction] - 2026-12-15 | - |
 
 ### Sector D
 
@@ -28864,6 +28879,7 @@ entries are no-go lemmas, partial reductions, or conditional consolidations.
 
 | Result | Host claim(s) / same-event route history | Core verified content | Honest boundary |
 |---|---|---|---|
+| [R-608](../RESULTS-LEDGER.md#r-608) T-055-STATE-007 | -; same event: [NG-2026-12-15-STATE007-CUBIC-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state007-cubic-closure) | Adding the projected reservoir cubic does not close exact low-band prediction. | See the detailed result record. |
 | [R-607](../RESULTS-LEDGER.md#r-607) T-055-STATE-006 | -; same event: [NG-2026-12-15-STATE006-LOW-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state006-low-closure) | Equal initial low bands can give opposite future mean conversions in EXCH. | See the detailed result record. |
 | [R-606](../RESULTS-LEDGER.md#r-606) T-055-STATE-005 | -; same event: [NG-2026-12-15-STATE005-BAND-LIMIT](../negative-results/registry.md#ng-2026-12-15-state005-band-limit) | All-time ambiguity below 2K and a robust matched readout on a separated family. | See the detailed result record. |
 | [R-605](../RESULTS-LEDGER.md#r-605) T-055-STATE-004 | - | Native order and real conversion histories expose the fixed R-604 reservoir sign uniformly in cutoff. | See the detailed result record. |
@@ -29301,6 +29317,7 @@ entries are no-go lemmas, partial reductions, or conditional consolidations.
 
 | Tag | Kind | Route / claim | Why it failed | Consequence |
 |---|---|---|---|---|
+| [NG-2026-12-15-STATE007-CUBIC-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state007-cubic-closure) | no_go | T-055-STATE-007 | The two phase choices have the same initial low data and zero projected cubic. The response to the common drive depends on D squared. The quadratic split of mean real conversion survives the uniform cubic error in the stated window. | No single exact prediction on the whole level. Neither general visibility nor failure of all extended states, restricted laws or memory-based prediction follows. |
 | [NG-2026-12-15-STATE006-LOW-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state006-low-closure) | no_go | T-055-STATE-006 | Opposite imaginary reservoir triads have matching initial bands but the cubic term creates opposite mean responses. A uniform quadratic remainder separates the actual readings on [1/10000,1/8000], even with absolute error 1e-8. | No exact single-valued deterministic closure on that record alone. This does not imply universal transfer, or exclude prediction with memory, extra inputs or a restricted class of preparations. |
 | [NG-2026-12-15-STATE005-BAND-LIMIT](../negative-results/registry.md#ng-2026-12-15-state005-band-limit) | no_go | T-055-STATE-005 | Projected exchange removes a transverse carrier with second index 2K from the order equation. The two reservoir sidebands have common axial dynamics for 2K+1 different labels. All lower bands agree at every time, yet squared distance is .02. | No uniform whole-level recovery with a fixed band. Fixed finite spatial L2 probes lose stability, not necessarily exact injectivity. The 2K classifier only resolves these labels. This is not a counterexample to R-605 or a physical no-go. |
 | [NG-2026-12-14-STATE003-FINITE-SAMPLES](../negative-results/registry.md#ng-2026-12-14-state003-finite-samples) | no_go | T-055-STATE-003 | A notched reservoir and opposite transverse harmonics outside the sampled list have equal samples and identical order fields. Odd moments vanish. Local differences approach zero, yet the orbit distance stays positive after exact energy repair. | Fixed scalar supplements fail even with all order interference channels. This does not exclude spatially resolved reservoir interference, growing lists or time histories. |
@@ -29735,6 +29752,7 @@ The newest 20 entries are shown here. All accepted events, including their notes
 
 | Date | Accepted change | Claims | Negative-result links |
 |---|---|---|---|
+| 2026-12-15 | [R-608 / T-055-STATE-007: cubic prediction] - 2026-12-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-15-STATE007-CUBIC-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state007-cubic-closure) |
 | 2026-12-15 | [R-607 / T-055-STATE-006: unresolved triad and native prediction] - 2026-12-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-15-STATE006-LOW-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state006-low-closure) |
 | 2026-12-15 | [R-606 / T-055-STATE-005: native history bandwidth and carrier ambiguity] - 2026-12-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-15-STATE005-BAND-LIMIT](../negative-results/registry.md#ng-2026-12-15-state005-band-limit) |
 | 2026-12-15 | [R-605 / T-055-STATE-004: native visibility of a hidden reservoir sign] - 2026-12-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
@@ -29754,7 +29772,6 @@ The newest 20 entries are shown here. All accepted events, including their notes
 | 2026-12-13 | [R-592 / T-055-GEO-001: classify all fixed-charge EXCH minimizers] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-13-GEO001-INVARIANT-ORDER](../negative-results/registry.md#ng-2026-12-13-geo001-invariant-order) |
 | 2026-12-13 | [R-591 EXCH-021: control a growing joint range of shifted slabs] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-13 | [R-590 EXCH-020: isolate one mixed order mode on actual paths] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
-| 2026-12-13 | [R-589 EXCH-019: reduce the full Class-II difference to a signed band] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 
 ## Coverage and maintenance contract
 

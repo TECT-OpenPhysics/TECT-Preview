@@ -5,7 +5,7 @@ Compact generated reader surface. The append-only authority is
 record 568 / commit `4db22f4e` and no longer grows.
 Post-cutover full bodies live exactly once in bounded pages under `pages/`.
 
-**1168 accepted events** · latest 25 shown below · machine locator: `index.json`
+**1169 accepted events** · latest 25 shown below · machine locator: `index.json`
 
 Search the complete authority without loading every page:
 
@@ -17,6 +17,7 @@ python verification/scripts/changelog.py search --text <phrase>
 
 | Date | Event | Claims | Full entry |
 |---|---|---|---|
+| 2026-12-15 | `20261215-r-608-t-055-state-007-cubic-prediction-2026-12` — [R-608 / T-055-STATE-007: cubic prediction] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261215-r-608-t-055-state-007-cubic-prediction-2026-12) |
 | 2026-12-15 | `20261215-r-607-t-055-state-006-unresolved-triad-and-nati` — [R-607 / T-055-STATE-006: unresolved triad and native prediction] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261215-r-607-t-055-state-006-unresolved-triad-and-nati) |
 | 2026-12-15 | `20261215-r-606-t-055-state-005-native-history-bandwidth` — [R-606 / T-055-STATE-005: native history bandwidth and carrier ambiguity] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261215-r-606-t-055-state-005-native-history-bandwidth) |
 | 2026-12-15 | `20261215-r-605-t-055-state-004-native-visibility-of-a-hi` — [R-605 / T-055-STATE-004: native visibility of a hidden reservoir sign] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261215-r-605-t-055-state-004-native-visibility-of-a-hi) |
@@ -41,7 +42,6 @@ python verification/scripts/changelog.py search --text <phrase>
 | 2026-12-13 | `20261213-exch-018-joint-variation-on-comparable-radii-lo` — [EXCH-018: joint variation on comparable radii; low ratio unresolved] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-exch-018-joint-variation-on-comparable-radii-lo) |
 | 2026-12-13 | `20261213-r-587-exch-017-actual-duhamel-variation-and-sep` — [R-587 EXCH-017: actual Duhamel variation and separated obstruction] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-587-exch-017-actual-duhamel-variation-and-sep) |
 | 2026-12-13 | `20261213-r-586-exch-016-mixed-class-ii-endpoint-by-integ` — [R-586 EXCH-016: mixed Class-II endpoint by integer rank descent] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-586-exch-016-mixed-class-ii-endpoint-by-integ) |
-| 2026-12-13 | `20261213-exch-016-crossed-output-curves-and-short-radial` — [EXCH-016: crossed output curves and short radial blocks] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-exch-016-crossed-output-curves-and-short-radial) |
 
 ## Post-cutover pages
 
@@ -49,6 +49,7 @@ Each full event body after the cutover occurs in exactly one page.
 
 | Ordinals | Events | Page |
 |---|---:|---|
+| 1169–1169 | 1 | [001169-001218.md](pages/001169-001218.md) |
 | 1119–1168 | 50 | [001119-001168.md](pages/001119-001168.md) |
 | 1069–1118 | 50 | [001069-001118.md](pages/001069-001118.md) |
 | 1019–1068 | 50 | [001019-001068.md](pages/001019-001068.md) |
