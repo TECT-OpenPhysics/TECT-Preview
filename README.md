@@ -27,6 +27,12 @@ Related programmes: [Yang–Mills](https://github.com/TECT-OpenPhysics/Yang-Mill
 
 Keep the source theorem in its owning project. When reusing a result, cite the exact revision and state the conditions under which it applies. A cross-project link is not a proof of transfer.
 
+## AI assistance and research responsibility
+
+We use AI to organize research materials, draft and check calculations and proofs, and help manage GitHub discussions and reviews. AI output or agreement between models does not substitute for independent human review. The research maintainer is responsible for public claims and decisions about corrections. Each result states what was checked and what remains open.
+
+Review records distinguish **AI-assisted review**, **direct verification of a specific result**, and **independent human review**. These labels describe how the work was checked; they do not upgrade a claim.
+
 ## Positioning (binding, honest-scope)
 
 TECT is operated as a **Unified Classical Field Theory (UCFT) / partial-TOE research
