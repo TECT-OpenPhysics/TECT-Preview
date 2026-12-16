@@ -9,7 +9,7 @@ Maintainer: Jusang Lee (jtkor@outlook.com) · Bootstrapped: 2026-06-05
 ## Start here
 
 [TECT-Preview](https://github.com/TECT-OpenPhysics/TECT-Preview) is the
-active research repository. [TECT](https://github.com/TECT-OpenPhysics/TECT)
+active research repository. [TECT-Legacy](https://github.com/TECT-OpenPhysics/TECT-Legacy)
 is the legacy publication, not the current proof ledger.
 
 - [Current status and open gates](management/INDEX.md) · [Claim tiers](CLAIMS.md) ·
@@ -19,10 +19,13 @@ is the legacy publication, not the current proof ledger.
   P1 material; publication does not strengthen a claim.
 - [Review and reproduction](#quickstart-for-reviewers) · [License and citation](#license-and-citation)
 
-[TECT Evidence](https://github.com/TECT-OpenPhysics/TECT-Evidence) maps
-selected evidence. [Yang-Mills](https://github.com/TECT-OpenPhysics/Yang-Mills)
-and [TECT-YM](https://github.com/TECT-OpenPhysics/TECT-YM) are separate
-research programmes. Links do not transfer conclusions between projects.
+## Research scope and boundaries
+
+**TECT owns the microscopic theory.** Its authoritative claim records contain derivations from TECT variables and dynamics, their hypotheses, and failed routes. A clock readout in time already assumed by a model does not establish the emergence of time.
+
+Related programmes: [Yang–Mills](https://github.com/TECT-OpenPhysics/Yang-Mills) (independent continuum Yang–Mills); [TECT Evidence](https://github.com/TECT-OpenPhysics/TECT-Evidence) (reproduction and observational discrimination); [TECT-YM](https://github.com/TECT-OpenPhysics/TECT-YM) (fixed-spacing Wilson results and the TECT–Wilson bridge).
+
+Keep the source theorem in its owning project. When reusing a result, cite the exact revision and state the conditions under which it applies. A cross-project link is not a proof of transfer.
 
 ## Positioning (binding, honest-scope)
 
