@@ -878,3 +878,24 @@ bound and the Gaussian small-interval estimate, including constants.
 Residual proof: preserve shell and linear encoding through Fourier
 repair, and retain a fixed signal after high moments match. Neither
 a detector nor a priority claim follows from this internal review.
+
+### 2026-12-20 -- T-055-STATE-012 / T-131: reservoir readout eligibility
+
+Target: a saturating bounded response to the actual EXCH reservoir
+amplitude, not just a bounded detector output. R-612 did not test
+nonpolynomial channels. R-611's one-point obstruction (M >= 1)
+is relevant only in that precise spatial order.
+
+APPLIES-CONDITIONALLY: [Mortlock et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12804730/),
+Detection of single molecules and Reconstruction of the molecular
+density, Figs. 1-2. Pair loss motivates binary parity imaging in
+the native trapped gas. The Poisson assumption is not an EXCH
+state law. Lattice sampling, number units, occupation range,
+efficiency and error transfer to EXCH are NOT ESTABLISHED.
+DOES-NOT-APPLY: [Wang et al., Eq. (2)](https://arxiv.org/pdf/1003.2583#page=3):
+varying probe fluence is not varying the molecule number per pixel.
+
+See the [eligibility review](../../strategy/physical-candidates/T-055-STATE-012-assessment-v1.json)
+for the joint-moment control, assumptions, exact scope and
+remaining calibration. Neither detector nor prediction is admitted.
+No external theorem, raw calibration or tier change.

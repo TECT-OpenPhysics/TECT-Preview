@@ -1,0 +1,30 @@
+{
+  "id": "T-055-STATE-012-CONTRACT-v1",
+  "date": "2026-12-20",
+  "task_id": "T-131",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "base": "9cb4a9bcdd0fdc47c1d42dd43dc816c49e7b520c",
+  "source_sha256": {
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "strategy/physical-candidates/TECT-EXCH-003-result-v1.json": "ecd712ab2d9ffa93a7144756ba31e0d3fd32061ab8f9873dba180ffdf5a6f106",
+    "strategy/physical-candidates/TECT-EXCH-005-assessment-v1.json": "e76c2dfe55248d6f99f90fe284aa2cd4f8e2a3af722d118205fd3594c121376f",
+    "strategy/physical-candidates/T-055-STATE-011-result-v1.json": "3856837e0dc8107be4d838b1946cd33f2b96e853bb92f75fc1d0b2d2738efcd6",
+    "claims/C6-SPACETIME-SIGNATURE/notes/moment-order-261220-v1.0.tex.txt": "a75dc4a8b7d15a8e40abaf71fc8e71f1ad688b63690b576a1cfc9d0c7a1f413d",
+    "claims/C6-SPACETIME-SIGNATURE/notes/bounded-band-261215-v1.0.tex.txt": "02cef6553548014b018497c522ef2fd2eddf23effd4751be8622114073b596bb"
+  },
+  "scope": "R-612 unchanged deterministic finite P1/EXCH-001, three-dimensional side-16 torus, positive floors, K/2K boxes, Q=11008/27, H/4096=E_h, dimensionless Hamiltonian time. No quantum state, resolution rule, count process or detector added.",
+  "question": "Is a bounded nonpolynomial response at high reservoir amplitude justified by the unchanged interaction and an actual readout?",
+  "target": "A nonconstant bounded nonpolynomial mean response approaching a finite plateau for large local |chi| at fixed instrument. Specify which variable saturates, the order of spatial integration and the count law. A bounded output alphabet is not enough.",
+  "admission": [
+    "Identify a native signal and a physically implemented detection mechanism.",
+    "Derive or independently calibrate the EXCH preparation to site distribution bridge, including units and spatial sampling; do not infer count statistics from a mean.",
+    "Control transmission, losses, projection, density range and error for the claimed resolution and cutoff family. Separate quench and detection from EXCH time."
+  ],
+  "sources": [
+    "Mortlock et al., doi:10.1038/s41467-025-67212-7, Detection of single molecules; Reconstruction of the molecular density; Figs. 1-2.",
+    "Wang et al., doi:10.1103/PhysRevA.81.061404, arXiv:1003.2583 p.3 Eq. (2) as a wrong-variable control."
+  ],
+  "stop": "One source-to-instrument review. No prediction, new sensor law or physical promotion on an unfilled bridge.",
+  "non_claims": "Admission screen only. No grant of Poisson closure, detector equivalence, prediction or universal impossibility. No T-054, C6 tier, continuum or physical promotion."
+}

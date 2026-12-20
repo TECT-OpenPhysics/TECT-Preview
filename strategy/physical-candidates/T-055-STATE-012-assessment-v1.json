@@ -1,0 +1,78 @@
+{
+  "id": "T-055-STATE-012-ASSESSMENT-v1",
+  "task_id": "T-131",
+  "date": "2026-12-20",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "parent": "T-055",
+  "exploration_id": "EXP-001893",
+  "classification": "auxiliary_support",
+  "overall_verdict": "HOLD_FOR_EVIDENCE",
+  "claim_bearing": false,
+  "new_result_id": null,
+  "new_negative_id": null,
+  "active_gate_change": false,
+  "physical_promotion": false,
+  "model_adopted": false,
+  "contract": "strategy/physical-candidates/T-055-STATE-012-contract-v1.json",
+  "question": "Is a bounded nonpolynomial response at high reservoir amplitude justified by the unchanged interaction and an actual readout?",
+  "scope": "R-612 unchanged deterministic finite P1/EXCH-001, three-dimensional side-16 torus, positive floors, K/2K boxes, Q=11008/27, H/4096=E_h, dimensionless Hamiltonian time. No quantum state, resolution rule, count process or detector added.",
+  "disposition": "Actual molecular binary detection exists. A saturating mean is physically motivated conditionally on the site statistics and pair-loss channel, not a source-derived law of the EXCH reservoir. No physical import or new prediction test.",
+  "native": {
+    "locator": "EXCH-001 contract scope and model; EXCH-003 result observables; R-611 sections 1 and 2; R-612 sections 1 and 2.",
+    "status": "SATISFIED for the mathematical density only",
+    "derivation": "sigma=|chi|^2, S=sum_a Psi_a^2. The real gradient gives i chi_dot=Pi_2K[(1+sigma)chi-epsilon S]. The integrated exchange is signed and depends on Im integral(conj(chi) S); the bare cubic is a self rotation, not a detection law. Do not drop the Fourier mask from the local equation. Q fixes the integrated sum of sectors, not a site occupation distribution. No inference of unbounded trajectories on a fixed finite shell.",
+    "normalization": "Qpsi=integral |Psi|^2/2, 2Qchi=integral sigma. Dividing the integrated sigma by fixed Q would still be a quadratic statistic. A ratio of local species counts requires a separate map and a policy for empty bins."
+  },
+  "sources": [
+    {
+      "id": "MORTLOCK-RBCS",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12804730/",
+      "doi": "10.1038/s41467-025-67212-7",
+      "locator": "Results, Detection of single molecules and Reconstruction of the molecular density, Figs. 1b, 2a-b.",
+      "role": "APPLIES-CONDITIONALLY to the instrument mechanism only",
+      "facts": "Thermal RbCs, pinning into a two-dimensional lattice, pair loss, reverse association and single-species fluorescence. Reconstruct binary site occupancy; a square kernel spanning seven sites on each axis is used before inversion for column density. The authors assume Poisson site counts for a weakly correlated equilibrium sample. More than two molecules per site is negligible in their experiments; large-occupancy asymptotics are not calibrated there.",
+      "boundary": "Readout is invasive. The thermal preparation, pinning, optical transfer and imaging times do not define EXCH initial statistics, three-dimensional point sampling or its Hamiltonian clock."
+    },
+    {
+      "id": "WANG-KRB",
+      "url": "https://arxiv.org/pdf/1003.2583#page=3",
+      "doi": "10.1103/PhysRevA.81.061404",
+      "locator": "p.3 Eq. (2), weak probe model.",
+      "role": "DOES-NOT-APPLY to saturation in reservoir amplitude",
+      "facts": "At fixed probe and apparatus the expression is linear in molecule number per pixel. Its exponential depends on incident photon number. It cannot calibrate the other apparatus."
+    }
+  ],
+  "instrument_test": {
+    "scope": "Ideal diagnostic only, not an assumed EXCH preparation.",
+    "law": "For site count N before pair loss, G(z)=E[z^N]. Ideal binary signal B=N mod 2 has mean (1-G(-1))/2, while mean count m=G'(1). If Poisson, G(z)=exp(m(z-1)), so E[B]=(1-exp(-2m))/2. The model-to-m map is absent. A mean field norm is not a probability-generating function.",
+    "hostile_controls": [
+      "With fixed two-site total two, (1,1) versus an equal mixture of (0,2),(2,0) has the same site means but different parity. Mix each law with the same all-background assignment (0,0,2) in three bins to make the first two bins arbitrarily dilute at the same total.",
+      "With fixed two-site total three, use first-site weights (1,0,3,0)/4 and (0,3,0,1)/4 on 0 through 3 and complementary second counts. Even first and second joint moments agree, but ideal parity is opposite. This is a counting example, not a physical high-occupancy calibration, a measured sample or a pair of EXCH states.",
+      "At fixed apparatus the ideal Poisson slope is exp(-2m), so inversion is poorly conditioned at large m. Forward saturation does not require inversion. Under fixed charge a fixed bounded sampling kernel integrating sigma with finite gain already bounds m; a large point value need not be a high site count.",
+      "Column integration, parity loss, averaging, inversion and transfer correction are distinct operations. The conditional response is strictly concave, so it cannot generally be commuted with averaging. A bounded click is not necessarily a monotone function of density."
+    ],
+    "minimal_bridge": "For the specified preparation, resolution and calibrated instrument, supply a state-to-site parity expectation or equivalent conditional binary effect with a defensible uniform error on the claimed range. A full distribution or Poisson hypothesis is not necessary. For ideal parity, an error delta on G(-1) costs delta/2 in the mean; add separately bounded instrumental and spatial errors. Independent calibration must precede prediction."
+  },
+  "source_crosswalk": {
+    "deterministic_density": "SATISFIED",
+    "real_pair_loss_instrument": "SATISFIED_IN_NATIVE_SOURCE_ONLY",
+    "poisson_saturation": "CONDITIONAL",
+    "same_three_dimensional_preparation_and_count_effect": "MISSING",
+    "large_amplitude_and_cutoff_uniform_calibration": "MISSING",
+    "detector_to_exch_time_equivalence": "NOT_ASSUMED",
+    "prior_phase_analyzer": "NOT_REQUIRED_FOR_DENSITY_ONLY",
+    "projection_order": "R-611 one-point control applies at M>=1 if the proposed record reduces to fixed position-independent functions followed by low projection. It is not a no-go for a different imaging chain, all nonlinear kernels or M=0.",
+    "legacy": "No same-state molecular parity law located in bounded RbCs, parity projection or molecular-Poisson lookup of legacy references, physical candidates and C6 notes; GEO-001 parity is not this detector."
+  },
+  "archive": "Durham University dataset doi:10.15128/r1d504rk42h, record https://researchdata.durham.ac.uk/files/r1d504rk42h. Metadata and availability checked. The server returned the full archive rather than a range; bounded read stopped before completion. No verified payload, code execution, raw image reconstruction, fit or holdout test.",
+  "verification": "Primary articles inspected. Independent internal source and algebra review; hostile count-law and wrong-variable controls. Local checks cover unprojected gradient, signed exchange contribution, conditional parity formula and synthetic count examples. No complete projected pointwise derivative or detector calibration inferred. Lean not run: no new theorem, physical input missing.",
+  "reproduce": "python -B -X utf8 verification/scripts/parity_readout.py",
+  "expected": "PARITY-READOUT: PASS (21 checks; no physical admission)",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-012-contract-v1.json": "0ff9a8aa3c7903abfae1f21f73b6567edf1b3bcd928bbb4bda8dcc1cf625ec1f",
+    "verification/scripts/parity_readout.py": "524b10bda53dbf6752cea6a0491a696e74a72541cab97fa04e3fb8bdec216a06",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-20-parity-readout.json": "dbc388c0e96bbd2fa3880343e4174d32dbfa0052322d9dde76af7d4aaf73b983"
+  },
+  "next_action": "Reopen only on a new same-preparation parity calibration or an identified source-reading error. Specify the spatial kernel, amplitude and number units, loss and transfer effects, and an independently justified range/error. No prediction, physical adoption or automatic successor.",
+  "non_claims": "Admission screen only. No grant of Poisson closure, detector equivalence, prediction or universal impossibility. No T-054, C6 tier, continuum or physical promotion."
+}
