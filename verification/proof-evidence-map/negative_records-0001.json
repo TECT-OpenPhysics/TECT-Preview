@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-20-state011-moment-order",
+      "branch": "T-055-STATE-011",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-011 / C6: fixed precision, width and total polynomial degree in the raw initial fields and conjugates.",
+        "consequence": "At small fixed absolute tolerance even M=0 fails. Not a barrier for growing degree, exact real arithmetic or general nonlinear instruments. No T-054 change.",
+        "evidence": "[R-612](../claims/C6-SPACETIME-SIGNATURE/notes/moment-order-261220-v1.0.tex.txt) sections 2-11, [contract](../strategy/physical-candidates/T-055-STATE-011-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-20-moment-order.json).",
+        "failure_mode": "Matching arbitrarily many moments preserves a fixed positive-time conversion gap. Exact finite profiles and common threshold signs defeat all polynomial designs in this class."
+      },
+      "detail_title": "Bounded total order misses conversion",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Mean conversion defeats simultaneous bounded count, precision and degree.",
+      "tag": "NG-2026-12-20-STATE011-MOMENT-ORDER"
+    },
+    {
       "anchor": "ng-2026-12-15-state010-local-band",
       "branch": "T-055-STATE-010",
       "claim_ref_basis": {
@@ -2011,26 +2032,6 @@
       "kind": "no_go",
       "summary": "EXP-000814 / R-168 v1.3 gives only variational Bloch/supercell/thermodynamic curvature and a fixed-amplitude torus secant; the cubic Euler term generates a third harmonic. Supply compact action, probe/contact, ordered state and response limit",
       "tag": "NG-2026-08-11-PRE-A-M2-ONE-Q-PHASON-AUTOMATIC-PHYSICAL-SUPERFLUID-DENSITY"
-    },
-    {
-      "anchor": "ng-2026-08-11-pre-a-m2-lane-q-linear-source-automatic-physical-stiffness-response",
-      "branch": "identify a physical helicity or stiffness response from the scalar Lane-Q linear source alone",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260811-r-168-v1-2-proves-linear-probe-response-noniden"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "a scalar linear source or internal Gaussian fingerprint alone cannot identify the physical second-order response. A successor must freeze and justify the quadratic contact, normalization, compact or gauge action, state/reference, physical-control and response maps, limit order and error budget. This is not a no-go for a fully specified physical probe and supplies no physical response candidate or prediction.",
-        "evidence": "EXP-000812 / R-168 v1.2 takes, at finite regulated volume, `H_d(t,J)=H(t)-JQ+(V/2)d(t)J^2 I`. Every `d` leaves `H(t,0)` and `partial_J H_d(t,0)=-Q` unchanged. The scalar term factors from the Gibbs trace, giving `F_(beta,d)=F_(beta,0)+(V/2)d(t)J^2`; on a stable ground branch the ground energy has the same shift. Thus the registered positive normalized helicity curvature moves by `+d(t)`, while the conventional scalar susceptibility moves by `-d(t)`. The exact fixture has curvatures `5/7` and `11/7`, hence shift `6/7`, with the zero-source law and linear probe fixed.",
-        "failure_mode": "identify the scalar Lane-Q source `-JQ` and its first source derivative with a complete physical helicity or stiffness probe, without first freezing the quadratic contact or diamagnetic term, normalization, physical control law and response convention."
-      },
-      "detail_title": "a scalar linear probe does not fix second-order physical response",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "EXP-000812 / R-168 v1.2 keeps the zero-source Hamiltonian and first source derivative fixed while a target-blind scalar `J^2` contact shifts normalized second curvature by an arbitrary declared `d(t)`. Freeze the quadratic contact, normalization and physical control law; this is not a no-go for a fully specified physical probe",
-      "tag": "NG-2026-08-11-PRE-A-M2-LANE-Q-LINEAR-SOURCE-AUTOMATIC-PHYSICAL-STIFFNESS-RESPONSE"
     }
   ],
   "kind": "negative_records",

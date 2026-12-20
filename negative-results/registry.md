@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-20-STATE011-MOMENT-ORDER](#ng-2026-12-20-state011-moment-order) | T-055-STATE-011 | Mean conversion defeats simultaneous bounded count, precision and degree. |
 | [NG-2026-12-15-STATE010-LOCAL-BAND](#ng-2026-12-15-state010-local-band) | T-055-STATE-010 | One-point low records alone can miss a fixed density gap. |
 | [NG-2026-12-15-STATE009-EDGE-CURRENT](#ng-2026-12-15-state009-edge-current) | T-055-STATE-009 | A retained spatial current defeats cutoff-independent continuous width even at fixed absolute error. |
 | [NG-2026-12-15-STATE008-FIXED-WIDTH](#ng-2026-12-15-state008-fixed-width) | T-055-STATE-008 | No fixed number of continuous scalars closes the exact history across cutoffs. |
@@ -11654,3 +11655,19 @@ delta^2, and the uniform true-flow remainder is O(t^(3/2)).
 **Consequence.** Small fixed positive tolerances can fail. This does
 not apply to global multipoint measurements, edge occupations,
 derivative channels or the spatial mean alone.
+
+### NG-2026-12-20-STATE011-MOMENT-ORDER -- Bounded total order misses conversion
+
+**Branch / claim.** T-055-STATE-011 / C6: fixed precision, width
+and total polynomial degree in the raw initial fields and conjugates.
+
+**Failure mode.** Matching arbitrarily many moments preserves a fixed
+positive-time conversion gap. Exact finite profiles and common
+threshold signs defeat all polynomial designs in this class.
+
+**Evidence.** [R-612](../claims/C6-SPACETIME-SIGNATURE/notes/moment-order-261220-v1.0.tex.txt) sections 2-11,
+[contract](../strategy/physical-candidates/T-055-STATE-011-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-20-moment-order.json).
+
+**Consequence.** At small fixed absolute tolerance even M=0 fails.
+Not a barrier for growing degree, exact real arithmetic or general
+nonlinear instruments. No T-054 change.

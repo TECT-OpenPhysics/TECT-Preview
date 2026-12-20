@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**436 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**437 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-612`](../RESULTS-LEDGER.md#r-612) | A fixed conversion gap defeats bounded total order | See authority |
 | [`R-611`](../RESULTS-LEDGER.md#r-611) | Fixed-precision prediction from collective EXCH readings | See authority |
 | [`R-610`](../RESULTS-LEDGER.md#r-610) | The hard edge defeats fixed accuracy for the native low band | See authority |
 | [`R-609`](../RESULTS-LEDGER.md#r-609) | Exact EXCH history needs growing predictive dimension | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-590`](../RESULTS-LEDGER.md#r-590) | Actual EXCH phases and the one-carrier remainder | See authority |
 | [`R-589`](../RESULTS-LEDGER.md#r-589) | Full Class-II difference and signed residual | See authority |
 | [`R-588`](../RESULTS-LEDGER.md#r-588) | Joint quadratic variation on the mixed mask | See authority |
-| [`R-587`](../RESULTS-LEDGER.md#r-587) | Duhamel variation on actual weak paths | See authority |
 
 Search without loading the full ledger:
 

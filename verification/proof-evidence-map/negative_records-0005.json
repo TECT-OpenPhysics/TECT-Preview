@@ -1,6 +1,30 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-07-20-a6-naive-w-subtraction-nonuniform",
+      "branch": "literal fixed-parameter leading-W subtraction",
+      "claim_ref_basis": {
+        "A6-CLASSII-K-COMPOSITE-DEFINITION": "structured_exact",
+        "A6-CLASSII-UV-POWER-COUNTING": "explicit_negative_event:20260720-close-the-fixed-floor-class-ii-k-current-and-sp"
+      },
+      "claim_refs": [
+        "A6-CLASSII-K-COMPOSITE-DEFINITION",
+        "A6-CLASSII-UV-POWER-COUNTING"
+      ],
+      "detail": {
+        "consequence": "A vacuum-energy recentering cannot repair the escaping amplitude. A running family-mass counterterm can restore nonnegativity but introduces a new renormalisation condition and may force concentration on the pure-third-component subspace. Counterterm closure remains open. The separate full-field bare-concentration gate is not decided by this no-go or by either local proxy.",
+        "evidence": "`A6-CLASSII-K-COMPOSITE-DEFINITION`; exact Pauli/Fierz bounds, homogeneous asymptotics, and primary 29/29 plus non-importing independent 16/16, integrated 64/64 execution. At the production point, `|Psi_N|/N^(1/4) -> 0.198135127774404` and the trial energy-density coefficient is `-3.26710156480221e-05` per `N^(3/2)`.",
+        "failure_mode": "The direct prescription `F_N^naive=F_core+F_II,N-delta_cube*N*int W_eps` with all lower-order production coefficients fixed is not cutoff-uniformly coercive. A homogeneous field supported in the first two components has `J_A=K_A=F_II,N=0`, while the negative local counterterm remains. The sextic term balances it only at `|Psi_N|=Theta(N^(1/4))`, and the trial energy density is `-Theta(N^(3/2))`."
+      },
+      "detail_title": "literal leading-W subtraction",
+      "family_refs": [
+        "A6"
+      ],
+      "kind": "no_go",
+      "summary": "homogeneous amplitudes escape as N^(1/4) and the raw lower bound falls as -N^(3/2)",
+      "tag": "NG-2026-07-20-A6-NAIVE-W-SUBTRACTION-NONUNIFORM"
+    },
+    {
       "anchor": "ng-2026-07-20-a6-bare-classii-l1",
       "branch": "direct A4-style bare extension to full derivative Class-II",
       "claim_ref_basis": {

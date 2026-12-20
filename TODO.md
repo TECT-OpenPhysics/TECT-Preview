@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 110
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 111
 
 ## In progress
 
@@ -388,3 +388,6 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
 - **T-129** T-055-STATE-010: test fixed accuracy for P, sigma and W  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-611 / EXP-001891 / event 1172: uniform count and final precision for P, sigma and W via global correlations; one-point low records insufficient for M>=1. No detector.
   - _updated 2026-12-15_
+- **T-130** T-055-STATE-011: test cutoff-independent total degree for the bounded band  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-612 / EXP-001892 / event 1173: at small fixed accuracy even mean conversion defeats bounded degree, scalar count and interval precision together. R-611 unchanged; no physical promotion.
+  - _updated 2026-12-20_

@@ -705,3 +705,14 @@ See [proof](notes/bounded-band-261215-v1.0.tex.txt),
 [certificate](../../strategy/physical-candidates/T-055-STATE-010-result-v1.json) and
 [negative record](../../negative-results/registry.md#ng-2026-12-15-state010-local-band).
 No exact closure, detector or physical promotion. C6 T1 and T-054 unchanged.
+
+### R-612 / T-055-STATE-011: finite precision versus total degree
+
+On the R-611 level no bounded total polynomial order with bounded
+scalar count and fixed final interval precision suffices at all
+positive tolerances. The real conversion mean has a positive error
+barrier independent of these budgets, even for nonlocal kernels.
+See [proof](notes/moment-order-261220-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-011-result-v1.json) and
+[negative record](../../negative-results/registry.md#ng-2026-12-20-state011-moment-order).
+R-611 allowed growing degree. C6 T1 and T-054 unchanged.

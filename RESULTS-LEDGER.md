@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-612](#r-612) | T-055-STATE-011 | Bounded total correlation order at fixed count and precision fails for mean conversion. |
 | [R-611](#r-611) | T-055-STATE-010 | Fixed scalar count and precision for P, sigma and W via collective equal-time correlations. |
 | [R-610](#r-610) | T-055-STATE-009 | Fixed absolute tolerance fails for fixed continuous width on the full native spatial band. |
 | [R-609](#r-609) | T-055-STATE-008 | Exact EXCH prediction needs growing continuous scalar dimension. |
@@ -21133,3 +21134,13 @@ microscopic access cost, detector or autonomous closure.
 See [proof](claims/C6-SPACETIME-SIGNATURE/notes/bounded-band-261215-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-010-result-v1.json) and
 [local obstruction](negative-results/registry.md#ng-2026-12-15-state010-local-band).
 No tier or physical promotion.
+
+### R-612 -- A fixed conversion gap defeats bounded total order
+
+For every positive duration on the unchanged R-611 level, some
+positive absolute tolerance fixed before the budgets defeats any
+bounded number of scalar polynomial correlations of bounded degree
+and fixed final precision. Even the real mean W33 suffices.
+See [proof](claims/C6-SPACETIME-SIGNATURE/notes/moment-order-261220-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-011-result-v1.json) and
+[negative record](negative-results/registry.md#ng-2026-12-20-state011-moment-order).
+R-611 permits growing degree. No physical or tier promotion.

@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-11-pre-a-m2-lane-q-linear-source-automatic-physical-stiffness-response",
+      "branch": "identify a physical helicity or stiffness response from the scalar Lane-Q linear source alone",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260811-r-168-v1-2-proves-linear-probe-response-noniden"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "consequence": "a scalar linear source or internal Gaussian fingerprint alone cannot identify the physical second-order response. A successor must freeze and justify the quadratic contact, normalization, compact or gauge action, state/reference, physical-control and response maps, limit order and error budget. This is not a no-go for a fully specified physical probe and supplies no physical response candidate or prediction.",
+        "evidence": "EXP-000812 / R-168 v1.2 takes, at finite regulated volume, `H_d(t,J)=H(t)-JQ+(V/2)d(t)J^2 I`. Every `d` leaves `H(t,0)` and `partial_J H_d(t,0)=-Q` unchanged. The scalar term factors from the Gibbs trace, giving `F_(beta,d)=F_(beta,0)+(V/2)d(t)J^2`; on a stable ground branch the ground energy has the same shift. Thus the registered positive normalized helicity curvature moves by `+d(t)`, while the conventional scalar susceptibility moves by `-d(t)`. The exact fixture has curvatures `5/7` and `11/7`, hence shift `6/7`, with the zero-source law and linear probe fixed.",
+        "failure_mode": "identify the scalar Lane-Q source `-JQ` and its first source derivative with a complete physical helicity or stiffness probe, without first freezing the quadratic contact or diamagnetic term, normalization, physical control law and response convention."
+      },
+      "detail_title": "a scalar linear probe does not fix second-order physical response",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "EXP-000812 / R-168 v1.2 keeps the zero-source Hamiltonian and first source derivative fixed while a target-blind scalar `J^2` contact shifts normalized second curvature by an arbitrary declared `d(t)`. Freeze the quadratic contact, normalization and physical control law; this is not a no-go for a fully specified physical probe",
+      "tag": "NG-2026-08-11-PRE-A-M2-LANE-Q-LINEAR-SOURCE-AUTOMATIC-PHYSICAL-STIFFNESS-RESPONSE"
+    },
+    {
       "anchor": "ng-2026-08-10-pre-a-st8-q3lock-unweighted-onsite-qp-lipschitz-stability",
       "branch": "propagate the ordinary bounded `q/p` commutator Lipschitz class through the exact quartic onsite flow",
       "claim_ref_basis": {
@@ -2135,28 +2155,6 @@
       "kind": "no_go",
       "summary": "equal `N(0,1)` terminals have linear owner allocations `(1,0)` and `(1/2,1/2)` and Wick-square allocations `(2,0)` and `(1/2,3/2)`; equal terminal covariance paths can also have incompatible prefix spectra under every time change",
       "tag": "NG-2026-08-02-A13-ENDPOINT-LAW-OWNER-TRANSFER"
-    },
-    {
-      "anchor": "ng-2026-08-02-a13-common-terminal-automatic-scalar-sign",
-      "branch": "infer a nonpositive scalar trace-current defect from a centred common-terminal feature alone",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "The signed common-terminal telescope is an exact accounting coordinate, not a positivity theorem. The actual production same-root coefficient must remain coupled to the predictable trace-bracket defect, future variance, R-063 forest, balanced terms, returned low, and sextic. This fixture does not falsify the complete action or select any phase.",
-        "evidence": "Let `t>0`, let `g,zeta` be independent standard Gaussians, and put `A_t(g)=exp(-t g^2/2)`, `U=A_t(g)zeta`, and `Phi=A_t(g)g`. The current is centred by oddness. Exact Gaussian moments nevertheless give `E|U|^2=(1+2t)^(-1/2)`, `E|Phi|^2=(1+2t)^(-3/2)`, and defect `2t/(1+2t)^(3/2)>0`. Its ratio to the trace square is `2t/(1+2t)` and tends to one.",
-        "failure_mode": "Infer that a centred scalar trace-current feature has a nonpositive signed defect merely because it is placed in one common-terminal Doob tower with a shared Gaussian covariance."
-      },
-      "detail_title": "centering and a common terminal do not fix the scalar sign",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "for `A_t(g)=exp(-t g^2/2)`, `U=A_t(g) zeta`, and `Phi=A_t(g)g`, the current is centred but the exact defect is `2t/(1+2t)^(3/2)>0`, with trace-relative ratio tending to one",
-      "tag": "NG-2026-08-02-A13-COMMON-TERMINAL-AUTOMATIC-SCALAR-SIGN"
     }
   ],
   "kind": "negative_records",

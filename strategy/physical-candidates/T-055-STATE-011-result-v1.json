@@ -1,0 +1,33 @@
+{
+  "id": "T-055-STATE-011-RESULT-v1",
+  "task_id": "T-130",
+  "date": "2026-12-20",
+  "parent": "T-055",
+  "classification": "negative_result",
+  "result_id": "R-612",
+  "exploration_id": "EXP-001892",
+  "negative_id": "NG-2026-12-20-STATE011-MOMENT-ORDER",
+  "overall_verdict": "DISPROVED_SIMULTANEOUS_UNIFORM_COUNT_PRECISION_AND_TOTAL_DEGREE",
+  "question": "Can the R-611 scalar count and precision be supplemented by a uniform bound on total polynomial degree in the initial fields and conjugates?",
+  "scope": "Unchanged P1 reference and EXCH-001, both positive floors, periodic three-torus side 16, V=4096, exact products and normalized Fourier readings, original K/2K boxes, Q=11008/27, H/V=E_h, original dimensionless Hamiltonian time. Whole joint level as in R-610, not a common-data sequence.",
+  "register": "Normalized Pi_M(P,sigma,W), fixed integer M>=0, original finite time 0<=t<=T, T>0. Max absolute error per complex coefficient, epsilon>0. No J target.",
+  "target": "For each M>=0,T>0,tolerance>0 choose finite count, total degree after expansion, and final precision independent of K. Allow arbitrary preparation-independent K-dependent kernels, even nonlocal. No precomputed evolution, nonpolynomial hidden preprocessing or time change. Robust readings in a fixed range with positive absolute tolerance; also test deterministic scalar interval quantizers with a fixed bound on the number of thresholds. Decoder arbitrary.",
+  "statement": "For any T>0 there exist t* in (0,T] and epsilon*>0 before any degree and finite threshold budgets. For each such budget, at every sufficiently large K, any allowed encoder has a pair with the same quantized record and initial target band but a gap greater than 2 epsilon* in the real W33 mean at t*. This suffices for every fixed M>=0.",
+  "method": "A fixed fifth-power signal survives arbitrarily high moment matching by rare large amplitudes. Common restrictions and Gaussian replacement give identical threshold signs. A trigonometric embedding with exact fourth-order moment repair preserves the energy shell. The original K/2K finite flows approximate the comparison at one fixed time.",
+  "boundary": "Whole R-611 level; not one common preparation. Interval quantizers of bounded count or fixed absolute uncertainty in bounded normalized channels. Not all positive tolerances fail. No rate in K. Degree growth remains allowed in R-611.",
+  "falsifier": "Hold if the gap or observation time degenerates with budget, exact level or finite-flow comparison fails, or the argument relies only on closeness across a possible threshold.",
+  "next_action": "Only on separate mandate, define a bounded nonlinear amplitude response with physical access and test if it avoids this obstruction without storing future dynamics.",
+  "non_claims": "No no-go for unrestricted exact real or nonpolynomial channels. No detector, continuum, Pre-A, QFT, gravity, T-054 or cross-project promotion.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-011-contract-v1.json": "7e14979b34788a3deb9607a61964f8b7641b763b024b91b5c263bd265e8818f2",
+    "claims/C6-SPACETIME-SIGNATURE/notes/moment-order-261220-v1.0.tex.txt": "a75dc4a8b7d15a8e40abaf71fc8e71f1ad688b63690b576a1cfc9d0c7a1f413d",
+    "claims/C6-SPACETIME-SIGNATURE/notes/moment-order-261220-v1.0.pdf": "f84fc66ff94d25250a067c2307ee98fbe3d2757758ce01a71e878cd0e382ea33",
+    "verification/lean/Tect/MomentOrder.lean": "1709cde8f183ef829f38112d7962d9b0aecd3c557abd6bc9130f3c16bce38fb8",
+    "verification/scripts/moment_order.py": "f01b81830908effa328dc5a94fa6c979ab24bb01621f6a53692ea0b573144493",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-20-moment-order.json": "a3ef218ca960d0e67d733372816b3789f00dc7c927e29fafb4262acb1bbb26d4"
+  },
+  "verification": "Self-contained analytic argument; 43 checks and 35 R-611 checks replayed. Five scalar Lean lemmas. Three internal adversarial reviews (finite dynamics, exact profiles and moment correction, threshold argument); twelve rendered pages. No full formalization, physical measurement or external peer review.",
+  "reproduce": "python -B -X utf8 verification/scripts/moment_order.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/moment_order.py --lean-cache verification/lean/.lake/packages",
+  "expected": "MOMENT-ORDER: PASS"
+}

@@ -1,0 +1,478 @@
+% Title: A fixed accuracy obstruction for bounded correlation order
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-20; this version issued 2026-12-20
+% Status: R-612; T-055-STATE-011; negative result for finite precision polynomials
+
+\section{Purpose and scope}
+
+Keep exactly the P1 reference and EXCH-001 of R-611 on the periodic
+side-16 three-torus, both positive floors and boxes $K,2K$.
+Use the whole joint level
+\[
+ Q=4096\langle |u|^2/2+|b|^2\rangle=11008/27,\qquad H/4096=E_h,
+\]
+where $E_h$ is the homogeneous minimum at that charge. Take the
+normalized Fourier coefficients of
+$\Pi_M(uu^\dagger,|b|^2,\bar b uu^T)$, products before projection,
+and maximum componentwise absolute error on $[0,T]$ in the
+original dimensionless Hamiltonian time. No current is needed.
+
+\paragraph{Theorem.}
+For every $T>0$, even at $M=0$, there are $t_*\in(0,T]$ and
+$\epsilon_*>0$ such that for any fixed finite total degree $d$
+and number $s$ of real polynomial threshold tests of degree at
+most $d$, for every sufficiently large $K$, there are two preparations
+with the same encoder output whose values of
+\[
+ Y(t_*)=\Re\langle\bar b u_3^2\rangle(t_*)
+\]
+differ by more than $2\epsilon_*$. Degree is counted after expansion
+in initial fields and conjugates. All coefficients, including
+nonlocal kernels and thresholds, may depend on $K$. The decoder is
+arbitrary. Both preparations can even have identical initial target
+band for any fixed $M$ (the cutoff threshold can depend on $M$).
+
+This includes a bounded number of scalar correlations read to
+fixed precision by interval bins of bounded count (include all
+tests of any fixed finite decision tree). For bounded normalized
+channels with adversarial absolute error of fixed positive size,
+use a grid finer than that error: the common rounded record is
+admissible for both. This is not a theorem about exact real
+readout, unlimited thresholds, or nonlinear preprocessing.
+R-611 bounds scalar count and precision but leaves degree free.
+
+\newpage
+\section{Exact level and invariant fibers}
+
+Use angular coordinates $x,y,z$, $\kappa=2\pi/16$, $h=\kappa^2$,
+$e=1/16$, $u=\Psi$, $b=\chi$. By R-578 and R-610 the equations are
+\[
+\begin{split}
+ i u_t&=\Pi_K(\Delta^2u-Z\Delta u+(R_0 I+B_m)u+
+ (\lambda|u|^2+\gamma|u|^4)u+R_{\rm II}(u)-2e b\bar u),\\
+ i b_t&=\Pi_{2K}((1+|b|^2)b-eu^Tu).
+\end{split}
+\]
+Here derivatives include $\kappa$, $Z=-.9252754126$,
+$R_0=.4740336473$, $\lambda=-.43$, $\gamma=1.62$ and
+$B_m=\operatorname{diag}(.15,.18,.22)-.05\,{\bf1}{\bf1}^T$.
+For integer $J$ use
+\[
+ u=e^{iz}A(Jy),\qquad b=e^{2iz}B(Jy).
+\]
+This fixed space is invariant by translations in $x$, discrete
+translations in $y$ and translations in $z$ compensated by the
+weight $(1,2)$ phase. The masks commute with each symmetry.
+
+Write $\mathbb E$ for normalized cell average, or expectation
+when comparing laws. Initially set $B_0=r+X$ real,
+$.117<r<.12$ the R-593 homogeneous reservoir and
+\[
+ A_0=U_0=\sqrt{p'}v(a),\quad p'=43/216-2\mathbb E B_0^2,\quad
+ v(a)=(\sin a/\sqrt2,\sin a/\sqrt2,\cos a)^T .
+\]
+Charge is exact. At $X=0$ the energy excess per volume is
+$p'[h(h+Z)+v^TB_mv-m]/2$, $m$ the least mass eigenvalue.
+By R-610 section 3 the bracket changes sign on $(0,\pi/4)$
+with derivative $-.105\sin(2a)-.10\sqrt2\cos(2a)<0$.
+For general $X$ the reservoir and exchange terms are
+$\mathbb E[B_0^2/2+B_0^4/4-e p'B_0]$; no reservoir gradient
+appears. All Class-II currents vanish initially. Thus for first
+four moments of $X$ near zero the implicit function theorem
+fixes $a$ smoothly and exactly, identically for matching moments.
+
+\newpage
+\section{From fast spatial structure to an auxiliary comparison}
+
+For an initial law as above with bounded support compare to
+\[
+\begin{split}
+ iU'&=F(U)-2e\,\mathbb E[B]\bar U,\\
+ F(U)&=[(h(h+Z)+R_0+\lambda|U|^2+\gamma|U|^4)I+B_m]U,\\
+ iB'&=(1+|B|^2)B-e U^TU,\qquad
+ Y_c=\Re(\mathbb E[\bar B] U_3^2).
+\end{split}
+\]
+This is a proof device, not a replacement dynamics. Local existence
+follows by the bounded-ball Lipschitz estimate in
+$\mathbb C^3\times L^\infty$. Differentiation cancels the two
+exchange terms in $|U|^2/2+\mathbb E|B|^2$; the self rotation gives
+$|B(t)|\le |B_0|+e\int_0^t |U|^2$. This gives global existence
+and, for bounded initial ranges, continuous dependence in
+$|U|+\mathbb E|B|$ by subtracting equations under any coupling
+and applying Gronwall. For smooth cell data the solution stays
+smooth: differentiate the pointwise equation successively, with
+bounded linear coefficients and lower derivative sources.
+
+\paragraph{Realization lemma.}
+For any finite list of fixed real trigonometric $B_0$ on the
+cell, with the level repair above, the exact finite $Y$ can be
+made uniformly close to $Y_c$ on $[0,T]$. Choose the cell cutoff
+$D$ large, then take $K$ sufficiently large and $J=\lfloor K/D\rfloor$.
+Indeed $K=DJ+r_K$, $0\le r_K<D$ and $2r_K<J$ eventually.
+The induced boxes are exactly $D,2D$. Require $2D$ to contain
+all initial profiles. No time scale is altered.
+
+First project just the comparison reservoir equation to $2D$,
+retaining its mean in the order equation. The resulting system
+conserves the same charge by orthogonality. It approaches the
+comparison uniformly in $|U|+H^1$ of the one-dimensional cell:
+$H^1$ is an algebra by the product rule and the Fourier
+Cauchy--Schwarz bound using $\sum_j(1+j^2)^{-1}<\infty$.
+
+\newpage
+\section{Controlling the original finite flows}
+
+More explicitly the projected error against $(U,\Pi_{2D} B)$
+starts at zero and is bounded by
+\[
+ C\int_0^t(\text{projected error}+\|(1-\Pi_{2D})B\|_{H^1})\,ds
+\]
+while the error is at most one. The constant uses the fixed
+smooth comparison, not $D$. The tail tends uniformly to zero
+by compactness of its time image, closing the bootstrap.
+This does not impose a common derivative bound on preparations.
+
+Now fix $D$. R-611 section 2 on the actual joint level gives
+$\|u\|_{H^2}+\|u\|_\infty+\|b\|_4\le C$.
+For $U_J=\mathbb E A$,
+\[
+ \|A-U_J\|_\infty\le
+ \Big(\sum_{j\ne0}j^{-4}\Big)^{1/2}
+ (\kappa J)^{-2}\|\partial_{y,\rm phys}^2u\|_2,\qquad
+ \|\partial_{y,\rm phys}u\|_2=O(J^{-1}).
+\]
+The linear part at the mean is exact. The algebraic terms differ
+from their mean-field counterparts by $O(J^{-2})$ after averaging
+or in projected reservoir $L^2$ by the displayed bounds.
+
+For Class II, the energy in each spatial direction is quadratic
+in derivatives of phase-neutral bilinears with smooth floored
+coefficients (R-585 section 2; R-610 section 7). Its $z$ part
+vanishes identically on this fiber, including for variations
+$e^{iz}c$; its $x$ part does too. In $y$ the test has zero
+derivative. Only coefficient variation in the real gradient
+form $\frac12\partial u^T B_{\rm II}(u)\partial u$ remains
+(in real coordinates), bounded by
+$C|c|\|\partial_{y,\rm phys}u\|_2^2$. Thus the mean force error
+is $O(J^{-2})$, not a rapid derivative loss.
+At fixed $D$, charge bounds the projected coefficients; ordinary
+finite-dimensional Gronwall now compares $(U_J,B)$ to the
+projected comparison with error $O_{D,T}(J^{-2})$. Substitution
+in $Y$ proves the lemma, with no uniformity in $D$ required.
+
+\newpage
+\section{A signal fixed before the information budget}
+
+Let $\eta>0$ be rational and sufficiently small for the level
+repair. Give $X=\eta j$, $0\le j\le5$, weights $\binom5j/16$
+on even indices for one law and odd indices for the other.
+Write $\Delta$ for even minus odd expectation here.
+The fifth finite difference gives equal moments through four
+and $\Delta\mathbb E X^5=-120\eta^5/16$.
+
+At the common real initial order field put
+\[
+ G=F(U_0)-2e\mathbb E[B_0]U_0,\qquad
+ S=B_0+B_0^3-eU_0^TU_0 .
+\]
+Then $U'=-iG$, $B'=-iS$, and $(|B|^2)'=0$ at zero, so
+\[
+ B''(0)=-(1+B_0^2)S+2e U_0^TG .
+\]
+Both $U''(0)$ and $\mathbb E[B'(0)]$ coincide by the first
+three moments. Only the fifth power survives subtraction:
+\[
+ \Delta Y_c(0)=\Delta Y_c'(0)=0,\qquad
+ \Delta Y_c''(0)=-U_{0,3}^2\,\Delta\mathbb E X^5\ne0 .
+\]
+Fix a sufficiently small $0<t_*\le T$ with
+$g=|\Delta Y_c(t_*)|>0$ and set $\epsilon_*=g/8$.
+These choices precede $d,s$ and the cutoff.
+
+\paragraph{Why not stop at the derivative?}
+It is a second time derivative involving a fifth power, and it
+is used only for these two fixed comparison laws. Higher order
+moment matching below can erase this derivative completely.
+The separation will persist at the already chosen positive time
+by control of the amplitude, not by a Taylor bound for very
+large reservoir values.
+
+\newpage
+\section{Matching arbitrarily many powers}
+
+Now fix $d,s$ and let $L=\max(4,2d)$. For the signed difference
+$\nu$ of the two $X$ laws add signed masses $c_j$ at $Rj$,
+$1\le j\le L+1$, with $R$ a large integer. Solve
+\[
+ \sum_j j^k c_j=-R^{-k}\int X^k\,d\nu,\qquad 0\le k\le L.
+\]
+The Vandermonde system is nonsingular. Since rows zero through
+four have zero right side, $c_j=O_L(R^{-5})$. Add the positive
+part to the first law and the negative part in absolute value
+to the second. The added totals are equal. Divide by the common
+new mass. The probabilities are rational and all required
+moments coincide. Changes through order four are $O_L(R^{-1})$,
+so the common repaired $U_0$ tends to its old value.
+
+The new tails contribute $O_{L,T}(R^{-4})$ to the mean of $B$
+throughout the observation interval by the pointwise magnitude
+bound of section 3. On the original atoms $B$ remains uniformly
+bounded. In the equations for those atoms and $U$, changes in
+their weights cost $O_L(R^{-5})$ and the external mean error is
+$O_{L,T}(R^{-4})$. Subtraction and Gronwall on this bounded
+subsystem give convergence of $Y_c(t_*)$ on each side.
+No Lipschitz constant at the large atoms is used.
+Choose $R$ so each change costs less than $g/20$.
+
+Write the resulting laws as two equally long multisets of
+length $n$ (common denominator). Make $N$ blocks of $n$ real
+coordinates each. A block of type $+$ or $-$ is any permutation
+of its multiset. Even allowing a bounded number $b_*$ of
+plus blocks on the minus side changes that side's $Y_c$ by
+less than $g/20$ for sufficiently large $N$: couple the empirical
+laws off a fraction $b_*/N$ and use section 3 at this fixed $R$.
+The repair is unchanged. We next prove that $b_*$ can be fixed
+before $N$, independently of the tests.
+
+\newpage
+\section{A collision lemma for arbitrary polynomial tests}
+
+For all large $N$, given any $s$ real polynomials of degree
+$\le d$ in these coordinates, one all-plus assignment and one
+minus assignment with at most $b_*$ plus exceptions have the
+same ternary signs, including ties. All bounds may depend on
+$d,s,n$ and the two multisets, not on coefficients or $N$.
+
+\paragraph{Common coordinates.}
+Use independent uniform permutations in each block. For either
+alphabet, a monomial expectation in one block is an average of
+products sampled without replacement. Sum over distinct indices
+by inclusion-exclusion on index equalities; each unrestricted
+sum factors into power sums, requiring at most the total degree.
+Thus the Gram matrices of monomials through degree $d$ coincide
+by matching through $2d$. Take a common orthonormal basis
+beginning with $1$, discarding null relations, which vanish
+pointwise on both supports. Write $Z_j$ for the vector of
+nonconstant features in block $j$. It has mean zero and identity
+covariance. Expand each test $f$ in orthonormal products using
+at most one feature per block and at most $d$ blocks per product.
+
+Let $W_f=\mathbb E f^2$ be coefficient square mass and $I_j(f)$
+the mass of terms containing $j$. Then $\sum I_j\le d W_f$.
+Zero mass gives identically zero on both products.
+The same statements hold after fixing common plus values on
+some blocks, using the remaining product spaces.
+
+\paragraph{Removing heavy blocks.}
+For one nonzero test write $D_f=\sum I_j/W_f$.
+While $I_j>\delta W_f$, restrict that block to a plus value.
+Averaging the possible restrictions gives
+\[
+ \mathbb E W_{f'}=W_f,\qquad
+ \mathbb E\sum_{k\ne j}I_k(f')=W_fD_f-I_j(f)
+\]
+by orthogonality. Some positive-mass choice therefore decreases
+$D_f$ by at least $\delta$. At most $\lceil d/\delta\rceil$
+steps suffice. The plus choices are frozen on both sides.
+
+\newpage
+\section{Simultaneous restrictions and replacement}
+
+For any $0<\tau<1$ process the $s$ tests in order. Choose
+their tolerances $\delta_i$ backwards. If at most
+$b=\sum_{k>i}\lceil d/\delta_k\rceil$ later freezes can occur
+and $p>0$ bounds each positive whole plus-block probability
+from below (take $p=1/n!$), take
+\[
+ (1+p^{-b/2})\sqrt{b\delta_i}\le 1/2,\qquad
+ 4p^{-b}\delta_i\le\tau .
+\]
+Indeed at completion of test $i$ terms touching those later
+sites have mass at most $b\delta_i W_f$. Restriction on the
+plus product costs at most $p^{-b/2}$ in norm by conditioning.
+The triangle inequality thus preserves at least half the old
+norm. Likewise project onto terms involving any one remaining
+site before conditioning; its new mass is at most
+$p^{-b}\delta_i W_f$. These coefficient estimates transfer to
+either product. Identically zero tests stay zero. Thus with
+$b_*=\sum_i\lceil d/\delta_i\rceil$ all remaining nonzero tests
+can be normalized to $W_f=1$, $I_j\le\tau$.
+
+\paragraph{Uniform fourth moment.}
+Replace arbitrary blocks of features by independent standard
+Gaussian vectors of the same dimension. For any block $Z$ and
+real $a,v$,
+\[
+ \mathbb E|a+v\cdot Z|^4\le(a^2+C|v|^2)^2 .
+\]
+Expand: the first moment vanishes, and the third and fourth
+directional moments are uniformly bounded on unit vectors for
+the two finite laws and the Gaussian. Absorb $|a||v|^3$ by
+$a^2|v|^2+|v|^4$, taking $C\ge1$ sufficiently large.
+Condition on all other blocks and use the $L^2$ triangle
+inequality for $a^2+C\sum v_i^2$. Iterating bounds
+$\|f\|_4^2$ by the sum of coefficient squares weighted by
+$C^{\#\text{blocks in term}}$, at most $C^d W_f$.
+
+\newpage
+\section{An orthant shared by both products}
+
+For any smooth bounded test $\phi$ of the vector of normalized
+polynomials with bounded derivatives through three, replace
+one block at a time by Gaussian features. Conditional Taylor
+expansion at the vector with that block set to zero cancels
+through order two by common mean and covariance. Each scalar
+increment is the part involving that block, of mass $I_j$.
+The fourth moment bound and the triangle inequality therefore
+bound the total expectation error on either side by
+\[
+ C_{s,d,\phi,Z}\sum_{f,j}I_j(f)^{3/2}\le C_{s,d,\phi,Z}sd\sqrt\tau .
+\]
+
+\paragraph{No concentration on a Gaussian threshold.}
+Let $q(a)$ be the supremum of $\Pr(|f(G)|\le a)$ for unit
+$L^2$ Gaussian versions of these multilinear polynomials, over
+all block counts and arbitrary coefficients, each monomial
+involving at most $d$ blocks.
+The fourth moment bound and Cauchy--Schwarz give $q(1/2)<1$
+since $1\le1/4+C^d\sqrt{\Pr(|f|>1/2)}$.
+For independent copies $G,H$ rotate to $G\cos t+H\sin t$.
+Unless both axis values have modulus at most $\sqrt a$, the
+resulting trigonometric polynomial has supremum at least
+$\sqrt a$. Among degree $\le d$ trigonometric polynomials of
+supremum one the largest fraction with modulus $\le x$ tends
+to zero as $x\downarrow0$: otherwise take a uniformly converging
+subsequence and use the finite zero set of its nonzero limit.
+Calling this bound $\rho_d(x)$ and averaging rotations yields
+\[
+ q(a)\le q(\sqrt a)^2+\rho_d(\sqrt a).
+\]
+The limit at zero is less than one and at most its square, hence
+zero. This includes constant tests.
+
+Choose a strip width $a>0$ making $s q(a)<1/2$. Some open
+orthant outside these strips has Gaussian mass at least
+$2^{-s-1}$. A product of smooth steps supported on that sign
+pattern, one outside the strips there and between zero and one
+elsewhere, has positive expectation on both products for small
+enough $\tau$ (uniform over finitely many patterns).
+This proves the collision lemma; if no test remains it is immediate.
+
+\newpage
+\section{Exact finite spectral embedding of the blocks}
+
+Fix such $N$ and put $\ell=Nn$. Denote the concatenated vector
+by $w$. We need a single real trigonometric vector $a_*(\theta)$
+such that $X=a_*\cdot w$ approximates the empirical law but
+has exactly common first four moments. Mere spectral truncation
+could encode the block type in the energy repair.
+
+First make a smooth periodic vector $a$ spending equal fractions
+totalling at least $1-\zeta$ at the $\ell$ coordinate vectors,
+with permutation-invariant distribution. Use disjoint identical
+smooth trips from zero to each vector, staying there on a plateau
+and returning to zero, flat at joins. In the remaining time
+also include equal short smooth trips to every point of
+$\{0,1,2,3\}^\ell$, with identical scalar schedules.
+This finite construction is permutation invariant. For fixed
+$\ell,R$ its values are bounded independently of $\zeta$.
+Coupling to uniform cells gives arbitrarily small $L^1$ error
+and moment errors through order four as $\zeta\downarrow0$.
+Use continuity of the level repair and section 3.
+
+\paragraph{Restore moments after projection.}
+Let $\mathcal M(a)$ collect all averages of monomials in the
+vector of degrees one through four. Its differential is onto:
+an annihilator gives a polynomial $p$ without constant term
+with $\int\nabla p(a)\cdot h=0$ for every smooth $h$. Taking
+$h=\nabla p(a)$ and using continuity gives zero gradient at
+every grid node. Interpolation in each variable (degree at most
+three) forces $\nabla p=0$ identically. Hence $p=0$.
+Choose finitely many smooth directions giving an invertible
+square derivative. Fourier truncate both $a$ and the directions.
+The moment map of their affine combination is polynomial in
+the direction coefficients; its coefficients converge by uniform
+convergence. Apply the finite implicit function theorem with
+these polynomial coefficients as parameters at zero shift.
+Small real shifts tending to zero restore $\mathcal M(a)$ exactly.
+Thus $a_*$ can be taken uniformly as close to $a$ as desired.
+
+\newpage
+\section{Devil's-advocate review and assembly}
+
+The restored moments of $a_*\cdot w$ through four are symmetric
+polynomials in $w$: group equal coordinate indices in each
+expansion and use inclusion-exclusion as in section 7. They
+depend only on the first four power sums, identical even after
+the exceptional blocks. All assignments therefore give the
+same exact $U_0$ and exact $Q,H$. For $J>M$ their initial
+target band consists only of common means: the carrier phases
+cancel in all three products. Initial fields and
+conjugates are affine in $w$ on this family, so total degree
+cannot increase. The embedding requires no symmetry of a test.
+
+Choose the smooth trips and spectral repair each costing less
+than $g/20$ per side in $Y_c(t_*)$ (finite assignments).
+Choose $D$ then $K$ by sections 3--4 so total realization error
+is below $g/20$ per side. Including the two costs of section 6,
+each side differs from its original value by less than $g/4$.
+Apply the collision lemma to the actual tests pulled back to
+$w$. The gap exceeds $g/2>2\epsilon_*$. A common estimate
+cannot have error at most $\epsilon_*$ on both.
+The entire ordering is
+\[
+ T,\eta,t_*,g;\quad d,s,L,R,n;\quad \tau,b_*,N;\quad
+ \zeta,a_*,D;\quad K;\quad \text{tests and pair}.
+\]
+
+\paragraph{Objections.}
+Matching raw powers alone would not match arbitrary spatial
+kernels; block replacement and the exact affine family are
+essential. Weak convergence alone would miss ties; the shared
+orthant or a common exact zero handles them. Taking a growing
+time derivative at a cutoff-dependent time would not establish
+a fixed gap; the comparison uses one time before the budget.
+The construction allows increasingly rough preparations, not
+a single fixed initial field projected repeatedly. No reservoir
+derivative or pointwise bound is assumed on the joint level.
+
+\newpage
+\section{Result footer}
+
+\begin{verbatim}
+Result ID: R-612 (C6-SPACETIME-SIGNATURE); T-055-STATE-011.
+Precise statement: section 1; proof in sections 2--11.
+Scope: every fixed M, finite positive T, small fixed error,
+  bounded count, final interval precision and total degree.
+Dependencies: R-578, R-585, R-593, R-610, R-611; EXCH-001.
+Evidence grade: ANALYTIC, INHERITED, EXECUTED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/moment_order.py
+Expected output: MOMENT-ORDER: PASS.
+Falsification gate: failure of exact level, cutoff transfer,
+  fixed gap, common restrictions or shared threshold signs.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no general detector obstruction,
+  continuum, physical Pre-A, QFT, gravity or spacetime result.
+Next required action: separately specify a nonlinear sensor
+  class before reopening. No automatic successor.
+\end{verbatim}
+
+This is a worst-case information obstruction, not a rate of
+necessary growth in $K$. Coarser tolerances are not excluded.
+The construction is existential; no trajectory data are stored.
+
+\paragraph{Checks and provenance.}
+R-593, R-610 and R-611 supply respectively the homogeneous
+parameters, the simple energy repair and coercivity.
+The executable checks include source pins, the finite difference,
+two moment correction calculations, selected permutation,
+restriction, interpolation and box identities and failure controls.
+For partial Lean replay append
+\texttt{--lean-cache verification/lean/.lake/packages}
+with pinned dependencies. Lean checks scalar algebra only.
+Internal adversarial reviews cover the comparison, the moment
+and profile construction and the threshold argument. Neither
+those reviews nor fixtures formalize the whole theorem.
+External review is invited.
