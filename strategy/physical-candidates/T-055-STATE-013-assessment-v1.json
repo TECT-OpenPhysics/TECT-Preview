@@ -1,0 +1,60 @@
+{
+  "id": "T-055-STATE-013-ASSESSMENT-v1",
+  "task_id": "T-132",
+  "date": "2026-12-21",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "parent": "T-055",
+  "exploration_id": "EXP-001894",
+  "classification": "auxiliary_support",
+  "overall_verdict": "HOLD_FOR_EVIDENCE",
+  "claim_bearing": false,
+  "new_result_id": null,
+  "new_negative_id": null,
+  "active_gate_change": false,
+  "physical_promotion": false,
+  "model_adopted": false,
+  "contract": "strategy/physical-candidates/T-055-STATE-013-contract-v1.json",
+  "question": "Can region-specific odd responses and their errors be independently calibrated on the same initial preparation?",
+  "scope": "R-612 unchanged deterministic finite P1/EXCH-001, three-dimensional side-16 torus, positive floors, K/2K boxes, Q=11008/27, H/4096=E_h, dimensionless Hamiltonian time. No quantum state, resolution rule, count process or detector added.",
+  "disposition": "Matched repetitions can estimate a registered bit probability, not its bias relative to pre-loss parity. No independent same-EXCH-preparation regional calibration with a defensible total error was established. This is not a universal impossibility.",
+  "sources": [
+    {
+      "url": "https://www.nature.com/articles/s41467-025-67212-7",
+      "support": "https://arxiv.org/pdf/2506.12329#page=13",
+      "locator": "Mortlock et al., Figs. 1-2, Methods (Characterisation of the atom detection), supplement Fig. S1a-f.",
+      "facts": "Thermal molecules pinned to a two-dimensional lattice. Isolated atoms and blank regions probe image noise; successive images test loss or motion of already pinned atoms. Dense reconstruction error below 5 percent is estimated from fitted overlap of two Gaussians at classifier output. A 7 by 7 site average and Poisson conversion are used for density.",
+      "boundary": "These are not region-specific independent truth labels prior to pair loss. A repeat after loss cannot measure the missing pre-loss occupancy. A reconstruction fit is not a certified bound on the whole channel."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.00745#page=8",
+      "locator": "Raghuram et al., Methods, return STIRAP control.",
+      "facts": "Omitting the return pulse gives a background of 3 (+5,-2) Cs atoms versus about 400 molecules typically detected.",
+      "boundary": "A real background control in a different experiment, not a matched per-region even control, odd miss rate or ratio of error probabilities. No transport to EXCH."
+    },
+    {
+      "url": "https://collections.durham.ac.uk/files/r1d504rk42h",
+      "locator": "Durham dataset DOI 10.15128/r1d504rk42h, DOI.zip",
+      "boundary": "Partial transfer only. Complete prefix entries checked for local CRC up to the first incomplete Cs image. No verified archive, usable image, raw calibration, code execution from the archive or inference of absence from unexamined files."
+    }
+  ],
+  "non_claims": "Admission screen only. No grant of Poisson closure, detector equivalence, prediction or universal impossibility. No T-054, C6 tier, continuum or physical promotion.",
+  "identification": {
+    "target": "Fix the initial preparation x, region, sampling or pinning protocol and operating range. T is the pre-loss count modulo two for that support; Y is the output bit. p=Pr(T=1|x), q=Pr(Y=1|x), a=Pr(Y=1|T=0,x), b=Pr(Y=0|T=1,x). Rates include preparation and neighborhood effects. A class of zero weight contributes zero; its rate cannot be inferred from that sample.",
+    "decomposition": "Total probability: q=(1-p)a+p(1-b). Fresh identically prepared repetitions estimate q, not the exact hidden state of a single destructive shot. For the registered bit q no inversion is needed. For pre-loss p a genuine matched whole-channel error e gives |q-p| <= e, not p=q. No such e was supplied.",
+    "control": "Even two identically distributed, conditionally independent reads of an unchanged latent T give the matrix (1-p) vv^T + p ww^T with v=(1-a,a), w=(b,1-b). The two synthetic channels in the run yield the same matrix and the same average error e=(1-p)a+pb, not the same conditional errors. Different p force at least half their gap as worst-case absolute error of a point rule using those summaries, by the triangle inequality. This tests a specified information set, not arbitrary multiview procedures. No test value is an experimental rate.",
+    "region": "Count parity is XOR, not a spatial mean. Equal mixtures of 00/11 and 01/10 have identical site marginals but opposite regional parity. This is a marginal test, not two EXCH states. For XOR use within-shot joint bits with appropriate calibration or direct regional readout. For the mean site score use fixed normalized nonnegative weights on simultaneous errors, not an independent-pixel variance reduction."
+  },
+  "error_contract": {
+    "sampling": "For R fixed regions with n independent identically prepared trials per quantity, a Bernoulli mean has variance at most 1/(4n). For q alone, Chebyshev and a union bound give simultaneous radii sqrt(R/(4 n delta)) at confidence at least 1-delta. For q,a,b use sqrt(3R/(4 n delta)) with each group's own fixed positive n. No independence across pixels required. Use separate truth-labeled matched classes or an equivalent validated reference; keep holdout disjoint. Add justified systematic bounds (drift, labels, loss, preparation and spatial transfer not covered by calibration) before intersecting with [0,1].",
+    "inversion": "For q,a,b in simultaneous intervals with a_U+b_U<1, fixed p generates all q between (1-p)a_L+p(1-b_U) and (1-p)a_U+p(1-b_L) in the rectangular uncertainty model, by continuity and monotonicity. Intersection with [q_L,q_U] gives exactly p in [max(0,(q_L-a_U)/(1-a_U-b_L)), min(1,(q_U-a_L)/(1-a_L-b_U))]. Correlated constraints can tighten this. Reject an empty set; refuse positive-contrast inversion without the margin. If a+b=1 then q=a for every p.",
+    "acceptance": "Compare the largest interval half-width plus any remaining map error counted once with a predeclared tolerance. A single calibration at x does not give uniform control over x or cutoff."
+  },
+  "next_action": "Only reopen on a matched preparation-to-region map and independent error evidence: repeated joint outcomes with pre-loss even/odd reference or an equivalent certified end-to-end bound. Require traceable support, units, operating range, and transfer to the intended state. No automatic successor or prediction.",
+  "verification": "Internal independent literature check and reconstruction of the pair table via P11=q^2+p(1-p)(1-a-b)^2; separate adversarial interval-corner comparison. Primary run checks forward overlap on a rational grid, zero or negative contrast, empty intervals and spatial marginals. Not external review, Lean or data validation.",
+  "reproduce": "python -B -X utf8 verification/scripts/odd_calibration.py",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-013-contract-v1.json": "3afd178732a64c65b5efa609cbba77830b9f8b01a09667559259631997f45985",
+    "verification/scripts/odd_calibration.py": "2ecbe90f29cbd4e3c15552e0c6cddb8b8058a1034680aae36026c4eda2fbb33d",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-21-odd-calibration.json": "51aadca707ba0efae782657795639d2f4b57c8fbf4b4caa2c55413f4686dea33"
+  }
+}

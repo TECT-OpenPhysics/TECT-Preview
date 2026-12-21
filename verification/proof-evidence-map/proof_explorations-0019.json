@@ -6133,6 +6133,53 @@
       "task_id": "T-131",
       "title": "T-055-STATE-012: saturation in a molecular parity instrument versus EXCH",
       "verdict": "parked"
+    },
+    {
+      "boundary": "R-612 unchanged deterministic finite P1/EXCH-001, three-dimensional side-16 torus, positive floors, K/2K boxes, Q=11008/27, H/4096=E_h, dimensionless Hamiltonian time. No quantum state, resolution rule, count process or detector added. Admission screen only. No grant of Poisson closure, detector equivalence, prediction or universal impossibility. No T-054, C6 tier, continuum or physical promotion.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "Even two identically distributed, conditionally independent reads of an unchanged latent T give the matrix (1-p) vv^T + p ww^T with v=(1-a,a), w=(b,1-b). The two synthetic channels in the run yield the same matrix and the same average error e=(1-p)a+pb, not the same conditional errors. Different p force at least half their gap as worst-case absolute error of a point rule using those summaries, by the triangle inequality. This tests a specified information set, not arbitrary multiview procedures. No test value is an experimental rate. For q,a,b in simultaneous intervals with a_U+b_U<1, fixed p generates all q between (1-p)a_L+p(1-b_U) and (1-p)a_U+p(1-b_L) in the rectangular uncertainty model, by continuity and monotonicity. Intersection with [q_L,q_U] gives exactly p in [max(0,(q_L-a_U)/(1-a_U-b_L)), min(1,(q_U-a_L)/(1-a_L-b_U))]. Correlated constraints can tighten this. Reject an empty set; refuse positive-contrast inversion without the margin. If a+b=1 then q=a for every p.",
+      "evidence_refs": [
+        "strategy/physical-candidates/T-055-STATE-013-assessment-v1.json#identification",
+        "strategy/physical-candidates/T-055-STATE-013-contract-v1.json#admission",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-21-odd-calibration.json#checks",
+        "claims/C6-SPACETIME-SIGNATURE/literature-applicability.md#T-055-STATE-013",
+        "strategy/research-idea-bank-v1.json#IDEA-012"
+      ],
+      "finding": "Matched repetitions can estimate a registered bit probability, not its bias relative to pre-loss parity. No independent same-EXCH-preparation regional calibration with a defensible total error was established. This is not a universal impossibility.",
+      "formal_refs": {
+        "events": [
+          "20261221-t-055-state-013-regional-odd-signal-calibration"
+        ],
+        "negatives": [],
+        "results": []
+      },
+      "gate_ids": [
+        "C6-BCC-PREMISE-BLOCKED"
+      ],
+      "id": "EXP-001894",
+      "method": [
+        "Internal independent literature check and reconstruction of the pair table via P11=q^2+p(1-p)(1-a-b)^2; separate adversarial interval-corner comparison. Primary run checks forward overlap on a rational grid, zero or negative contrast, empty intervals and spatial marginals. Not external review, Lean or data validation.",
+        "IDEA-008: separate conversion loss from classifier error. IDEA-012: test site marginals against joint region parity. IDEA-009 deferred without a defect label. New input: independent reference controls and conditional error intervals, not repeated decoding.",
+        "Separate same-state replicated preparations, non-destructive hypothetical paired reads, and post-loss repeat imaging. Compare the pre-loss target with Mortlock Fig. S1 and Raghuram's no-return control."
+      ],
+      "next_action": "Only reopen on a matched preparation-to-region map and independent error evidence: repeated joint outcomes with pre-loss even/odd reference or an equivalent certified end-to-end bound. Require traceable support, units, operating range, and transfer to the intended state. No automatic successor or prediction.",
+      "provenance": "contemporaneous",
+      "question": "Can region-specific odd responses and their errors be independently calibrated on the same initial preparation?",
+      "recorded_at": "2026-12-21T15:09:20Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001893",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-21",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-132",
+      "title": "T-055-STATE-013: regional odd signal calibration",
+      "verdict": "parked"
     }
   ],
   "kind": "proof_explorations",

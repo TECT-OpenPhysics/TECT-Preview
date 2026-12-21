@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 112
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 113
 
 ## In progress
 
@@ -394,3 +394,6 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
 - **T-131** T-055-STATE-012: test the physical basis for a saturating reservoir readout  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - EXP-001893 / event 1174: assessment complete; physical parity readout held for a same-preparation effect and error bound. No prediction.
   - _updated 2026-12-20_
+- **T-132** T-055-STATE-013: test same-preparation regional odd signal and error calibration  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - EXP-001894: HOLD_FOR_EVIDENCE. Regional inversion requires independent same-preparation error data. No automatic successor.
+  - _updated 2026-12-21_

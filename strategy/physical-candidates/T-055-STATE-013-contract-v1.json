@@ -1,0 +1,32 @@
+{
+  "id": "T-055-STATE-013-CONTRACT-v1",
+  "date": "2026-12-21",
+  "task_id": "T-132",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "base": "544bf46666ab228a969a9aecb5eb6a4d389cfb3b",
+  "source_sha256": {
+    "strategy/physical-candidates/T-055-STATE-012-contract-v1.json": "0ff9a8aa3c7903abfae1f21f73b6567edf1b3bcd928bbb4bda8dcc1cf625ec1f",
+    "strategy/physical-candidates/T-055-STATE-012-assessment-v1.json": "6911989a02cb2f650f9bac3630f23dcbb0a904f546f14f5ba72abfe5e8bcd7c0",
+    "verification/scripts/parity_readout.py": "524b10bda53dbf6752cea6a0491a696e74a72541cab97fa04e3fb8bdec216a06",
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "strategy/physical-candidates/TECT-EXCH-003-result-v1.json": "ecd712ab2d9ffa93a7144756ba31e0d3fd32061ab8f9873dba180ffdf5a6f106",
+    "strategy/physical-candidates/TECT-EXCH-005-assessment-v1.json": "e76c2dfe55248d6f99f90fe284aa2cd4f8e2a3af722d118205fd3594c121376f",
+    "strategy/physical-candidates/T-055-STATE-011-result-v1.json": "3856837e0dc8107be4d838b1946cd33f2b96e853bb92f75fc1d0b2d2738efcd6",
+    "claims/C6-SPACETIME-SIGNATURE/notes/moment-order-261220-v1.0.tex.txt": "a75dc4a8b7d15a8e40abaf71fc8e71f1ad688b63690b576a1cfc9d0c7a1f413d",
+    "claims/C6-SPACETIME-SIGNATURE/notes/bounded-band-261215-v1.0.tex.txt": "02cef6553548014b018497c522ef2fd2eddf23effd4751be8622114073b596bb"
+  },
+  "scope": "R-612 unchanged deterministic finite P1/EXCH-001, three-dimensional side-16 torus, positive floors, K/2K boxes, Q=11008/27, H/4096=E_h, dimensionless Hamiltonian time. No quantum state, resolution rule, count process or detector added.",
+  "question": "Can region-specific odd responses and their errors be independently calibrated on the same initial preparation?",
+  "targets": [
+    "For each fixed site or explicitly specified region of one preparation distinguish registered bit frequency q, parity probability p before loss and the error of the readout. Count parity of a region is not the average of its site bits.",
+    "Distinguish identically prepared new trials from a second reconstruction or a second measurement after disturbance. No labels or noise model inferred from later predictions."
+  ],
+  "test": [
+    "Inspect the RbCs preparation, supplemental reconstruction and a separate negative control. Do not transport error rates without a bridge.",
+    "Test whether even favorable summary information identifies the latent probability. Derive an error budget if independent calibration intervals are supplied. Use only exact synthetic controls; do not fit a detector."
+  ],
+  "admission": "Require the same initial state map, fixed support, repeated trials or equivalent evidence, independent error control through the actual readout and a stated domain of validity. Do not assume Poisson counts, pixel independence or absence of losses.",
+  "stop": "Single instrument and identifiability audit only. No new detector law, claim or physical promotion.",
+  "non_claims": "Admission screen only. No grant of Poisson closure, detector equivalence, prediction or universal impossibility. No T-054, C6 tier, continuum or physical promotion."
+}

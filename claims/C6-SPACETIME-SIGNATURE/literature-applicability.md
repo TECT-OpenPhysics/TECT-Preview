@@ -899,3 +899,16 @@ See the [eligibility review](../../strategy/physical-candidates/T-055-STATE-012-
 for the joint-moment control, assumptions, exact scope and
 remaining calibration. Neither detector nor prediction is admitted.
 No external theorem, raw calibration or tier change.
+
+### 2026-12-21 -- T-055-STATE-013 / T-132: regional calibration
+
+APPLIES-CONDITIONALLY: [Mortlock et al., Fig. S1](https://arxiv.org/pdf/2506.12329#page=13)
+estimates dense-site discrimination error from fitted overlap. Repeated
+images of pinned atoms test motion or loss after preparation. Neither
+provides pre-loss parity labels for each EXCH region.
+DOES-NOT-APPLY as matched rates: [Raghuram et al., Methods](https://arxiv.org/pdf/2604.00745#page=8)
+report a background control with return transfer omitted in another
+experiment. No regional false-negative or joint error law follows.
+
+See the [identification and error test](../../strategy/physical-candidates/T-055-STATE-013-assessment-v1.json).
+No calibrated response, external theorem or physical promotion.
