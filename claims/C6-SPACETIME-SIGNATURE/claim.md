@@ -716,3 +716,15 @@ See [proof](notes/moment-order-261220-v1.0.tex.txt),
 [certificate](../../strategy/physical-candidates/T-055-STATE-011-result-v1.json) and
 [negative record](../../negative-results/registry.md#ng-2026-12-20-state011-moment-order).
 R-611 allowed growing degree. C6 T1 and T-054 unchanged.
+
+### R-613 / T-055-STATE-014: memory at an exactly common present
+
+The uniform relative phase on the R-607 triad preserves both levels
+and all present O_M for 0 <= M < 2K. At each R-607 lag the past
+and future real mean conversion have strictly negative conditional
+covariance even with arbitrary bounded endpoint errors. The ideal
+observed process under this law is not Markov. No full-state,
+physical or limiting conclusion. C6 T1 and T-054 unchanged.
+See [proof](notes/phase-memory-261226-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-014-result-v1.json) and
+[negative record](../../negative-results/registry.md#ng-2026-12-26-state014-phase-memory).

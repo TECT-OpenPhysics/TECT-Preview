@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-26-STATE014-PHASE-MEMORY](#ng-2026-12-26-state014-phase-memory) | T-055-STATE-014 | Conditional dependence defeats Markov closure on the exact common fiber. |
 | [NG-2026-12-20-STATE011-MOMENT-ORDER](#ng-2026-12-20-state011-moment-order) | T-055-STATE-011 | Mean conversion defeats simultaneous bounded count, precision and degree. |
 | [NG-2026-12-15-STATE010-LOCAL-BAND](#ng-2026-12-15-state010-local-band) | T-055-STATE-010 | One-point low records alone can miss a fixed density gap. |
 | [NG-2026-12-15-STATE009-EDGE-CURRENT](#ng-2026-12-15-state009-edge-current) | T-055-STATE-009 | A retained spatial current defeats cutoff-independent continuous width even at fixed absolute error. |
@@ -11671,3 +11672,19 @@ threshold signs defeat all polynomial designs in this class.
 **Consequence.** At small fixed absolute tolerance even M=0 fails.
 Not a barrier for growing degree, exact real arithmetic or general
 nonlinear instruments. No T-054 change.
+
+### NG-2026-12-26-STATE014-PHASE-MEMORY -- Present low record is not Markov
+
+**Branch / claim.** T-055-STATE-014 / C6: Markov closure of the
+observed band for the uniform relative-phase test law.
+
+**Failure mode.** A constant exact present but nonzero conditional
+past-future covariance contradicts conditional independence.
+The sign is robust. Oppositely signed aligned errors can, however,
+amplify the magnitude by more than its true value.
+
+**Evidence.** [R-613](../claims/C6-SPACETIME-SIGNATURE/notes/phase-memory-261226-v1.0.tex.txt) sections 2-7,
+[contract](../strategy/physical-candidates/T-055-STATE-014-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-26-phase-memory.json).
+
+**Consequence.** Not a no-go for different preparations, richer
+states or the full evolution. No physical or T-054 change.

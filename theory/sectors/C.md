@@ -106,6 +106,7 @@ Tier profile: T6x4 T5x1 T1x1
 | NG-2026-12-15-STATE009-EDGE-CURRENT | Fixed absolute accuracy | Two balanced reservoir carriers start with |
 | NG-2026-12-15-STATE010-LOCAL-BAND | Local records miss clipping | Two placements of the same reservoir pattern have |
 | NG-2026-12-20-STATE011-MOMENT-ORDER | Bounded total order misses conversion | Matching arbitrarily many moments preserves a fixed |
+| NG-2026-12-26-STATE014-PHASE-MEMORY | Present low record is not Markov | A constant exact present but nonzero conditional |
 
 ---
 

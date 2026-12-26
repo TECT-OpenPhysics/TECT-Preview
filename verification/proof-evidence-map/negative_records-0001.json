@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-26-state014-phase-memory",
+      "branch": "T-055-STATE-014",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-014 / C6: Markov closure of the observed band for the uniform relative-phase test law.",
+        "consequence": "Not a no-go for different preparations, richer states or the full evolution. No physical or T-054 change.",
+        "evidence": "[R-613](../claims/C6-SPACETIME-SIGNATURE/notes/phase-memory-261226-v1.0.tex.txt) sections 2-7, [contract](../strategy/physical-candidates/T-055-STATE-014-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-26-phase-memory.json).",
+        "failure_mode": "A constant exact present but nonzero conditional past-future covariance contradicts conditional independence. The sign is robust. Oppositely signed aligned errors can, however, amplify the magnitude by more than its true value."
+      },
+      "detail_title": "Present low record is not Markov",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Conditional dependence defeats Markov closure on the exact common fiber.",
+      "tag": "NG-2026-12-26-STATE014-PHASE-MEMORY"
+    },
+    {
       "anchor": "ng-2026-12-20-state011-moment-order",
       "branch": "T-055-STATE-011",
       "claim_ref_basis": {
@@ -2012,26 +2033,6 @@
       "kind": "no_go",
       "summary": "`x^2` is positive and invertible on a positive half-neighborhood and `x^3` is locally invertible through zero, but their leading orders are two and three. Unit transport needs a nonzero linear term",
       "tag": "NG-2026-08-11-PRE-A-M2-POSITIVE-LOCAL-INVERTIBILITY-AUTOMATIC-UNIT-EXPONENT"
-    },
-    {
-      "anchor": "ng-2026-08-11-pre-a-m2-one-q-phason-automatic-physical-superfluid-density",
-      "branch": "promote one-Q auxiliary phason curvature or periodic secant to physical superfluid density",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260811-r-168-v1-3-closes-five-scoped-m2-mathematical-c"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "retain the result as Bloch/supercell/thermodynamic auxiliary elasticity only. A physical response needs a substantive compact action, background probe/contact convention, ordered physical state, mode quotient and response limit. This does not reject such a future construction.",
-        "evidence": "EXP-000814 / R-168 v1.3 derives the variational density, optimized auxiliary Hessian and fixed-amplitude torus secant. At fixed `L`, only integer multiples of `h=2 pi/L` are admissible shifts. Moreover `cos^3(theta)=(3 cos(theta)+cos(3 theta))/4`, so the Euler equation generates a third harmonic and the one-Q trial is not automatically exact.",
-        "failure_mode": "identify continuous one-Q phason curvature or a fixed-torus reciprocal-step secant with an internal-U1 helicity modulus or physical superfluid density."
-      },
-      "detail_title": "auxiliary one-Q curvature is not automatically a physical density",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "EXP-000814 / R-168 v1.3 gives only variational Bloch/supercell/thermodynamic curvature and a fixed-amplitude torus secant; the cubic Euler term generates a third harmonic. Supply compact action, probe/contact, ordered state and response limit",
-      "tag": "NG-2026-08-11-PRE-A-M2-ONE-Q-PHASON-AUTOMATIC-PHYSICAL-SUPERFLUID-DENSITY"
     }
   ],
   "kind": "negative_records",

@@ -5,12 +5,13 @@
 
 Authorities: `negative-results/registry.md`.
 
-**423 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 347 · retraction: 5
+**424 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 348 · retraction: 5
 
 Latest 25 records:
 
 | ID | Type | Tested route |
 |---|---|---|
+| [`NG-2026-12-26-STATE014-PHASE-MEMORY`](registry.md#ng-2026-12-26-state014-phase-memory) | no_go | T-055-STATE-014 |
 | [`NG-2026-12-20-STATE011-MOMENT-ORDER`](registry.md#ng-2026-12-20-state011-moment-order) | no_go | T-055-STATE-011 |
 | [`NG-2026-12-15-STATE010-LOCAL-BAND`](registry.md#ng-2026-12-15-state010-local-band) | no_go | T-055-STATE-010 |
 | [`NG-2026-12-15-STATE009-EDGE-CURRENT`](registry.md#ng-2026-12-15-state009-edge-current) | no_go | T-055-STATE-009 |
@@ -35,7 +36,6 @@ Latest 25 records:
 | [`NG-2026-11-24-EXCH012-JOINT-CORRECTION-SLOPE`](registry.md#ng-2026-11-24-exch012-joint-correction-slope) | no_go | full instantaneous difference bound for the EXCH-011 local sandwich correction |
 | [`NG-2026-11-21-EXCH011-BARE-DIFFERENCE-STABILITY`](registry.md#ng-2026-11-21-exch011-bare-difference-stability) | no_go | uniform bare instantaneous energy bounds on R-585 pairs; separately bounding one correction's time term |
 | [`NG-2026-11-21-EXCH008-WEAK-INITIAL-DRIFT`](registry.md#ng-2026-11-21-exch008-weak-initial-drift) | no_go | uniform initial low-mode drift recovery from fixed Fourier prefixes and H, Q on the R-583 sublevel |
-| [`NG-2026-11-15-EXCH006-AUGMENTED-CLOSURE`](registry.md#ng-2026-11-15-exch006-augmented-closure) | no_go | exact autonomous drift of the named population/coherence vector for all full EXCH initial points |
 
 Search without loading the full registry:
 

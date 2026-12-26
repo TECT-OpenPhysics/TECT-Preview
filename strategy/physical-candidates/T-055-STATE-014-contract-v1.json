@@ -1,0 +1,29 @@
+{
+  "id": "T-055-STATE-014-CONTRACT-v1",
+  "date": "2026-12-26",
+  "base": "e60ef4c14393d67ce6a696601cfe9e48d09f641f",
+  "task_id": "T-133",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "strategy/physical-candidates/T-055-STATE-006-contract-v1.json": "737026bd65921395f298466fd045a4786ccac85c9bd29b9203240c95d2be57ac",
+    "strategy/physical-candidates/T-055-STATE-006-result-v1.json": "f182dd1ed8d0b77663c590d94744722412cdf2c56311da2cad11c821b8b38927",
+    "claims/C6-SPACETIME-SIGNATURE/notes/triad-memory-261215-v1.0.tex.txt": "add9eaf99b9cd3b969160d73f5c7d150d93839907385bc8554dc12f81ac7987a",
+    "verification/scripts/triad_memory.py": "5c3765a2bb786a9163d3324ea265ffbfc3795ae1188db5c51ef710e588eb6cdd",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-15-triad-memory.json": "49fc7b0e64bbd6af115e404ee229f01034139718ebdc29cedc53e960ddc2f43f",
+    "strategy/physical-candidates/T-055-STATE-005-result-v1.json": "01f46fae601ee35728d02e08d223bd356ae0dbddeabc87de09a98900343c9e35"
+  },
+  "question": "Does a uniform full-circle diagonal phase family have an exactly common R-607 record and a cutoff-independent past-future conditional covariance gap robust to bounded errors?",
+  "scope": "R-607 unchanged finite P1/EXCH-001 side-16 periodic 3-torus, V=4096, both floors, exact products and K/2K masks, K>=2, 0<=M<2K integer, Q=11008/27, H/V=E_h, original dimensionless Hamiltonian time.",
+  "family": "Use R-607 real U0 with the same mass repair; b0=i r sqrt(2/3) [cos y+cos z+cos(y+z+phi)]. phi uniform on the full circle at time zero. Test law, not an empirical or stationary prior. No selection by outcome.",
+  "gate1": "First prove H,Q and O_0=Pi_M(P,sigma,W,J) exactly constant, not binned. Stop on leakage.",
+  "gate2": "For each common lag in the entire R-607 interval test the population covariance of real mean tr W at -t,+t conditional on the exact full time-zero record. Derive a signed uniform margin in squared signal units, both ideal and under arbitrary joint additive endpoint errors (possibly phase dependent), with the original per-read absolute budget. No sampling claim.",
+  "inputs": {
+    "left": "1/10000",
+    "right": "1/8000",
+    "absolute_endpoint_error": "1/100000000"
+  },
+  "stop": "One fixed joint level and original time window. No physical detector, preparation law adoption or automatic successor.",
+  "non_claims": "No noisy central conditioning, physical preparation, universal non-Markov law, new predictor, continuum, Pre-A, T-054 change or tier promotion."
+}

@@ -2,6 +2,30 @@
   "data": [
     {
       "accepted_event_ids": [
+        "20261226-r-613-robust-three-time-memory-on-the-r-607-pha"
+      ],
+      "anchor": "r-613",
+      "claim_ref_basis": {},
+      "claim_refs": [],
+      "co_recorded_negative_tags": [
+        "NG-2026-12-26-STATE014-PHASE-MEMORY"
+      ],
+      "detail": {},
+      "detail_title": "Three-time memory on a continuous phase fiber",
+      "family_refs": [],
+      "id": "R-613",
+      "normalized_detail": {
+        "boundary": "",
+        "proof_anchor": "",
+        "publication_target": "",
+        "reuse": "",
+        "statement": ""
+      },
+      "summary": "Three-time conditional covariance on a continuous triad phase fiber, robust sign but not absolute accuracy.",
+      "title": "T-055-STATE-014"
+    },
+    {
+      "accepted_event_ids": [
         "20261220-r-612-t-055-state-011-moment-order-2026-12-20"
       ],
       "anchor": "r-612",
@@ -130,13 +154,15 @@
     },
     {
       "accepted_event_ids": [
-        "20261215-r-607-t-055-state-006-unresolved-triad-and-nati"
+        "20261215-r-607-t-055-state-006-unresolved-triad-and-nati",
+        "20261226-r-613-robust-three-time-memory-on-the-r-607-pha"
       ],
       "anchor": "r-607",
       "claim_ref_basis": {},
       "claim_refs": [],
       "co_recorded_negative_tags": [
-        "NG-2026-12-15-STATE006-LOW-CLOSURE"
+        "NG-2026-12-15-STATE006-LOW-CLOSURE",
+        "NG-2026-12-26-STATE014-PHASE-MEMORY"
       ],
       "detail": {},
       "detail_title": "Initial low records need not predict later low records",
@@ -2503,33 +2529,6 @@
       },
       "summary": "For every fixed n>=2, the unchanged PAH stationary correlations converge uniformly on finite time intervals as j->infinity, then K->infinity, to the exact PH/LK/AP fibre semigroup Q_n. Compact modulus, source inverse-pair Duhamel bound, endpoint-inclusive cell epsilon-net and stationary tails are verified; anchored n, U_n/N2b-N2d and physical layers remain open.",
       "title": "PAH-OMC-020 fixed-n stationary semigroup passage"
-    },
-    {
-      "accepted_event_ids": [
-        "20260907-pah-omc-020-r-513-fixed-n-conditional-temporal"
-      ],
-      "anchor": "r-513",
-      "claim_ref_basis": {},
-      "claim_refs": [],
-      "co_recorded_negative_tags": [],
-      "detail": {
-        "classification_and_scope": "`auxiliary_support`, conditional ANALYTIC/EXACT/EXECUTED result with `temporal_verdict=IN_PROGRESS`. This component keeps the exact PAH-001 functional, original directed PH/LK/AP/TR rates, labelled stationary state, external Markov time and `j`-before-`n` order. It stops before any anchored `n` passage.",
-        "evidence": "The primary verifier checks source pins, F7--F10 quantifier structure, stationary L1 tail use, endpoint retention, finite reversible-fibre algebra and exact rational diagnostic bounds. The independent verifier rebuilds the fibre and error algebra with non-importing tuple/Fraction code. The hostile verifier rejects pointwise-tail replacement, reversed order, full-exponent mutation and physical promotion. Existing `PahOmc020.lean` compiles in the primary lane; its scope remains finite algebra only. Run: python -X utf8 verification/scripts/pah_omc020_fixedn_temporal_verify.py --check The certificate is `strategy/pa-hyp/PAH-OMC-020-fixedn-conditional-certificate.md`; the four run JSON files are under `claims/C6-SPACETIME-SIGNATURE/runs/2026-09-07-pah-omc020-fixedn-conditional/`.",
-        "remaining_obligations": "An unconditional fixed-`n` temporal result still requires the three analytic hypotheses above. N2a common-Hilbert `U_n`, N2b weak-liminf/recovery, N2c/N4 boundary escape, N2d identification with the R-512 minimal form, and the anchored `n` semigroup limit remain open. No active T-054 gate or claim tier changes. There is no physical Pre-A, spacetime, QFT, gravity, continuum, mass-gap, Yang--Mills or TOE conclusion. External Markov time remains stochastic.",
-        "statement": "For fixed `n>=2`, bounded finite-prefix cylinders `f,g` and a compact time interval `[0,T]`, the F7--F9 decomposition in the pinned PAH-OMC-020 work note implies the F10 uniform-in-time correlation limit, provided three inherited analytic hypotheses are discharged at their exact scopes: the R-509/OMC-016 endpoint-inclusive cell/tail theorem for the time-equicontinuous fibre family, the R-511 radial residual estimate for the compact-cutoff propagated test, and the finite-fibre compact amplitude modulus from variation of constants. The result records this implication only; it does not claim those hypotheses have become unconditional here."
-      },
-      "detail_title": "PAH-OMC-020 conditional fixed-n temporal implication",
-      "family_refs": [],
-      "id": "R-513",
-      "normalized_detail": {
-        "boundary": "",
-        "proof_anchor": "",
-        "publication_target": "",
-        "reuse": "",
-        "statement": "For fixed `n>=2`, bounded finite-prefix cylinders `f,g` and a compact time interval `[0,T]`, the F7--F9 decomposition in the pinned PAH-OMC-020 work note implies the F10 uniform-in-time correlation limit, provided three inherited analytic hypotheses are discharged at their exact scopes: the R-509/OMC-016 endpoint-inclusive cell/tail theorem for the time-equicontinuous fibre family, the R-511 radial residual estimate for the compact-cutoff propagated test, and the finite-fibre compact amplitude modulus from variation of constants. The result records this implication only; it does not claim those hypotheses have become unconditional here."
-      },
-      "summary": "Under inherited endpoint-cell/tail hypotheses F7, F8 and F9 imply F10 for fixed n with j→∞ then K→∞; exact finite-fibre algebra and primary/independent/hostile replay pass. Conditional auxiliary support only; common-H U_n, N2b–N2d, anchored n and physical limits remain open.",
-      "title": "PAH-OMC-020 conditional fixed-n temporal implication"
     }
   ],
   "kind": "reusable_results",

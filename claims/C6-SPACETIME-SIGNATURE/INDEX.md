@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  70 proof units  ·  tier span T1
+## (all notes)/  ·  71 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -58,6 +58,7 @@
 | `pah-readout-freezing` | v1.0 | T1* | Equations (10), (14) prove original-time displayed-readout | ANALYTIC, EXACT, EXECUTED; six partial Lean b… | Stop automatic successors; reopen only for an exact |
 | `pair-protocol-intake` | v1.0 | T1* | Bounded native measurement-packet intake HOLD. | INHERITED, EXECUTED; source audit, not a theo… | Changed native analyzer evidence; no auto-chain. |
 | `pair-readout-audit` | v1.0 | T1* | Physical readout/validation HOLD; one missing packet. | INHERITED, ANALYTIC, EXACT, EXECUTED, CONDITI… | One phase-referenced native packet; no auto-chain. |
+| `phase-memory` | v1.0 | T1* | section 1; accuracy distinction in section 6. | ANALYTIC, EXACT, EXECUTED, INHERITED; partial… | only on a separately justified preparation or state variable; no automatic successor. |
 | `phase-reference` | v1.0 | T1* | sections 1--5, two distinct data maps. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only with separate approval, test native access to reservoir phase information without ad… |
 | `pre-a-q3lock-common-alpha-topology-critical-graph-route-split` | v0.4 | T1 | All-bond kick graph form and one-layer recurrence proved; subcritical finite-volume graph Trotter convergence proved conditionally on strong product … | ANALYTIC + EXACT EXECUTED + INDEPENDENT + PDF… | Prove a non-Leibniz or state-weighted critical onsite topology and thermodynamic boundary… |
 | `pre-a-q3lock-cubic-graph-product-locality-route-split` | v0.2 | T1 | Weighted cubic graph embedding, Q3 force multiplier, moving-center graph comparison, and prescribed-word heat simplex proved. Raw absolute animal and… | ANALYTIC + EXACT EXECUTED + INDEPENDENT + PDF… | Prove either the first-passage RT-PV response plus Hamiltonian energy-tail algebra, or th… |

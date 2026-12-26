@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-613](#r-613) | T-055-STATE-014 | Three-time conditional covariance on a continuous triad phase fiber, robust sign but not absolute accuracy. |
 | [R-612](#r-612) | T-055-STATE-011 | Bounded total correlation order at fixed count and precision fails for mean conversion. |
 | [R-611](#r-611) | T-055-STATE-010 | Fixed scalar count and precision for P, sigma and W via collective equal-time correlations. |
 | [R-610](#r-610) | T-055-STATE-009 | Fixed absolute tolerance fails for fixed continuous width on the full native spatial band. |
@@ -21144,3 +21145,14 @@ and fixed final precision. Even the real mean W33 suffices.
 See [proof](claims/C6-SPACETIME-SIGNATURE/notes/moment-order-261220-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-011-result-v1.json) and
 [negative record](negative-results/registry.md#ng-2026-12-20-state011-moment-order).
 R-611 permits growing degree. No physical or tier promotion.
+
+### R-613 -- Three-time memory on a continuous phase fiber
+
+The exact R-607 present is constant under a uniform diagonal phase.
+At every original lag, the conditional covariance of past and future
+mean conversion is below -4.36e-18 even under joint endpoint errors
+of at most 1e-8 each. The sign survives but two-sided absolute
+accuracy can fail. [Proof](claims/C6-SPACETIME-SIGNATURE/notes/phase-memory-261226-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-STATE-014-result-v1.json),
+[boundary](negative-results/registry.md#ng-2026-12-26-state014-phase-memory).
+No physical, limiting or tier promotion.

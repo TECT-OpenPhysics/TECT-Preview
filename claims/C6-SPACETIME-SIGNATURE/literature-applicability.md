@@ -912,3 +912,24 @@ experiment. No regional false-negative or joint error law follows.
 
 See the [identification and error test](../../strategy/physical-candidates/T-055-STATE-013-assessment-v1.json).
 No calibrated response, external theorem or physical promotion.
+
+### 2026-12-26 -- T-055-STATE-014 / T-133: a three-time test
+
+Target: exact R-607 present and signed covariance over the whole
+relative phase circle. R-607 sections 2-4 SATISFIED after the
+Laurent and symmetry check. R-608 sections 4-6 APPLY ONLY to the
+axial sum and weak derivative tests; its two-mode reduction FAILS
+here. Same finite masks, floors, period, level, normalization and
+time. No cutoff limit or experimental transport.
+
+[Berkeley Stat 205B, definition 1.1](https://www.stat.berkeley.edu/users/pitman/s205s03/lecture1.pdf#page=1)
+gives the Markov criterion for the three sampled times; conditional
+factorization is shown directly, with a bounded real lower-band
+observable and the exact middle record. No stationarity theorem.
+No matching model-specific result found in the bounded legacy
+and candidate text search for conditional covariance, conditional
+independence, three-time and triad phase. No priority claim.
+Residual: extend the dynamics to the phased nine-index box, isolate
+the common drift and control joint perturbations. See
+[sections 3-7](notes/phase-memory-261226-v1.0.tex.txt) for the
+signed, domain and cutoff checks. Independent internal review only.

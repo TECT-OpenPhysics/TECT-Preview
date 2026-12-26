@@ -1,0 +1,311 @@
+% Title: Memory on a continuous phase fiber
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-26; this version issued 2026-12-26
+% Status: R-613; T-055-STATE-014; conditional finite model theorem
+
+\section{Purpose and scope}
+
+Use the original R-607 finite P1 and EXCH-001 Hamiltonian flow
+with both positive floors, on the periodic side-16 three-torus.
+Write $V=4096$, $\theta_j=2\pi x_j/16$, $u=\Psi$, $b=\chi$,
+and $\langle\cdot\rangle$ for spatial average. Norms in space
+are normalized. Keep the original boxes $K,2K$ and time. Take
+\[
+ Q=V\langle |u|^2/2+|b|^2\rangle=11008/27,\qquad H/V=E_h,
+\]
+the homogeneous minimum energy density at this charge. Use products
+before projection. With $W=\bar b uu^T$, set
+\[
+ O_t=\Pi_M(uu^\dagger, |b|^2, W,
+ \tfrac12\Im(u^\dagger\nabla u+\bar b\nabla b)),\qquad
+ c(t)=\langle\Re\operatorname{tr}W\rangle(t).
+\]
+
+\paragraph{Theorem.}
+For every integer $K\ge2$, $0\le M<2K$ and
+$1/10000\le t\le1/8000$, use the full uniform phase distribution
+in section 2. The exact $O_0$ is constant. For any joint real
+errors $|\xi_\pm|\le10^{-8}$ almost surely, even phase-dependent,
+\[
+ \boxed{\operatorname{Cov}(c(-t)+\xi_-,c(t)+\xi_+\mid O_0)
+       < -4.36\cdot10^{-18}.}
+\]
+Without errors the upper bound improves to $-2.1545\cdot10^{-16}$.
+These are squared signal units. The sign is robust; a stronger
+two-sided absolute accuracy claim fails (section 6).
+
+The law is specified at the middle time and transported by the
+complete flow in both directions. Equivalently start earlier with
+its pullback. This is a mathematical test law, not an equilibrium
+postulate or a calibrated preparation. No decoder gets past or
+future data. The population covariance is not a sample statistic.
+
+\newpage
+\section{An exact common present}
+
+Let $y=2K\theta_2$, $z=2K\theta_3$ and $\phi$ be uniform on
+$[0,2\pi)$. Use precisely the R-607 parameters
+$.117<r<.12$, $p=43/216-2r^2\in(.17,.18)$, and its real
+unit vector $v$ fixed by energy repair. Set
+\[
+ U_0=\sqrt p\,v\cos^2\theta_1/\sqrt{3/8},\quad
+ u_0=U_0,\quad b_0=i B,\quad
+ B=r\sqrt{2/3}(\cos y+\cos z+\cos(y+z+\phi)).
+\]
+The only primitive frequency relation is the sum of the first
+two waves minus the third. The transverse moments of $B$ are
+\[
+ 0,\quad r^2,\quad m\cos\phi,\quad 5r^4/2,\qquad
+ m=\sqrt{2/3}\,r^3,\qquad .00022<pm<.000255 .
+\]
+Indeed the unscaled second moment is $3/2$. In the cube,
+six mixed terms contribute $\cos\phi/4$ each. At degree four
+only pairings contribute: $3(3/8)+18(1/4)=45/8$.
+The interaction energy vanishes pointwise since $U_0$ is real.
+There is no reservoir gradient penalty. Thus the same $v$ works:
+the charge and energy are unchanged from R-607 section 2, with
+no phase-dependent repair. Both are conserved.
+
+The two current terms vanish pointwise. The density of $u_0$
+is fixed. Every nonconstant transverse frequency of $B^2$ and
+every frequency of $B$ has box radius at least $2K$. Consequently
+\[
+ O_0=(\Pi_M(U_0 U_0^T),\ r^2,\ 0,\ 0)
+\]
+where the first projection acts on the entire product. At $M=2K$
+the coefficient of $|b_0|^2$ at transverse frequency $(2K,0)$
+is $r^2 e^{i\phi}/3$. This edge is excluded, not rounded away.
+
+\paragraph{Conditioning.}
+The common record has probability one. Conditional expectation
+given it equals ordinary expectation for this law, with no choice
+of conditional probabilities on null fibers. Conditioning on a
+noisy bin, or leaking phase via an extra variable, is not the test.
+
+\newpage
+\section{Time control for the full transverse box}
+
+Write $e=1/16$, $L(b)=(1+|b|^2)b$, $h=U^TU$, and $A$ for
+the transverse mean of $b$. The transverse lattice
+$(2K\mathbb Z)^2$ is invariant by translation symmetry and finite
+uniqueness. Only axial $u=U(x_1,s)$ survives its order mask;
+all nine transverse indices of the reservoir remain available.
+As in R-607 section 3, with $P_K^1$ the axial projector,
+\[
+ iU_s=P_K^1(R_{\rm P1}(U)-2eA\bar U),\qquad
+ ib_s=\Pi_{2K}(L(b)-e h).
+\]
+In particular $A(0)=0$, so $\dot U_0,\dot h_0$ are phase independent.
+
+Use $|s|\le T=1/8000$. R-607 sections 3--4 apply: the level,
+axiality, original order profile and charge bound are unchanged.
+The energy inequality, Duhamel norm and first-exit proof also
+apply backwards (reverse the integrals and take absolute values).
+For physical spatial primes and $X=U-U_0$ they give
+\[
+ \|U\|_2,\|U'\|_2,\|U''\|_2<1/2,\quad
+ \|U\|_\infty\le1,\quad \|U'\|_\infty<3,\quad
+ d=\|X\|_2\le9|s|,\quad\|X'\|_2^2\le d .
+\]
+Hence $\|h-h_0\|_2\le18|s|$, $\|h-h_0\|_1\le9|s|$ and
+$\|h\|_2\le .7\sqrt p+18T<.31$.
+
+Use the sum of Fourier coefficient norms in \emph{all} coordinates.
+Projection contracts it. The axial Cauchy--Schwarz estimate of
+R-608 section 4 gives $\|U\|_{\cal A}<6$ and $\|h\|_{\cal A}<36$
+(use $\sum_{n\ge1} n^{-4}<4/3$ by integral comparison).
+Starting below $.3$, the reservoir norm cannot reach $.31$ since
+\[
+ .3+T(.31+.31^3+36e)<.31 .
+\]
+Thus $\|b\|_\infty\le .31$. In the derivative of
+$\|w\|_2^2/2$, $w=b-b_0$, the projector drops and the term
+$-i(1+|b|^2)w$ is orthogonal to $w$ in the real pairing. Thus
+\[
+ \|w\|_2\le[(1+.31^2)r+e/2]|s|<.17|s|,
+ \qquad \|L(b)-L(b_0)\|_2\le .22 |s|
+\]
+for $s\ne0$, with equality at zero in the non-strict estimates.
+Use the derivative bound $1+3(.31)^2$ on the disk.
+In particular $\|A(s)\|_2\le.17|s|$; no conservation of
+$\|b\|_2$ was assumed.
+
+\newpage
+\section{Subtract the common acceleration}
+
+The old $.9t^2$ envelope alone does not certify the noise margin.
+To improve it use only the axial weak test of R-608 sections 5--6,
+not its two-mode reservoir equation. For
+$G=P_K^1(h_0U_0)$,
+\[
+ |\langle G^T(\dot U(s)-\dot U_0)\rangle|
+ \le132d+2e\|A(s)\|_2 .
+\]
+Indeed the projected test has the same derivative bounds through
+order four ($1,1,2,12$ at orders $0,1,2,4$). The positive floors,
+Class-II coefficients, and the bounds on $U,X$ used there are
+unchanged. Variation against any constant phase rotation costs
+$12d+95d$ for the two Class-II terms, $(12+.93(2))d$ for
+dispersion and $11d$ for local terms. Only the exchange estimate
+changes: its axial factor is precisely $A$. Integrate and expand
+$h-h_0=2U_0^TX+X^TX$. Since $\|h_0\|_\infty<.5$,
+\[
+ |\langle h_0(h(s)-h_0-s\dot h_0)\rangle|
+ \le(132(9)+.17/8+81/2)s^2\le1300s^2 .
+\]
+
+For either signed time $a$ with $|a|\le T$, test the exact
+reservoir equation against the frozen axial $h(a)$ of degree
+at most $2K$. The initial pairing vanishes. Thus
+\[
+ c(a)=\int_0^a\Re\langle i\overline{L(b(s))}h(a)\rangle\,ds
+   +e\int_0^a\Im\langle\overline{h(s)}h(a)\rangle\,ds .
+\]
+Replace $L$ by $L(b_0)$, then $h(a)$ by $h_0$ in this first
+term. Since $i\overline{L(b_0)}=B+B^3$, it gives $pm a\cos\phi$
+with error at most $[.22(.31)/2+9(.0015)]a^2$.
+In the second term the imaginary integrand before multiplication by
+$e$ is $(a-s)D$, $D=\Im\langle h_0\dot h_0\rangle$, up to
+$1300(a^2+s^2)+18^2|as|$ by the weak test and Cauchy--Schwarz.
+Consequently
+\[
+ c(a)=pm a\cos\phi+eDa^2/2+R_a,\qquad |R_a|\le .064a^2 ,
+\]
+since $.0476+eT[4(1300)/3+162]<.064$.
+The common quadratic term drops on centering even if it depends on $K$.
+
+\newpage
+\section{A uniform signed margin}
+
+Write $\delta=10^{-8}$ and center over the preparation and any
+joint readout randomness. Take the centered future variable and
+the \emph{negative} centered past variable, including errors.
+They have the form $u_*+r_1,u_*+r_2$ with
+\[
+ u_*=pm t\cos\phi,\quad
+ \mathbb E u_*^2=(pm t)^2/2,\qquad
+ \|r_j\|_{L^2}\le .064t^2+\delta\le .000108t .
+\]
+Centering is an orthogonal projection; the errors need not be
+unbiased or independent. Uniform phase is used only after
+evolution of each exact initial point, never inside the Hamiltonian.
+Pointwise,
+\[
+ 2(u_*+r_1)(u_*+r_2)
+ =u_*^2-r_1^2-r_2^2+(u_*+r_1+r_2)^2 .
+\]
+Taking expectations bounds the negative covariance from below by
+\[
+ [( .00022/2)^2-.000108^2]t^2\ge4.36\cdot10^{-18}
+\]
+with strictness from $pm>.00022$. This square retains the geometry
+of the errors; estimating three cross terms separately is wasteful.
+
+Without noise, the residual norms are at most $.000008t$.
+Put $r=(r_1+r_2)/2,\ s=(r_1-r_2)/2$. The same inner product is
+$\|u_*+r\|_2^2-\|s\|_2^2$ in probability space. Both new
+norms are bounded by $.000008t$ and $\|u_*\|_2>.000155t$.
+Thus the negative ideal covariance exceeds
+\[
+ [(.000155-.000008)^2-.000008^2]t^2
+ =2.1545\cdot10^{-8}t^2 .
+\]
+
+\paragraph{Markov interpretation.}
+If the observed process itself were Markov for this law, then
+conditional expectation of the future scalar given the past and
+present would equal that given the present alone. Multiply by
+the past scalar and condition on $O_0$. This factors the ideal
+conditional product, contradicting its nonzero conditional
+covariance. The argument uses bounded observables and the actual
+three-time law. It does not infer memory from noisy data alone.
+
+\newpage
+\section{A stronger error criterion fails}
+
+A sign test asks whether errors can erase the covariance. A different
+criterion asks whether the true magnitude exceeds the largest
+\emph{absolute change} caused by those errors. They are not equivalent.
+
+At $t_0=1/10000$ choose $\xi_\pm=\pm\delta S$ with
+$S=\operatorname{sgn}(\cos\phi)$. Then $\mathbb E S=0$,
+$\mathbb E S^2=1$ and $\mathbb E[S\cos\phi]=2/\pi>7/11$
+(by integration; $\pi<22/7$, also from integrating
+$x^4(1-x)^4/(1+x^2)$ from zero to one).
+The two sign-corrected endpoints both gain $\delta S$.
+Their centered inner product therefore increases by at least
+\[
+ \delta^2+2\delta[(7/11)(.00022)t_0-.064t_0^2]
+ =3.672\cdot10^{-16}.
+\]
+But the ideal absolute covariance is at most
+\[
+ [ .708(.000255)t_0+.064t_0^2]^2<3.495\cdot10^{-16},
+\]
+since $1/\sqrt2<.708$. This is an allowed amplification, not
+a reversal or a measured instrument effect.
+
+\paragraph{Sensitivity only.}
+If the original readout budget were halved, the stronger criterion
+would hold. Each centered ideal endpoint has norm at most
+$Lt$ with $L=.708(.000255)+.000008$.
+Since $\delta/2\le .00005t$, Cauchy--Schwarz bounds the
+absolute covariance change by
+\[
+ (2(.00005)L+.00005^2)t^2
+ <2.1545\cdot10^{-8}t^2 .
+\]
+This sufficient threshold is neither necessary nor a replacement
+of the original test.
+
+\paragraph{Scope.}
+All estimates are simultaneous over finite cutoffs at fixed
+volume. The preparations move with cutoff. Nothing passes to a
+limiting process by this argument. The covariance uses paired
+times of the same trajectory; independently re-drawing the phase
+at each time would destroy the tested joint law.
+
+\newpage
+\section{Devil's-advocate review and boundary}
+
+\paragraph{Is this a disguised two-point mixture?}
+No. The entire relative phase circle carries normalized Lebesgue
+measure; no sign or slope is selected. A point mass could instead
+give zero covariance. No physical probability law is inferred.
+
+\paragraph{Are high modes or signs suppressed?}
+The full nine transverse reservoir indices are retained.
+No collocation, reduction to a single cosine, derivative at zero
+alone or assumed strong time regularity is used. The negative past
+sign in the square is essential. Dropping the diagonal wave removes
+the initial cubic mean and invalidates the slope certificate.
+
+\paragraph{Does this decide every closure or sensor?}
+No. Conditioning on noisy present bins can create dependencies.
+The witness is for exact conditioning and a specific distribution,
+not a universal theorem about coarse observations. Neither full
+Hamiltonian evolution, richer Markov states, nor a different law
+is ruled out. The time parameter is not a physical clock or an
+A13 heat variable. No reading is claimed experimentally available.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-613 (C6-SPACETIME-SIGNATURE); T-055-STATE-014.
+Precise statement: section 1; accuracy distinction in section 6.
+Scope: side 16, each K >= 2, 0 <= M < 2K; full uniform phase.
+Dependencies: P1, EXCH-001, R-607, axial estimates of R-608.
+Evidence grade: ANALYTIC, EXACT, EXECUTED, INHERITED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/phase_memory.py
+Expected output: PHASE-MEMORY: PASS.
+Falsification gate: leakage, nonuniform drift, conditional-law
+  mismatch, sign loss or a failure of the error comparison.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no empirical detector, physical Pre-A,
+  spacetime, QFT, gravity, continuum or universal memory claim.
+Next required action: only on a separately justified preparation
+  or state variable; no automatic successor.
+\end{verbatim}
+The verifier checks finite identities and budgets, not the entire
+analytic proof. Lean checks scalar implications, not the flow or
+conditional expectations. Independent external review is invited.

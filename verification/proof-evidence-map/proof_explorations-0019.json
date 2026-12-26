@@ -6180,6 +6180,58 @@
       "task_id": "T-132",
       "title": "T-055-STATE-013: regional odd signal calibration",
       "verdict": "parked"
+    },
+    {
+      "boundary": "R-607 unchanged finite P1/EXCH-001 side-16 periodic 3-torus, V=4096, both floors, exact products and K/2K masks, K>=2, 0<=M<2K integer, Q=11008/27, H/V=E_h, original dimensionless Hamiltonian time. No noisy central conditioning, physical preparation, universal non-Markov law, new predictor, continuum, Pre-A, T-054 change or tier promotion.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "At M=2K the density leaks phase. At the left lag, oppositely aligned sign errors can increase covariance magnitude by more than the ideal magnitude. A half-budget suffices for the stronger two-sided criterion; not claimed sharp. Moving finite preparations, population covariance only.",
+      "evidence_refs": [
+        "strategy/physical-candidates/T-055-STATE-014-result-v1.json#statement",
+        "strategy/physical-candidates/T-055-STATE-014-contract-v1.json#gate1",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-26-phase-memory.json#checks",
+        "claims/C6-SPACETIME-SIGNATURE/notes/phase-memory-261226-v1.0.tex.txt#section-5",
+        "claims/C6-SPACETIME-SIGNATURE/literature-applicability.md#T-055-STATE-014",
+        "strategy/research-idea-bank-v1.json#IDEA-011"
+      ],
+      "finding": "For each t in [1/10000,1/8000], O0 is exactly constant and the conditional covariance is below -2.1545e-16 without errors and below -4.36e-18 including errors. These bounds are uniform in K, in squared signal units. Thus the ideal observed process is not Markov under this law. No stationarity premise.",
+      "formal_refs": {
+        "events": [
+          "20261226-r-613-robust-three-time-memory-on-the-r-607-pha"
+        ],
+        "negatives": [
+          "NG-2026-12-26-STATE014-PHASE-MEMORY"
+        ],
+        "results": [
+          "R-613"
+        ]
+      },
+      "gate_ids": [
+        "C6-BCC-PREMISE-BLOCKED"
+      ],
+      "id": "EXP-001895",
+      "method": [
+        "Zero transverse Laurent moments. Only the cube retains cos(phi); charge and quartic cost are fixed. Control the full three-index Fourier sum and pair the order equation with a projected smooth test. Remove the common quadratic term by centering and use a completed square. No evolution is averaged before computing the signals.",
+        "Use IDEA-008 conversion signal and the invariant pair quantity suggested by IDEA-011. New input: full uniform relative phase with exact common present. Test the two-sided conditional covariance, not a physical sensor. Defer physical pair-state identification.",
+        "Independent integer-triple and direct Laurent checks, independent time and covariance analysis, adversarial edge and noise controls. Primary 35 checks and R-608/R-607 replay; seven partial Lean identities and inequalities, not the finite-flow or probability proof. Seven PDF pages reviewed. No external review."
+      ],
+      "next_action": "Only on separate approval test a justified wider preparation class or an enriched state; do not infer physical calibration or reopen parity imaging.",
+      "provenance": "contemporaneous",
+      "question": "Does a uniform full-circle diagonal phase family have an exactly common R-607 record and a cutoff-independent past-future conditional covariance gap robust to bounded errors?",
+      "recorded_at": "2026-12-26T15:50:40Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001887",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-26",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-133",
+      "title": "T-055-STATE-014: conditional memory on a full relative phase circle",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",
