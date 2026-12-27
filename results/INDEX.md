@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**438 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**439 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-614`](../RESULTS-LEDGER.md#r-614) | Conditional memory with varying exact records | See authority |
 | [`R-613`](../RESULTS-LEDGER.md#r-613) | Three-time memory on a continuous phase fiber | See authority |
 | [`R-612`](../RESULTS-LEDGER.md#r-612) | A fixed conversion gap defeats bounded total order | See authority |
 | [`R-611`](../RESULTS-LEDGER.md#r-611) | Fixed-precision prediction from collective EXCH readings | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-592`](../RESULTS-LEDGER.md#r-592) | Invariant rigidity of the fixed-charge EXCH minimum | See authority |
 | [`R-591`](../RESULTS-LEDGER.md#r-591) | Shifted EXCH slabs across smaller inputs | See authority |
 | [`R-590`](../RESULTS-LEDGER.md#r-590) | Actual EXCH phases and the one-carrier remainder | See authority |
-| [`R-589`](../RESULTS-LEDGER.md#r-589) | Full Class-II difference and signed residual | See authority |
 
 Search without loading the full ledger:
 

@@ -2,6 +2,39 @@
   "data": [
     {
       "accepted_event_ids": [
+        "20260907-pah-omc-020-r-514-fixed-n-stationary-semigroup",
+        "20260908-r-534-pah-omc-020-sequential-compact-time-gluin",
+        "20260908-r-535-pah-omc-020-k-d-term-level-coverage-ledge",
+        "20260908-r-546-pah-omc-020-direct-two-term-route-2026-09",
+        "20260908-r-556-pah-omc-020-minimal-dependency-audit-2026",
+        "20260909-r-569-pah-omc-030-finite-strip-to-minimal-marko"
+      ],
+      "anchor": "r-514",
+      "claim_ref_basis": {},
+      "claim_refs": [],
+      "co_recorded_negative_tags": [],
+      "detail": {
+        "classification_and_scope": "`auxiliary_support`, ANALYTIC/EXACT/EXECUTED fixed-`n` result for the unchanged PAH-001 functional and original directed PH/LK/AP/TR rates. For every finite strip `G_n`, `n>=2`, the statement is uniform on each finite external Markov-time interval `[0,T]`, with the declared order `j->infinity` first and amplitude cutoff `K->infinity` second. It stops before the anchored `n` passage.",
+        "evidence": "The certificate is `strategy/pa-hyp/PAH-OMC-020-fixedn-temporal-certificate.md`. The primary, non-importing independent and hostile scripts and the integrated runner are: python -X utf8 verification/scripts/pah_omc020_fixedn_temporal_proof.py --check python -X utf8 codes/foundations/pah_omc020_fixedn_temporal_proof_independent.py --check python -X utf8 codes/foundations/pah_omc020_fixedn_temporal_proof_hostile.py --check python -X utf8 verification/scripts/pah_omc020_fixedn_temporal_proof_verify.py --check All four lanes pass. The existing `PahOmc020.lean` compilation passes for its finite algebraic declarations; the analytic epsilon-net and measure passage are not claimed to be fully formalized in Lean. The replay JSON files are in `claims/C6-SPACETIME-SIGNATURE/runs/2026-09-07-pah-omc020-fixedn-temporal/`.",
+        "proof": "The finite source root and label sets give continuous locally Lipschitz rates on every compact amplitude box; source polynomial incidence shows every nonradial increment has amplitude degree at most two. Finite- dimensional variation of constants supplies the compact time/amplitude modulus. R-511's inverse-pair square transport identity and the radial displacement `2h_j` give the compact-cutoff Duhamel bound `2 H_(n,K,g)L_(n,K,T,g)h_j`. The exact endpoint-inclusive R-509/OMC-016 cell convergence is upgraded to the family `f Q_n(t)g_K` by compact equicontinuity and a finite sup-norm epsilon-net. The all-`j` stationary tail bound then removes `g_K` without using a pointwise global-rate envelope.",
+        "remaining_obligations": "A source-authorized varying-space `U_n` and common-Hilbert realization, arbitrary-sequence N2b liminf/recovery, N2c/N4 boundary escape for the unbounded original rates, N2d identification with the R-512 minimal closure, and the anchored `n` semigroup limit remain open. No active T-054 gate or claim tier changes. There is no physical Pre-A, spacetime, QFT, gravity, continuum, mass-gap, Yang--Mills or TOE conclusion. External Markov time remains stochastic.",
+        "statement": "For every bounded globally amplitude-l1-Lipschitz finite-prefix cylinder pair `f,g`, the original stationary correlation <S_(n,j)f, P_(n,j)(t)S_(n,j)g>_(mu_(n,j)) converges uniformly for `0<=t<=T`, as `j` tends to infinity followed by cutoff removal, to the correlation with the exact finite-label PH/LK/AP fibre semigroup `Q_n(t)` in the R-509 limiting state `nu_n`."
+      },
+      "detail_title": "PAH-OMC-020 fixed-n stationary semigroup passage",
+      "family_refs": [],
+      "id": "R-514",
+      "normalized_detail": {
+        "boundary": "",
+        "proof_anchor": "",
+        "publication_target": "",
+        "reuse": "",
+        "statement": "For every bounded globally amplitude-l1-Lipschitz finite-prefix cylinder pair `f,g`, the original stationary correlation <S_(n,j)f, P_(n,j)(t)S_(n,j)g>_(mu_(n,j)) converges uniformly for `0<=t<=T`, as `j` tends to infinity followed by cutoff removal, to the correlation with the exact finite-label PH/LK/AP fibre semigroup `Q_n(t)` in the R-509 limiting state `nu_n`."
+      },
+      "summary": "For every fixed n>=2, the unchanged PAH stationary correlations converge uniformly on finite time intervals as j->infinity, then K->infinity, to the exact PH/LK/AP fibre semigroup Q_n. Compact modulus, source inverse-pair Duhamel bound, endpoint-inclusive cell epsilon-net and stationary tails are verified; anchored n, U_n/N2b-N2d and physical layers remain open.",
+      "title": "PAH-OMC-020 fixed-n stationary semigroup passage"
+    },
+    {
+      "accepted_event_ids": [
         "20260907-pah-omc-020-r-513-fixed-n-conditional-temporal"
       ],
       "anchor": "r-513",
@@ -3369,37 +3402,6 @@
       },
       "summary": "R-406 v1.0 is a T0 claim-nonbearing finite variational checkpoint under EXP-001251. It replaces the unsafe block-constant Ritz shortcut by a harmonic-extension Schur operator and a block-mean-zero residual form over 8 systems, 80 profiles and 1030 rows; primary 4267/4267, independent 2114/2114, hostile 6/6, integrated 38/38 and Lean R406 pass. The corrected factor-two envelope is positive on the finite grid, while all common-core, phase-selection and QFT gates remain open",
       "title": "Harmonic-extension Schur capacity decomposition"
-    },
-    {
-      "accepted_event_ids": [
-        "20260830-phase-conditioned-intrinsic-graph-split-2026-08"
-      ],
-      "anchor": "r-405",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "proof_anchor_exact"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "co_recorded_negative_tags": [],
-      "detail": {
-        "boundary": "R-405 proves no cutoff-, volume-, source-, phase- or exhaustion-uniform gap, no common core, common alpha, Hamiltonian-to-OS/KMS identification, broken-sector GNS gap, continuum, C6, Sector-A or Pre-A closure. It is a finite reference-Gibbs phase split only; no tier change, negative result or PDF is issued.",
-        "proven_in": "[R-405 certificate](strategy/pre-a-cp1-st8-q3lock-phase-conditioned-intrinsic-gap-certificate-260830.md), [Lean entrypoint](verification/lean/Tect/R405.lean), primary/independent/hostile scripts, integrated verifier, [scope note](claims/C6-SPACETIME-SIGNATURE/notes/phase-conditioned-intrinsic-gap-260830.md), and saved run artefacts.",
-        "result_id": "R-405 is a T0, claim-nonbearing finite checkpoint under EXP-001250. It follows R-404 and separates the momentum-weighted intrinsic kinetic graph into within-phase coercivity, cross-phase conductance and neutral central mass. For each conditional q-law `pi` and q-basis momentum matrix `p`, the tested conductance is ``` c_ij = (pi_i + pi_j)|p_ij|^2/(2 chi). ``` The full graph uses all edges. The lower and upper physical-coordinate sectors use the induced graphs with restricted and renormalized laws. The cross quantity is `K_cross=sum_{i in minus,j in plus} c_ij`; any central odd cutoff level is retained as neutral mass.",
-        "verification": "The finite grid contains volume-two dimensions `4,5,6,8,10,12` and volume-three dimensions `4,5`, beta in `{1/2,1,2,4,8}`, both collar orientations, every prefix conditional row and 80 aggregate profiles. The primary lane passes `1178/1178` over `1030` rows; the independent lane passes `1088/1088`, the hostile lane `5/5`, the integrated verifier `33/33`, and Lean R405 compiles. The full intrinsic gap range is `[0.6310329497027756,6.229495058532403]`. The smaller induced sector gap range is `[1.5773625260965005,20.555978652063708]`; cross-sector capacity range is `[0.11650039514772156,1.222041249326006]`; the minimum phase mass is `0.010133814803601744`; and neutral mass is at most `0.3870415227365262`. The minimum full gap falls from `1.0022812277674598` at beta `1/2` to `0.6310329497027756` at beta `8`, while the minimum induced sector gap stays near `1.58`. This finite separation supports a phasewise route: a softer global mode can coexist with stronger within-phase coercivity. It does not establish phase selection or a uniform sector bound."
-      },
-      "detail_title": "Phase-conditioned intrinsic gap and inter-phase capacity split",
-      "family_refs": [],
-      "id": "R-405",
-      "normalized_detail": {
-        "boundary": "R-405 proves no cutoff-, volume-, source-, phase- or exhaustion-uniform gap, no common core, common alpha, Hamiltonian-to-OS/KMS identification, broken-sector GNS gap, continuum, C6, Sector-A or Pre-A closure. It is a finite reference-Gibbs phase split only; no tier change, negative result or PDF is issued.",
-        "proof_anchor": "[R-405 certificate](strategy/pre-a-cp1-st8-q3lock-phase-conditioned-intrinsic-gap-certificate-260830.md), [Lean entrypoint](verification/lean/Tect/R405.lean), primary/independent/hostile scripts, integrated verifier, [scope note](claims/C6-SPACETIME-SIGNATURE/notes/phase-conditioned-intrinsic-gap-260830.md), and saved run artefacts.",
-        "publication_target": "",
-        "reuse": "",
-        "statement": ""
-      },
-      "summary": "R-405 v1.0 is a T0 claim-nonbearing finite route split under EXP-001250. It separates the R-404 momentum graph into lower/upper physical-coordinate sector gaps, cross-sector capacity and neutral central mass across 8 systems, 80 profiles and 1030 rows; primary 1178/1178, independent 1088/1088, hostile 5/5, integrated 33/33 and Lean R405 pass. The full-gap range is [0.6310329497027756,6.229495058532403], the induced sector-gap range is [1.5773625260965005,20.555978652063708] and cross capacity is [0.11650039514772156,1.222041249326006]. The finite split is not a uniform phasewise bound; common-core, phase-selection, broken-sector GNS and all QFT gates remain open",
-      "title": "Phase-conditioned intrinsic gap and inter-phase capacity split"
     }
   ],
   "kind": "reusable_results",

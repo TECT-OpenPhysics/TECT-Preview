@@ -1,0 +1,279 @@
+% Title: Conditional memory with varying exact records
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-27; this version issued 2026-12-27
+% Status: R-614; T-055-STATE-015; conditional finite model theorem
+
+\section{Purpose and scope}
+
+Keep the finite P1 and EXCH-001 flow of R-607 and R-613, both
+positive floors, the side-16 periodic three-torus ($V=4096$),
+rectangular masks $K,2K$, and original dimensionless time.
+Write $U=\Psi$, $b=\chi$, $\theta_j=2\pi x_j/16$, and use spatial
+averages and normalized spatial norms. Keep the exact joint level
+\[
+ Q=V\langle |U|^2/2+|b|^2\rangle=11008/27,\qquad H/V=E_h .
+\]
+Use the full record (products before projection)
+\[
+ O=\Pi_M(UU^\dagger,|b|^2,W,J)(0),\quad W=\bar b UU^T,\quad
+ J=\tfrac12\Im(U^\dagger\nabla U+\bar b\nabla b).
+\]
+On the same orbit read $c(\pm t)=\langle\Re\operatorname{tr} W(\pm t)\rangle$.
+Let $C_\xi$ denote the covariance of these readings plus errors
+$\xi_\pm$, conditional on the exact $O$; $C_0$ is the ideal value.
+
+\paragraph{Theorem.}
+For every integer $K\ge2$, $0\le M<2K$, the preparation in
+section 2 has non-atomic present records. On the predeclared
+observable event of section 3, of probability greater than $10^{-6}$,
+for almost every present and every $1/10000\le t\le1/8000$,
+\[
+ C_0<-4.70\cdot10^{-16},\qquad C_\xi<-1.36\cdot10^{-16}.
+\]
+Here the bounds are in squared signal units. Each endpoint error
+is at most $\delta=10^{-8}$ in absolute value; arbitrary joint
+coupling to each other and the preparation is allowed.
+On $3/25000\le t\le1/8000$ even $|C_\xi-C_0|<|C_0|$.
+At $t=1/10000$ an admissible error violates that stronger inequality.
+This is not a claim about finite samples, noisy central conditioning
+or a change of clock. All bounds are uniform in the finite cutoffs.
+
+\newpage
+\section{The fixed preparation law}
+
+Use $r$ from R-593 section 2, $.1175720768512<r<.1175720768514$,
+$p=43/216-2r^2$, $e=1/16$. Set $y=2K\theta_2,\ z=2K\theta_3$.
+Independently draw $\phi,\psi$ uniformly on the circle and $a$
+uniformly on $[0,A]$, $A=.01$. Use
+\[
+ S=\cos y+\cos z+\cos(y+z+\phi)+a\cos(y-z+\psi),
+ \quad B=r\sqrt{2/(3+a^2)}\,S ,
+\]
+\[
+ b_0=iB,\qquad U_0=\sqrt p\,v F,\qquad
+ F=\cos^2\theta_1/\sqrt{3/8}.
+\]
+This adds a genuine fourth wave in the original reservoir mask,
+not a translated triad. Its amplitude is at most one percent of
+a primary wave. The smallness is in relative Fourier amplitude,
+not uniform smallness of spatial derivatives. The law is fixed
+before testing any response.
+
+Write $q=\cos\phi\cos\psi$. The zero Fourier coefficients give
+$\langle B\rangle=0$, $\langle B^2\rangle=r^2$ and
+\[
+ m_3=\langle B^3\rangle=\sqrt{2/3}\,r^3
+ (3/(3+a^2))^{3/2}(\cos\phi+a\cos\psi),
+\]
+\[
+ D=\langle B^4\rangle/r^4=5/2+
+ (3a^2-a^4+12a q)/(3+a^2)^2 .
+\]
+Indeed the two closed triangles contribute $3/2$ times the
+respective cosines with weights $1,a$ to the raw third moment.
+At degree four, pairings give $45/8+9a^2/2+3a^4/8$.
+Twice either axial transverse frequency can be made from the
+two diagonals with signs. This adds
+$3a[\cos(\phi+\psi)+\cos(\phi-\psi)]/2=3a q$.
+The verifier also enumerates every signed zero-sum tuple.
+
+\paragraph{Energy repair, not response fitting.}
+The excess for $(\sqrt p\,v F,r)$ is $G_F(v)$ of R-603 section 2.
+For the new state the excess is exactly
+\[
+ G_F(v)+(D-1)r^4/4+epr .
+\]
+There is no reservoir gradient cost. The old conversion energy
+$-epr$ becomes zero since $U_0$ is real and $b_0$ imaginary.
+As $|D-5/2|<.014$, the shift is positive and below $.0015$.
+The old signs (below $-.003$ and above $.0022$) persist.
+Take the first zero on the same normalized segment from the
+positive lowest mass eigenvector to $e_3$. This is Borel in $D$:
+a zero up to segment parameter $s$ means the minimum absolute
+excess on $[0,s]$ is zero, a closed condition. The charge is
+unchanged and the finite Hamiltonian conserves both levels.
+
+\newpage
+\section{Exact conditioning on a non-atomic record}
+
+All nonconstant transverse frequencies of $B^2$ and all those
+of $B$ have box radius at least $2K$. Both currents vanish.
+Consequently $O=(\Pi_M(p F^2vv^T),r^2,0,0)$.
+Its order zero mode is $pvv^T$. Thus it determines $G_F(v)$
+(the direction sign cancels) and hence $D$ by the energy equality.
+Conversely $D$ determines the chosen $v$ and $O$. This holds
+even at $M=0$. Given $a,\phi$ outside a null set, $D$ is a
+nonconstant affine function of $\cos\psi$, hence has no atoms.
+The same follows for $O$.
+
+\paragraph{A region of exact records, not a bin.}
+Put $\Delta(a,q)=D-5/2$ using section 2. Use exactly the event
+\[
+ \mathcal E=\{D-5/2>\gamma\},\qquad \gamma=.99\Delta(A,1).
+\]
+It includes $a\ge .997 A$ and both wrapped angles within $.06$
+radian of zero: then $q\ge 1-.06^2$ and
+$12(.997 A)(1-.06^2)/(3+A^2)^2>\gamma$.
+Thus $\Pr(\mathcal E)\ge .003(.06/\pi)^2>10^{-6}$.
+On this event $12a q>9\gamma-3A^2>0$, so
+\[
+ q>(9\gamma-3A^2)/(12A)>.9898 .
+\]
+In particular both cosines have the same sign and magnitude
+at least $q$. By section 2, with $s=p m_3$,
+\[
+ .000225=\ell<|s|<u=.000230,
+\]
+using $(3/(3+A^2))^{3/2}>.99995$ and the R-593 bracket.
+
+\paragraph{Which information survives?}
+The measure preserving involution $(\phi,\psi)\mapsto
+(\phi+\pi,\psi+\pi)$ fixes $a,D,O$ but reverses $s$.
+Integrating against every bounded function of $O$ shows
+$\mathbb E[s\mid O]=\mathbb E[\operatorname{sgn}s\mid O]=0$.
+Since $\mathcal E$ is observable, the two signs are equiprobable
+at almost every exact selected record. We never condition only
+on membership in $\mathcal E$.
+
+Use a regular conditional law of the compact preparation space
+given the finite record (standard Borel case; Jackson, Theorem
+II.0.8, see the applicability record). It is supported on the
+correct fiber almost surely: apply the conditioning identity to a
+countable base of record sets. Fix such a fiber with the bounds
+and symmetry above. The rest holds for every lag on that fiber
+and every extension by bounded error kernels, without assuming
+a common null set for independently chosen versions.
+
+\newpage
+\section{Why the actual finite flow has the same error bound}
+
+As in R-613 sections 3--4, put $h=U^TU$ and
+$L(b)=(1+|b|^2)b$. The transverse lattice $(2K\mathbb Z)^2$ is
+invariant; the order field is axial and all nine reservoir
+indices are retained, including both diagonals. The modified
+initial data use the identical level, axial profile and a unit
+real direction. The R-607 axial and R-608 projected weak estimates
+are uniform in that direction, not based on a fixed choice of it.
+In particular the derivatives of the scalar profile and the
+operator norm of the mass matrix are unchanged.
+
+The full Fourier sum norm of $b_0$ is bounded by
+$(3+A)\sqrt{2/3}\,r<.3$ and $|m_3|\le(1+A)\sqrt{2/3}\,r^3<.0015$.
+These are the reservoir input bounds used by R-613. With $T=1/8000$,
+the same first-exit argument uses
+$.3+T(.31+.31^3+36e)<.31$ in the Fourier norm. For either
+signed lag $\tau$ it yields
+\[
+ \|L(b(\tau))-L(b_0)\|_2\le.22|\tau|,\qquad
+ \|h(\tau)\|_2<.31,\qquad\|h(\tau)-h_0\|_1\le9|\tau|.
+\]
+The transverse mean of $b_0$ vanishes. In the exact frozen test
+against $h(\tau)$ the free reservoir integral therefore contributes
+$s\tau$ up to $(.22(.31)/2+9(.0015))\tau^2$.
+For the forcing integral use
+\[
+ |\langle h_0(h(v)-h_0-v\dot h_0)\rangle|\le1300v^2,\qquad
+ \|h(v)-h_0\|_2\le18|v|,
+\]
+by the projected axial test of R-613 section 4 (here $v$ denotes
+time). Integrating the imaginary part of
+$e\langle\overline{h(v)}h(\tau)\rangle$ from zero to $\tau$
+gives a quadratic term with error at most
+$e(4(1300)/3+162)|\tau|^3$. In total
+\[
+ c(\tau)=s\tau+C_K(O)\tau^2+R_\tau,\quad |R_\tau|\le.064\tau^2,
+ \quad C_K(O)=\tfrac e2\Im\langle h_0\dot h_0\rangle.
+\]
+Indeed the initial exchange term in the order equation vanishes
+after projection; $U_0$ is a function of $D$. The quadratic term
+need not be constant globally. It cancels under exact conditional
+centering, with no Taylor assumption on the unknown solution.
+
+\newpage
+\section{Noise margins and an adverse alignment}
+
+Use real conditional $L^2$ on an exact selected fiber. Let $X$
+be the centered future and $Y$ the negative centered past, both
+ideal. Then $X=st+r_1$, $Y=st+r_2$, with $\|r_i\|\le.064t^2$
+by contractive centering. Set $\rho=.064T$, $b_*=\rho+\delta/t_0$,
+$t_0=1/10000$. Since the mean of $s$ vanishes,
+\[
+ -C_0=\|st+(r_1+r_2)/2\|^2-\|(r_1-r_2)/2\|^2
+ \ge\ell(\ell-2\rho)t^2>4.70\cdot10^{-16}.
+\]
+After errors both remainders have norm at most $b_*t$.
+The identity $2(x+r)(x+w)=x^2-r^2-w^2+(x+r+w)^2$ gives
+\[
+ -C_\xi\ge(\ell^2/2-b_*^2)t^2>1.36\cdot10^{-16}.
+\]
+It follows in particular that the ideal observed process cannot
+be Markov under this law: a Markov process factors bounded past
+and future tests conditionally on its present.
+
+\paragraph{When is the size itself larger than its uncertainty?}
+Cauchy--Schwarz gives $|C_\xi-C_0|\le2\delta(u+\rho)t+\delta^2$.
+Divide by $t^2$; the right side after division decreases.
+At $t_1=3/25000$ the resulting difference from the ideal
+lower rate, multiplied by $t_1^2$, is $5.96\cdot10^{-18}>0$.
+This proves the stronger test for $t_1\le t\le T$.
+
+At $t_0$ let $S_*=\operatorname{sgn}s$ and
+$\xi_\pm=\pm\delta S_*$. Both sign-corrected readings acquire
+$\delta S_*$ after centering. With the same inner product,
+\[
+\begin{aligned}
+ -C_\xi-2(-C_0)
+ &=2\delta^2-\langle X-\delta S_*,Y-\delta S_*\rangle\\
+ &\ge2\delta^2-(u t_0-\delta+.064t_0^2)^2>0.
+\end{aligned}
+\]
+Here $\ell t_0>\delta$ and $S_*^2=1$. Thus the absolute change
+exceeds the ideal size, without reversing the sign. This is an
+admissible error, not a proposed detector. No sharp transition
+lag is asserted.
+
+\newpage
+\section{Devil's-advocate review and scope}
+
+\paragraph{Has the region secretly been used as the conditioning bin?}
+No. The zero mode determines $D$, not just a threshold bit.
+Symmetry is tested against every function of the exact record.
+The event merely localizes the fiberwise slope bound and has a
+cutoff-independent probability lower bound. It need not be typical.
+
+\paragraph{Does the fourth mode really matter?}
+Yes. Its independently sampled amplitude and angle generate
+a variable quartic cost. With $a=0$ the present is constant
+and the selected event is empty. At $M=2K$ the $(2K,0)$
+coefficient of $S^2$ is $(e^{i\phi}+a e^{i\psi})/2$.
+It flips under the involution; the argument stops before this edge.
+
+\paragraph{Is the law generic or experimentally realized?}
+No. The axes, Fourier support, real order field and imaginary
+reservoir are part of this test. Arbitrary perturbations can
+reveal the sign. Sampling the endpoints independently would
+also change the law. No stationary state, physical preparation,
+sample size, calibrated detector or noise at the central record
+is inferred. The preparations move with cutoff. This is not
+an infinite-dimensional theorem.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-614 (C6-SPACETIME-SIGNATURE); T-055-STATE-015.
+Precise statement: section 1; error counterexample in section 5.
+Scope: four-wave law at R-613 levels, K>=2, M<2K, same time.
+Dependencies: P1, EXCH-001, R-593, R-603, R-607/608, R-613.
+Evidence grade: ANALYTIC, EXACT, EXECUTED, INHERITED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/four_wave.py
+Expected output: FOUR-WAVE: PASS.
+Falsification gate: leakage, failed repair, zero selected mass,
+  invalid weak estimate, sign asymmetry or noise mismatch.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no generic preparation, physical Pre-A,
+  spacetime, QFT, gravity, continuum or detector claim.
+Next required action: separate approval and a state or leakage
+  test with a new input, not another amplitude sweep.
+\end{verbatim}
+The verifier checks moments and bounds. Lean covers selected
+algebra, not the flow or disintegration. External review invited.

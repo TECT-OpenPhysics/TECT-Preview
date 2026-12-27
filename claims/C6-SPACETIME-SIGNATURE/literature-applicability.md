@@ -933,3 +933,21 @@ Residual: extend the dynamics to the phased nine-index box, isolate
 the common drift and control joint perturbations. See
 [sections 3-7](notes/phase-memory-261226-v1.0.tex.txt) for the
 signed, domain and cutoff checks. Independent internal review only.
+
+### 2026-12-27 -- T-055-STATE-015 / T-134: varying exact presents
+
+R-593 section 2 and R-603 section 2 APPLY to the radius bracket
+and energy signs. R-613 sections 3-4 APPLY after the four-wave
+moment and Wiener checks, but its constant-present argument FAILS.
+The two-mode reduction of R-608 is not used. No legacy analogue
+was identified in a bounded conditional covariance / four-wave
+conditioning search of archive/legacy and strategy/physical-candidates.
+
+[Jackson, Theorem II.0.8](https://math.uchicago.edu/~alephnil/notes/MATH-314-notes.pdf#page=20)
+is used only in the compact metric, standard Borel case: the preparation
+is a product of two circles and a closed interval, and the finite
+record is Borel by the first-zero test. Uniqueness is only almost
+sure. The symmetry and support arguments are given directly in
+[section 3](notes/four-wave-261227-v1.0.tex.txt). The Markov criterion
+is unchanged from R-613. Independent moment, time and noise checks
+are internal. No external priority, calibration or continuum claim.

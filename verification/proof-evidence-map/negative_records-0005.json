@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "f-2026-07-21-a10-naive-action-composition",
+      "branch": "direct identification of the A9/A10 shell sum with the actual A7 action",
+      "claim_ref_basis": {
+        "A10-CLASSII-RELATIVE-COMMUTATOR-REDUCTION": "structured_exact"
+      },
+      "claim_refs": [
+        "A10-CLASSII-RELATIVE-COMMUTATOR-REDUCTION"
+      ],
+      "detail": {
+        "consequence": "Recovering `V_J` requires subtracting `E_J`. A lower bound on the larger shell expression cannot be transferred to the actual A7 action without a cutoff-uniform upper form bound on `E_J`, or a new true-increment variable with its own determinant theorem. The named gate is `A10-CLASSII-MULTISCALE-ACTION-DECOMPOSITION`. Closing the separate relative log-Laplace gate alone is insufficient. The sharp rectangular-cube filtration subgate is closed but does not control this past-energy term.",
+        "evidence": "`A10-CLASSII-RELATIVE-COMMUTATOR-REDUCTION`. For `V_j=q_(B(phi_j))(D phi_j)-t_(Gamma_<=j)(B(phi_j))`, exact finite-dimensional algebra gives `Q_j^fr+C_j=V_j-V_(j-1)+q_(B(phi_(j-1)))(D phi_(j-1))`. Therefore, with `V_0=0`, `sum_j(Q_j^fr+C_j)=V_J+E_J`, where `E_J=sum_j q_(B(phi_(j-1)))(D phi_(j-1))>=0`. Primary 47/47, non-importing independent 34/34, and integrated 101/101 checks include this identity and its sign.",
+        "failure_mode": "The naive conditional-composition route treated `sum_j(Q_j^fr+C_j)` as the actual final-cutoff A7 Class-II energy plus a nonnegative remainder that could be discarded in a lower bound. The sign is the opposite."
+      },
+      "detail_title": "shell sum is not the actual endpoint action",
+      "family_refs": [
+        "A10"
+      ],
+      "kind": "fired_falsifier",
+      "summary": "exact telescoping leaves a positive past-energy term with the wrong sign for lower-bound transfer",
+      "tag": "F-2026-07-21-A10-NAIVE-ACTION-COMPOSITION"
+    },
+    {
       "anchor": "ng-2026-07-20-a7-w-zeroset-bare-inference",
       "branch": "pure-third bare concentration inferred from the conditional contraction",
       "claim_ref_basis": {

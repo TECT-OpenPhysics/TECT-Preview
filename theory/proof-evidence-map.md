@@ -58,13 +58,13 @@ flowchart LR
 |---|---:|---|
 | Status cards | 49 | 48 active; 1 refuted |
 | Reference-only interface pointers | 1 | External locators only; no claim, gate, obligation, or theorem authority |
-| Reusable result records | 438 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
-| Negative/audit records | 424 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
-| Proof explorations | 1895 | Route decisions: advanced 1378, failed 271, inconclusive 177, parked 69; non-tier-bearing |
-| Accepted chronological events | 1176 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
-| Tasks | 133 | 19 live; 114 completed |
+| Reusable result records | 439 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
+| Negative/audit records | 425 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
+| Proof explorations | 1896 | Route decisions: advanced 1379, failed 271, inconclusive 177, parked 69; non-tier-bearing |
+| Accepted chronological events | 1177 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
+| Tasks | 134 | 19 live; 115 completed |
 | Current route gates | 18 | 15 claim-card gates plus live-task child targets, deduplicated |
-| Proof evidence inventory | 467 lineage notes / 448 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3235 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
+| Proof evidence inventory | 468 lineage notes / 449 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3236 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
 
 ## Coverage diagnostics
 
@@ -76,7 +76,7 @@ These are visible migration or metadata debts, not silently dropped records.
 | Historical/superseded notes without sibling PDF | 19 | Paths remain in machine inventory; current-note PDF enforcement is unchanged |
 | Grandfathered notes with incomplete standard footer | 118 | Kept visible; notes first issued on/after 2026-07-24 fail the map gate if any mandatory footer label is absent |
 | Claim cards listing a gate whose registered status begins `CLOSED` | 0 | Exposed as reconciliation debt; the map does not silently flip claim cards |
-| Claim-unbound reusable results / negative records | 178 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
+| Claim-unbound reusable results / negative records | 179 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
 | Completed-task references to retired gate identifiers | 5 | Preserved as `historical_gate_reference` nodes anchored to `todo/todo.json`, never mislinked to the current gate registry |
 | Changelog tokens that are not current claim-card IDs | 480 | Preserved in event metadata but never promoted to claim edges; many are historical proof-unit IDs from the legacy extractor |
 | Changelog negative tags absent from the indexed registry | 4 | Preserved as historical event text, rendered without a false registry anchor, and excluded from negative graph edges |
@@ -28893,6 +28893,21 @@ This table is a review aid, not a substitute for the live TODO order.
 - **Formal authorities:** [R-613](../RESULTS-LEDGER.md#r-613), [NG-2026-12-26-STATE014-PHASE-MEMORY](../negative-results/registry.md#ng-2026-12-26-state014-phase-memory), `event:20261226-r-613-robust-three-time-memory-on-the-r-607-pha`
 - **Located evidence:** [`strategy/physical-candidates/T-055-STATE-014-result-v1.json`](../strategy/physical-candidates/T-055-STATE-014-result-v1.json) (statement); [`strategy/physical-candidates/T-055-STATE-014-contract-v1.json`](../strategy/physical-candidates/T-055-STATE-014-contract-v1.json) (gate1); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-26-phase-memory.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-26-phase-memory.json) (checks); [`claims/C6-SPACETIME-SIGNATURE/notes/phase-memory-261226-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/phase-memory-261226-v1.0.tex.txt) (section-5); [`claims/C6-SPACETIME-SIGNATURE/literature-applicability.md`](../claims/C6-SPACETIME-SIGNATURE/literature-applicability.md) (T-055-STATE-014); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-011)
 
+<a id="exp-001896"></a>
+#### EXP-001896 — T-055-STATE-015: conditional memory at varying exact records
+
+- **Review metadata:** reviewed 2026-12-27; recorded 2026-12-27T07:59:45Z; `contemporaneous`; verdict **advanced**.
+- **Structured scope:** claim [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md); gate [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked); task `T-134`.
+- **Question:** Does a predeclared continuous four-wave perturbation yield a positive-probability region of varying exact presents with cutoff-uniform conditional memory beyond endpoint errors?
+- **Finite checks:** (1) Enumerate four-wave moments, recover the quartic from the order DC and energy equality, and flip both diagonal phases by pi within each record. Apply the R-613 weak estimate conditionally, removing the record-dependent acceleration. Complete the square and test sign-aligned errors. (2) Use IDEA-008 conversion and IDEA-011 invariant pair information. Delta: sample a fourth wave independently; recover the quartic and test exact conditional sign reversal. Defer physical pair-state adoption. (3) Independent analytic moment, weak-time and hostile noise reviews and implementation audit. 30 exact checks plus R-613 replay, eight partial Lean checks (not conditioning or flow). Six rendered pages reviewed. No external review.
+- **Finding:** Non-atomic exact present. On an observable event of probability >1e-6, at almost every exact present, covariance is below -4.70e-16 ideally and -1.36e-16 with arbitrary joint endpoint errors <=1e-8 per reading, at all original lags [1/10000,1/8000]. Units: squared signal. The ideal magnitude exceeds the worst absolute change on [3/25000,1/8000], not on the full interval.
+- **Decision reason:** Aligned errors at lag 1/10000 can increase the magnitude by more than its ideal value. A fourth wave is present almost surely but the law is restricted; arbitrary spectral perturbations can leak the hidden sign. No sharp transition time.
+- **Boundary:** Unchanged R-613 finite P1/EXCH on the side-16 periodic three-torus with both floors, original K/2K masks, K>=2, 0<=M<2K, Q=11008/27 and H/V=E_h. Use original dimensionless time. No bins, noisy center, generic preparation, physical readout, continuum, physical Pre-A or T-054 change.
+- **Next / revisit condition:** Only with separate authorization test an actual information leak or a state change, not another amplitude sweep.
+- **Related explorations:** continues [EXP-001895](#exp-001895)
+- **Formal authorities:** [R-614](../RESULTS-LEDGER.md#r-614), [NG-2026-12-27-STATE015-FOUR-WAVE](../negative-results/registry.md#ng-2026-12-27-state015-four-wave), `event:20261227-r-614-conditional-memory-at-varying-exact-recor`
+- **Located evidence:** [`strategy/physical-candidates/T-055-STATE-015-result-v1.json`](../strategy/physical-candidates/T-055-STATE-015-result-v1.json) (statement); [`strategy/physical-candidates/T-055-STATE-015-contract-v1.json`](../strategy/physical-candidates/T-055-STATE-015-contract-v1.json) (condition); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-four-wave.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-four-wave.json) (checks); [`claims/C6-SPACETIME-SIGNATURE/notes/four-wave-261227-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/four-wave-261227-v1.0.tex.txt) (section-5); [`claims/C6-SPACETIME-SIGNATURE/literature-applicability.md`](../claims/C6-SPACETIME-SIGNATURE/literature-applicability.md) (T-055-STATE-015); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-011)
+
 
 ## Claim evidence matrix
 
@@ -28947,7 +28962,7 @@ canonical registries; a dash means no unambiguous registry link, not proof absen
 | [C3-EP](../claims/C3-EP/claim.md)<br/>Equivalence principle via Fermi-frame ODE lemma | T6 / ACTIVE | ANALYTIC | [LINEAGE](../claims/C3-EP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824) | - | - | - |
 | [C4-GRAVITY-1LOOP](../claims/C4-GRAVITY-1LOOP/claim.md)<br/>Gravity sector closure at 1-loop | T5 / ACTIVE | ANALYTIC, EXECUTED | [LINEAGE](../claims/C4-GRAVITY-1LOOP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824), [EXP-000859](#exp-000859), +1 | [SCHEME-2LOOP](../claims/GATES.md#scheme-2loop) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
 | [C5-NEWTON-G](../claims/C5-NEWTON-G/claim.md)<br/>Newton-constant relation (T6/T7-SPLIT management) | T6 / ACTIVE | ANALYTIC, MATCHED | [LINEAGE](../claims/C5-NEWTON-G/LINEAGE.md) (0 notes; 0 runs) | - | [R-2026-legacy-newtonG-label](../negative-results/registry.md#r-2026-legacy-newtong-label) | [EXP-000859](#exp-000859), [EXP-000863](#exp-000863) | [GAP-3](../claims/GATES.md#gap-3), [PRED-G-FREEZE](../claims/GATES.md#pred-g-freeze) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
-| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (71 notes; 2473 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-26-STATE014-PHASE-MEMORY](../negative-results/registry.md#ng-2026-12-26-state014-phase-memory), [NG-2026-12-20-STATE011-MOMENT-ORDER](../negative-results/registry.md#ng-2026-12-20-state011-moment-order), +166 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +942 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-613: robust three-time memory on the R-607 phase fiber] - 2026-12-26 | - |
+| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (72 notes; 2474 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-27-STATE015-FOUR-WAVE](../negative-results/registry.md#ng-2026-12-27-state015-four-wave), [NG-2026-12-26-STATE014-PHASE-MEMORY](../negative-results/registry.md#ng-2026-12-26-state014-phase-memory), +167 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +943 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-614: conditional memory at varying exact records] - 2026-12-27 | - |
 
 ### Sector D
 
@@ -28986,6 +29001,7 @@ entries are no-go lemmas, partial reductions, or conditional consolidations.
 
 | Result | Host claim(s) / same-event route history | Core verified content | Honest boundary |
 |---|---|---|---|
+| [R-614](../RESULTS-LEDGER.md#r-614) T-055-STATE-015 | -; same event: [NG-2026-12-27-STATE015-FOUR-WAVE](../negative-results/registry.md#ng-2026-12-27-state015-four-wave) | Four-wave conditional memory at varying exact records with a late magnitude guarantee. | See the detailed result record. |
 | [R-613](../RESULTS-LEDGER.md#r-613) T-055-STATE-014 | -; same event: [NG-2026-12-26-STATE014-PHASE-MEMORY](../negative-results/registry.md#ng-2026-12-26-state014-phase-memory) | Three-time conditional covariance on a continuous triad phase fiber, robust sign but not absolute accuracy. | See the detailed result record. |
 | [R-612](../RESULTS-LEDGER.md#r-612) T-055-STATE-011 | -; same event: [NG-2026-12-20-STATE011-MOMENT-ORDER](../negative-results/registry.md#ng-2026-12-20-state011-moment-order) | Bounded total correlation order at fixed count and precision fails for mean conversion. | See the detailed result record. |
 | [R-611](../RESULTS-LEDGER.md#r-611) T-055-STATE-010 | -; same event: [NG-2026-12-15-STATE010-LOCAL-BAND](../negative-results/registry.md#ng-2026-12-15-state010-local-band), [NG-2026-12-20-STATE011-MOMENT-ORDER](../negative-results/registry.md#ng-2026-12-20-state011-moment-order) | Fixed scalar count and precision for P, sigma and W via collective equal-time correlations. | See the detailed result record. |
@@ -29429,6 +29445,7 @@ entries are no-go lemmas, partial reductions, or conditional consolidations.
 
 | Tag | Kind | Route / claim | Why it failed | Consequence |
 |---|---|---|---|---|
+| [NG-2026-12-27-STATE015-FOUR-WAVE](../negative-results/registry.md#ng-2026-12-27-state015-four-wave) | no_go | T-055-STATE-015 | The quartic is observable but the common sign of the two cosine terms on the selected region is not. Nonzero conditional covariance violates Markov factorization. At the first lag aligned errors can amplify it by more than the ideal magnitude. | No ruling on arbitrary perturbations, other laws, physical observation or richer states. No T-054 change. |
 | [NG-2026-12-26-STATE014-PHASE-MEMORY](../negative-results/registry.md#ng-2026-12-26-state014-phase-memory) | no_go | T-055-STATE-014 | A constant exact present but nonzero conditional past-future covariance contradicts conditional independence. The sign is robust. Oppositely signed aligned errors can, however, amplify the magnitude by more than its true value. | Not a no-go for different preparations, richer states or the full evolution. No physical or T-054 change. |
 | [NG-2026-12-20-STATE011-MOMENT-ORDER](../negative-results/registry.md#ng-2026-12-20-state011-moment-order) | no_go | T-055-STATE-011 | Matching arbitrarily many moments preserves a fixed positive-time conversion gap. Exact finite profiles and common threshold signs defeat all polynomial designs in this class. | At small fixed absolute tolerance even M=0 fails. Not a barrier for growing degree, exact real arithmetic or general nonlinear instruments. No T-054 change. |
 | [NG-2026-12-15-STATE010-LOCAL-BAND](../negative-results/registry.md#ng-2026-12-15-state010-local-band) | no_go | T-055-STATE-010 | Two placements of the same reservoir pattern have the same one-point low statistics. Only the edge placement loses one conjugate partner. The +z density derivative differs by i r^2 delta^2, and the uniform true-flow remainder is O(t^(3/2)). | Small fixed positive tolerances can fail. This does not apply to global multipoint measurements, edge occupations, derivative channels or the spatial mean alone. |
@@ -29869,6 +29886,7 @@ The newest 20 entries are shown here. All accepted events, including their notes
 
 | Date | Accepted change | Claims | Negative-result links |
 |---|---|---|---|
+| 2026-12-27 | [R-614: conditional memory at varying exact records] - 2026-12-27 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-27-STATE015-FOUR-WAVE](../negative-results/registry.md#ng-2026-12-27-state015-four-wave) |
 | 2026-12-26 | [R-613: robust three-time memory on the R-607 phase fiber] - 2026-12-26 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-26-STATE014-PHASE-MEMORY](../negative-results/registry.md#ng-2026-12-26-state014-phase-memory) |
 | 2026-12-21 | [T-055-STATE-013: regional odd signal calibration] - 2026-12-21 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-20 | [T-055-STATE-012: parity readout eligibility] - 2026-12-20 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
@@ -29888,7 +29906,6 @@ The newest 20 entries are shown here. All accepted events, including their notes
 | 2026-12-14 | [R-600 / T-055-GEO-009: first extra pair without a seed] - 2026-12-14 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-14-GEO009-LINEAR-SUFFICIENCY](../negative-results/registry.md#ng-2026-12-14-geo009-linear-sufficiency) |
 | 2026-12-13 | [R-599 / T-055-GEO-008: nonlinear generation without seeded peak episodes] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-13-GEO008-SEED-EQUIVALENCE](../negative-results/registry.md#ng-2026-12-13-geo008-seed-equivalence) |
 | 2026-12-13 | [R-598 / T-055-GEO-007: asymmetric peak recurrence and split timing] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-13-GEO007-PAIRED-UNIVERSALITY](../negative-results/registry.md#ng-2026-12-13-geo007-paired-universality) |
-| 2026-12-13 | [R-597 / T-055-GEO-006: saddle prominence and recurrent finite episodes] - 2026-12-13 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-13-GEO006-UNBROKEN-PEAKS](../negative-results/registry.md#ng-2026-12-13-geo006-unbroken-peaks) |
 
 ## Coverage and maintenance contract
 

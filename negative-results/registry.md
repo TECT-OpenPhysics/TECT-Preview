@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-27-STATE015-FOUR-WAVE](#ng-2026-12-27-state015-four-wave) | T-055-STATE-015 | Non-atomic varying exact records need not close; early absolute accuracy can fail. |
 | [NG-2026-12-26-STATE014-PHASE-MEMORY](#ng-2026-12-26-state014-phase-memory) | T-055-STATE-014 | Conditional dependence defeats Markov closure on the exact common fiber. |
 | [NG-2026-12-20-STATE011-MOMENT-ORDER](#ng-2026-12-20-state011-moment-order) | T-055-STATE-011 | Mean conversion defeats simultaneous bounded count, precision and degree. |
 | [NG-2026-12-15-STATE010-LOCAL-BAND](#ng-2026-12-15-state010-local-band) | T-055-STATE-010 | One-point low records alone can miss a fixed density gap. |
@@ -11688,3 +11689,19 @@ amplify the magnitude by more than its true value.
 
 **Consequence.** Not a no-go for different preparations, richer
 states or the full evolution. No physical or T-054 change.
+
+### NG-2026-12-27-STATE015-FOUR-WAVE -- Exact varying band still lacks Markov closure
+
+**Branch / claim.** T-055-STATE-015 / C6: exact current low-band
+sufficiency for the predeclared continuous four-wave preparation law.
+
+**Failure mode.** The quartic is observable but the common sign
+of the two cosine terms on the selected region is not. Nonzero
+conditional covariance violates Markov factorization. At the first
+lag aligned errors can amplify it by more than the ideal magnitude.
+
+**Evidence.** [R-614](../claims/C6-SPACETIME-SIGNATURE/notes/four-wave-261227-v1.0.tex.txt) sections 2-6,
+[contract](../strategy/physical-candidates/T-055-STATE-015-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-four-wave.json).
+
+**Consequence.** No ruling on arbitrary perturbations, other laws,
+physical observation or richer states. No T-054 change.

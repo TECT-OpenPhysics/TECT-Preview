@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-11-pre-a-m2-positive-local-invertibility-automatic-unit-exponent",
+      "branch": "infer unit critical exponent from positivity and local invertibility",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260811-r-168-v1-3-closes-five-scoped-m2-mathematical-c"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "consequence": "unit exponent requires a nonzero linear term, for example `R(0)=0` and `R'(0)>0` under the declared regularity. This is not a no-go for a response map whose linear coefficient is independently proved.",
+        "evidence": "EXP-000814 / R-168 v1.3 proves transport by the first nonzero analytic Taylor order. The map `x^2` is positive and invertible on `[0,epsilon)`, yet has leading order two; `x^3` is locally invertible through zero, yet has leading order three. Composing either with a linear critical input preserves that nonunit order.",
+        "failure_mode": "infer a unit critical exponent merely because a positive response map is locally invertible near zero."
+      },
+      "detail_title": "local invertibility does not force unit leading order",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "`x^2` is positive and invertible on a positive half-neighborhood and `x^3` is locally invertible through zero, but their leading orders are two and three. Unit transport needs a nonzero linear term",
+      "tag": "NG-2026-08-11-PRE-A-M2-POSITIVE-LOCAL-INVERTIBILITY-AUTOMATIC-UNIT-EXPONENT"
+    },
+    {
       "anchor": "ng-2026-08-11-pre-a-m2-one-q-phason-automatic-physical-superfluid-density",
       "branch": "promote one-Q auxiliary phason curvature or periodic secant to physical superfluid density",
       "claim_ref_basis": {
@@ -2131,28 +2151,6 @@
       "kind": "no_go",
       "summary": "exact gauge-inequivalent q567 completions have inertias `(12+,0-)` and `(8+,4-)`; identical-magnitude returned-low completions have determinants `171/1024` and `-61/1024`; and equal base/first jets have full action Hessians `29/10` and `-11/10`",
       "tag": "NG-2026-08-02-A13-LOCAL-STENCIL-PRODUCTION-SIGN-NONIDENTIFIABILITY"
-    },
-    {
-      "anchor": "ng-2026-08-02-a13-endpoint-marginals-determine-fresh-owner",
-      "branch": "infer the fresh raw/full-reveal square-minus-trace owner from the endpoint field and current marginal covariances alone",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "The joint field-current cross synthesis `K=S_xS_v*` is independent, load-bearing data. The R-146 endpoint covariance normal form alone cannot determine the R-125/R-141 owner. A successor must pin the physical field and derivative/quadrature syntheses before assigning an owner sign. This is a method no-go, not a no-go for the complete action, any phase, or the current PDE.",
-        "evidence": "For `B(w)=diag((1+w_1^2)^(-1),1+w_1^2)`, take `X=I_2` and compare `Y_+=I_2` with `Y_-=[[0,1],[1,0]]`, scaling both syntheses by `sqrt(epsilon)`. Both constructions have identical field and current marginals `epsilon I_2`. Under full reveal, their exact unhalved owners are `epsilon E[(G^2-1)/(1+epsilon G^2)]<0` and `2epsilon^2>0` for every `epsilon>0`. The first sign is strict antitone covariance; the small-noise leading contractions are `-2` and `+2`.",
-        "failure_mode": "Infer the fresh raw/full-reveal square-minus-trace owner, its sign, or its predictable trace-bracket matching condition solely from the endpoint field covariance `Gamma_x` and current covariance `Gamma_v`."
-      },
-      "detail_title": "endpoint marginals do not determine the fresh owner",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "identical field and current marginals admit cross syntheses whose exact unhalved owners have opposite signs for every positive covariance scale; the joint field-current cross synthesis `K=S_xS_v*` is indispensable",
-      "tag": "NG-2026-08-02-A13-ENDPOINT-MARGINALS-DETERMINE-FRESH-OWNER"
     }
   ],
   "kind": "negative_records",

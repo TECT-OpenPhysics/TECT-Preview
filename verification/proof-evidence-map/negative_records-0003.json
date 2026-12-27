@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-02-a13-endpoint-marginals-determine-fresh-owner",
+      "branch": "infer the fresh raw/full-reveal square-minus-trace owner from the endpoint field and current marginal covariances alone",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "The joint field-current cross synthesis `K=S_xS_v*` is independent, load-bearing data. The R-146 endpoint covariance normal form alone cannot determine the R-125/R-141 owner. A successor must pin the physical field and derivative/quadrature syntheses before assigning an owner sign. This is a method no-go, not a no-go for the complete action, any phase, or the current PDE.",
+        "evidence": "For `B(w)=diag((1+w_1^2)^(-1),1+w_1^2)`, take `X=I_2` and compare `Y_+=I_2` with `Y_-=[[0,1],[1,0]]`, scaling both syntheses by `sqrt(epsilon)`. Both constructions have identical field and current marginals `epsilon I_2`. Under full reveal, their exact unhalved owners are `epsilon E[(G^2-1)/(1+epsilon G^2)]<0` and `2epsilon^2>0` for every `epsilon>0`. The first sign is strict antitone covariance; the small-noise leading contractions are `-2` and `+2`.",
+        "failure_mode": "Infer the fresh raw/full-reveal square-minus-trace owner, its sign, or its predictable trace-bracket matching condition solely from the endpoint field covariance `Gamma_x` and current covariance `Gamma_v`."
+      },
+      "detail_title": "endpoint marginals do not determine the fresh owner",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "identical field and current marginals admit cross syntheses whose exact unhalved owners have opposite signs for every positive covariance scale; the joint field-current cross synthesis `K=S_xS_v*` is indispensable",
+      "tag": "NG-2026-08-02-A13-ENDPOINT-MARGINALS-DETERMINE-FRESH-OWNER"
+    },
+    {
       "anchor": "ng-2026-08-02-a13-endpoint-law-owner-transfer",
       "branch": "transport sequential owners from equality of the terminal Gaussian law or covariance alone",
       "claim_ref_basis": {
@@ -2234,28 +2256,6 @@
       "kind": "no_go",
       "summary": "predictable fresh-root-independent heat disintegrates correctly, but for `G~N(0,1)`, `Q=G^2-1`, and `Sigma(G)=G^2`, `E[Sigma Q]=3-1=2`. Thus there is no automatic extension to arbitrary anticipative heat. This is not a necessary-and-sufficient classifier: the same-root PSD heat `(G^2-3)^2` has zero defect. It is a method no-go, not a complete-action, `OVERLAP_src`, or Nelson counterexample",
       "tag": "NG-2026-07-28-A13-ANTICIPATIVE-RANDOM-HEAT-CONDITIONING"
-    },
-    {
-      "anchor": "ng-2026-07-28-a13-all-law-pointwise-relative-bracket",
-      "branch": "prove a pointwise-in-time relative A9 bracket with integrable coefficients for every finite-entropy law",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "Dividing the proposed inequality by `q u_6 A^6` forces `b(t)>=3/t` almost everywhere, contradicting `b in L^1(0,1)`. Thus the all-law pointwise relative-bracket theorem is false already at one finite cutoff. This does not refute the actual Gibbs tilt, a time-integrated signed bracket, the complete source action, `OVERLAP_src`, or Nelson.",
-        "evidence": "Fix one sharp-cutoff top Fourier mode `g=cos(k.x)` with `k` retained and `3k,5k` removed, and a real active-doublet horizontal unit vector `u`. The exact production Fierz formula gives `B(Agu)u=4a_prod A^2 g^2 u+O(1)` with the pinned `a_prod>0`. Moreover, `P_J g^3=(3/4)g`, `P_J g^5=(10/16)g`, and the sextic coefficient is `u_6=(3/20)(5/16)L^3=3L^3/64>0`. If `T_infty` is the `A^2`-leading coefficient operator, then the projected sextic gradient is a positive multiple of `T_infty e`; hence it lies in `Ran T_infty` and its range-projection pairing with the ray is exactly `6u_6`. Finite-dimensional resolvent saturation gives `q t S_t(Ae)/A -> P_(Ran T_infty)e`. For a countable sequence of translated Gaussian laws with amplitudes tending to infinity, intersect their full- measure time sets and pass to the limit. The exact leading terms are `F_(J,t)=q u_6 A^6+o(A^6)` and `(q/2)E B_(J,t)=-3q u_6 A^6/t+o(A^6)`; entropy, quartic, determinant, coefficient-derivative, and divergence terms are lower order.",
-        "failure_mode": "Seek cutoff-independent integrable `a,b>=0` such that `(q/2)E_nu B_(J,t)+b(t)F_(J,t)(nu)>=-a(t)` for every finite-entropy law `nu` and almost every interpolation time. This is stronger than the Gibbs-law estimate actually needed by the smart path."
-      },
-      "detail_title": "the all-finite-entropy pointwise A9 bracket forces a nonintegrable coefficient",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "one fixed-cutoff production top-shell ray and a countable family of translated Gaussian laws force the free-energy coefficient to scale as `q u_6 A^6`, the bracket coefficient as `-3q u_6 A^6/t`, and hence `b(t)>=3/t` almost everywhere. This excludes the all-law theorem but not a Gibbs-only or time-integrated bracket",
-      "tag": "NG-2026-07-28-A13-ALL-LAW-POINTWISE-RELATIVE-BRACKET"
     }
   ],
   "kind": "negative_records",

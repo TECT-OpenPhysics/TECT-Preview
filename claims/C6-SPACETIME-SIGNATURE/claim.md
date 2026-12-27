@@ -728,3 +728,16 @@ physical or limiting conclusion. C6 T1 and T-054 unchanged.
 See [proof](notes/phase-memory-261226-v1.0.tex.txt),
 [certificate](../../strategy/physical-candidates/T-055-STATE-014-result-v1.json) and
 [negative record](../../negative-results/registry.md#ng-2026-12-26-state014-phase-memory).
+
+### R-614 / T-055-STATE-015: varying exact records
+
+For an independent fourth-wave amplitude and phase, the exact record
+reveals the quartic energy cost but not the sign of the conversion slope.
+On a positive-probability region of exact records the conditional
+covariance stays negative with endpoint errors. The ideal size even
+exceeds the worst absolute shift on a late subwindow, not at the first lag.
+This result concerns only the declared finite law; no generic or physical
+interpretation. C6 T1 and T-054 unchanged.
+See [proof](notes/four-wave-261227-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-015-result-v1.json) and
+[negative record](../../negative-results/registry.md#ng-2026-12-27-state015-four-wave).

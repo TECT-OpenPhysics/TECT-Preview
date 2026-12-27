@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-614](#r-614) | T-055-STATE-015 | Four-wave conditional memory at varying exact records with a late magnitude guarantee. |
 | [R-613](#r-613) | T-055-STATE-014 | Three-time conditional covariance on a continuous triad phase fiber, robust sign but not absolute accuracy. |
 | [R-612](#r-612) | T-055-STATE-011 | Bounded total correlation order at fixed count and precision fails for mean conversion. |
 | [R-611](#r-611) | T-055-STATE-010 | Fixed scalar count and precision for P, sigma and W via collective equal-time correlations. |
@@ -21156,3 +21157,15 @@ accuracy can fail. [Proof](claims/C6-SPACETIME-SIGNATURE/notes/phase-memory-2612
 [certificate](strategy/physical-candidates/T-055-STATE-014-result-v1.json),
 [boundary](negative-results/registry.md#ng-2026-12-26-state014-phase-memory).
 No physical, limiting or tier promotion.
+
+### R-614 -- Conditional memory with varying exact records
+
+The predeclared four-wave family has non-atomic current records.
+For almost every record on an observable event of probability above
+1e-6 the past-future conditional covariance is below -1.36e-16
+even with arbitrary joint endpoint errors at most 1e-8 per reading.
+Absolute accuracy holds on the late subwindow but not at the left lag.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/four-wave-261227-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-STATE-015-result-v1.json),
+[boundary](negative-results/registry.md#ng-2026-12-27-state015-four-wave).
+No generic, physical, limiting or tier promotion.

@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  71 proof units  ·  tier span T1
+## (all notes)/  ·  72 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -26,6 +26,7 @@
 | `edge-current` | v1.0 | T1* | section 1; proof in sections 2--9. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | before physical use, justify a readout or preparation class. No automatic successor. |
 | `exchange-observable-state` | v1.0 | T1* | Phase-sensitive norm-charge exchange is exact; phase-blind universal population closure fails. Physical bridge HOLD. | ANALYTIC, EXACT, EXECUTED, CONDITIONAL, INHER… | One calibrated full-law/state/instrument packet or precise error. No repeat source analog… |
 | `fixed-charge-sector` | v1.0 | T1* | fixed-Q mixed minimum set is stable; | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | a physical state/observable packet |
+| `four-wave` | v1.0 | T1* | section 1; error counterexample in section 5. | ANALYTIC, EXACT, EXECUTED, INHERITED; partial… | separate approval and a state or leakage test with a new input, not another amplitude swe… |
 | `geo001-order` | v1.0 | T1* | section 1; all minimizers have constant invariant densities, internal bilinears and conversion. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | reconsider geometry only with new justified native contrast or a precise proof error. |
 | `geo002-growth` | v1.0 | T1* | sections 1, 6 and 7; growing density contrast at homogeneous minimum energy and nearby. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | distinguish nonlinear pattern competition from inherited seed phases before ranking. |
 | `geo003-competition` | v1.0 | T1* | sections 1 and 6-10; strict local-time density preference, no universal shape at small exit. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | test robustness to slower transients only with a specified full-state preparation class. |

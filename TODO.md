@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 114
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 115
 
 ## In progress
 
@@ -400,3 +400,6 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
 - **T-133** T-055-STATE-014: conditional past-future covariance on the continuous R-607 phase fiber  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-613 / EXP-001895: uniform phase memory at the exact present. No physical transfer or automatic successor.
   - _updated 2026-12-26_
+- **T-134** T-055-STATE-015: conditional memory at varying exact records for the four-wave law  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-614 / EXP-001896: robust sign, late accuracy, early counterexample. No generic or physical claim.
+  - _updated 2026-12-27_
