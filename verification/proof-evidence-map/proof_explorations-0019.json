@@ -6284,6 +6284,58 @@
       "task_id": "T-134",
       "title": "T-055-STATE-015: conditional memory at varying exact records",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "Unchanged R-613 finite P1/EXCH on the side-16 periodic three-torus with both floors, original K/2K masks, K>=2, 0<=M<2K, Q=11008/27 and H/V=E_h. Use original dimensionless time. No future input, hidden angle, physical readout, longer memory order, physical Pre-A, continuum or T-054 change.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "A full-law minimax separation, not a strict improvement on every orbit or every present. Worst-case state-dependent past errors prevent exact recovery; no claim about a specified detector distribution or sharp minimax values.",
+      "evidence_refs": [
+        "strategy/physical-candidates/T-055-STATE-016-result-v1.json#statement",
+        "strategy/physical-candidates/T-055-STATE-016-contract-v1.json#loss",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-one-past.json#checks",
+        "claims/C6-SPACETIME-SIGNATURE/notes/one-past-261227-v1.0.tex.txt#section-3",
+        "claims/C6-SPACETIME-SIGNATURE/literature-applicability.md#T-055-STATE-016",
+        "strategy/research-idea-bank-v1.json#IDEA-011"
+      ],
+      "finding": "For each 1/10000 <= t <= T=1/8000, present-only minimax error >=2.186e-8. Adding Y=c(-T)+noise, absolute error <=1e-8 on this single read, yields minimax error between 6.56e-9 and 1.2e-8 globally, with a same-t gain >=1.242e-8. The selected event admits a 1.3125e-9 upper bound. Joint worst-case noisy scoring adds the target budget to both risks.",
+      "formal_refs": {
+        "events": [
+          "20261227-r-615-one-past-conversion-reading-improves-pred"
+        ],
+        "negatives": [
+          "NG-2026-12-27-STATE016-MASKED-SLOPE"
+        ],
+        "results": [
+          "R-615"
+        ]
+      },
+      "gate_ids": [
+        "C6-BCC-PREMISE-BLOCKED"
+      ],
+      "id": "EXP-001897",
+      "method": [
+        "Use positive-mass paired slopes, forecast C*t^2+(t/T)*(C*T^2-Y) with C computed from the DC order record and fixed operator. The raw rule -(t/T)*Y alone suffices. On the selected event use the observed innovation sign. Mask a positive-measure band of weaker slopes with allowed past errors.",
+        "Use IDEA-008 conversion as a time-delayed observable and IDEA-011 invariant pair information. Delta: one fixed scalar replaces present-only data. Compare minimax errors and test masking. Defer physical instrument adoption.",
+        "Independent internal drift, adversarial error and minimax reviews. 22 exact checks plus R-614 replay, eight Lean scalar checks (not probability or flow). Five rendered pages reviewed. No external review."
+      ],
+      "next_action": "Only on separate approval test whether a physically accessible reading can supply the information. No automatic successor.",
+      "provenance": "contemporaneous",
+      "question": "Does one fixed past conversion reading strictly reduce the minimax absolute forecast error against all exact-present-only rules uniformly in the R-614 cutoffs?",
+      "recorded_at": "2026-12-27T08:42:07Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001896",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-27",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-135",
+      "title": "T-055-STATE-016: one fixed past reading for the entire R-614 window",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",

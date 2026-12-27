@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-615](#r-615) | T-055-STATE-016 | One fixed past reading improves worst-case prediction across the R-614 window. |
 | [R-614](#r-614) | T-055-STATE-015 | Four-wave conditional memory at varying exact records with a late magnitude guarantee. |
 | [R-613](#r-613) | T-055-STATE-014 | Three-time conditional covariance on a continuous triad phase fiber, robust sign but not absolute accuracy. |
 | [R-612](#r-612) | T-055-STATE-011 | Bounded total correlation order at fixed count and precision fails for mean conversion. |
@@ -21169,3 +21170,15 @@ Absolute accuracy holds on the late subwindow but not at the left lag.
 [certificate](strategy/physical-candidates/T-055-STATE-015-result-v1.json),
 [boundary](negative-results/registry.md#ng-2026-12-27-state015-four-wave).
 No generic, physical, limiting or tier promotion.
+
+### R-615 -- One fixed past conversion reading beats current-only prediction
+
+For the unchanged R-614 law, one noisy past scalar can be reused at
+all original future lags. Every present-only predictor has worst absolute
+error at least 2.186e-8; the corrected one-read rule costs at most
+1.2e-8, with same-lag risk gain at least 1.242e-8. A weaker-slope
+band prevents exact recovery with adversarial bounded readout noise.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/one-past-261227-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-STATE-016-result-v1.json),
+[boundary](negative-results/registry.md#ng-2026-12-27-state016-masked-slope).
+No physical, limiting or tier promotion.

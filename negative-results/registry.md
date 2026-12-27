@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-27-STATE016-MASKED-SLOPE](#ng-2026-12-27-state016-masked-slope) | T-055-STATE-016 | A single noisy past conversion improves but cannot guarantee exact recovery globally. |
 | [NG-2026-12-27-STATE015-FOUR-WAVE](#ng-2026-12-27-state015-four-wave) | T-055-STATE-015 | Non-atomic varying exact records need not close; early absolute accuracy can fail. |
 | [NG-2026-12-26-STATE014-PHASE-MEMORY](#ng-2026-12-26-state014-phase-memory) | T-055-STATE-014 | Conditional dependence defeats Markov closure on the exact common fiber. |
 | [NG-2026-12-20-STATE011-MOMENT-ORDER](#ng-2026-12-20-state011-moment-order) | T-055-STATE-011 | Mean conversion defeats simultaneous bounded count, precision and degree. |
@@ -11705,3 +11706,18 @@ lag aligned errors can amplify it by more than the ideal magnitude.
 
 **Consequence.** No ruling on arbitrary perturbations, other laws,
 physical observation or richer states. No T-054 change.
+
+### NG-2026-12-27-STATE016-MASKED-SLOPE -- Bounded readout noise can mask a small slope
+
+**Branch / claim.** T-055-STATE-016 / C6: exact worst-case recovery
+of future conversion with one noisy past reading and the exact present.
+
+**Failure mode.** On a positive-mass band, admissible past errors
+give the two sign partners identical data. Globally the one-read
+minimax risk is at least 6.56e-9 even though it is strictly improved.
+
+**Evidence.** [R-615](../claims/C6-SPACETIME-SIGNATURE/notes/one-past-261227-v1.0.tex.txt) section 4,
+[contract](../strategy/physical-candidates/T-055-STATE-016-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-one-past.json).
+
+**Consequence.** Not an obstruction for the selected event alone,
+a prescribed detector distribution or noiseless added information.

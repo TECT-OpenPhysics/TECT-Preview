@@ -1,0 +1,32 @@
+{
+  "id": "T-055-STATE-016-CONTRACT-v1",
+  "date": "2026-12-27",
+  "base": "1e3645026b158a8f41db62270e615a5a823eea04",
+  "task_id": "T-135",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "claims/C6-SPACETIME-SIGNATURE/notes/four-wave-261227-v1.0.tex.txt": "d3acc8a659f55a4e83192289091fb823c468e0ab6d569bb70d360a4b564d9cf9",
+    "strategy/physical-candidates/T-055-STATE-015-result-v1.json": "3a399eae632fdfb4492a5d471f986508b6ecb18bfcd6fdaba6ca967fcadbbd15",
+    "strategy/physical-candidates/T-055-STATE-015-contract-v1.json": "ac2ebef4f3160555c703575b71e8581093eb1c6fb0267a9a459512d345a39bb5",
+    "verification/scripts/four_wave.py": "25e1d19587d9b00004e73247e07bc7e33270668c2b6e7749e3cc8af81cdfdd9d",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-four-wave.json": "429aa4e51645f6ea98b4fdfd900ed4460c7a1c68f506d1607c5bffe23870b883",
+    "claims/C6-SPACETIME-SIGNATURE/notes/phase-memory-261226-v1.0.tex.txt": "567834a2ad09ed4ad2c27991a08ccf6fccee6fe48c8fde265ed794388ef890a8",
+    "claims/C6-SPACETIME-SIGNATURE/notes/triad-memory-261215-v1.0.tex.txt": "add9eaf99b9cd3b969160d73f5c7d150d93839907385bc8554dc12f81ac7987a",
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e"
+  },
+  "question": "Does one fixed past conversion reading strictly reduce the minimax absolute forecast error against all exact-present-only rules uniformly in the R-614 cutoffs?",
+  "scope": "Unchanged R-613 finite P1/EXCH on the side-16 periodic three-torus with both floors, original K/2K masks, K>=2, 0<=M<2K, Q=11008/27 and H/V=E_h. Use original dimensionless time.",
+  "family": "Independent uniform phi, psi on the circle and a uniform on [0,1/100]. Add a cos(y-z+psi) to the three-wave shape with diagonal phase phi. Normalize B to spatial rms r. Use b=iB and R-607 order profile with first mass-segment zero determined by fourth moment only.",
+  "condition": "Exact full Pi_M(P,sigma,W,J) at zero, no bins. Require nonconstant records. Test on the observable region where the fourth moment exceeds the unperturbed value plus 99% of the excursion to a=1/100, phi=psi=0. Must prove observability and positive probability independent of cutoff.",
+  "inputs": {
+    "amplitude_max": "1/100",
+    "excursion": "99/100",
+    "left": "1/10000",
+    "right": "1/8000",
+    "absolute_endpoint_error": "1/100000000"
+  },
+  "readout": "Use one real c(-T) plus bounded error from this trajectory, T=right, reused without further reads for all future t. Exact present O, model constants, masks and clocks allowed. Compare true c(t) and separately bounded noisy target. Same-lag version secondary.",
+  "loss": "Deterministic minimax absolute error with arbitrary bounded joint errors. Compare every present-only Borel rule against a constructive single-read rule. Full law essential supremum and ordinary supremum; distinguish conditional risks on the R-614 selected records from all individual records. No average or independence assumption.",
+  "stop": "R-614 distribution, original lags and bounded noise. No hidden phase, future signal, or refit. No new physical dynamics or automatic successor."
+}

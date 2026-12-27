@@ -951,3 +951,16 @@ sure. The symmetry and support arguments are given directly in
 [section 3](notes/four-wave-261227-v1.0.tex.txt). The Markov criterion
 is unchanged from R-613. Independent moment, time and noise checks
 are internal. No external priority, calibration or continuum claim.
+
+### 2026-12-27 -- T-055-STATE-016 / T-135: single-read prediction
+
+R-614 sections 2-4 APPLY to the preparation law, observable selection,
+paired slope and full time envelope. R-613 section 3 supplies the
+axial equation, not a globally constant drift. Covariance alone
+is INSUFFICIENT. Section 2 of [the proof](notes/one-past-261227-v1.0.tex.txt)
+reconstructs the correction from the present; sections 3-4 give the
+direct information bound and hostile masking. No external minimax
+or smoothness theorem is imported. A bounded one-past, single-past
+conversion and readout-minimax search in archive/legacy and
+strategy/physical-candidates found no reusable proof. Independent
+internal information and drift checks only. No priority claim.

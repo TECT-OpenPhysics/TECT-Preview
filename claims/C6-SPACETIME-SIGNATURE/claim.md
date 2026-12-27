@@ -741,3 +741,14 @@ interpretation. C6 T1 and T-054 unchanged.
 See [proof](notes/four-wave-261227-v1.0.tex.txt),
 [certificate](../../strategy/physical-candidates/T-055-STATE-015-result-v1.json) and
 [negative record](../../negative-results/registry.md#ng-2026-12-27-state015-four-wave).
+
+### R-615 / T-055-STATE-016: one-read minimax improvement
+
+For the unchanged R-614 law, one fixed noisy reading yields
+a strict cutoff-uniform improvement over the best present-only
+worst-case forecast. No hidden phases are inputs. Arbitrary bounded
+errors can mask weaker slopes; no exact recovery, generic dynamics
+or physical readout claim. C6 T1 and T-054 unchanged.
+See [proof](notes/one-past-261227-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-016-result-v1.json) and
+[negative record](../../negative-results/registry.md#ng-2026-12-27-state016-masked-slope).

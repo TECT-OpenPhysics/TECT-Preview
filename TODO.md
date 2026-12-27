@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 115
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 116
 
 ## In progress
 
@@ -402,4 +402,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-26_
 - **T-134** T-055-STATE-015: conditional memory at varying exact records for the four-wave law  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-614 / EXP-001896: robust sign, late accuracy, early counterexample. No generic or physical claim.
+  - _updated 2026-12-27_
+- **T-135** T-055-STATE-016: single-read minimax forecast gain for the R-614 law  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-615 / EXP-001897: one past conversion reading improves worst-case prediction but cannot give exact recovery under arbitrary bounded errors.
   - _updated 2026-12-27_

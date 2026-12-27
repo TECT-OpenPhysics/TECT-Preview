@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  72 proof units  ·  tier span T1
+## (all notes)/  ·  73 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -47,6 +47,7 @@
 | `moment-order` | v1.0 | T1* | section 1; proof in sections 2--11. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | separately specify a nonlinear sensor class before reopening. No automatic successor. |
 | `native-visibility` | v1.0 | T1* | sections 1 and 7. | ANALYTIC, INHERITED, EXECUTED; partial Lean o… | separate approval and a fixed readout with a quantitative error budget before any detecta… |
 | `one-carrier` | v1.0 | T1* | section 1; signed absorption remains open. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | test the uniform slab bound in section 8. |
+| `one-past` | v1.0 | T1* | section 1; masked-slope bound in section 4. | ANALYTIC, EXACT, EXECUTED, INHERITED; partial… | only on separate approval test whether the readout is physically accessible. No automatic… |
 | `pah-display-state` | v1.0 | T1 | Exact displayed-state Markov closure fails. | ANALYTIC, EXACT, EXECUTED, INHERITED. | Park; require physical latent-state/memory evidence. |
 | `pah-local-clock-freezing` | v1.0 | T1* | Equation (10) proves the preregistered maximal | ANALYTIC, EXACT, EXECUTED, INHERITED cap. | finish checkpoint, then park. Reopen only for |
 | `pah-omc015-cutoff` | v1.0 | T1 | Ordered squared limits are (0,0,1,1). | ANALYTIC, EXACT, EXECUTED; Lean cross-check | Separate owner contract for a new law |

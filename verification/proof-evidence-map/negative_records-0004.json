@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-07-28-a13-anticipative-random-heat-conditioning",
+      "branch": "extend deterministic-heat Wick centering to arbitrary same-root or control-dependent random PSD heat by conditioning",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "Deterministic-heat identities may be disintegrated through genuinely predictable fresh-root-independent heat, but there is no automatic extension to arbitrary anticipative heat. The fixture does not refute the R-103 deterministic-heat theorem, the R-104 fixed-chart endpoint-owner identity, the complete paid action, `OVERLAP_src`, Nelson, or Sector A.",
+        "evidence": "Let `G~N(0,1)` and `Q(G)=G^2-1`. If `Sigma` is measurable in a strict-past sigma-field conditionally independent of `G`, then conditional centering gives `E[Sigma Q]=0`. For the same-root PSD choice `Sigma(G)=G^2`, however, `E[Sigma(G)Q(G)]=E[G^4]-E[G^2]=3-1=2`. Same-root dependence is not itself a necessary-and-sufficient obstruction: the PSD choice `Sigma_0(G)=(G^2-3)^2` has `E[Sigma_0(G)Q(G)]=15-7*3+15-9=0`.",
+        "failure_mode": "Treat an arbitrary control-dependent or same-root random positive-semidefinite heat as a frozen deterministic parameter and reuse the fresh-Wick centering identity without a measurability or independence check."
+      },
+      "detail_title": "deterministic heat cannot be conditioned through arbitrary same-root heat",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "predictable fresh-root-independent heat disintegrates correctly, but for `G~N(0,1)`, `Q=G^2-1`, and `Sigma(G)=G^2`, `E[Sigma Q]=3-1=2`. Thus there is no automatic extension to arbitrary anticipative heat. This is not a necessary-and-sufficient classifier: the same-root PSD heat `(G^2-3)^2` has zero defect. It is a method no-go, not a complete-action, `OVERLAP_src`, or Nelson counterexample",
+      "tag": "NG-2026-07-28-A13-ANTICIPATIVE-RANDOM-HEAT-CONDITIONING"
+    },
+    {
       "anchor": "ng-2026-07-28-a13-all-law-pointwise-relative-bracket",
       "branch": "prove a pointwise-in-time relative A9 bracket with integrable coefficients for every finite-entropy law",
       "claim_ref_basis": {
@@ -2185,30 +2207,6 @@
       "kind": "fired_falsifier",
       "summary": "same-shell resonant translation forces a positive relative-bound threshold",
       "tag": "F-2026-07-21-A7-INFINITESIMAL-COMMUTATOR-FORM"
-    },
-    {
-      "anchor": "f-2026-07-21-a10-past-energy-upper-form",
-      "branch": "cutoff-uniform absorption of the A10 past-energy mismatch",
-      "claim_ref_basis": {
-        "A10-CLASSII-RELATIVE-COMMUTATOR-REDUCTION": "structured_unique_family:A10",
-        "A11-CLASSII-TRUE-INCREMENT-DETERMINANT-REDUCTION": "structured_exact"
-      },
-      "claim_refs": [
-        "A10-CLASSII-RELATIVE-COMMUTATOR-REDUCTION",
-        "A11-CLASSII-TRUE-INCREMENT-DETERMINANT-REDUCTION"
-      ],
-      "detail": {
-        "consequence": "The direct upper-form branch is retired. The active route uses `I_j=Q_j^fr-q_(B(phi_(j-1)))(D phi_(j-1))`, for which `I_j+C_j=V_j-V_(j-1)` exactly. Its determinant contains a positive adapted source-square, so the next load-bearing gates are `A11-CLASSII-ADAPTED-SOURCE-SQUARE-BOUND` and then `A11-CLASSII-TRUE-INCREMENT-STABILISED-LOG-LAPLACE`. This negative result does not withdraw A10 T4 or close A7.",
-        "evidence": "`A11-CLASSII-TRUE-INCREMENT-DETERMINANT-REDUCTION`. At the base Gaussian the entropy is zero, while the q^4 covariance is trace class, so the terminal L4 and L6 moments are cutoff-uniform. Marginal consistency and the A6 positive ultraviolet slope give, for `N_j=2^j`, `E_gamma E_J/(L^3 N_J) -> kappa_II>0`. The primary route passes 24/24 and finds `kappa_II=0.000542469581748385`; the non-importing route passes 18/18 and finds `0.000540500145647357`; integrated verification is 58/58.",
-        "failure_mode": "A10 equation (8.4) proposed controlling `E_J=sum_j q_(B(phi_(j-1)))(D phi_(j-1))` by a fixed entropy coefficient, terminal sextic and quartic moments, and a cutoff-independent constant. This cannot hold even for `nu=gamma_J`."
-      },
-      "detail_title": "direct past-energy absorption fails at the base Gaussian",
-      "family_refs": [
-        "A10"
-      ],
-      "kind": "fired_falsifier",
-      "summary": "base Gaussian has linearly growing past energy but bounded endpoint L4/L6 moments",
-      "tag": "F-2026-07-21-A10-PAST-ENERGY-UPPER-FORM"
     }
   ],
   "kind": "negative_records",

@@ -1,0 +1,232 @@
+% Title: One past reading beats every present-only rule
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-27; this version issued 2026-12-27
+% Status: R-615; T-055-STATE-016; finite worst-case forecast comparison
+
+\section{Purpose and scope}
+
+Keep the R-614 four-wave probability law, P1 and EXCH-001,
+the side-16 periodic three-torus, $Q=11008/27$, $H/V=E_h$,
+both positive floors, the $K,2K$ masks and original dimensionless
+time. For every integer $K\ge2$, $0\le M<2K$, set
+\[
+ a_0=1/10000,\quad T=1/8000,\quad t\in[a_0,T],\quad
+ \delta=10^{-8}.
+\]
+The exact present is $O=\Pi_M(P,\sigma,W,J)(0)$ with products
+before projection. Write $c(t)=\langle\Re\operatorname{tr}W(t)\rangle$
+for the spatially averaged conversion on the same orbit.
+Take exactly one additional scalar $Y=c(-T)+\xi$, $|\xi|\le\delta$.
+Reuse it for every target $t$. No other past or future data are inputs.
+
+\paragraph{Risks.}
+For fixed $K,M,t$, compare all deterministic Borel predictors
+$f(O)$ with $g(O,Y)$, allowing both to use public model parameters
+and these indices. Let $L_0(t),L_1(t)$ be the respective infima of
+worst absolute error for $c(t)$. Take worst case over preparations
+and all allowed errors. The bounds below work both with a supremum
+over the law's parameter box and with essential supremum over its
+probability law against arbitrary measurable bounded errors.
+No predictor is given the random preparation parameters.
+
+\paragraph{Theorem.}
+In signal units, uniformly over these finite cutoffs and lags,
+\[
+ L_0(t)\ge2.186\cdot10^{-8},\qquad
+ 6.56\cdot10^{-9}\le L_1(t)\le1.2\cdot10^{-8},
+\]
+\[
+ L_0(t)-L_1(t)\ge1.242\cdot10^{-8}.
+\]
+The last comparison uses the same $t$, not the difference of
+two separate uniform bounds. The witness is a single forecasting
+curve, not repeated data acquisition. On the R-614 selected event
+a sign rule improves the upper certificate to
+$1.3125\cdot10^{-9}$. Worst-case scoring against an additionally
+noisy target adds the same budget to both risks. Exact minimax
+values and strict improvement at \emph{every} present are not claimed.
+
+\newpage
+\section{The information available at time zero}
+
+Use R-614 sections 2--4. Independently draw $\phi,\psi$ uniformly
+on the circle and $a$ uniformly on $[0,.01]$. With the old
+$y=2K\theta_2,z=2K\theta_3$, $\theta_j=2\pi x_j/16$, set
+\[
+ B=r\sqrt{2/(3+a^2)}
+ [\cos y+\cos z+\cos(y+z+\phi)+a\cos(y-z+\psi)] .
+\]
+The reservoir initially equals $iB$, the order field is
+$U_0=\sqrt p\,vF$ with $F=\cos^2\theta_1/\sqrt{3/8}$ and
+$p=43/216-2r^2$. Use the original radius and first mass-segment
+zero for the direction $v$. The joint energy level is exact.
+
+For $|\tau|\le T$ use the signed estimate, not covariance alone:
+\[
+ c(\tau)=s\tau+C\tau^2+R_\tau,\qquad |R_\tau|\le b\tau^2,
+ \qquad b=.064,\quad s=p\langle B^3\rangle .
+\]
+The slope is \emph{not} a predictor input. The simultaneous
+half-turn of $\phi,\psi$ preserves the measure and $O$, fixes
+$C=C_K(O)$ and negates $s$. On the very same observable event
+$\mathcal E$ of R-614 section 3 (probability above $10^{-6}$),
+\[
+ \ell=.000225<|s|<.000230=u.
+\]
+The time estimate, in contrast to this slope bound, holds globally.
+
+\paragraph{Recovering $C$ without a hidden variable.}
+The DC matrix $A=\langle P(0)\rangle=pvv^T$ is available even
+for $M=0$. Choose the first positive diagonal entry $A_{jj}$.
+Then $F A_{:j}/\sqrt{A_{jj}}$ is $U_0$ up to sign; take the
+nonnegative direction of the prescribed segment. With $h=U^TU$
+and $e=1/16$, the transverse reservoir mean starts at zero.
+R-613 section 3 gives $\dot U_0=-i\Pi_K^1 R_{\rm P1}(U_0)$.
+Thus the extracted R-614 coefficient is
+\[
+ C=\tfrac e2\Im\langle h_0\dot h_0\rangle
+   =-e\Re\langle h_0 U_0^T\Pi_K^1 R_{\rm P1}(U_0)\rangle .
+\]
+This is one evaluation of the known order operator, not a time
+derivative estimated from data. Also $|C|\le d=e(.31)18/2$
+by R-614's bounds on $\|h_0\|_2,\|h(\tau)-h_0\|_2/|\tau|$
+and finite differentiability. No time fit or physical clock is used.
+
+\newpage
+\section{An information lower bound and one constructive rule}
+
+\paragraph{Present only.}
+Fix any $f$. On $\mathcal E$, if $f(O)\ge Ct^2$ use $s<0$;
+otherwise use $s>0$. Exactly one member of every paired preparation
+is on this adverse side, giving a measurable set of probability
+$\Pr(\mathcal E)/2$. Its absolute error is at least
+\[
+ A(t)=\ell t-bt^2\ge A(a_0)=2.186\cdot10^{-8}.
+\]
+This works for each rule, not just a fitted constant or linear
+model. R-614's conditional sign balance gives the same bound at
+almost every exact record in $\mathcal E$.
+
+\paragraph{One input from the past.}
+Form the observable innovation $Z=CT^2-Y$. It equals
+$sT-(R_{-T}+\xi)$, hence the rule and its error satisfy
+\[
+ \widehat c(t)=Ct^2+(t/T)Z,\qquad
+ c(t)-\widehat c(t)=R_t+(t/T)(R_{-T}+\xi).
+\]
+The multiplier is a known ratio of lags, not a change of time.
+The global absolute error is bounded by
+\[
+ B(t)=bt^2+(t/T)(bT^2+\delta)\le B(T)=1.2\cdot10^{-8}.
+\]
+Even $-(t/T)Y$, omitting the order calculation entirely, has
+error at most $B(t)+dt(t+T)\le1.744921875\cdot10^{-8}<A(a_0)$.
+For the corrected rule, $A(t)-B(t)$ has positive derivative:
+$\ell-bT-\delta/T-4bt>0$ up to $T$. Thus the gain is at least
+$A(a_0)-B(a_0)=1.242\cdot10^{-8}$ at each common lag.
+For the worst error of an entire curve use the current-only
+lower bound at $T$ and $B(T)$ for the single-read curve.
+If only symmetric pairs $(-t,t)$ are desired, replace $T$ by
+$t$ for that comparison: $2Ct^2-Y_{-t}$ costs at most
+$\delta+2bt^2$. This variant does not supply the whole curve
+with one read; the fixed-$T$ rule above does.
+
+\paragraph{A sharper rule on $\mathcal E$.}
+Since $\ell T>bT^2+\delta$, the observed $\operatorname{sgn}Z$
+equals the hidden slope sign there. Use
+\[
+ Ct^2+t(\ell+u)\operatorname{sgn}(Z)/2 .
+\]
+The midpoint error is at most $(u-\ell)t/2+bt^2\le
+1.3125\cdot10^{-9}$. This rule can be used on $\mathcal E$
+and the first rule elsewhere, since membership is observable.
+
+\newpage
+\section{What one read cannot buy}
+
+A complementary lower bound is for the full law, not just
+$\mathcal E$. Put $\lambda=(\delta-bT^2)/T=.000072$.
+For every $0<\varepsilon<\lambda$, the band
+\[
+ \lambda-\varepsilon<|s|<\lambda
+\]
+has positive probability. Indeed the slope is a continuous
+function of the three angles/amplitude parameters by R-614
+section 2 and is independent of the repaired direction.
+It takes zero when both cosines vanish and exceeds $\lambda$
+at aligned zero angles (section 2 above). The parameter box
+is connected with a full-support law, so the open preimage
+of the band has positive mass. No continuity of the repair
+map is needed.
+
+Take $\xi=CT^2-c(-T)$ on $|s|<\lambda$ and zero elsewhere.
+This admissible error, bounded by $\lambda T+bT^2=\delta$,
+can mask the innovation. It is a hostile test, not a predictor
+input or an assumed detector law. On the band, $Y=CT^2$.
+The two sign partners now give identical $(O,Y)$.
+The adverse-side argument of section 3 forces error at least
+$(\lambda-\varepsilon)t-bt^2$ on a positive-mass subset
+for every predictor. Letting $\varepsilon$ tend to zero gives
+\[
+ L_1(t)\ge \lambda t-bt^2\ge 6.56\cdot10^{-9}.
+\]
+At $T$ the lower bound is $8\cdot10^{-9}$. This obstruction
+uses state-dependent bounded errors and need not apply to a
+different instrument law. The masked band is disjoint from
+$\mathcal E$; there is no contradiction with its smaller bound.
+
+\paragraph{Scoring a noisy future.}
+If the scored target is $c(t)+\zeta$, $|\zeta|\le\eta$, and
+the supremum includes \emph{all} such errors jointly with past
+errors, both risks increase by exactly $\eta$. The triangle
+inequality gives the upper comparison, and choosing the future
+error along the sign of the true residual (either sign at zero)
+attains it. In particular $\eta=\delta$ yields a current-only
+lower bound of $3.186\cdot10^{-8}$ and a single-read upper
+bound of $2.2\cdot10^{-8}$. The predictor never sees $\zeta$.
+This shift is not asserted for a prescribed random noise law.
+
+\newpage
+\section{Devil's-advocate review and boundary}
+
+\paragraph{Is the observed derivative secretly supplied?}
+No. $Z$ uses one past scalar, the lag and a function of $O$.
+Even dropping that function gives a strict separation. The
+unknown $s$ and both remainders occur only in error analysis.
+No future value is used to choose a coefficient.
+
+\paragraph{Does improvement follow merely from covariance?}
+No. A nonzero correlation alone does not compare worst-case
+errors. The positive-mass sign pairs and the uniform orbit
+estimate play different roles. Reversing the sign in the
+forecast or using an unscaled old value in the corrected
+formula leaves a linear term. The verifier checks those controls.
+
+\paragraph{Does one sample close the dynamics?}
+No. The bounded-noise lower bound rules out exact worst-case
+recovery under this channel. The statement concerns one observable
+at short lags, on the declared moving finite preparations.
+It neither prescribes a physical state or instrument nor rules
+out other models. The conditioning variable is exact throughout.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-615 (C6-SPACETIME-SIGNATURE); T-055-STATE-016.
+Precise statement: section 1; masked-slope bound in section 4.
+Scope: unchanged R-614 preparation, K>=2, M<2K, native lags.
+Dependencies: P1, EXCH-001, R-613 and R-614.
+Evidence grade: ANALYTIC, EXACT, EXECUTED, INHERITED; partial Lean.
+Reproduction command: python -B -X utf8
+  verification/scripts/one_past.py
+Expected output: ONE-PAST: PASS.
+Falsification gate: hidden input, broken sign pairing, extra read,
+  normalization mismatch or nonuniform comparison.
+Tier before / after: C6 T1 / T1; T-054 unchanged.
+No-overclaim statement: no generic Markov order, calibration,
+  exact recovery, physical Pre-A, spacetime or continuum claim.
+Next required action: only on separate approval test whether
+  the readout is physically accessible. No automatic successor.
+\end{verbatim}
+The independent reviews are internal. Lean checks algebra, not
+the finite flow, probability law or complete minimax argument.
+External review is invited.
