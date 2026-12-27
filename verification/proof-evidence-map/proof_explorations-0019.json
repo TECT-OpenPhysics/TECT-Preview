@@ -6336,6 +6336,58 @@
       "task_id": "T-135",
       "title": "T-055-STATE-016: one fixed past reading for the entire R-614 window",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "Unchanged R-613 finite P1/EXCH on the side-16 periodic three-torus with both floors, original K/2K masks, K>=2, 0<=M<2K, Q=11008/27 and H/V=E_h. Use original dimensionless time. No hidden phase or future input; no universal closure, experimental feasibility, physical Pre-A, spacetime, continuum or T-054 change.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "These are sufficient absolute budgets on the R-614 law only. No sharp transition in between. Arithmetic and baseline rounding consume precision; no claim on detector noise.",
+      "evidence_refs": [
+        "strategy/physical-candidates/T-055-STATE-017-result-v1.json#statement",
+        "strategy/physical-candidates/T-055-STATE-017-contract-v1.json#loss",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-past-charge.json#checks",
+        "claims/C6-SPACETIME-SIGNATURE/notes/past-charge-261227-v1.0.tex.txt#section-7",
+        "claims/C6-SPACETIME-SIGNATURE/literature-applicability.md#T-055-STATE-017",
+        "strategy/research-idea-bank-v1.json#IDEA-008"
+      ],
+      "finding": "At mean population error <=1e-19 the full-law worst absolute error is below 1.9e-8 versus at least 2.186e-8 from the exact present alone. At budgets >=1e-18 adversarial masking makes the minimax risks equal.",
+      "formal_refs": {
+        "events": [
+          "20261227-r-616-one-past-population-and-its-precision-lim"
+        ],
+        "negatives": [
+          "NG-2026-12-27-STATE017-POPULATION-MASK"
+        ],
+        "results": [
+          "R-616"
+        ]
+      },
+      "gate_ids": [
+        "C6-BCC-PREMISE-BLOCKED"
+      ],
+      "id": "EXP-001898",
+      "method": [
+        "Use the population current, a charge rotation preserving both readouts, shifted energy, two weak tests and a projected fifth moment. Subtract the common quadratic baseline, estimate the slope from the cubic residual and test whole-law masking.",
+        "Use IDEA-008 exchange and IDEA-011 pair information to test a delayed population read instead of past conversion. Defer physical readout until independently calibrated.",
+        "Internal independent coefficient and weak estimates; hostile minimax, projection, sign and code review; 40 checks with R-615 replay and eight Lean scalar lemmas. No external or formal flow review."
+      ],
+      "next_action": "No automatic successor. Reopen for a specific error or independent state mapping and calibrated native precision.",
+      "provenance": "contemporaneous",
+      "question": "Can one past mean reservoir population replace the past conversion sample for a strict R-615 minimax gain, at what native precision?",
+      "recorded_at": "2026-12-27T13:29:29Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001897",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-27",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-136",
+      "title": "T-055-STATE-017: one past mean reservoir population and its precision boundary",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",

@@ -1,0 +1,42 @@
+{
+  "id": "T-055-STATE-017-CONTRACT-v1",
+  "date": "2026-12-27",
+  "base": "f198d13e4cb3382e9622347c9922d0e3c36aa3f4",
+  "task_id": "T-136",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "claims/C6-SPACETIME-SIGNATURE/notes/four-wave-261227-v1.0.tex.txt": "d3acc8a659f55a4e83192289091fb823c468e0ab6d569bb70d360a4b564d9cf9",
+    "strategy/physical-candidates/T-055-STATE-015-result-v1.json": "3a399eae632fdfb4492a5d471f986508b6ecb18bfcd6fdaba6ca967fcadbbd15",
+    "strategy/physical-candidates/T-055-STATE-015-contract-v1.json": "ac2ebef4f3160555c703575b71e8581093eb1c6fb0267a9a459512d345a39bb5",
+    "verification/scripts/four_wave.py": "25e1d19587d9b00004e73247e07bc7e33270668c2b6e7749e3cc8af81cdfdd9d",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-four-wave.json": "429aa4e51645f6ea98b4fdfd900ed4460c7a1c68f506d1607c5bffe23870b883",
+    "claims/C6-SPACETIME-SIGNATURE/notes/phase-memory-261226-v1.0.tex.txt": "567834a2ad09ed4ad2c27991a08ccf6fccee6fe48c8fde265ed794388ef890a8",
+    "claims/C6-SPACETIME-SIGNATURE/notes/triad-memory-261215-v1.0.tex.txt": "add9eaf99b9cd3b969160d73f5c7d150d93839907385bc8554dc12f81ac7987a",
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "claims/C6-SPACETIME-SIGNATURE/notes/one-past-261227-v1.0.tex.txt": "d40b8bd419c4fd7f00db369b3407ce0a39bf407715d5de4369d97261e591bf5b",
+    "strategy/physical-candidates/T-055-STATE-016-contract-v1.json": "53c176429df0f7c0bac81b1d93f18dd71fe83fbeec35767844c35166b78ccbe9",
+    "strategy/physical-candidates/T-055-STATE-016-result-v1.json": "efe609dbd48282e5353c25f23f5d781fe61832a2b42901209ea2e6604c7823a0",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-one-past.json": "c4a8fb5c2fe220391e5c437a367e7dca0c15cb19f152c450344e905b1c34f182",
+    "verification/scripts/one_past.py": "b5ce7cb21cd1868850ca851c741e411e484a5f7494e65a721e6cfcb1fc7b723f",
+    "claims/C6-SPACETIME-SIGNATURE/notes/exchange-observable-state-261112-v1.0.tex.txt": "7fcd0db1e1a3675bffacdb2b7c52bf2956377d15b30985f3fadae789ece0adbd",
+    "claims/C6-SPACETIME-SIGNATURE/notes/cubic-memory-261215-v1.0.tex.txt": "cd54dbab752b2ddb3cfe02ef98ee884bbc031e68f5ddd9d1c8d5f07cbf301ffe",
+    "claims/C6-SPACETIME-SIGNATURE/notes/spatial-stability-261214-v1.0.tex.txt": "9ee6770234576ab838fba3af391952f1b619981df3596f7b0f25db83f1161a53",
+    "claims/C6-SPACETIME-SIGNATURE/notes/geo002-growth-261213-v1.0.tex.txt": "6efa9ea9b4e3ba81c1b92ed5822b30a13aa68c5a5969f596f713fe8b24ea89b3",
+    "claims/A1-PRODUCTION-FUNCTIONAL-REALISATION/production_functional_manifest.json": "88da7764302b20b0dde6e10902e94b1e26ec3c5274759c7fa51ca6302868b565"
+  },
+  "question": "Can one past mean reservoir population replace the past conversion sample for a strict R-615 minimax gain, at what native precision?",
+  "scope": "Unchanged R-613 finite P1/EXCH on the side-16 periodic three-torus with both floors, original K/2K masks, K>=2, 0<=M<2K, Q=11008/27 and H/V=E_h. Use original dimensionless time.",
+  "family": "Independent uniform phi, psi on the circle and a uniform on [0,1/100]. Add a cos(y-z+psi) to the three-wave shape with diagonal phase phi. Normalize B to spatial rms r. Use b=iB and R-607 order profile with first mass-segment zero determined by fourth moment only.",
+  "condition": "Exact full Pi_M(P,sigma,W,J) at zero, no bins. Require nonconstant records. Test on the observable region where the fourth moment exceeds the unperturbed value plus 99% of the excursion to a=1/100, phi=psi=0. Must prove observability and positive probability independent of cutoff.",
+  "inputs": {
+    "amplitude_max": "1/100",
+    "excursion": "99/100",
+    "left": "1/10000",
+    "right": "1/8000",
+    "absolute_endpoint_error": "1/100000000"
+  },
+  "readout": "One Y=mean sigma(-T)+eta on the same trajectory with |eta|<=delta, T=right. Delta is variable in mean reservoir density units, not the old endpoint error. Forecast true c(t) from exact O and this scalar at every old lag. The inherited absolute_endpoint_error applies only to optional noisy target scoring. Test full-law minimax risks first, not just the selected event.",
+  "loss": "Deterministic minimax absolute error with arbitrary bounded joint errors. Compare every present-only Borel rule against a constructive single-read rule. Full law essential supremum and ordinary supremum; distinguish conditional risks on the R-614 selected records from all individual records. No average or independence assumption.",
+  "stop": "Keep the exact R-615 game apart from the auxiliary read. Bound a nonzero sufficient precision and a no-gain domain or report the unresolved margin. No future samples, hidden preparation or phase inputs, fitted clock, instrument inference or automatic successor."
+}

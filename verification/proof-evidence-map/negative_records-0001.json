@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-27-state017-population-mask",
+      "branch": "T-055-STATE-017",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-017 / C6: strict minimax improvement using a single past reservoir mean at error budget at least 1e-18.",
+        "consequence": "No worst-case gain at this precision. This does not exclude higher precision, restricted noise or a different readout.",
+        "evidence": "[R-616](../claims/C6-SPACETIME-SIGNATURE/notes/past-charge-261227-v1.0.tex.txt) section 7, [contract](../strategy/physical-candidates/T-055-STATE-017-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-past-charge.json).",
+        "failure_mode": "Every preparation can return the same quadratic baseline within this budget. The augmented rule then reduces to a present-only rule. Equality follows by ignoring the past in reverse."
+      },
+      "detail_title": "Full masking of a past population read",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Coarse population readings can lose all minimax value under bounded errors.",
+      "tag": "NG-2026-12-27-STATE017-POPULATION-MASK"
+    },
+    {
       "anchor": "ng-2026-12-27-state016-masked-slope",
       "branch": "T-055-STATE-016",
       "claim_ref_basis": {
@@ -2015,26 +2036,6 @@
       "kind": "no_go",
       "summary": "commit `99157442831c0e44d425b5d5f8cd78856c57da53` has zero official freeze records, zero admitted microscopic survivors and no admitted M1/M2/M5 map/prediction pair; the separately reported zero local `freeze/*` tags is informational and non-load-bearing. Obtain external commitment, an admitted microscopic map/prediction and cryptographic remote verification; this is a current-snapshot audit, not a future no-go",
       "tag": "NG-2026-08-11-PRE-A-ROUND1-CURRENT-TREE-PROSPECTIVE-HOLDOUT-NONEXISTENCE"
-    },
-    {
-      "anchor": "ng-2026-08-11-pre-a-m2-v0-one-real-scalar-automatic-internal-u1-winding-and-helicity",
-      "branch": "infer nontrivial pointwise internal U1, intrinsic winding and helicity from one raw real scalar",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260811-r-168-v1-3-closes-five-scoped-m2-mathematical-c"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "the raw real scalar alone does not supply internal-U1 winding or helicity. Spatial translation phases, emergent complex/two-component amplitudes, defect-complement topology and externally supplied compact fields remain outside the result and may define substantively new candidates.",
-        "evidence": "EXP-000814 / R-168 v1.3 proves every continuous `U(1)->GL(1,R)` representation is trivial: its compact connected image lies in `R_(>0)` and logarithm sends it to the trivial compact subgroup of `(R,+)`. Raw `H^2(T^3;R)` contracts by `C_s(phi)=(1-s)phi` and has no intrinsic winding sectors.",
-        "failure_mode": "infer a nontrivial continuous pointwise internal `U(1)` action, intrinsic winding sectors and helicity directly from the one-component real M2-v0 field."
-      },
-      "detail_title": "the raw real line supplies no nontrivial pointwise internal U1",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "every continuous `U(1)->GL(1,R)` representation is trivial and raw `H^2(T^3;R)` is contractible. Spatial phasons, emergent complex fields and supplied compact variables remain outside scope",
-      "tag": "NG-2026-08-11-PRE-A-M2-V0-ONE-REAL-SCALAR-AUTOMATIC-INTERNAL-U1-WINDING-AND-HELICITY"
     }
   ],
   "kind": "negative_records",

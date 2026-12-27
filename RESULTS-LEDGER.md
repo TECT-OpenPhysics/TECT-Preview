@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-616](#r-616) | T-055-STATE-017 | Sufficient precision and complete masking for one past reservoir mean. |
 | [R-615](#r-615) | T-055-STATE-016 | One fixed past reading improves worst-case prediction across the R-614 window. |
 | [R-614](#r-614) | T-055-STATE-015 | Four-wave conditional memory at varying exact records with a late magnitude guarantee. |
 | [R-613](#r-613) | T-055-STATE-014 | Three-time conditional covariance on a continuous triad phase fiber, robust sign but not absolute accuracy. |
@@ -21182,3 +21183,12 @@ band prevents exact recovery with adversarial bounded readout noise.
 [certificate](strategy/physical-candidates/T-055-STATE-016-result-v1.json),
 [boundary](negative-results/registry.md#ng-2026-12-27-state016-masked-slope).
 No physical, limiting or tier promotion.
+
+### R-616 -- Precision required for one past population read
+
+Same R-615 game except that the single extra read is mean reservoir
+population at -T, T=1/8000. At mean population error <=1e-19 the full-law worst absolute error is below 1.9e-8 versus at least 2.186e-8 from the exact present alone. At budgets >=1e-18 adversarial masking makes the minimax risks equal.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/past-charge-261227-v1.0.tex.txt),
+[certificate](strategy/physical-candidates/T-055-STATE-017-result-v1.json),
+[boundary](negative-results/registry.md#ng-2026-12-27-state017-population-mask).
+No sharp threshold, physical readout, continuum or T-054 promotion.

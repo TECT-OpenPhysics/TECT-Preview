@@ -109,6 +109,7 @@ Tier profile: T6x4 T5x1 T1x1
 | NG-2026-12-26-STATE014-PHASE-MEMORY | Present low record is not Markov | A constant exact present but nonzero conditional |
 | NG-2026-12-27-STATE015-FOUR-WAVE | Exact varying band still lacks Markov closure | The quartic is observable but the common sign |
 | NG-2026-12-27-STATE016-MASKED-SLOPE | Bounded readout noise can mask a small slope | On a positive-mass band, admissible past errors |
+| NG-2026-12-27-STATE017-POPULATION-MASK | Full masking of a past population read | Every preparation can return the same quadratic |
 
 ---
 

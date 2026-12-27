@@ -752,3 +752,14 @@ or physical readout claim. C6 T1 and T-054 unchanged.
 See [proof](notes/one-past-261227-v1.0.tex.txt),
 [certificate](../../strategy/physical-candidates/T-055-STATE-016-result-v1.json) and
 [negative record](../../negative-results/registry.md#ng-2026-12-27-state016-masked-slope).
+
+### R-616 / T-055-STATE-017: one past mean reservoir population
+
+Keep the R-615 present, full preparation law, clocks and target.
+At mean population error <=1e-19 the full-law worst absolute error is below 1.9e-8 versus at least 2.186e-8 from the exact present alone. At budgets >=1e-18 adversarial masking makes the minimax risks equal.
+The budgets concern population, not conversion. No optimal threshold,
+detector calibration, generic memory order or physical interpretation.
+C6 T1 and T-054 unchanged.
+See [proof](notes/past-charge-261227-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-017-result-v1.json) and
+[negative record](../../negative-results/registry.md#ng-2026-12-27-state017-population-mask).

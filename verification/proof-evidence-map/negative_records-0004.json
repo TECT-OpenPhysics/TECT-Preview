@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-07-28-a13-averaged-covariance-before-hs-square",
+      "branch": "interpret the R-107 complete-cluster determinant covariance as an already averaged matrix and use `||E S||_HS^2` without an explicit nonlinear remainder or sextic tradeoff",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "Any determinant-compatible continuation must square the realized legal conditional-cluster covariance before the outer expectation, or retain an explicit remainder. With parent sextic `Y=20R^3`, an average-first route needs `r+15q zeta sigma^6 >= 5q^2 sigma^8/32+o(sigma^8)`; for `r=0`, `zeta>=q sigma^2/96+o(sigma^2)`. This is not a counterexample to the signed complete-cluster target or to a legal square-first sequential determinant.",
+        "evidence": "In the exact one-pair cluster, with `P=R^2-sigma^2 R` and `2R/sigma^2` exponential of mean one, `E P=0`, `Var(P)=sigma^8/2`, and `log E exp(-qP)=q^2 sigma^8/4+O(sigma^12)`. The realized independent-copy covariance obeys `E||S_z||_HS^2=5sigma^8/4`, whereas `||E S_z||_HS^2=3sigma^8/8`. Thus average-first supplies only `3q^2sigma^8/32` and misses `5q^2sigma^8/32`. At `q=1,sigma=1/2`, the exact log moment is `0.0008505852754225884...`, strictly above the average-first cost `3/8192` and below the square-first cost `5/4096`.",
+        "failure_mode": "Interpret the covariance in the R-107 determinant-compatible target as an already outer-averaged matrix and substitute `||E S||_HS^2` for the realized conditional-cluster square, without retaining an explicit nonlinear remainder or parent-sextic tradeoff."
+      },
+      "detail_title": "average-before-square loses the complete-cluster determinant scale",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "the exact one-pair packet has log-Laplace leading coefficient `q^2 sigma^8/4`, while `(q^2/4)||E S||_HS^2=3q^2 sigma^8/32`; the missing `5q^2 sigma^8/32` is also visible at `q=1,sigma=1/2`. Squaring the realized conditional covariance before averaging has leading room and remains viable",
+      "tag": "NG-2026-07-28-A13-AVERAGED-COVARIANCE-BEFORE-HS-SQUARE"
+    },
+    {
       "anchor": "ng-2026-07-28-a13-anticipative-random-heat-conditioning",
       "branch": "extend deterministic-heat Wick centering to arbitrary same-root or control-dependent random PSD heat by conditioning",
       "claim_ref_basis": {
@@ -2183,30 +2205,6 @@
       "kind": "fired_falsifier",
       "summary": "covariance trace makes an active-doublet common-phase plane wave strictly negative",
       "tag": "F-2026-07-21-A7-ZERO-FROZEN-EXCLUSION"
-    },
-    {
-      "anchor": "f-2026-07-21-a7-infinitesimal-commutator-form",
-      "branch": "A7 commutator-alone all-eta sufficient bound",
-      "claim_ref_basis": {
-        "A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE": "structured_unique_family:A7",
-        "A9-CLASSII-SMART-PATH-CANCELLATION": "structured_exact"
-      },
-      "claim_refs": [
-        "A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE",
-        "A9-CLASSII-SMART-PATH-CANCELLATION"
-      ],
-      "detail": {
-        "consequence": "The former sufficient gate is retired as false, but the A9 scoped T5 exact smart-path and frozen-shell theorem remains valid. The same witness has positive frozen source energy and ratio `|C_j|/Q_j^fr -> 3/16`; this is its zero-extra-budget neutralisation fraction, not an absolute lower bound when positive entropy and sextic budgets are allowed. The active replacement is `A7-CLASSII-FROZEN-ENERGY-RELATIVE-COMMUTATOR-BOUND`, which must retain a fixed fraction of the complete covariance-normal frozen term and close the remaining entropy, quartic, and sextic budgets. The self-coupled Nelson bound and interacting Gibbs measure remain open.",
-        "evidence": "`A9-CLASSII-SMART-PATH-CANCELLATION` no-go addendum; exact Fourier averages `<g|grad g|^2>=-1` and `<g^2|grad g|^2>=5/2`; primary 24/24, non-importing Pauli-current independent 17/17, and integrated 56/56 execution. At the production point with `epsilon=0.3`, `M_6=4412239/1600000`, `eta_min=2.48914320732e-4`, and the explicit `eta=1e-4` violation margin is `8.89605767815e-6` per volume and `K^6`. The covariance trace is only `O(K^3)`.",
-        "failure_mode": "The proposed `A7-CLASSII-TILTED-COMMUTATOR-FORM-BOUND` required the exact dyadic coefficient increment to be infinitesimally form-bounded by entropy and the sextic norm with the same arbitrary `eta>0`. On the physical scalar ray, `g_K=cos(Kx)+cos(Ky)-cos(K(x+y))` produces a negative same-shell resonant increment. Under the covariance-contracted cutoff Gaussian tilt with Cameron--Martin mean amplitude `A=tK`, the commutator, entropy, and sextic contributions all scale as `K^6`. The inequality therefore has a strictly positive necessary relative-bound threshold and cannot hold for every `eta>0`."
-      },
-      "detail_title": "commutator-alone all-eta form bound",
-      "family_refs": [
-        "A7"
-      ],
-      "kind": "fired_falsifier",
-      "summary": "same-shell resonant translation forces a positive relative-bound threshold",
-      "tag": "F-2026-07-21-A7-INFINITESIMAL-COMMUTATOR-FORM"
     }
   ],
   "kind": "negative_records",

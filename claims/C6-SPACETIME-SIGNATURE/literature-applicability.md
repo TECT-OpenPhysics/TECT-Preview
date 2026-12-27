@@ -964,3 +964,18 @@ or smoothness theorem is imported. A bounded one-past, single-past
 conversion and readout-minimax search in archive/legacy and
 strategy/physical-candidates found no reusable proof. Independent
 internal information and drift checks only. No priority claim.
+
+### 2026-12-27 -- T-055-STATE-017 / T-136: population precision
+
+R-580's integrated current APPLIES after division by volume; its
+instantaneous imaginary quadrature is NOT the R-615 real signal.
+R-593 and R-603 supply the fixed energy and scaling, R-607 and
+R-608 the axial and weak-test method (not a two-mode reservoir),
+R-613 the disk estimate, R-614 the whole law, R-615 the comparison
+risk and present-derived correction. [Sections 2-7](notes/past-charge-261227-v1.0.tex.txt)
+supply new finite bounds and an explicit different readout.
+No external theorem, unproved calibration or legacy formula imported.
+Bounded past-population, one-past-charge and population-minimax
+lookup in archive/legacy and strategy/physical-candidates produced
+no reusable proof. Internal independent estimates, mask enumeration
+and hostile review only. No novelty or external review claim.

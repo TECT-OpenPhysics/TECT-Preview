@@ -5,7 +5,7 @@ Compact generated reader surface. The append-only authority is
 record 568 / commit `4db22f4e` and no longer grows.
 Post-cutover full bodies live exactly once in bounded pages under `pages/`.
 
-**1178 accepted events** · latest 25 shown below · machine locator: `index.json`
+**1179 accepted events** · latest 25 shown below · machine locator: `index.json`
 
 Search the complete authority without loading every page:
 
@@ -17,6 +17,7 @@ python verification/scripts/changelog.py search --text <phrase>
 
 | Date | Event | Claims | Full entry |
 |---|---|---|---|
+| 2026-12-27 | `20261227-r-616-one-past-population-and-its-precision-lim` — [R-616: one past population and its precision limit] - 2026-12-27 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261227-r-616-one-past-population-and-its-precision-lim) |
 | 2026-12-27 | `20261227-r-615-one-past-conversion-reading-improves-pred` — [R-615: one past conversion reading improves prediction] - 2026-12-27 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261227-r-615-one-past-conversion-reading-improves-pred) |
 | 2026-12-27 | `20261227-r-614-conditional-memory-at-varying-exact-recor` — [R-614: conditional memory at varying exact records] - 2026-12-27 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261227-r-614-conditional-memory-at-varying-exact-recor) |
 | 2026-12-26 | `20261226-r-613-robust-three-time-memory-on-the-r-607-pha` — [R-613: robust three-time memory on the R-607 phase fiber] - 2026-12-26 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261226-r-613-robust-three-time-memory-on-the-r-607-pha) |
@@ -41,7 +42,6 @@ python verification/scripts/changelog.py search --text <phrase>
 | 2026-12-13 | `20261213-r-597-t-055-geo-006-saddle-prominence-and-recur` — [R-597 / T-055-GEO-006: saddle prominence and recurrent finite episodes] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-597-t-055-geo-006-saddle-prominence-and-recur) |
 | 2026-12-13 | `20261213-r-596-t-055-geo-005-periodic-peak-geometry-and` — [R-596 / T-055-GEO-005: periodic peak geometry and a same-trajectory change] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-596-t-055-geo-005-periodic-peak-geometry-and) |
 | 2026-12-13 | `20261213-r-595-t-055-geo-004-slower-modes-break-exact-bo` — [R-595 / T-055-GEO-004: slower modes break exact body-centered preference] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-595-t-055-geo-004-slower-modes-break-exact-bo) |
-| 2026-12-13 | `20261213-r-594-t-055-geo-003-nonlinear-mode-preference-w` — [R-594 / T-055-GEO-003: nonlinear mode preference without universal shape selection] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-594-t-055-geo-003-nonlinear-mode-preference-w) |
 
 ## Post-cutover pages
 
@@ -49,7 +49,7 @@ Each full event body after the cutover occurs in exactly one page.
 
 | Ordinals | Events | Page |
 |---|---:|---|
-| 1169–1178 | 10 | [001169-001218.md](pages/001169-001218.md) |
+| 1169–1179 | 11 | [001169-001218.md](pages/001169-001218.md) |
 | 1119–1168 | 50 | [001119-001168.md](pages/001119-001168.md) |
 | 1069–1118 | 50 | [001069-001118.md](pages/001069-001118.md) |
 | 1019–1068 | 50 | [001019-001068.md](pages/001019-001068.md) |

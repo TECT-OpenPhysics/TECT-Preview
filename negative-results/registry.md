@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-27-STATE017-POPULATION-MASK](#ng-2026-12-27-state017-population-mask) | T-055-STATE-017 | Coarse population readings can lose all minimax value under bounded errors. |
 | [NG-2026-12-27-STATE016-MASKED-SLOPE](#ng-2026-12-27-state016-masked-slope) | T-055-STATE-016 | A single noisy past conversion improves but cannot guarantee exact recovery globally. |
 | [NG-2026-12-27-STATE015-FOUR-WAVE](#ng-2026-12-27-state015-four-wave) | T-055-STATE-015 | Non-atomic varying exact records need not close; early absolute accuracy can fail. |
 | [NG-2026-12-26-STATE014-PHASE-MEMORY](#ng-2026-12-26-state014-phase-memory) | T-055-STATE-014 | Conditional dependence defeats Markov closure on the exact common fiber. |
@@ -11721,3 +11722,18 @@ minimax risk is at least 6.56e-9 even though it is strictly improved.
 
 **Consequence.** Not an obstruction for the selected event alone,
 a prescribed detector distribution or noiseless added information.
+
+### NG-2026-12-27-STATE017-POPULATION-MASK -- Full masking of a past population read
+
+**Branch / claim.** T-055-STATE-017 / C6: strict minimax improvement
+using a single past reservoir mean at error budget at least 1e-18.
+
+**Failure mode.** Every preparation can return the same quadratic
+baseline within this budget. The augmented rule then reduces to a
+present-only rule. Equality follows by ignoring the past in reverse.
+
+**Evidence.** [R-616](../claims/C6-SPACETIME-SIGNATURE/notes/past-charge-261227-v1.0.tex.txt) section 7,
+[contract](../strategy/physical-candidates/T-055-STATE-017-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-past-charge.json).
+
+**Consequence.** No worst-case gain at this precision. This does not
+exclude higher precision, restricted noise or a different readout.
