@@ -1,0 +1,87 @@
+{
+  "id": "R-619",
+  "contract_sha256": "e7b52cb184130460de124f545d883465ea175af97f7ec8f0bb193f777cbccfe7",
+  "verifier_sha256": "45165f5a89adb988e6b1c0abb4e6e09068d3590c11b9495668398ca1ea450659",
+  "checks": {
+    "base_variance": true,
+    "orthogonal_corrector": true,
+    "uniform_transversality": true,
+    "cubic_overlap_9": true,
+    "cubic_overlap_10": true,
+    "cubic_overlap_17": true,
+    "low_record_0_1": true,
+    "visible_if_M_equals_N_1": true,
+    "low_record_2_3": true,
+    "visible_if_M_equals_N_3": true,
+    "low_record_3_9": true,
+    "visible_if_M_equals_N_9": true,
+    "block_1": true,
+    "block_2": true,
+    "block_7": true,
+    "block_16": true,
+    "positive_remainder": true,
+    "gauge": true,
+    "wrong_weight": true,
+    "pure_addition": true
+  },
+  "inherited_R618": 36,
+  "probes": {
+    "family": "strategy/physical-candidates/T-055-STATE-019-contract-v1.json",
+    "probe_m": [
+      9,
+      10,
+      17
+    ],
+    "probe_bands": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        9
+      ]
+    ]
+  },
+  "scope": "Exact mode, moment and real algebra checks only. No numerical radius or lag.",
+  "partial_lean": {
+    "compiler_version": "Lean (version 4.32.1, x86_64-w64-windows-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)",
+    "toolchain": {
+      "lakefile": "verification/lean/lakefile.toml",
+      "lakefile_sha256": "a67c26b5518afd984e53eae28a0ba4948c6bb01680d7c360e8b36386eb98962b",
+      "lockfile": "verification/lean/lake-manifest.json",
+      "lockfile_sha256": "4308d953726ebe0a8e8fdb7aa5da996c8bfcd45d4a58f6f1b3b40e25d2521964",
+      "mathlib_input_revision": "v4.32.1",
+      "mathlib_revision": "520045ab14e26149ee970e2e617ca04b09bde5d6",
+      "toolchain": "leanprover/lean4:v4.32.1",
+      "toolchain_file": "verification/lean/lean-toolchain",
+      "toolchain_sha256": "8e3538e0ab5f81a3ee04927d8838c8c674e0e112838b4b3ce87ec218143276af"
+    },
+    "source_sha256": "a9c7ecaefd8766876ff1eaebd441a0e6af9ceec8480302554425054f1d711349",
+    "package_revisions": {
+      "mathlib": "520045ab14e26149ee970e2e617ca04b09bde5d6",
+      "plausible": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+      "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "importGraph": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+      "proofwidgets": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+      "aesop": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+      "Qq": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+      "batteries": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+      "Cli": "88679d088c9720c27ebdf2ba4dafe17341747f94"
+    },
+    "declarations": [
+      "pure_tail",
+      "norm_repair",
+      "quartic_split",
+      "monotone_bracket",
+      "quartic_control",
+      "charge_shift",
+      "retained_gap"
+    ],
+    "exit_code": 0
+  }
+}

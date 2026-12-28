@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  76 proof units  ·  tier span T1
+## (all notes)/  ·  77 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -84,6 +84,7 @@
 | `pre-a-round1-route-controller-free-macro-seam-state-split` | v0.1 | T1 | Global mixed macro/open cuts; exact all-k routed seam; singular states and one-bond shadow; raw-EO plus scoped C4 quadratic/Gaussian routes fail. | EXACT ANALYTIC + EXECUTED + INDEPENDENT + PDF… | PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST- FREEZE; in parallel run CP1 Bloch/Lyapunov … |
 | `pre-a-st8-q3lock-os-dynamics-ground-gap-counterterm-empty-route-split` | v0.1 | T1 | Phasewise beta-KMS; strict zero-T source cusp; 19D quartic and 4D quadratic basis; finite-volume same-H reference contract; four shortcut failures. | ANALYTIC + EXACT EXECUTED + INDEPENDENT + PDF… | RESOLVENT-ALGEBRA-EXACT-POLYNOMIAL-COMMON-ALPHA- CLOSURE; keep the round-one admission fr… |
 | `profile-variation` | v1.0 | T1* | cutoff-independent profile variation bounds; no uniform L2-quadratic separated midpoint derivative bound. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | signed joint L2-quadratic test only. |
+| `rough-gap` | v1.0 | T1 | section 1. | ANALYTIC, EXACT, EXECUTED; partial Lean only. | no automatic successor. Reopen on a defect. |
 | `shifted-slab` | v1.0 | T1* | three estimates in section 1; full uniform shifted slab question remains open. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | decide the uniform bound on the remaining joint range \|j\| > N^(51/100). |
 | `spatial-stability` | v1.0 | T1* | section 1; the uniform inverse is false. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only on new authorization, test whether native cross-site coherence suffices with cutoff-… |
 | `spatial-state` | v1.0 | T1* | sections 1-4. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only revisit on new state or reconstruction evidence. |

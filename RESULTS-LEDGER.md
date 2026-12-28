@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-619](#r-619) | T-055-STATE-020 | Robust conversion gap under exactly matched high modes. |
 | [R-618](#r-618) | T-055-STATE-019 | One local conversion curve per fixed preparation. |
 | [R-617](#r-617) | T-055-STATE-018 | Two fixed preparations separate under independent cutoff refinement. |
 | [R-616](#r-616) | T-055-STATE-017 | Sufficient precision and complete masking for one past reservoir mean. |
@@ -21210,3 +21211,11 @@ For L>=K>=max(2,ceil(N/2)), the H^2 x L^2 field difference and mean conversion d
 Local existence time, not a certified lag. No uniformity in N, long-time control or general energy-class uniqueness.
 [Proof](claims/C6-SPACETIME-SIGNATURE/notes/fixed-limit-261228-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-019-result-v1.json).
 No detector or physical promotion.
+
+### R-619 -- Robust conversion gap under exactly matched high modes
+
+Fix N>M and orient the R-617 excursion pair. At the exact levels use the original K/2K and L/2L masks, K,L>=max(2,ceil(N/2)), and match the present O. Time T_N is that of R-618.
+Nonzero perturbations above M with arbitrarily high new modes preserve both levels and the original O, even without a uniform reservoir supremum bound. For all matched pairs within a fixed product L2 radius delta_N of the respective original fields, the signed mean conversion gap stays at least ell*T_N/4 on [T_N/2,T_N]. Neither radius nor gap shrinks with cutoff.
+Compensation above M is allowed; a purely orthogonal addition raises Q. No uniformity in N, numerical tolerance, perturbed limiting uniqueness or assigned probability of the perturbations.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/rough-gap-261228-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-020-result-v1.json).
+No physical promotion.

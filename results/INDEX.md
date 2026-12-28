@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**443 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**444 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-619`](../RESULTS-LEDGER.md#r-619) | Robust conversion gap under exactly matched high modes | See authority |
 | [`R-618`](../RESULTS-LEDGER.md#r-618) | One local conversion curve per fixed preparation | See authority |
 | [`R-617`](../RESULTS-LEDGER.md#r-617) | Fixed initial waves under cutoff refinement | See authority |
 | [`R-616`](../RESULTS-LEDGER.md#r-616) | Precision required for one past population read | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-597`](../RESULTS-LEDGER.md#r-597) | Relative prominence and intermittent secondary density peaks | See authority |
 | [`R-596`](../RESULTS-LEDGER.md#r-596) | Peak stability, metric ties and periodic Voronoi incidence | See authority |
 | [`R-595`](../RESULTS-LEDGER.md#r-595) | Conditional density competition with two growing shells | See authority |
-| [`R-594`](../RESULTS-LEDGER.md#r-594) | Local nonlinear density competition at equal initial contrast | See authority |
 
 Search without loading the full ledger:
 

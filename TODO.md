@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 119
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 120
 
 ## In progress
 
@@ -414,4 +414,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-28_
 - **T-138** T-055-STATE-019: same fixed preparation under pure cutoff refinement  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-618 / EXP-001900: all-pairs local convergence for each fixed R-617 field. No general weak uniqueness or T-054 change.
+  - _updated 2026-12-28_
+- **T-139** T-055-STATE-020: exact matched high modes and robustness of the conversion gap  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-619 / EXP-001901: exact nonzero high modes and uniform matched L2 perturbation gap. No general rough uniqueness or T-054 change.
   - _updated 2026-12-28_

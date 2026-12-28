@@ -1008,3 +1008,18 @@ archive/legacy and strategy/physical-candidates searches for shifted
 or mean Hessian, velocity energy and fixed-wave convergence supplied
 no matching proof. No external flow result or novelty claim.
 Internal independent comparison shares regularity and defect estimates. Hostile sign, floor, projection and derivative-loss checks. Finite exact samples and seven scalar Lean lemmas only. No external review.
+
+### 2026-12-28 -- T-055-STATE-020 / T-139: matched high-mode stability
+
+R-617 sections 1--2 and 5 APPLY to the reference event and gap.
+R-618 sections 3--5 supply smooth estimates ONLY for the reference.
+R-578 gives global weighted phase symmetry and finite conservation.
+R-584 section 1 supplies static coercivity, NOT compactness for moving
+inputs. R-610 sections 7--8 supply the relative identity, with the
+charge shift and H2 velocity tests rederived in
+[sections 4--6](notes/rough-gap-261228-v1.0.tex.txt). Sections 2--3
+construct the exact constraints. Bounded archive/legacy and physical
+candidate searches for high-frequency tails, rough perturbations and
+relative energy found no matching proof: Math194 geometry and EXCH-009
+reservoir tails do not imply this gap. No external theorem or priority claim.
+Independent identity via weighted phase symmetry, sharing coercivity and reference bounds. Internal hostile controls: 9N resonance, wrong charge and concentrating tails. Exact finite algebra and seven partial Lean lemmas; not external review.

@@ -1,0 +1,269 @@
+% Title: A robust conversion gap with exactly matched rough data
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-28; this version issued 2026-12-28
+% Status: R-619; T-055-STATE-020; auxiliary uniform finite-flow theorem
+
+\section{Purpose and scope}
+
+Fix integers $0\le M<N$ and an oriented R-617 section 2 pair on
+its excursion event. Use the same P1 / EXCH-001 Hamiltonian, both
+positive floors, side-16 periodic three-torus, normalized means and
+original dimensionless time. Write $X=(U,b)=(\Psi,\chi)$,
+$F=H/4096$, $q=Q/4096$, and $P_j$ for the integer Fourier box.
+The exact levels, present record and scalar are
+\[
+ F=E_h,\quad q=\langle |U|^2/2+|b|^2\rangle=(11008/27)/4096 ,
+ \qquad c(X)=\Re\langle\bar b U^TU\rangle ,
+\]
+\[
+ O=P_M(UU^\dagger, |b|^2,\bar b UU^T,
+            \tfrac12\Im(U^\dagger\nabla U+\bar b\nabla b))(0).
+\]
+Let $Y_+,Y_-$ denote the unperturbed trajectories at their respective
+cutoffs $K,L\ge\max(2,\lceil N/2\rceil)$, each with its own original
+order and doubled reservoir boxes. Use $T_N>0$ from R-618 section 5
+and $\ell=0.000225$ from R-617, with
+$c(Y_+)-c(Y_-)\ge\ell t$ throughout $[0,T_N]$.
+
+\paragraph{Claim.}
+Nonzero perturbations supported above $M$ preserving both levels
+and the original $O$ exist for all sufficiently large boxes, with
+arbitrarily high new modes and size not required to shrink with
+cutoff. Moreover there is $\delta_N>0$ such that for \emph{all}
+perturbed pairs $X_\pm$ at the levels with the same present record
+and $\|X_\pm(0)-Y_\pm(0)\|_2\le\delta_N$,
+\[
+ c(X_+(t))-c(X_-(t))\ \ge\ \ell T_N/4,\qquad T_N/2\le t\le T_N.
+\]
+Use the product $L^2$ norm. Neither cutoff nor the choice of event
+pair changes the radius. This includes small $H^2\times L^4$
+perturbations. The comparison itself will not even require record
+matching or a frequency restriction. No claim for all pairs outside
+the event, prescribed lag, or uniformity in $N$ is made.
+
+\newpage
+\section{First, a nonempty exact constraint set}
+
+A tail orthogonal to each entire original field cannot simply be
+added: it raises $q$ by $\|\delta U\|_2^2/2+\|\delta b\|_2^2$.
+We allow compensation only above the observed band in the following
+witness. The observed field modes themselves do not change.
+
+Write $\theta_j=2\pi x_j/16$, $y=N\theta_2$, $z=N\theta_3$.
+Keep $U_0$ of R-617 unchanged (real and axial). For either partner
+write $b_0=iB$ where
+\[
+ B=c_0[\cos y+\cos z+\cos(y+z+\phi)+a\cos(y-z+\psi)],
+ \quad c_0=r\sqrt{2/(3+a^2)},\quad 0\le a\le1/100 .
+\]
+Here $r>0$ is the fixed R-593 amplitude. Set
+$A=\cos(3y+3z+3\phi)$. Take any real mean-zero trigonometric
+polynomial $Z$ in $m(y+z)$, $m\ge10$ integral, with
+$1/2\le q_2=\langle Z^2\rangle\le 2$ and
+$q_4=\langle Z^4\rangle\le16$. Require the modes to fit the
+reservoir box. Put
+\[
+ D=\alpha B+sA,\quad \widetilde b_0=i(D+hZ),\qquad
+ \alpha=\sqrt{1-(s^2/2+h^2 q_2)/r^2}.
+\]
+Orthogonality gives $\langle(D+hZ)^2\rangle=r^2$ exactly.
+In the expansion of the fourth power, the factors $D^j$ for
+$j\le3$ have box radius at most nine in $(y,z)$; nonconstant
+modes of powers of $Z$ have radius at least ten. Hence the
+fourth moment minus its target is
+\[
+ f(s,h)=\langle D^4\rangle+6h^2q_2\langle D^2\rangle
+                 +h^4 q_4-\langle B^4\rangle .
+\]
+In particular the $h^3$ term vanishes because $D$ is centered,
+not because $Z^3$ must be centered. At $m=9$ the $D^3Z$ term
+can resonate with $A^3$.
+
+At the origin, $f=0$, $f_s=4\langle B^3A\rangle=c_0^3/2>0$:
+only three identical positive diagonal modes reach $(3,3)$,
+with their conjugates reaching its negative. The derivative
+of $\alpha$ in $s$ vanishes there. This computation holds even
+at a stationary point of the fourth moment in the original phases.
+
+\newpage
+\section{Uniform repair and genuinely high modes}
+
+The parameters $a,\phi,\psi,q_2,q_4$ range in a compact box
+(with phases on circles). Near zero the radicand stays positive,
+$f_s\ge d>0$ and $|f(0,h)|\le C h^2$, uniformly there.
+For all sufficiently small $|h|$, evaluate at $s=\pm 2Ch^2/d$:
+the two values bracket zero by the mean value theorem. There
+is a unique nearby root with $|s|\le 2Ch^2/d$ and
+$|1-\alpha|\le C' h^2$. This is an exact constraint solution
+depending on initial data only; no future signal is used.
+
+\paragraph{Full verification at time zero.}
+All nonzero transverse frequencies of $D+hZ$ and of its square
+are in $N\mathbb Z^2$, outside the observed box. Since $U_0$
+is axial, the mixed low record still vanishes. The reservoir
+density has the same low constant $r^2$, the order tensor is
+unchanged, and both currents vanish pointwise by reality up to
+constant phase. Thus each original $O$ is preserved, not merely
+the scalar readout. The exchange energy vanishes, the two
+reservoir moments are unchanged and there is no reservoir
+gradient cost. Hence $F,q$ are exactly preserved. Orthogonality
+and the fourth moment bound on $Z$ give
+\[
+ |h|/\sqrt2\le\|\widetilde b_0-b_0\|_2
+ \le\|\widetilde b_0-b_0\|_4\le C''|h|.
+\]
+
+\paragraph{Two stress tests.}
+Take $Z=\cos(m(y+z))$ for any fixed $m\ge10$ and all
+$2K\ge mN$, or choose $m=\lfloor2K/N\rfloor$ in the latter
+range of sufficiently large cutoffs. At fixed nonzero small $h$
+this moving family has no uniform positive Sobolev regularity.
+Even a uniform supremum bound is unnecessary. With $u=10(y+z)$,
+take
+\[
+ Z_n=\cos u+n^{-3/4}\sum_{j=2}^{n+1}\cos(ju).
+\]
+Then $q_2=(1+n^{-1/2})/2$. The unscaled sum has fourth moment
+at most $(2n)^3/16$ since three signed frequencies determine the
+fourth. Thus $\|Z_n\|_4\le2$, while $Z_n(0)=1+n^{1/4}$.
+Use $2K\ge10(n+1)N$. The bounded corrections cannot cancel
+this peak. Both examples work independently for either partner.
+
+\newpage
+\section{Stability at the exact levels}
+
+Compare one perturbed flow $X=(u,b)$ to its own unperturbed
+$Y=(U,\beta)$ at the \emph{same} cutoff. Set $d=X-Y=(v,w)$,
+$\Pi=(P_K,P_{2K})$, $\mathcal J=-i$,
+$G=\nabla_{\rm mean}F$, $A=G'$, using the real mean pairing.
+The original equations are $X'=\mathcal J\Pi G(X)$ with
+\[
+ G(X)=(R_{\rm P1}(u)-2e b\bar u,\ (1+|b|^2)b-eu^Tu),
+ \qquad e=1/16 .
+\]
+R-584 section 1 bounds $\|u\|_{H^2}+\|b\|_4$ by the fixed
+$F,q$ via coercivity. This uses no common-data compactness.
+Only the reference uses R-618 sections 3--4:
+$U,\beta$ bounded in $H^6,H^4$ and $Y'$ in $H^2\times H^2$
+through $T_N$. All constants below may depend on $N$, not on
+the two cutoffs, draw or tail.
+
+\paragraph{Shifted relative Hamiltonian.}
+Write $M_q=\mathrm{diag}(1,2)$ by field block. Define
+\[
+ D_*=F(X)-F(Y)-(G(Y),d)+\tfrac{\Lambda}{2}(M_qd,d),\qquad
+ E=\|v\|_{H^2}^2+\|w\|_2^2+\|w\|_4^4 .
+\]
+For a fixed sufficiently large $\Lambda$, $D_*\asymp_N E$.
+Indeed with $p=|\beta|^2$, $x=\Re(\bar\beta w)$ and
+$y=|w|^2$ the reservoir quartic remainder is
+\[
+ y^2/4+xy+py/2+x^2
+ = y^2/12+3(x+y/3)^2/2+(py-x^2)/2 .
+\]
+Exchange remainders involve $\bar\beta v^Tv,2\bar w U^Tv,
+\bar w v^Tv$ and cost $C_N\|d\|_2^2$ since $u,U$ are bounded
+in supremum. For the R-585 Class-II density
+$\tfrac12 B(u)[\partial u,\partial u]$ in real coordinates,
+the pure term $\tfrac12 B(u)[\partial v,\partial v]$ is
+nonnegative. Its cross and coefficient remainders are bounded
+in mean by $C_N(\|v\|_2\|\nabla v\|_2+\|v\|_2^2)$ by the two
+positive floors and the reference gradient bound. Absorb these
+and the lower dispersion into $\|\Delta v\|_2^2/2$ and the
+shift as in R-610 section 7; all other local terms cost
+$C_N\|v\|_2^2$. These same bounds give the upper estimate.
+The shift changes no trajectory.
+
+\newpage
+\section{Why only the reference needs smoothness}
+
+The decisive improvement is at time zero. Equal energies remove
+the first two terms of $D_*$ and equal charges give
+$(M_qY,d)=-(M_qd,d)/2$. Thus throughout the interval
+\[
+ D_*=-(G(Y)+\Lambda M_qY,d),\qquad
+ D_*(0)\le C_N\|d(0)\|_2 .
+\]
+The reference gradient at zero is bounded by the fixed profiles.
+This gives a modulus for ordinary $L^2$ errors at the exact levels;
+equal energies alone would not locate the correct partner.
+
+\paragraph{Signed evolution.}
+Let $g=G(X)-G(Y)$ and $R=g-A_Yd$. The R-610 identity with
+zero defect and this charge shift reads
+\[
+ D_*'=(Y',R)+\Lambda(M_qd,\mathcal J g).
+\]
+Here $(g,\mathcal J\Pi g)=0$, and $M_qd$ is in the box.
+In the shift pairing the order part is tested against a rotation
+of $v$. Its pure order gradient difference costs $C_N\|v\|_{H^2}^2$
+by the bounded order Hessian form along the segment (R-618
+section 2, order terms only). Exchange costs $C_N\|d\|_2^2$
+by expanding $b\bar u-\beta\bar U=w\bar u+\beta\bar v$ and
+$u^Tu-U^TU=(u+U)^Tv$. The reservoir contribution costs
+$C_N\langle |w|^2+|w|^4\rangle$ since $\beta$ is bounded.
+
+\paragraph{Quadratic remainder.}
+For any $h_*$ bounded in $H^2\times H^2$, $(h_*,R)$ is the
+integral of $(1-\theta)F'''(Y+\theta d)[h_*,d,d]$.
+The order-only terms cost $C_N\|v\|_{H^2}^2$: the Class-II
+terms place just two first derivatives in separate slots in
+$L^2$, with all undifferentiated factors in supremum. This
+requires no supremum bound on $\nabla Y'$. Exchange costs
+$C_N\|d\|_2^2$. The reservoir costs at most
+$C_N\langle |w|^2+|w|^3\rangle\le C_N E$.
+This last step does not apply an $H^2$ estimate to the perturbed
+reservoir. Taking $h_*=Y'$ yields $|D_*'|\le C_N D_*$.
+
+\newpage
+\section{Independent identity, gap and limits of the test}
+
+The simultaneous rotations of $u,b$ with weights $1,2$
+preserve $F$: P1 is invariant under constant common phase and
+$\bar b u^Tu$ is neutral. Thus $A_Y\mathcal JM_q Y=\mathcal JM_q G(Y)$
+by gradient equivariance. Differentiate the linear expression for
+$D_*$ instead. Since $d'=\mathcal J\Pi g$, one obtains
+\[
+ D_*'=-(A_YY'+\Lambda M_qY',d)
+           +(Y'+\Lambda\mathcal JM_qY,g)
+       =(Y'+\Lambda\mathcal JM_qY,R).
+\]
+The second equality uses symmetry, the rotation identity and
+$\Pi d=d$. The new test is again bounded in $H^2\times H^2$.
+This independently checks the signed transport, sharing the
+coercivity and quadratic bounds.
+
+Gronwall now gives $E(t)\le C_N\|d(0)\|_2$. By expanding the
+readout, its error is bounded by
+$\|w\|_2\|u\|_4^2+\|\beta\|_2\|u+U\|_2\|v\|_\infty$.
+Consequently for some $A_N\ge1$,
+\[
+ \sup_{[0,T_N]}|c(X)-c(Y)|\le A_N\sqrt{\|d(0)\|_2}.
+\]
+Choose $\delta_N=(\ell T_N/(8A_N))^2$. Subtracting two such
+errors from $\ell t$ proves section 1. Section 3 admits a
+nonzero $h$ independent of both cutoffs inside this radius.
+No perturbed trajectory need converge as its cutoff changes.
+
+\paragraph{Devil's-advocate checks.}
+No purely disjoint addition is counted as a witness. The $9N$
+alias and the wrong charge weight are negative controls. The
+moment and block tests sample algebra, not a stability radius.
+No probability on perturbations, instrumental precision, global
+stability or uniqueness for rough data is inferred.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-619; T-055-STATE-020; C6-SPACETIME-SIGNATURE.
+Precise statement: section 1.
+Scope: fixed N, local time, side 16.
+Dependencies: P1, EXCH-001, R-578/584/585/610/617/618.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; partial Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/rough_gap.py
+Expected output: ROUGH-GAP: PASS.
+Falsification gate: record leakage, failed repair or lost uniform gap.
+Tier before / after: C6 T1 / T1. No T-054 change.
+No-overclaim statement: no detector, physical Pre-A or QFT.
+Next required action: no automatic successor. Reopen on a defect.
+\end{verbatim}
+Internal independent and hostile review only. External review invited.

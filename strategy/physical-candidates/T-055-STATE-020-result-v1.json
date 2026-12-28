@@ -1,0 +1,31 @@
+{
+  "id": "T-055-STATE-020-RESULT-v1",
+  "task_id": "T-139",
+  "date": "2026-12-28",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-619",
+  "exploration_id": "EXP-001901",
+  "overall_verdict": "PROVED_MATCHED_ROUGH_GAP",
+  "question": "Do nonzero high-mode perturbations exist at the exact joint levels and present record, and is the R-617 gap robust on the R-618 interval without high regularity?",
+  "scope": "P1 / EXCH-001, original floors, side-16 periodic three-torus, normalized means, Q=11008/27, H/V=E_h, original dimensionless time, rectangular K and 2K. No detector.",
+  "family": "Fix N>M and orient the R-617 excursion pair. At the exact levels use the original K/2K and L/2L masks, K,L>=max(2,ceil(N/2)), and match the present O. Time T_N is that of R-618.",
+  "statement": "Nonzero perturbations above M with arbitrarily high new modes preserve both levels and the original O, even without a uniform reservoir supremum bound. For all matched pairs within a fixed product L2 radius delta_N of the respective original fields, the signed mean conversion gap stays at least ell*T_N/4 on [T_N/2,T_N]. Neither radius nor gap shrinks with cutoff.",
+  "method": "Exact variance normalization and a transverse third harmonic repair the two moments. A shifted relative Hamiltonian and the original charge symmetry give a square-root L2 modulus at the levels; only the reference uses R-618 smooth bounds.",
+  "boundary": "Compensation above M is allowed; a purely orthogonal addition raises Q. No uniformity in N, numerical tolerance, perturbed limiting uniqueness or assigned probability of the perturbations.",
+  "verification": "Independent identity via weighted phase symmetry, sharing coercivity and reference bounds. Internal hostile controls: 9N resonance, wrong charge and concentrating tails. Exact finite algebra and seven partial Lean lemmas; not external review.",
+  "reproduce": "python -B -X utf8 verification/scripts/rough_gap.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/rough_gap.py --lean-cache verification/lean/.lake/packages",
+  "expected": "ROUGH-GAP: PASS",
+  "falsifier": "Moment or low-mode leakage, failure of relative coercivity or a sequence of matched perturbations tending to zero in L2 and destroying the window gap.",
+  "non_claims": "No detector, physical Pre-A, spacetime, QFT, gravity, C6 tier or T-054 change.",
+  "next_action": "No automatic successor. Reopen on a concrete defect or a separately authorized test of the perturbed limit.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-020-contract-v1.json": "e7b52cb184130460de124f545d883465ea175af97f7ec8f0bb193f777cbccfe7",
+    "verification/scripts/rough_gap.py": "45165f5a89adb988e6b1c0abb4e6e09068d3590c11b9495668398ca1ea450659",
+    "verification/lean/Tect/RoughGap.lean": "a9c7ecaefd8766876ff1eaebd441a0e6af9ceec8480302554425054f1d711349",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-rough-gap.json": "d6e5c08bdfe154cf08659e7c834557fef1a98b8778941ec557d68fb8fc7fd985",
+    "claims/C6-SPACETIME-SIGNATURE/notes/rough-gap-261228-v1.0.tex.txt": "4cfe8ce8ad26b6ec31c33d9980c51fb665ab0dc8e2b479b2034943ae0a9e5865",
+    "claims/C6-SPACETIME-SIGNATURE/notes/rough-gap-261228-v1.0.pdf": "6eb031414e9df9ccf77eb6965b7ce5c922032eda46cb5fcd7d732f3978280e34"
+  }
+}

@@ -781,3 +781,12 @@ Local existence time, not a certified lag. No uniformity in N, long-time control
 [Proof](notes/fixed-limit-261228-v1.0.tex.txt),
 [certificate](../../strategy/physical-candidates/T-055-STATE-019-result-v1.json).
 No calibrated readout, physical continuum, Pre-A, spacetime, gravity, QFT, C6 tier or T-054 change.
+
+### R-619 / T-055-STATE-020: Robust conversion gap under exactly matched high modes
+
+Fix N>M and orient the R-617 excursion pair. At the exact levels use the original K/2K and L/2L masks, K,L>=max(2,ceil(N/2)), and match the present O. Time T_N is that of R-618.
+Nonzero perturbations above M with arbitrarily high new modes preserve both levels and the original O, even without a uniform reservoir supremum bound. For all matched pairs within a fixed product L2 radius delta_N of the respective original fields, the signed mean conversion gap stays at least ell*T_N/4 on [T_N/2,T_N]. Neither radius nor gap shrinks with cutoff.
+Compensation above M is allowed; a purely orthogonal addition raises Q. No uniformity in N, numerical tolerance, perturbed limiting uniqueness or assigned probability of the perturbations.
+[Proof](notes/rough-gap-261228-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-020-result-v1.json).
+No detector, physical Pre-A, spacetime, QFT, gravity, C6 tier or T-054 change.
