@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-621](#r-621) | T-055-STATE-022 | A frozen time and radius for one past population. |
 | [R-620](#r-620) | T-055-STATE-021 | One noisy population at the rough conversion gap. |
 | [R-619](#r-619) | T-055-STATE-020 | Robust conversion gap under exactly matched high modes. |
 | [R-618](#r-618) | T-055-STATE-019 | One local conversion curve per fixed preparation. |
@@ -21227,3 +21228,11 @@ Fixed N>M, K>=max(2,ceil(N/2)), both orientations on the R-617 excursion and eve
 For all sufficiently short R-619 local witnesses T, the full radius (ell*T/(8*A_N))^2 works at lag h=T. With ell=0.000225 and absolute population error at most 6.25e-8*h^3, one Borel rule improves the minimax error by at least 5*ell*t/48 on T/2<=t<=T, uniformly in K, even pooled.
 Sufficient comparison: remainder <= (2*e*h^3/3)*3e-6, e=1/16. No numerical horizon or certification of arbitrary independently preselected larger R-619 balls. Large adversarial noise can erase the read at a fixed known cutoff; not a sharp threshold.
 [Proof](claims/C6-SPACETIME-SIGNATURE/notes/past-gap-261228-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-021-result-v1.json).
+
+### R-621 -- A frozen time and radius for one past population
+
+Fixed N>M, K>=max(2,ceil(N/2)), both orientations on the R-617 excursion and every R-619 matched perturbation including the reference pairs. Exact present, one noisy past reservoir mean, future real mean conversion, adversarial absolute risk.
+L=10^320*N^256; T=L^(-64), A=L^16, delta=(9/320000)^2*L^(-160), h=T. At N=1,M=0: T=10^(-20480), delta=(9/320000)^2*10^(-51200). Fix before the margin test, no resizing.
+At the unchanged time, radius and lag, R-620 section 5 holds with B_N=L^40. The remainder divided by its allowance is at most 32000000*L^(-24)<1. Absolute past population error <=T^3/16000000 gives a minimax improvement >=3*t/128000 on [T/2,T], uniformly over K, even pooled.
+Replacing B_N by L^64 fails the sufficient test without changing any flow; this is not a counterexample. R-620 large adversarial noise masking is a distinct obstruction. No practical scale or arbitrary larger preset radius is certified.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/fixed-budget-261228-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-022-result-v1.json).

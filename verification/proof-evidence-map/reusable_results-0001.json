@@ -2,7 +2,30 @@
   "data": [
     {
       "accepted_event_ids": [
-        "20261228-r-620-one-past-population-at-the-rough-gap-2026"
+        "20261228-r-621-a-frozen-time-and-radius-for-one-past-pop"
+      ],
+      "anchor": "r-621",
+      "claim_ref_basis": {},
+      "claim_refs": [],
+      "co_recorded_negative_tags": [],
+      "detail": {},
+      "detail_title": "A frozen time and radius for one past population",
+      "family_refs": [],
+      "id": "R-621",
+      "normalized_detail": {
+        "boundary": "",
+        "proof_anchor": "",
+        "publication_target": "",
+        "reuse": "",
+        "statement": ""
+      },
+      "summary": "A frozen time and radius for one past population.",
+      "title": "T-055-STATE-022"
+    },
+    {
+      "accepted_event_ids": [
+        "20261228-r-620-one-past-population-at-the-rough-gap-2026",
+        "20261228-r-621-a-frozen-time-and-radius-for-one-past-pop"
       ],
       "anchor": "r-620",
       "claim_ref_basis": {},
@@ -25,7 +48,8 @@
     {
       "accepted_event_ids": [
         "20261228-r-619-robust-conversion-gap-under-high-modes-20",
-        "20261228-r-620-one-past-population-at-the-rough-gap-2026"
+        "20261228-r-620-one-past-population-at-the-rough-gap-2026",
+        "20261228-r-621-a-frozen-time-and-radius-for-one-past-pop"
       ],
       "anchor": "r-619",
       "claim_ref_basis": {},
@@ -73,7 +97,8 @@
         "20261228-r-617-fixed-waves-under-refinement-2026-12-28",
         "20261228-r-618-same-preparation-convergence-2026-12-28",
         "20261228-r-619-robust-conversion-gap-under-high-modes-20",
-        "20261228-r-620-one-past-population-at-the-rough-gap-2026"
+        "20261228-r-620-one-past-population-at-the-rough-gap-2026",
+        "20261228-r-621-a-frozen-time-and-radius-for-one-past-pop"
       ],
       "anchor": "r-617",
       "claim_ref_basis": {},
@@ -2470,33 +2495,6 @@
       },
       "summary": "Exact Gibbs-square transport for the unchanged PAH-001 midpoint rate gives a per-root `sum pi*c^2 <= 1` because every registered mobility satisfies `m<=1`; R-490's `N_geom=60` then yields `C2(A)<=60|A|` for every finite local support and the induced local `L2` generator estimate. Primary 40/40, independent 31/31, hostile 17/17, integrated 25/25 and six Lean declarations pass. Auxiliary support only; non-explosion, N2b/N2c/N4, R-512 identification, anchored-n semigroup convergence and physical layers remain open.",
       "title": "PAH-OMC-020 source-owned local second-rate moment"
-    },
-    {
-      "accepted_event_ids": [
-        "20260908-pah-omc-020-r-521-c-sw-first-moment-sufficiency"
-      ],
-      "anchor": "r-521",
-      "claim_ref_basis": {},
-      "claim_refs": [],
-      "co_recorded_negative_tags": [],
-      "detail": {
-        "boundary_and_next_evidence": "A source-owned local second-rate-moment bound `C2(A)`, or an equivalent conditional/pathwise Lyapunov and non-explosion estimate, is required before N2c/N4 and R-512 process identification can be tested. The active T-054 gate is unchanged. No exact PAH counterexample, universal no-go, semigroup convergence, physical Pre-A, spacetime, QFT, gravity, Yang--Mills, continuum, mass-gap or TOE conclusion follows; external Markov time remains stochastic bookkeeping.",
-        "classification_and_scope": "`auxiliary_support`, conditional `HOLD_FOR_EVIDENCE` route boundary for the unchanged PAH-001 functional, R-490 state-weighted envelope and PAH-OMC-020 `j`-before-`n` order. The two-state construction below is an abstract sufficiency diagnostic only; it is not inserted into the PAH carrier or rate law.",
-        "statement": "R-490 derives `S_geom=8`, `N_geom=60` and `C_sw=540` from a normalized first conductance moment. For every integer `M>=1`, the reversible family c(0,1)=M, c(1,0)=1, pi(0)=1/(M+1), pi(1)=M/(M+1), f=(1,-1) satisfies detailed balance, `sum pi*c=2M/(M+1)<2`, and `E(f,f)=4M/(M+1)<4`, but `||L f||_(L2(pi))^2=4M`. Therefore the first-moment envelope alone cannot be promoted to a uniform `L2` generator estimate or an N2c/N4 boundary escape theorem. This blocks only that inference; a PAH-specific second moment or pathwise estimate may still exist.",
-        "verification": "Primary 46/46, non-importing independent 27/27, hostile 13/13 and integrated 26/26 checks pass. Lean 4.32.1 compiles nine finite rational declarations. Reproduce with: python -X utf8 verification/scripts/pah_omc020_csw_sufficiency_audit.py --check python -X utf8 codes/foundations/pah_omc020_csw_sufficiency_independent.py --check python -X utf8 codes/foundations/pah_omc020_csw_sufficiency_hostile.py --check python -X utf8 verification/scripts/pah_omc020_csw_sufficiency_verify.py --check --lean-cache E:\\Dev\\TECT\\verification\\lean\\.lake\\packages The run JSON files are under `claims/C6-SPACETIME-SIGNATURE/runs/2026-09-08-pah-omc020-csw-sufficiency/`. The certificate is `strategy/pa-hyp/PAH-OMC-020-csw-sufficiency-certificate.md`, the result card is `strategy/pa-hyp/PAH-OMC-020-csw-sufficiency-result-v1.json`, and the exploration is `EXP-001639`."
-      },
-      "detail_title": "PAH-OMC-020 C_sw first-moment sufficiency boundary",
-      "family_refs": [],
-      "id": "R-521",
-      "normalized_detail": {
-        "boundary": "",
-        "proof_anchor": "",
-        "publication_target": "",
-        "reuse": "",
-        "statement": "R-490 derives `S_geom=8`, `N_geom=60` and `C_sw=540` from a normalized first conductance moment. For every integer `M>=1`, the reversible family c(0,1)=M, c(1,0)=1, pi(0)=1/(M+1), pi(1)=M/(M+1), f=(1,-1) satisfies detailed balance, `sum pi*c=2M/(M+1)<2`, and `E(f,f)=4M/(M+1)<4`, but `||L f||_(L2(pi))^2=4M`. Therefore the first-moment envelope alone cannot be promoted to a uniform `L2` generator estimate or an N2c/N4 boundary escape theorem. This blocks only that inference; a PAH-specific second moment or pathwise estimate may still exist."
-      },
-      "summary": "Exact route-level sufficiency audit: R-490's normalized first conductance moment `C_sw=540` coexists with a reversible two-state family whose bounded test has Dirichlet energy `<4` but generator `L2` norm squared `4M -> infinity`. Primary 46/46, independent 27/27, hostile 13/13, integrated 26/26 and nine Lean declarations pass. This is auxiliary `HOLD_FOR_EVIDENCE`, not an exact PAH counterexample or universal no-go; a source-owned second-rate-moment or pathwise Lyapunov estimate remains required.",
-      "title": "PAH-OMC-020 C_sw first-moment sufficiency boundary"
     }
   ],
   "kind": "reusable_results",

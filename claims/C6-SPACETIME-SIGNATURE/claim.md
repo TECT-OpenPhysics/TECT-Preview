@@ -799,3 +799,13 @@ For all sufficiently short R-619 local witnesses T, the full radius (ell*T/(8*A_
 Sufficient comparison: remainder <= (2*e*h^3/3)*3e-6, e=1/16. No numerical horizon or certification of arbitrary independently preselected larger R-619 balls. Large adversarial noise can erase the read at a fixed known cutoff; not a sharp threshold.
 No extra regularity, hidden phase input or future storage. No pointwise gain on each record, uniformity in N, detector, limiting rough uniqueness, physical Pre-A, QFT, gravity or mainline promotion.
 [Proof](notes/past-gap-261228-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-021-result-v1.json).
+
+### R-621 -- T-055-STATE-022 (auxiliary, T1 unchanged)
+
+P1 / EXCH-001, original floors, side-16 periodic three-torus, normalized means, Q=11008/27, H/V=E_h, original dimensionless time, rectangular K and 2K. No detector.
+Fixed N>M, K>=max(2,ceil(N/2)), both orientations on the R-617 excursion and every R-619 matched perturbation including the reference pairs. Exact present, one noisy past reservoir mean, future real mean conversion, adversarial absolute risk.
+L=10^320*N^256; T=L^(-64), A=L^16, delta=(9/320000)^2*L^(-160), h=T. At N=1,M=0: T=10^(-20480), delta=(9/320000)^2*10^(-51200). Fix before the margin test, no resizing.
+At the unchanged time, radius and lag, R-620 section 5 holds with B_N=L^40. The remainder divided by its allowance is at most 32000000*L^(-24)<1. Absolute past population error <=T^3/16000000 gives a minimax improvement >=3*t/128000 on [T/2,T], uniformly over K, even pooled.
+Replacing B_N by L^64 fails the sufficient test without changing any flow; this is not a counterexample. R-620 large adversarial noise masking is a distinct obstruction. No practical scale or arbitrary larger preset radius is certified.
+No extra regularity, hidden phase input or future storage. No pointwise gain on each record, uniformity in N, detector, limiting rough uniqueness, physical Pre-A, QFT, gravity or mainline promotion.
+[Proof](notes/fixed-budget-261228-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-022-result-v1.json).

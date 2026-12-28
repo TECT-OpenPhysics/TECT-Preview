@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  78 proof units  ·  tier span T1
+## (all notes)/  ·  79 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@
 | `cubic-memory` | v1.0 | T1* | section 1; proof in sections 2--6. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | justify a predictive state independently before asserting a closed dynamics; no automatic… |
 | `edge-current` | v1.0 | T1* | section 1; proof in sections 2--9. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | before physical use, justify a readout or preparation class. No automatic successor. |
 | `exchange-observable-state` | v1.0 | T1* | Phase-sensitive norm-charge exchange is exact; phase-blind universal population closure fails. Physical bridge HOLD. | ANALYTIC, EXACT, EXECUTED, CONDITIONAL, INHER… | One calibrated full-law/state/instrument packet or precise error. No repeat source analog… |
+| `fixed-budget` | v1.0 | T1 | sections 1 and 7. | ANALYTIC, EXACT, EXECUTED; partial Lean only. | no automatic successor; require a target scale. |
 | `fixed-charge-sector` | v1.0 | T1* | fixed-Q mixed minimum set is stable; | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | a physical state/observable packet |
 | `fixed-limit` | v1.0 | T1 | section 1; limiting readout in section 5. | ANALYTIC, EXACT, EXECUTED; partial Lean only. | no automatic successor. Recheck on a defect. |
 | `fixed-wave` | v1.0 | T1 | section 1; separation on the section 2 event. | ANALYTIC, EXACT, EXECUTED; partial Lean only. | no automatic successor. Recheck on a concrete error. |

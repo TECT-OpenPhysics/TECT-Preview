@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 121
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 122
 
 ## In progress
 
@@ -420,4 +420,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-28_
 - **T-140** T-055-STATE-021: one noisy past mean for the matched rough gap  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-620 / EXP-001902: joint local gain. No arbitrary preset radius or physical promotion.
+  - _updated 2026-12-28_
+- **T-141** T-055-STATE-022: freeze the R-619 numerical time and radius before one R-620 remainder test  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-621 / EXP-001903: one frozen numerical witness only. No practical scale, arbitrary larger radius or physical promotion.
   - _updated 2026-12-28_

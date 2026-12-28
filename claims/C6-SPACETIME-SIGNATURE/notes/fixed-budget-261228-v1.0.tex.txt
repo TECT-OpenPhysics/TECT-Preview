@@ -1,0 +1,314 @@
+% Title: A frozen time and radius for one past population
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-28; this version issued 2026-12-28
+% Status: R-621; T-055-STATE-022; explicit local witness, auxiliary only
+
+\section{Purpose and scope}
+
+Test R-620 section 5 once, on a numerical R-619 witness chosen
+\emph{before} the comparison. Write $L$ for a number, never a cutoff.
+The STATE-022 contract (SHA-256 prefix \texttt{42ccc162e5c7d185})
+fixes, for each integer $N>M\ge0$,
+\[
+ L=10^{320}N^{256},\quad T=L^{-64},\quad A=L^{16},\quad
+ \delta=(\ell T/(8A))^2,\quad h=T,\quad \ell=9/40000 .
+\]
+These are inserted proof budgets, not fitted parameters. At $N=1$,
+$T=10^{-20480}$ and $\delta=(9/320000)^2\,10^{-51200}$.
+Nothing below resets any of these inputs.
+
+Keep P1 / EXCH-001 on the side-16 periodic three-torus, normalized
+means, both floors, $Q=11008/27$, $H/4096=E_h$, original dimensionless
+time, exact Fourier boxes $K,2K$, $K\ge\max(2,\lceil N/2\rceil)$.
+Keep both signs on the R-617 excursion, every matched R-619 perturbation
+in the full product $L^2$ radius at both levels and the reference
+pairs. Nontriviality at sufficiently large cutoffs follows from R-619
+sections 2--3 for every positive radius, including this one.
+
+\paragraph{Claim.}
+Let $c+iI=\langle\bar b U^TU\rangle$ and $S=\langle|b|^2\rangle$.
+Compare infimal worst absolute errors for $c(t)$ from the exact
+R-619 present alone ($L_0$) or also $S(-h)+\eta$ ($L_1$).
+For every $T/2\le t\le T$,
+\[
+ |\eta|\le 6.25\,10^{-8}h^3
+ \quad\Longrightarrow\quad L_0(t)-L_1(t)\ge5\ell t/48 .
+\]
+The rule works even pooled across cutoffs. The main work is certifying
+the constants, not simulating an orbit. No practical time scale or
+instrument follows from this very small witness.
+
+\newpage
+\section{A single local budget from the original coefficients}
+
+Use R-618 notation $D_s=H^s\times H^s$, $Z=H^2\times L^2$,
+$F=H/4096$, $G=\nabla_{\rm mean}F$, $A_Y=G'(Y)$ (not the
+number $A$), $\mathcal J=-i$, $\Pi=(P_K,P_{2K})$,
+$X'=\mathcal J\Pi G(X)$. Use real mean pairings and Hilbert sums.
+Put $R=10^3N^6$, $y=1+|\pi n/8|^2$ in the Sobolev weights.
+By R-617 section 2 the reference $Y_0$ has $D_6$ norm below $R/4$:
+$y\le 3N^2$ on its support and $\|Y_0\|_2<1$.
+Shell $|n|_\infty=m\ge1$ has at most $26m^2$ points and
+$y\ge m^2/9$. Hence $\sum y^{-7/4}\le1+26\cdot 9^2\cdot3<10^4$.
+Cauchy and Fourier synthesis from $\ell^{4/3}$ give
+$\|v\|_\infty\le100\|v\|_{H^{7/4}}$ and
+$\|\partial_jv\|_4\le100\|v\|_{H^2}$ (use
+$\sum |\pi n/8|^4/y^4\le\sum y^{-2}$).
+Fourier convolution gives product constants below $10^5$ for
+$H^s$, $s=2,4,6$, by splitting the weight between the two inputs.
+
+\paragraph{Global bounds, including the perturbed fields.}
+Use the A1 \emph{proposed reference functional}, R-585 section 2
+and EXCH-001. Write $e=1/16$, $\rho=|U|^2$.
+The homogeneous trial $b=0$, $\rho=43/216$, unit direction
+$(1,1,1)/\sqrt3$ has zero lock and energy
+$(r_{\rm P1}+.1/3)\rho/2-.1075\rho^2+.27\rho^3<.05$.
+Use $e|b|\rho\le|b|^2/4+e^2\rho^2$, retain the nonnegative
+Class-II, family and lock signs, and complete squares as in
+R-604 and the carrier-band note:
+\[
+ r_{\rm P1}/2-Z_{\rm P1}^2/4-(.1075+e^2)^2/1.08>0 .
+\]
+Thus $(\|\Delta U\|_2^2+\|b\|_4^4)/4\le E_h<.05$.
+Since $\|U\|_2^2<.2$, $\|U\|_{H^2}<1$ and $\|b\|_4<1$.
+No derivative of the perturbed reservoir is bounded here.
+
+\newpage
+\section{Checking the local constants}
+
+Here and below use $C=10^{150}R^{16}<L$. We detail the allowances
+so that an unvalued Sobolev or flow constant cannot set the time.
+
+\paragraph{Coefficient bound.}
+Complexify the \emph{real} coordinates bilinearly in R-585 section 2.
+For $|z|\le100R$, $z$ real, $|w|\le10^{-7}$, the change in
+the quadratic denominator is at most
+$.11(|z|^2+10^{-12})$ by $2\cdot10^{-6}|z|\le |z|^2+10^{-12}$.
+Each realified generator has norm one. Hence $|q_A|<2$,
+$|p_A|\le4(100R)$, $|s_A|\le12(100R)$. All three original
+mass-divided coefficients are below one in absolute value and
+the two by two matrix is positive semidefinite. The tensor $B$
+has norm at most $1000(100R)^2$. Cauchy in $k$ independent unit
+directions of polyradius $10^{-7}/k$ gives
+$\|D^kB\|\le10^{42}(100R)^2$ through $k=5$.
+Polynomial local densities of degree at most six cost at most
+$10^7(100R)^6$ through order six on this pointwise ball.
+
+\paragraph{Accounting.}
+On $D_2$ balls of radius $R$, each following bound costs at most $C$
+times the indicated input norms:
+\[
+ |F''[d,f]|\le C\|d\|_Z\|f\|_Z,\quad
+ |F'''[h,d,f]|\le C\|h\|_{D_2}\|d\|_Z\|f\|_Z .
+\]
+Use R-618 section 2: at most $3^3$ terms per spatial direction,
+two differentiated factors in $L^2$, other order fields in supremum;
+the reservoir has at most two $L^2$ slots.
+
+For $W=c,I$ the same bounds hold, and the $D_2$ norm and
+Lipschitz constant of $\nabla W$ are at most $C$ by the product
+estimate. At $Y_0$, $\|\nabla W\|_{D_6}\le C$ as well.
+
+\newpage
+\section{Operator bounds and common time}
+
+Uniformly on the reference $D_2$ ball,
+$\|A_Y f\|_2\le C\|f\|_{D_4}$. At $Y_0$,
+$\|G(Y_0)\|_{D_2}\le C$ and
+$\|A_0f\|_{D_2}\le C\|f\|_{D_6}$, $A_0=A_{Y_0}$.
+Indeed apart from linear terms the differentiated Class-II density
+gives $-B\partial^2 U$, $-DB[\partial U]\partial U$ and
+$\tfrac12 DB[*][\partial U,\partial U]$.
+For the first estimate use $L^2$ for a second derivative or
+two $L^4$ first derivatives. At zero apply up to two spatial
+derivatives and one variation; undifferentiated coefficients need
+at most four jets, every ordinary factor has at most four spatial
+derivatives and is bounded in supremum by $100$ times its
+$H^6$ norm. Even $10^6$ terms with eight such factors and
+a coefficient bound from section 3 fit $C$ (recover $H^2$ at
+cost four). The same estimates with the leading term removed
+give the order lower-term Lipschitz cost $C\|X-Y\|_Z$ for
+rough $X$ of section 2: split the exchange as
+$w\bar U_X+b_Y\bar v$, $(v,w)=X-Y$.
+
+\paragraph{Reference.}
+Take $\Lambda=L^{10}$. Dropping the nonnegative pure gradient
+square costs at most $L(\|v\|_{H^{7/4}}^2+\|w\|_2^2)$ in the lower
+Hessian bound relative to $\|\Delta v\|_2^2$ by sections 2--3.
+Use $Ly^{7/4}\le y^2/8+8^7L^8$ and
+$(y-1)^2\ge y^2/2-1$. For $V=Y'$,
+\[
+ \|V\|_Z^2/8\le E_1=(A_Y V,V)/2+\Lambda\|V\|_2^2/2
+ \le L^{11}\|V\|_Z^2.
+\]
+Stop at $\|Y\|_{D_2}=R$ or $E_1=2L^{14}$.
+Initially $E_1\le L^{13}$. Thus $\|V\|_Z\le4L^7$ and
+$\|V\|_{D_2}\le L^8$ by the reservoir polynomial and the algebra
+estimate. R-618 section 3 gives
+$|E_1'|\le8L^{23}+16L^{25}$. Therefore $D_N=L^{27}$
+suffices on either time side and $2D_NT<1$ prevents exit.
+R-618's subsequent spatial gains and convergence use no shorter
+interval. We verify its additional R-617 time restriction next.
+
+\newpage
+\section{Reference jets by two fixed tests}
+
+Let $u=|\tau|\le T$, $a=Y(\tau)-Y_0$ and $V_0=Y'(0)$.
+Then $\|a\|_{D_2}\le L^8u$, $\|V_0\|_{D_2}\le L$.
+View $Z^*$ through the mean pairing on each box.
+The form bound on the segment gives
+\[
+ \|a'-V_0\|_{Z^*}\le L^9 u,\qquad
+ \|a-\tau V_0\|_{Z^*}\le L^9u^2 .
+\]
+For $W=c,I$ freeze $f=\Pi\nabla W(Y_0)$, $\|f\|_{D_6}\le L$.
+Testing the last estimate and bounding the quadratic remainder by
+$L\|a\|_Z^2$ gives
+\[
+ |W(Y)-W(Y_0)-\tau(f,V_0)|\le L^{20}u^2 .
+\]
+For $c$ the reference slope is $s$ of R-617, with
+$\ell<|s|<.000230$ on the excursion. Hence $2L^{20}T<\ell$
+certifies the R-617 slope interval, using a fresh bound, not an
+uncomputed earlier constant. The common R-618 minimum can be
+taken with this slope witness (cap it at $T$).
+
+For $I$, take $g=\Pi A_0(-\mathcal J f)$, $\|g\|_{D_2}\le L^2$.
+Testing the vector field Taylor formula gives
+\[
+ |(f,a'-V_0)-(g,a)|\le L^{18}u^2,\qquad
+ |(g,a-\tau V_0)|\le L^{11}u^2.
+\]
+The first uses the third form bound with $-\mathcal J f$.
+After integration the second-order linear pairing is
+$\tau^2(g,V_0)/2$. In $I''(Y_0)[a,a]$ replace $a$ by $\tau V_0$:
+pair $a-\tau V_0$ with $I''(Y_0)(a+\tau V_0)$, of $Z$ norm
+at most $2L^9u$ by the gradient Lipschitz estimate in $D_2$.
+The cubic remainder costs at most $L^{25}u^3$.
+These are precisely the two chain-rule contributions to the
+time jet of R-620 sections 2--3, so
+\[
+ |I(Y)-I(Y_0)-\tau I'_Y(0)-\tau^2 J_*|\le L^{27}u^3.
+\]
+No operator norm of $\Delta^2$ on an unweighted cutoff box was used.
+
+\newpage
+\section{Full matched radius, without extra regularity}
+
+Compare any allowed $X$ to its own reference $Y$ at the same
+cutoff. Put $d=(v,w)=X-Y$, $\delta_0=\|d(0)\|_2\le\delta$,
+$M_q=\mathrm{diag}(1,2)$ by field block and
+\[
+ D=F(X)-F(Y)-(G(Y),d)+\Lambda(M_qd,d)/2,\qquad
+ E=\|d\|_Z^2+\|w\|_4^4.
+\]
+Then $E/12\le D\le4\Lambda E$. To see the lower bound, apply
+the R-619 section 4 reservoir identity, retaining $\|w\|_4^4/12$.
+The pure Class-II square with $B(U_X)$ is nonnegative. Its cross
+term is bounded by $\|DB\|_\infty\|v\|_\infty
+\|\nabla U_Y\|_2\|\nabla v\|_2$ and the coefficient remainder
+by $\|D^2 B\|_\infty\|v\|_\infty^2\|\nabla U_Y\|_2^2$.
+Here jets are on the order-field ball of section 3.
+The exchange remainder uses bounded $U_X,U_Y,b_Y$, not $b_X$.
+Thus the possible losses below $\|\Delta v\|_2^2/2$ are bounded by
+$L(\|v\|_{H^{7/4}}^2+\|w\|_2^2)$, absorbed as in section 4.
+For the upper bound retain the pure square and use
+$|w|^3\le (|w|^2+|w|^4)/2$.
+
+Let $R_g=G(X)-G(Y)-A_Yd$. For any test $p$ in $D_2$,
+$|(p,R_g)|\le L\|p\|_{D_2}E$. This uses section 3 on the order
+part only, the bilinear exchange expansion, and the reservoir
+remainder $3|b_Y||w|^2+|w|^3$. At equal levels R-619 sections
+5--6 give exactly
+\[
+ D(0)\le L^{11}\delta_0,\qquad
+ D'=(Y'+\Lambda\mathcal J M_qY,R_g),\qquad |D'|\le L^{14}D .
+\]
+The test norm is below $L^{12}$, including both charge weights.
+Since $2L^{14}T<1$, Gronwall gives $E\le L^{12}\delta_0$.
+Expanding $c$ as in R-619 gives
+$|c(X)-c(Y)|\le L\sqrt E\le A\sqrt{\delta_0}$.
+Thus the frozen $A$ is valid on both sides of zero.
+
+\newpage
+\section{The R-620 remainder at the frozen lag}
+
+Duhamel with the unitary order dispersion costs
+$L\|d\|_Z$ for the lower difference by section 4.
+Test the reservoir equation against $w$: the projection drops
+out, and $|w|^2w$ contributes zero to the norm derivative.
+The other terms give
+\[
+ |(\|w\|_2^2)'|\le L\|w\|_2(\|d\|_Z+\|w\|_4^2).
+\]
+Use $\langle|w|^3\rangle\le\|w\|_2\|w\|_4^2$ and the bounded
+reference, then regularize the square root. Thus
+$\|d\|_2\le L^8(\delta_0+u\sqrt{\delta_0})$.
+
+Freeze $f$ for $I$ as in section 5. By symmetry, section 4 and
+the test of section 6,
+\[
+ |(f,d')|\le\|A_Y(-\mathcal J f)\|_2\|d\|_2+L^2E
+ \le L^{15}(\delta_0+u\sqrt{\delta_0}).
+\]
+In $I(X)-I(Y)$ the error beyond $(f,d)$ is at most
+$L^9u\|d\|_2+L\|d\|_2^2$: expand the mixed product using bounded
+$U_X,U_Y,b_Y$. Subtract the initial difference, integrate the
+last display and use $\delta_0,u\le1$ to obtain
+\[
+ |\Delta I(\tau)-\Delta I(0)|\le L^{20}
+ (\delta_0^2+u\delta_0+u^2\sqrt{\delta_0}),\qquad
+ \Delta I=I(X)-I(Y).
+\]
+Since $S'=-2eI$, section 5 and backward integration yield R-620
+section 5 with $B_N=L^{40}$ throughout $0<h\le T$.
+In particular at the frozen $h=T$, writing $d_*=\ell/(8A)<1$,
+the remainder divided by $h^3$ is bounded by
+\[
+ L^{40}h(1+d_*^4 h+d_*^2+d_*)\le 4L^{-24}
+ < (2e/3)\,(6\,10^{-6})/2 .
+\]
+The ratio to the allowed remainder is at most $32000000 L^{-24}$.
+
+\newpage
+\section{Decision, hostile checks and scope}
+
+Subtract $S(0)+2ehI(0)$ from the noisy read. R-620 gives the
+public quadratic centers
+$e^2h^2[(35/18)p^2-4jpr^2]$ with $j=0,1$ for $K<N,K\ge N$;
+$r$ is the reservoir amplitude and $p=43/216-2r^2$.
+Select the nearer center and predict $3\ell t/4$ times the sign
+of that center minus the corrected read. The cubic coefficient
+has magnitude above $6\,10^{-6}$ and opposite sign to $s$ in
+both cases. Section 7 plus the allowed noise uses at most three
+quarters of this guaranteed cubic signal. R-620 section 6 now
+applies, including the two-reference risk bound even for changed
+present records. No hidden phase, future observation, detector
+calibration or time transformation enters.
+
+\paragraph{Devil's-advocate checks.}
+The verifier checks two numerical scales and the monotone envelope,
+not two representative trajectories. It uses arbitrary-size integer
+ratios: ordinary floating point would erase these times. Replacing
+$B_N$ by the looser $L^{64}$ already fails the four-term comparison
+from its first term; the same game still has the tighter proof.
+Conversely sufficiently large read errors can actually erase the
+gain at fixed cutoff (R-620 section 7). These are different tests.
+No earlier arbitrary larger radius is certified. Internal review
+and Lean check parts, not a formalization of the analytic constants.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-621; T-055-STATE-022; C6-SPACETIME-SIGNATURE.
+Precise statement: sections 1 and 7.
+Scope: fixed N, numerical local time, side 16, normalized means.
+Dependencies: P1, EXCH-001, R-585/604/617/618/619/620.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; partial Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/fixed_budget.py
+Expected output: FIXED-BUDGET: PASS.
+Falsification gate: invalid jet budget, cutoff loss or margin error.
+Tier before / after: C6 T1 / T1. No T-054 change.
+No-overclaim statement: no detector, physical Pre-A, QFT or gravity.
+Next required action: no automatic successor; require a target scale.
+\end{verbatim}
+External review invited.

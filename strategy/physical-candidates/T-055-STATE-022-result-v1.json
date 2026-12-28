@@ -1,0 +1,32 @@
+{
+  "id": "T-055-STATE-022-RESULT-v1",
+  "task_id": "T-141",
+  "date": "2026-12-28",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-621",
+  "exploration_id": "EXP-001903",
+  "overall_verdict": "PROVED_FROZEN_NUMERICAL_WITNESS_ONLY",
+  "question": "Does a numerical R-619 witness fixed before comparison pass R-620 section 5 for one lag without shrinking the ball?",
+  "scope": "P1 / EXCH-001, original floors, side-16 periodic three-torus, normalized means, Q=11008/27, H/V=E_h, original dimensionless time, rectangular K and 2K. No detector.",
+  "family": "Fixed N>M, K>=max(2,ceil(N/2)), both orientations on the R-617 excursion and every R-619 matched perturbation including the reference pairs. Exact present, one noisy past reservoir mean, future real mean conversion, adversarial absolute risk.",
+  "statement": "At the unchanged time, radius and lag, R-620 section 5 holds with B_N=L^40. The remainder divided by its allowance is at most 32000000*L^(-24)<1. Absolute past population error <=T^3/16000000 gives a minimax improvement >=3*t/128000 on [T/2,T], uniformly over K, even pooled.",
+  "method": "Bound the floored tensor by a complex disk estimate on real coordinates. Use a shifted time derivative energy, two frozen tests for reference jets, equal-level relative energy and a drift-subtracted weak test for all perturbations. Compare raw and normalized rational envelopes.",
+  "boundary": "Replacing B_N by L^64 fails the sufficient test without changing any flow; this is not a counterexample. R-620 large adversarial noise masking is a distinct obstruction. No practical scale or arbitrary larger preset radius is certified.",
+  "verification": "Independent internal arithmetic and analytic review; two exact cases and a uniform monotone envelope, 27 checks plus the inherited replay, eight partial Lean declarations. No formal verification of analytic majorants or external referee.",
+  "reproduce": "python -B -X utf8 verification/scripts/fixed_budget.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/fixed_budget.py --lean-cache verification/lean/.lake/packages",
+  "expected": "FIXED-BUDGET: PASS",
+  "falsifier": "Invalid coefficient allowance, failure of either bootstrap, dependence on K, or violation of the frozen remainder or risk comparison.",
+  "non_claims": "No extra regularity, hidden phase input or future storage. No pointwise gain on each record, uniformity in N, detector, limiting rough uniqueness, physical Pre-A, QFT, gravity or mainline promotion.",
+  "next_action": "No automatic successor. Require a justified target scale or a defect before reopening. Do not repeat at a smaller witness.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-022-contract-v1.json": "42ccc162e5c7d1858c87dbe1242a771da4dfb951063d12da699802dbe73b5597",
+    "verification/scripts/fixed_budget.py": "5079d44ab74029283ba0948077ac5a8fb09832bfa8be6166aa286e99bf786075",
+    "verification/lean/Tect/FixedBudget.lean": "0419f0f9ba4f587cfa7ce9df2ca344fbf9c6e21f8520b01d953d72da9c11cbe0",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-fixed-budget.json": "ea31133a43b7c95dba022af0e008d5cf0d5ef037c456af250f074ffcb57267cb",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-budget-261228-v1.0.tex.txt": "8b88545c056caeaefedf98de0ba75141716a9dbd474b62bc29525069bffa2449",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-budget-261228-v1.0.pdf": "6642012166d5bb1ef90c44897279094911c7a1d938da63fe3d240dcecd85efbd"
+  },
+  "freeze": "L=10^320*N^256; T=L^(-64), A=L^16, delta=(9/320000)^2*L^(-160), h=T. At N=1,M=0: T=10^(-20480), delta=(9/320000)^2*10^(-51200). Fix before the margin test, no resizing."
+}

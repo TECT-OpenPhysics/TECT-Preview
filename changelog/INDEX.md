@@ -5,7 +5,7 @@ Compact generated reader surface. The append-only authority is
 record 568 / commit `4db22f4e` and no longer grows.
 Post-cutover full bodies live exactly once in bounded pages under `pages/`.
 
-**1183 accepted events** · latest 25 shown below · machine locator: `index.json`
+**1184 accepted events** · latest 25 shown below · machine locator: `index.json`
 
 Search the complete authority without loading every page:
 
@@ -17,6 +17,7 @@ python verification/scripts/changelog.py search --text <phrase>
 
 | Date | Event | Claims | Full entry |
 |---|---|---|---|
+| 2026-12-28 | `20261228-r-621-a-frozen-time-and-radius-for-one-past-pop` — [R-621: a frozen time and radius for one past population] - 2026-12-28 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261228-r-621-a-frozen-time-and-radius-for-one-past-pop) |
 | 2026-12-28 | `20261228-r-620-one-past-population-at-the-rough-gap-2026` — [R-620: one past population at the rough gap] - 2026-12-28 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261228-r-620-one-past-population-at-the-rough-gap-2026) |
 | 2026-12-28 | `20261228-r-619-robust-conversion-gap-under-high-modes-20` — [R-619: robust conversion gap under high modes] - 2026-12-28 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261228-r-619-robust-conversion-gap-under-high-modes-20) |
 | 2026-12-28 | `20261228-r-618-same-preparation-convergence-2026-12-28` — [R-618: same preparation convergence] - 2026-12-28 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261228-r-618-same-preparation-convergence-2026-12-28) |
@@ -41,7 +42,6 @@ python verification/scripts/changelog.py search --text <phrase>
 | 2026-12-14 | `20261214-research-continuity-review-the-first-unmet-evid` — [Research continuity: review the first unmet evidence prerequisite] - 2026-12-14 | — | [bounded page](pages/001119-001168.md#20261214-research-continuity-review-the-first-unmet-evid) |
 | 2026-12-14 | `20261214-r-601-t-055-geo-010-finite-lifetime-and-competi` — [R-601 / T-055-GEO-010: finite lifetime and competing escape saddles] - 2026-12-14 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261214-r-601-t-055-geo-010-finite-lifetime-and-competi) |
 | 2026-12-14 | `20261214-r-600-t-055-geo-009-first-extra-pair-without-a` — [R-600 / T-055-GEO-009: first extra pair without a seed] - 2026-12-14 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261214-r-600-t-055-geo-009-first-extra-pair-without-a) |
-| 2026-12-13 | `20261213-r-599-t-055-geo-008-nonlinear-generation-withou` — [R-599 / T-055-GEO-008: nonlinear generation without seeded peak episodes] - 2026-12-13 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261213-r-599-t-055-geo-008-nonlinear-generation-withou) |
 
 ## Post-cutover pages
 
@@ -49,7 +49,7 @@ Each full event body after the cutover occurs in exactly one page.
 
 | Ordinals | Events | Page |
 |---|---:|---|
-| 1169–1183 | 15 | [001169-001218.md](pages/001169-001218.md) |
+| 1169–1184 | 16 | [001169-001218.md](pages/001169-001218.md) |
 | 1119–1168 | 50 | [001119-001168.md](pages/001119-001168.md) |
 | 1069–1118 | 50 | [001069-001118.md](pages/001069-001118.md) |
 | 1019–1068 | 50 | [001019-001068.md](pages/001019-001068.md) |

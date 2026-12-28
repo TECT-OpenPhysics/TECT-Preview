@@ -1027,3 +1027,7 @@ Independent identity via weighted phase symmetry, sharing coercivity and referen
 ### T-055-STATE-021 -- R-620, one past population
 
 R-616 sections 4 and 6 supply static symmetry and moment inputs, not its moving-edge dynamics. R-617 sections 2 and 5 specify the event and reference slopes. R-618 sections 3--5 control the smooth reference. R-610 sections 7--8 and R-619 sections 4--6 supply the relative comparison, not the centered estimate. Sections 2--6 of the new note handle both masks and rough perturbations. No instrument assumption or external theorem is imported; no priority claim.
+
+### T-055-STATE-022 -- R-621, explicit local budgets
+
+Use only the A1 proposed reference and R-585 section 2, including both regularizers and the mixed tensor. R-604 and the carrier-band note motivate the homogeneous trial rechecked here. R-617 section 2 fixes the matched event; R-618 sections 2--4 and R-619 sections 4--6 give identities but no numerical horizon. R-620 sections 2--3 and 5--7 supply the two masks and risk comparison, not the fixed-scale bound. The new input is the independently fixed contract and explicit constants in sections 2--7 of the new note. No legacy substitute, device, external dynamics or priority claim.
