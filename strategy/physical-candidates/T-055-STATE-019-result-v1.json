@@ -1,0 +1,30 @@
+{
+  "id": "T-055-STATE-019-RESULT-v1",
+  "task_id": "T-138",
+  "date": "2026-12-28",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-618",
+  "exploration_id": "EXP-001900",
+  "overall_verdict": "PROVED_COMMON_LOCAL_FULL_SEQUENCE",
+  "question": "Does each fixed R-617 field give a single common-time limiting mean Re tr W under pure box refinement?",
+  "scope": "P1 / EXCH-001, original floors, side-16 periodic three-torus, normalized means, Q=11008/27, H/V=E_h, original dimensionless time, rectangular K and 2K. No detector.",
+  "family": "Each R-617 draw and either partner, fixed N>M>=0. Same full initial fields at every cutoff, no re-fit or event restriction.",
+  "statement": "For L>=K>=max(2,ceil(N/2)), the H^2 x L^2 field difference and mean conversion difference are bounded by C_N K^(-2) uniformly on [0,T_N], with T_N>0 and C_N independent of both cutoffs and the draw. A single limiting curve per field; on the R-617 event the two limits still separate by at least ell*t there.",
+  "method": "Shifted Hessian on time derivatives, then elliptic and reservoir bounds. Test the actual discarded nonlinear gradient in the larger box. Compare by averaged Hessian and independently by asymmetric relative energy.",
+  "boundary": "Local existence time, not a certified lag. No uniformity in N, long-time control or general energy-class uniqueness.",
+  "verification": "Internal independent comparison shares regularity and defect estimates. Hostile sign, floor, projection and derivative-loss checks. Finite exact samples and seven scalar Lean lemmas only. No external review.",
+  "reproduce": "python -B -X utf8 verification/scripts/fixed_limit.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/fixed_limit.py --lean-cache verification/lean/.lake/packages",
+  "expected": "FIXED-LIMIT: PASS",
+  "falsifier": "A fixed admissible preparation violating the common-time estimate, a missing derivative in the form tests or nonvanishing tail on the derived bounds.",
+  "non_claims": "No calibrated readout, physical continuum, Pre-A, spacetime, gravity, QFT, C6 tier or T-054 change.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-019-contract-v1.json": "b4619b7ef93dd68cc15ae169dbbe54fc3de685aaf86400a3604ae96c803f5fe5",
+    "verification/scripts/fixed_limit.py": "702c69b7cad0acb9288f7f0ede224a0dba9ebea33a5e066a10a3d3e1e6fd14fa",
+    "verification/lean/Tect/FixedLimit.lean": "7c5dc16441a0c3e5bfe4c8bc3f8b8206a3896c36d19aa4549b4ff9db03dc4476",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-fixed-limit.json": "933af96ebd18424b69d954dcf5ae176641cbb01fff539f60b4ebcec8f2b5b098",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-limit-261228-v1.0.tex.txt": "70451f589af12e477144adeaa144b1cbdf62429bc1bb98435ef249f922b5ad69",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-limit-261228-v1.0.pdf": "5f9ff2dd03fd947e75a292d704ac01e3d16d33dce4a346d0560b7efe9e3f7019"
+  }
+}

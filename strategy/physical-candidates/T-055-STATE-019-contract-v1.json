@@ -1,0 +1,46 @@
+{
+  "id": "T-055-STATE-019-CONTRACT-v1",
+  "date": "2026-12-28",
+  "base": "52733ac5e3be262ee3bb8d2a5ffb2eb333aa8c2b",
+  "task_id": "T-138",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "strategy/physical-candidates/T-055-STATE-018-contract-v1.json": "bcc5000711af13c3715d2c3de98ca33ff38520a20ea8740ba22bda5b57b90f46",
+    "strategy/physical-candidates/T-055-STATE-018-result-v1.json": "0cbe316a2c302fb7fc945ae109dc47c5f4a09aa9b444df5b05913c2922943dcf",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt": "9de4bb3c1422bdb7b7e5cd6dfa1e5a01d6947dc527374969d400ab17a4c78adf",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-fixed-wave.json": "120053a48102e2c02b72c90c1cda689f297893ac5ba0cee6b279759bb37522e6",
+    "verification/scripts/fixed_wave.py": "30882a679677a061979a4cfd2c344b8dbc9a51b281550158c8898843d5e3b84c",
+    "claims/C6-SPACETIME-SIGNATURE/notes/edge-current-261215-v1.0.tex.txt": "758b8e457f7a6cafc78aa0ee7062637bdd8fec3a98268b27e8595d252efa50ff",
+    "claims/C6-SPACETIME-SIGNATURE/notes/common-data-reservoir-tails-261121-v1.0.tex.txt": "de8df39972ba3d1a9f2e836bf1cde88f726a83fb04ada10820b72fb189414cdb",
+    "claims/C6-SPACETIME-SIGNATURE/notes/classii-weak-limit-261121-v1.0.tex.txt": "3c6919102f666d1d1f436f9500c6728166685a5afff0c81dc06ee2b463e3bdc1",
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "verification/scripts/pah_v2_gd001_lean.py": "76035cd98d8bba5907776c509b7b0c9afc72e68c5c84bc588611832c6dfecf32",
+    "claims/A1-PRODUCTION-FUNCTIONAL-REALISATION/production_functional_manifest.json": "88da7764302b20b0dde6e10902e94b1e26ec3c5274759c7fa51ca6302868b565"
+  },
+  "question": "Does each fixed R-617 field give a single common-time limiting mean Re tr W under pure box refinement?",
+  "scope": "P1 / EXCH-001, original floors, side-16 periodic three-torus, normalized means, Q=11008/27, H/V=E_h, original dimensionless time, rectangular K and 2K. No detector.",
+  "inputs": {
+    "family": "strategy/physical-candidates/T-055-STATE-018-contract-v1.json",
+    "mask_cases": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        7,
+        22
+      ]
+    ]
+  },
+  "test": "All draws, either partner, fixed N>M. For L>=K>=max(2,ceil(N/2)), require a vanishing all-pairs bound in C([0,T_N]) for the same full X0, with T_N>0 independent of K,L; derive all needed evolved norms. Check overlap with R-617.",
+  "stop": "A slope, finite samples or R-585 subsequences alone do not suffice. No moving input, rescaled time, assumed smooth evolution, rough uniqueness or physical promotion. Stop on a same-data counterexample or name the unresolved estimate."
+}

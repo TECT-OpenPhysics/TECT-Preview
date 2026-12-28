@@ -995,3 +995,16 @@ A bounded archive/legacy and strategy/physical-candidates search for
 fixed waves, fixed carriers and common-data conversion found no
 reusable solution of this question. No external theorem, priority
 claim or external review.
+
+### 2026-12-28 -- T-055-STATE-019 / T-138: same-field convergence
+
+R-617 sections 1--2 APPLY to the fixed profiles and section 5 to the
+paired gap on a possibly shorter interval. R-585 section 2 supplies
+the variational form, NOT uniqueness. R-610 sections 7--8 supply an
+asymmetric identity, not smoothness of the evolved reference. See
+[sections 2--5](notes/fixed-limit-261228-v1.0.tex.txt) for the new velocity
+bound, nonlinear tail and two actual-flow comparisons. Bounded
+archive/legacy and strategy/physical-candidates searches for shifted
+or mean Hessian, velocity energy and fixed-wave convergence supplied
+no matching proof. No external flow result or novelty claim.
+Internal independent comparison shares regularity and defect estimates. Hostile sign, floor, projection and derivative-loss checks. Finite exact samples and seven scalar Lean lemmas only. No external review.

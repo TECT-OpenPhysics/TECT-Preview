@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-618](#r-618) | T-055-STATE-019 | One local conversion curve per fixed preparation. |
 | [R-617](#r-617) | T-055-STATE-018 | Two fixed preparations separate under independent cutoff refinement. |
 | [R-616](#r-616) | T-055-STATE-017 | Sufficient precision and complete masking for one past reservoir mean. |
 | [R-615](#r-615) | T-055-STATE-016 | One fixed past reading improves worst-case prediction across the R-614 window. |
@@ -21201,3 +21202,11 @@ The time is existential and can depend on N. No axial restriction after
 preparation, unique flow, instrument or physical promotion.
 [Proof](claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-018-result-v1.json),
 [boundary](negative-results/registry.md#ng-2026-12-28-state018-fixed-wave).
+
+### R-618 -- One local conversion curve per fixed preparation
+
+Each R-617 draw and either partner, fixed N>M>=0. Same full initial fields at every cutoff, no re-fit or event restriction.
+For L>=K>=max(2,ceil(N/2)), the H^2 x L^2 field difference and mean conversion difference are bounded by C_N K^(-2) uniformly on [0,T_N], with T_N>0 and C_N independent of both cutoffs and the draw. A single limiting curve per field; on the R-617 event the two limits still separate by at least ell*t there.
+Local existence time, not a certified lag. No uniformity in N, long-time control or general energy-class uniqueness.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/fixed-limit-261228-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-019-result-v1.json).
+No detector or physical promotion.

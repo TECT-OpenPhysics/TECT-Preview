@@ -2,7 +2,30 @@
   "data": [
     {
       "accepted_event_ids": [
-        "20261228-r-617-fixed-waves-under-refinement-2026-12-28"
+        "20261228-r-618-same-preparation-convergence-2026-12-28"
+      ],
+      "anchor": "r-618",
+      "claim_ref_basis": {},
+      "claim_refs": [],
+      "co_recorded_negative_tags": [],
+      "detail": {},
+      "detail_title": "One local conversion curve per fixed preparation",
+      "family_refs": [],
+      "id": "R-618",
+      "normalized_detail": {
+        "boundary": "",
+        "proof_anchor": "",
+        "publication_target": "",
+        "reuse": "",
+        "statement": ""
+      },
+      "summary": "One local conversion curve per fixed preparation.",
+      "title": "T-055-STATE-019"
+    },
+    {
+      "accepted_event_ids": [
+        "20261228-r-617-fixed-waves-under-refinement-2026-12-28",
+        "20261228-r-618-same-preparation-convergence-2026-12-28"
       ],
       "anchor": "r-617",
       "claim_ref_basis": {},
@@ -2480,33 +2503,6 @@
       },
       "summary": "Conditional auxiliary finite-word scalar n-Cauchy envelope for one non-radial grade-blind local cylinder: R-493 exact retained terms, R-510 local state, R-516 b=144 and R-517 b_eff=288 factorial tail; primary 50/50, independent 35/35, hostile 31/31, integrated 23/23 and eleven finite Lean declarations. Common U_n, minimal form, anchored n and physical layers remain open.",
       "title": "PAH-OMC-020 projective local-correlation word envelope"
-    },
-    {
-      "accepted_event_ids": [
-        "20260907-pah-omc-020-r-518-amplitude-only-radial-sector"
-      ],
-      "anchor": "r-518",
-      "claim_ref_basis": {},
-      "claim_refs": [],
-      "co_recorded_negative_tags": [],
-      "detail": {
-        "boundary_and_remaining_obligations": "The result is not a varying-Hilbert operator limit and does not provide a common `U_n`, terminal-square-compatible map, arbitrary-sequence N2b liminf/recovery, N2c/N4 boundary escape for general evolved cylinders, or N2d minimal-form selection beyond `H_rad`. The full anchored-`n` PAH-OMC-020 semigroup theorem remains open. No active T-054 gate or claim tier changes. There is no physical Pre-A, spacetime, QFT, gravity, continuum, Yang--Mills, mass-gap or TOE conclusion; external Markov time is not quantum real time, proper time or Lorentzian time.",
-        "classification_and_scope": "`auxiliary_support`, conditional ANALYTIC/EXACT/EXECUTED result for the unchanged PAH-001 functional, original directed PH/LK/AP/TR rates, labelled stationary state and external stochastic Markov time. The observables are bounded globally amplitude-Lipschitz finite-prefix cylinders in the amplitude-only invariant sector `D_rad`. At fixed anchored strip index `n>=2`, the order is `j->infinity` with `h_j=2^(-j)`, followed by the existing R-510 local-state passage; no new carrier, projection, rate, state, regulator or time scale is introduced.",
-        "statement": "For `f,g in D_rad` and `0<=t<=T`, all non-TR roots leave the amplitude-only test unchanged and R-511 gives `||L_TR,nj S_nj g||_2 <= 2 H_g L_g h_j`. Finite stationary `L2` contraction and variation of constants therefore give the uniform compact-time scalar correlation error `|<S_nj f,P_nj(t)S_nj g> - <S_nj f,S_nj g>| <= 2 T ||f||_infinity H_g L_g h_j`. Since `h_j=2^(-j)`, this tends to zero. R-510 sends the static sampled inner product to the local limiting state, while R-512 places `D_rad` in the zero-form kernel of the minimal closed form, so the radial target semigroup is stationary. The ordered scalar correlation convergence is thus established conditionally on this sector only.",
-        "verification": "Primary 31/31, non-importing independent 23/23, hostile 21/21 and integrated 19/19 pass. Lean 4.32.1 compiles seven finite rational declarations (residual coefficient, compact-time error, mesh halving, positivity/decay and two exact fixtures); it does not formalize the measure passage or the semigroup representation. Reproduce with: python -X utf8 verification/scripts/pah_omc020_radial_sector.py --check python -X utf8 codes/foundations/pah_omc020_radial_sector_independent.py --check python -X utf8 codes/foundations/pah_omc020_radial_sector_hostile.py --check python -X utf8 verification/scripts/pah_omc020_radial_sector_verify.py --check --lean-cache E:\\Dev\\TECT\\verification\\lean\\.lake\\packages Run JSON files are under `claims/C6-SPACETIME-SIGNATURE/runs/2026-09-07-pah-omc020-radial-sector/`; the source certificate is `strategy/pa-hyp/PAH-OMC-020-radial-sector-certificate.md` and the result card is `strategy/pa-hyp/PAH-OMC-020-radial-sector-result-v1.json`."
-      },
-      "detail_title": "PAH-OMC-020 amplitude-only radial-sector ordered correlation",
-      "family_refs": [],
-      "id": "R-518",
-      "normalized_detail": {
-        "boundary": "",
-        "proof_anchor": "",
-        "publication_target": "",
-        "reuse": "",
-        "statement": "For `f,g in D_rad` and `0<=t<=T`, all non-TR roots leave the amplitude-only test unchanged and R-511 gives `||L_TR,nj S_nj g||_2 <= 2 H_g L_g h_j`. Finite stationary `L2` contraction and variation of constants therefore give the uniform compact-time scalar correlation error `|<S_nj f,P_nj(t)S_nj g> - <S_nj f,S_nj g>| <= 2 T ||f||_infinity H_g L_g h_j`. Since `h_j=2^(-j)`, this tends to zero. R-510 sends the static sampled inner product to the local limiting state, while R-512 places `D_rad` in the zero-form kernel of the minimal closed form, so the radial target semigroup is stationary. The ordered scalar correlation convergence is thus established conditionally on this sector only."
-      },
-      "summary": "Conditional auxiliary theorem for bounded amplitude-only cylinders: R-511's radial residual and finite stationary contraction give a compact-time `j->infinity` correlation error `<= 2 T ||f||_infinity H_g L_g h_j`; R-510 local state passage and R-512 radial zero-form kernel identify the stationary radial target. Primary 31/31, independent 23/23, hostile 21/21, integrated 19/19 and seven finite Lean declarations pass. Mixed observables, common `U_n`, N2b--N2d, anchored `n`, and all physical/continuum conclusions remain open.",
-      "title": "PAH-OMC-020 amplitude-only radial-sector ordered correlation"
     }
   ],
   "kind": "reusable_results",

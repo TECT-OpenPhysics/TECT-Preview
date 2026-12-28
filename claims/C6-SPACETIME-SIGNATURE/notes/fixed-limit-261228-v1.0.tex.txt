@@ -1,0 +1,271 @@
+% Title: One conversion curve per fixed preparation
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-28; this version issued 2026-12-28
+% Status: R-618; T-055-STATE-019; auxiliary local cutoff theorem
+
+\section{Purpose and scope}
+
+R-617 separated different preparations, but left open whether a
+\emph{single} preparation gives one answer under refinement.
+Fix integers $0\le M<N$ and any R-617 section 2 draw, either
+partner. In the same notation the initial fields are
+\[
+ U_0=\sqrt p\,v_0\cos^2\theta_1/\sqrt{3/8},\qquad
+ b_0=ir\sqrt{2/(3+a^2)}
+ [\cos y+\cos z+\cos(y+z+\phi)+a\cos(y-z+\psi)] .
+\]
+Here $\theta_j=2\pi x_j/16$, $(y,z)=N(\theta_2,\theta_3)$,
+$0\le a\le 1/100$, $p=43/216-2r^2$, with the same R-593
+$r$ and R-614 first energy root $v_0$ (a real unit vector).
+Keep $Q=11008/27$, $H/V=E_h$ and the original dimensionless time.
+Use normalized norms and means on the periodic side-16 three-torus.
+Write $P_j$ for the integer Fourier box of radius $j$,
+$\Pi_K=(P_K,P_{2K})$, $X_K=(U_K,b_K)$ and
+\[
+ c_K=\Re\langle\bar b_K U_K^T U_K\rangle,\qquad
+ Z=H^2\times L^2,\qquad D_2=H^2\times H^2 .
+\]
+
+\paragraph{Theorem.}
+There exist $T_N>0$ and $C_N<\infty$ such that for every such
+draw, held identical in both flows, and all integers
+$L\ge K\ge\max(2,\lceil N/2\rceil)$,
+\[
+ \sup_{0\le t\le T_N}
+ \big(\|X_L(t)-X_K(t)\|_Z+|c_L(t)-c_K(t)|\big)
+ \le C_N K^{-2}.
+\]
+In particular $c_K$ converges uniformly to a single continuous
+curve for this draw. The constants need not be uniform in $N$.
+Every input fits from the first allowed cutoff. Its $H^6$ norms
+are bounded by a constant depending only on $N$ and fixed inputs;
+no differentiation of the root selection is needed. No evolved
+high norm is a hypothesis. The theorem is local in time and is
+not a statement about arbitrary energy-class data.
+
+\newpage
+\section{Real forms with both original floors}
+
+Write $F=H/V$, $G=\nabla_{\rm mean} F$, $A_X=G'(X)$ in the
+real mean pairing $(\cdot,\cdot)$; $\mathcal J=-i$.
+These are unprojected expressions on smooth fields.
+R-578 and R-585 give, with $e=1/16$,
+\[
+ X'=\mathcal J\Pi_K G(X),\qquad
+ G(X)=(R_{\rm P1}(U)-2e b\bar U,\ (1+|b|^2)b-eU^TU).
+\]
+All differentiations below are on actual finite flows using
+exact integrals. The Hessian is real symmetric, not necessarily
+complex linear. The leading order-field gradient is $\Delta^2 U$;
+the lower constant part has order at most two. Besides smooth
+potentials, the Class-II density in real coordinates is
+$\tfrac12\sum_j\partial_j U^T B(U)\partial_j U$.
+Use R-585 section 2 including the mixed coefficient and denominator
+derivatives: the denominators are $|U|^2+d_\rho$ and $M_X^2+d_M$,
+both floors positive. The pinned $2$ by $2$ coefficient matrix is
+positive semidefinite. No numerical Hessian or density guard is used.
+
+\paragraph{Form estimates.}
+On $\|X\|_{D_2}\le R$, for smooth $d=(v,w),f,h$,
+some $\Lambda=\Lambda_R>0$ gives
+\[
+ |(A_Xd,f)|\le C_R\|d\|_Z\|f\|_Z,\qquad
+ (A_Xd,d)+\Lambda\|d\|_2^2\asymp_R\|d\|_Z^2,
+\]
+\[
+ |F'''(X)[h,d,d]|\le C_R\|h\|_{D_2}\|d\|_Z^2 .
+\]
+Indeed the Class-II second variation per direction is
+\[
+ B[\partial v,\partial v]+2DB[v][\partial U,\partial v]
+ +\tfrac12 D^2B[v,v][\partial U,\partial U].
+\]
+The first part is nonnegative. The rest costs at most
+$C_R(\|v\|_\infty\|\nabla v\|_2+\|v\|_\infty^2)$.
+Use $H^{7/4}\subset L^\infty$ and Fourier interpolation to absorb
+this and the lower dispersion into an arbitrarily small multiple
+of $\|\Delta v\|_2^2$ plus $C_R\|v\|_2^2$. Local terms cost
+$C_R\|d\|_2^2$. This proves coercivity and, by polarization and
+scaling, continuity. For the third variation the two spatial
+derivatives occupy separate slots, each bounded in $L^2$;
+all other order factors are bounded in supremum. There are no
+derivatives of $b$; at most two $w$ factors cost $L^2$ each,
+with $h_b$ bounded in supremum.
+
+\newpage
+\section{A time derivative instead of a spatial commutator}
+
+Choose $R>1+\sup\|X_0\|_{D_2}$ at this $N$. Until first exit
+from the ball, set $V_1=(v,w)=X'$ and use the same shift:
+\[
+ V_1'=\mathcal J\Pi_K A_X V_1,\qquad
+ E=\tfrac12(A_X V_1,V_1)+\tfrac{\Lambda}{2}\|V_1\|_2^2 .
+\]
+The reservoir equation gives $\|w\|_{H^2}\le C_R$ directly:
+$H^2$ is an algebra in dimension three and the boxes contract
+Sobolev norms. In particular $\|V_1\|_{D_2}\le C_R(1+\sqrt E)$.
+The initial $E$ is uniformly bounded since $U_0\in H^6$ with
+a common bound and the nonlinear derivative terms lose at most
+two derivatives. Differentiating gives exactly
+\[
+ E'=\tfrac12 F'''(X)[V_1,V_1,V_1]
+       +\Lambda(-\mathcal J V_1,A_X V_1).
+\]
+Indeed $(a,\mathcal J\Pi_K a)=0$ even for $a$ outside the
+box, and $V_1$ lies in the box. Section 2 gives
+$|E'|\le C_R(E+E^{3/2})$. The reservoir cubic would not be
+controlled by three $L^2$ slots; one has the separate bound above.
+
+\paragraph{Closing the time interval.}
+Put $B_0=1+\sup E(0)$ and stop also at $E=2B_0$.
+On this joint bootstrap, $|E'|+\|X'\|_{D_2}\le D_N$ with
+$D_N\ge1$ independent of $K$. For $t\le 1/(2D_N)$ neither
+quantity can reach its exit barrier by integration. This gives
+a common positive time with $X,X'$ bounded in $D_2$.
+No smoothness of an infinite-dimensional flow has been used.
+
+\paragraph{Gaining space from the equation.}
+Write $G_U=\Delta^2 U+D_{\rm low}U+P(U,b)$ with constant
+$D_{\rm low}$ of order at most two. The derivative terms of $P$
+are smooth coefficients times $\partial^2 U$ or
+$\partial U\,\partial U$. They are bounded in $L^2$ since
+$H^2\subset W^{1,4}$. Thus
+$\Delta^2 U=iv-P_K(D_{\rm low}U+P)$ is bounded in $L^2$,
+giving $H^4$ by Fourier weights and the zero mode bound.
+Now the same right side is bounded in $H^2$ by its algebra
+property and smooth composition, giving $\|U\|_{H^6}\le C_N$.
+
+\newpage
+\section{The signed difference on one common box}
+
+Also $\|b\|_{H^4}\le C_N$. For $s=3,4$ in order, take one
+spatial derivative of the reservoir equation and use the
+$H^{s-1}$ algebra bound on products, placing the derivative
+on one factor at a time. With the previous bound on $b$ in
+$H^{s-1}$ this gives $\|b'\|_{H^s}\le C_N(1+\|b\|_{H^s})$.
+Integrate and use Gronwall. No projector bound in supremum
+norm is required.
+
+\paragraph{Exact defect.}
+For $X=X_L$, $Y=X_K$ use $Y$ unchanged in the larger box:
+\[
+ S=Y'-\mathcal J\Pi_L G(Y)=\mathcal J(\Pi_K-\Pi_L)G(Y).
+\]
+The entire constant-coefficient linear part vanishes in $S$.
+The remaining gradients are bounded in $H^4$ for both fields
+by section 3 and the reservoir bound: at most two derivatives
+fall on $U$, none on $b$. Smooth coefficients have bounded
+$H^4$ norm by the chain rule. Every mode in the difference of
+the boxes has physical frequency above $\pi K/8$. Hence
+\[
+ \|S\|_Z\le \|S\|_{D_2}\le C_N(1+(\pi K/8)^2)^{-1}.
+\]
+This tests the discarded nonlinear modes, not just an initial tail.
+
+\paragraph{Averaged Hessian, not an endpoint linearization.}
+Let $d=X-Y$, $Z_\theta=Y+\theta d$,
+$\bar A=\int_0^1 A_{Z_\theta}\,d\theta$. Then
+\[
+ d'=\mathcal J\Pi_L\bar A d-S,\qquad
+ E_d=\tfrac12(\bar A d,d)+\tfrac{\Lambda}{2}\|d\|_2^2
+       \asymp_N \|d\|_Z^2 .
+\]
+The segment stays in the ball and its time derivative is bounded
+in $D_2$. Since $d$ is in the larger box, skew symmetry gives
+\[
+ E_d'=\tfrac12\int_0^1 F'''(Z_\theta)[Z_\theta',d,d]\,d\theta
+       -(\bar A d,S)+\Lambda(-\mathcal J d,\bar A d)
+       -\Lambda(d,S).
+\]
+Apply section 2 also to the defect test $S$ and the shifted
+test $-\mathcal J d$. Thus
+$|E_d'|\le C_N(E_d+\sqrt{E_d}\,K^{-2})
+\le C_N'(E_d+K^{-4})$.
+Since $E_d(0)=0$, Gronwall gives the claimed field rate.
+No Hessian was commuted through a projector.
+
+\newpage
+\section{Independent comparison and the limiting signal}
+
+\paragraph{Asymmetric check.}
+Instead of differentiating a mean Hessian, put
+$\delta G=G(X)-G(Y)$ and use the R-610 relative functional
+\[
+ R_*=F(X)-F(Y)-(G(Y),d)+\Lambda\|d\|_2^2/2.
+\]
+Taylor integration with weight $1-\theta$ in section 2 gives
+$R_*\asymp_N\|d\|_Z^2$. Direct differentiation yields
+\[
+ R_*'=-(\delta G,S)+(\delta G-A_Yd,Y')
+       +\Lambda(d,\mathcal J\Pi_L\delta G-S).
+\]
+The middle term is the integral of
+$(1-\theta)F'''(Z_\theta)[Y',d,d]$, bounded by $C_N\|d\|_Z^2$.
+The first and shifted terms use the first form estimate with
+tests $S,-\mathcal J d$ and ordinary Cauchy--Schwarz.
+Thus $|R_*'|\le C_N(R_*+K^{-4})$ as well. This check shares
+the regularity and defect estimates, not the comparison identity.
+
+\paragraph{From Cauchy to the actual readout.}
+The signal difference is bounded by
+\[
+ \|d_b\|_2\|U_L\|_4^2
+ +\|b_K\|_2\|d_U\|_\infty(\|U_K\|_2+\|U_L\|_2).
+\]
+This proves the scalar estimate. Completeness of $C([0,T_N];Z)$
+and of the continuous real curves gives full sequence convergence;
+sending $L$ to infinity preserves the error bound. This does not
+use uniqueness of general R-585 weak solutions.
+
+\paragraph{Compatibility with the paired event.}
+Take $T_N=\min(1/(2D_N),\tau_N)$ using R-617 section 5.
+Its proof gives $c_{+,K}(t)-c_{-,L}(t)\ge\ell t$ for
+$0\le t\le\tau_N$ on the excursion event, $\ell=0.000225$.
+The two limiting curves therefore still differ by at least
+$\ell T_N/2$ on $[T_N/2,T_N]$ despite identical initial
+low records. The convergence theorem itself requires no event.
+The time may be shorter than a previously usable separation
+interval. No prescribed lag or detector resolution is certified.
+
+\newpage
+\section{Devil's-advocate checks and boundary}
+
+\paragraph{Could alternating answers survive the short-time slope?}
+A common slope with a common quadratic remainder alone permits
+alternating quadratic coefficients. R-585 compactness alone
+also allows several cluster points. The necessary new comparison
+is between two true trajectories from the same field at arbitrary
+nested cutoffs, not only neighboring or dyadic cutoffs.
+
+\paragraph{Does an energy constraint give the initial high norms?}
+No. They come from the actual finite profiles at fixed $N$.
+Letting $N$ move with $K$, allowing arbitrary rough tails, or
+resetting the phases would change the question. The argument
+does not settle the energy-class uniqueness problem. A long-time
+extension would need continued cutoff-independent control.
+
+\paragraph{Could a hidden modification explain convergence?}
+The shift is only in the estimate. Both projections retain real
+and imaginary parts together. A split mask breaks the skew test.
+A Hessian at just one endpoint misses nonlinear remainders.
+The executable checks these negative controls, the pinned floors,
+a real polynomial slice and diagonal mask samples. They do not
+simulate the evolution or prove the Sobolev inequalities.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-618; T-055-STATE-019; C6-SPACETIME-SIGNATURE.
+Precise statement: section 1; limiting readout in section 5.
+Scope: fixed R-617 inputs, fixed volume, common local time.
+Dependencies: P1, EXCH-001, R-578, R-585, R-610, R-617.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; partial Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/fixed_limit.py
+Expected output: FIXED-LIMIT: PASS.
+Falsification gate: same-input tail gap, missing derivative,
+lost uniform time or incorrect comparison on the stated boxes.
+Tier before / after: C6 T1 / T1. No T-054 change.
+No-overclaim statement: no rough uniqueness, physical Pre-A or QFT.
+Next required action: no automatic successor. Recheck on a defect.
+\end{verbatim}
+Internal independent and hostile review only. Lean covers scalar
+identities and inequalities, not the flow. External review invited.
