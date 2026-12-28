@@ -1,0 +1,49 @@
+{
+  "id": "T-055-STATE-018-CONTRACT-v1",
+  "date": "2026-12-28",
+  "base": "a25faecda5b8c0981cbf8ec497313f30cd58b383",
+  "task_id": "T-137",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "claims/C6-SPACETIME-SIGNATURE/notes/triad-memory-261215-v1.0.tex.txt": "add9eaf99b9cd3b969160d73f5c7d150d93839907385bc8554dc12f81ac7987a",
+    "claims/C6-SPACETIME-SIGNATURE/notes/four-wave-261227-v1.0.tex.txt": "d3acc8a659f55a4e83192289091fb823c468e0ab6d569bb70d360a4b564d9cf9",
+    "claims/C6-SPACETIME-SIGNATURE/notes/edge-current-261215-v1.0.tex.txt": "758b8e457f7a6cafc78aa0ee7062637bdd8fec3a98268b27e8595d252efa50ff",
+    "claims/C6-SPACETIME-SIGNATURE/notes/common-data-reservoir-tails-261121-v1.0.tex.txt": "de8df39972ba3d1a9f2e836bf1cde88f726a83fb04ada10820b72fb189414cdb",
+    "claims/C6-SPACETIME-SIGNATURE/notes/classii-weak-limit-261121-v1.0.tex.txt": "3c6919102f666d1d1f436f9500c6728166685a5afff0c81dc06ee2b463e3bdc1",
+    "claims/C6-SPACETIME-SIGNATURE/notes/past-charge-261227-v1.0.tex.txt": "f8a47e79186a5347b9bab53ef0bcde49b23977992de9f81f1e7540d594415231",
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "strategy/physical-candidates/T-055-STATE-015-contract-v1.json": "ac2ebef4f3160555c703575b71e8581093eb1c6fb0267a9a459512d345a39bb5",
+    "strategy/physical-candidates/T-055-STATE-015-result-v1.json": "3a399eae632fdfb4492a5d471f986508b6ecb18bfcd6fdaba6ca967fcadbbd15",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-four-wave.json": "429aa4e51645f6ea98b4fdfd900ed4460c7a1c68f506d1607c5bffe23870b883",
+    "verification/scripts/four_wave.py": "25e1d19587d9b00004e73247e07bc7e33270668c2b6e7749e3cc8af81cdfdd9d",
+    "verification/scripts/pah_v2_gd001_lean.py": "76035cd98d8bba5907776c509b7b0c9afc72e68c5c84bc588611832c6dfecf32"
+  },
+  "question": "For fixed N above M, do paired common four-wave preparations give a uniform positive-time conversion gap as the K/2K boxes grow?",
+  "scope": "P1 / EXCH-001, original floors, side-16 periodic three-torus, normalized means, Q=11008/27, H/V=E_h, original dimensionless time, rectangular K and 2K. No detector.",
+  "prepare": "Choose any integer N>M>=0 once. Use R-614 sections 1-3 with y=N theta2,z=N theta3, identical amplitude law, phases, first energy root and observable excursion event. Compare each draw with both diagonal phases translated by pi. Each initial field is identical across K, no re-fit. Do not identify the two members pointwise.",
+  "inputs": {
+    "family": "strategy/physical-candidates/T-055-STATE-015-contract-v1.json",
+    "threshold": "max(2,ceil(N/2))",
+    "mask_cases": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        7,
+        12
+      ]
+    ]
+  },
+  "test": "Confirm exact O=Pi_M(P,sigma,W,J) at zero. On a positive-mass region require a positive lower bound for the difference of future mean Re tr W on a common nonzero closed time interval away from zero, for every pair of sufficiently large finite cutoffs, even unequal. Constants may depend on N. No preassigned lag or detector noise budget.",
+  "stop": "No axial reduction once transverse modes enter. A slope alone, a shrinking window, or a failed estimate is inconclusive. A failure must address the same common preparation, not generic or moving inputs. No unique flow, physical identification or automatic successor."
+}

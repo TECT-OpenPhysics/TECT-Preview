@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-28-state018-fixed-wave",
+      "branch": "T-055-STATE-018",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-018 / C6: the present low record determines future mean conversion once the preparation no longer moves with the cutoff.",
+        "consequence": "The obstruction persists for fixed N above the band. No exclusion of extra records, finer observation or a unique flow for each fully specified preparation.",
+        "evidence": "[R-617](../claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt) sections 2--5, [contract](../strategy/physical-candidates/T-055-STATE-018-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-fixed-wave.json).",
+        "failure_mode": "At a common cutoff the paired preparations have equal O, H and Q but opposite slopes with a uniform quadratic remainder. At each time in the certified interval any one common answer misses at least one member by at least ell*tau_N/4."
+      },
+      "detail_title": "Refinement does not remove the fixed-field ambiguity",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Present-only ambiguity persists for fixed initial fields.",
+      "tag": "NG-2026-12-28-STATE018-FIXED-WAVE"
+    },
+    {
       "anchor": "ng-2026-12-27-state017-population-mask",
       "branch": "T-055-STATE-017",
       "claim_ref_basis": {
@@ -2016,26 +2037,6 @@
       "kind": "no_go",
       "summary": "EXP-000810 / R-168 v1.1 leaves eight frozen non-map hard-row cells non-PASS and hence no all-PASS survivor. A state, law, dynamics, regulator, compactness or gauge change is substantively new and must be versioned and fully rerun; this is not a no-go for such a future candidate",
       "tag": "NG-2026-08-11-PRE-A-ROUND1-CURRENT-VERSION-MAP-ONLY-ADMISSION-REPAIR"
-    },
-    {
-      "anchor": "ng-2026-08-11-pre-a-round1-current-tree-prospective-holdout-nonexistence",
-      "branch": "issue an actual prospective Round-1 holdout from the audited registered checkpoint",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260811-r-168-v1-0-freezes-the-prospective-holdout-sche"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "no actual prospective freeze can be issued from that audited snapshot. A future route remains open after an independent custodian's signed opaque commitment, a candidate-neutral target contract, at least one admitted candidate-specific microscopic map and nonempty prediction, complete common- input ledger, separately authorized public remote commit/tag, and independent cryptographic remote-object/ref verification. No target, freeze record or tag is created here, and this is not a universal no-go for future candidates.",
-        "evidence": "EXP-000807--808 / R-168 v1.0 audit commit `99157442831c0e44d425b5d5f8cd78856c57da53` and finds zero official freeze records, zero locally registered `freeze/*` tags observed at audit execution, zero admitted microscopic survivors and no admitted M1, M2 or M5 microscopic- map/nonempty-prediction pair. M2's registered physical-prediction list is empty and its holdout flag is false. The tag count is an informational local observation only, not a stable blocker, remote query or cryptographic receipt.",
-        "failure_mode": "treat the current hash-addressed Round-1 repository snapshot as if it already contained the external commitment, admitted microscopic map, frozen prediction and public remote provenance required for a real blind holdout."
-      },
-      "detail_title": "the audited checkpoint cannot issue an actual prospective holdout",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "commit `99157442831c0e44d425b5d5f8cd78856c57da53` has zero official freeze records, zero admitted microscopic survivors and no admitted M1/M2/M5 map/prediction pair; the separately reported zero local `freeze/*` tags is informational and non-load-bearing. Obtain external commitment, an admitted microscopic map/prediction and cryptographic remote verification; this is a current-snapshot audit, not a future no-go",
-      "tag": "NG-2026-08-11-PRE-A-ROUND1-CURRENT-TREE-PROSPECTIVE-HOLDOUT-NONEXISTENCE"
     }
   ],
   "kind": "negative_records",

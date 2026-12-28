@@ -763,3 +763,12 @@ C6 T1 and T-054 unchanged.
 See [proof](notes/past-charge-261227-v1.0.tex.txt),
 [certificate](../../strategy/physical-candidates/T-055-STATE-017-result-v1.json) and
 [negative record](../../negative-results/registry.md#ng-2026-12-27-state017-population-mask).
+
+### R-617 / T-055-STATE-018: fixed initial fields
+
+At each fixed integer N>M>=0 the paired common fields agree on the full present. On the R-614 excursion event their signed mean conversions separate by at least ell*t on [tau_N/2,tau_N] for every pair K,L>=max(2,ceil(N/2)), ell=0.000225 and tau_N>0 independent of both cutoffs.
+[Proof](notes/fixed-wave-261228-v1.0.tex.txt),
+[certificate](../../strategy/physical-candidates/T-055-STATE-018-result-v1.json) and
+[negative record](../../negative-results/registry.md#ng-2026-12-28-state018-fixed-wave).
+No numerical lag, limiting uniqueness, readout or physical claim.
+C6 T1 and T-054 unchanged.

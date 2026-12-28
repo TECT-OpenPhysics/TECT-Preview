@@ -1,0 +1,32 @@
+{
+  "id": "T-055-STATE-018-RESULT-v1",
+  "task_id": "T-137",
+  "date": "2026-12-28",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-617",
+  "exploration_id": "EXP-001899",
+  "negative_id": "NG-2026-12-28-STATE018-FIXED-WAVE",
+  "overall_verdict": "PROVED_FIXED_FIELD_FINITE_WINDOW",
+  "question": "Can two fixed, matched preparations retain a positive future mean conversion gap when only the cutoff increases?",
+  "scope": "P1 / EXCH-001, original floors, side-16 periodic three-torus, normalized means, Q=11008/27, H/V=E_h, original dimensionless time, rectangular K and 2K. No detector.",
+  "family": "Choose any integer N>M>=0 once. Use R-614 sections 1-3 with y=N theta2,z=N theta3, identical amplitude law, phases, first energy root and observable excursion event. Compare each draw with both diagonal phases translated by pi. Each initial field is identical across K, no re-fit. Do not identify the two members pointwise.",
+  "statement": "At each fixed integer N>M>=0 the paired common fields agree on the full present. On the R-614 excursion event their signed mean conversions separate by at least ell*t on [tau_N/2,tau_N] for every pair K,L>=max(2,ceil(N/2)), ell=0.000225 and tau_N>0 independent of both cutoffs.",
+  "method": "Full projected tangent defect and R-610 relative energy, independently direct smooth tests and the reservoir skew cancellation. Both give O_N(t^2) without high evolved norms.",
+  "boundary": "For a paired event above 1e-6, not arbitrary distinct fields. Existing R-585 subsequential limits inherit separation, without uniqueness. No guarantee of a specified numerical lag or detector budget.",
+  "verification": "Independent analytic derivation and internal hostile checks. Exact moments and mask examples, R-614 replay, seven partial Lean lemmas. No external review or formal flow proof.",
+  "reproduce": "python -B -X utf8 verification/scripts/fixed_wave.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/fixed_wave.py --lean-cache verification/lean/.lake/packages",
+  "expected": "FIXED-WAVE: PASS",
+  "falsifier": "Leakage at M<N, a changed joint level, missed real slope, or failure of the cutoff-independent remainder on this family.",
+  "non_claims": "No physical readout, full limiting dynamics, general time interval, uniformity in N, physical Pre-A, spacetime, gravity, QFT, C6 tier or T-054 change.",
+  "next_action": "No automatic successor. Revisit for a specific error or a separately authorized quantitative lag target. A physical readout still requires an independently calibrated state, time, loss and disturbance map.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-018-contract-v1.json": "bcc5000711af13c3715d2c3de98ca33ff38520a20ea8740ba22bda5b57b90f46",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt": "9de4bb3c1422bdb7b7e5cd6dfa1e5a01d6947dc527374969d400ab17a4c78adf",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.pdf": "b8fb143933b6e1a2225deef0ca32c293db262780e0f5916761089a12f346a865",
+    "verification/lean/Tect/FixedWave.lean": "87f6890defb72bda83a4ffddb94beacdcaf421c791656a9e8a44faa2b0fcf147",
+    "verification/scripts/fixed_wave.py": "30882a679677a061979a4cfd2c344b8dbc9a51b281550158c8898843d5e3b84c",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-fixed-wave.json": "120053a48102e2c02b72c90c1cda689f297893ac5ba0cee6b279759bb37522e6"
+  }
+}

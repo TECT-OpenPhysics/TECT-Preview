@@ -1,6 +1,29 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-07-28-a13-centered-quadratic-null-cone-normalizer",
+      "branch": "infer a nonlinear root normalizer from exact centering, PSD tangent covariance, and finite unweighted covariance/double-divergence costs",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "claim_route": "Prove a universal nonlinear one-root bound from exact centering, positive semidefinite tangent covariance, finite E||W||_HS^2, and finite E(delta^2W)^2, without a separate coercive tail margin.",
+        "consequence": "Centering, PSD, and finite unweighted H/K_W cannot replace a strict common-null-cone recession margin. This is an abstract trace-compatible tensor no-go, not a legal A1 production counterexample.",
+        "evidence": "R-116 proof note, Proposition 6.1; primary exact moments and tube threshold 30/30; independent Gauss--Hermite reconstruction 23/23; integrated manifest-pinned verifier.",
+        "failure_mode": "For independent standard U,V set Q=U^2-V^2, b=2, tau=4(U^2+V^2), and L=((2+Q)^2-tau)/2. Exact Gaussian moments give E L=0. With W=DQ tensor DQ, E||W||_HS^2=128, delta^2W=4(U^2-V^2)^2-12(U^2+V^2)+8, E(delta^2W)^2=1088. In rotated coordinates u=(U+V)/sqrt(2), v=(U-V)/sqrt(2), L<=8-2v^2 on |u|<=1/|v|. After including the Gaussian density, the exponential rate is (2q-1/2)v^2. It is positive for q>1/4, while equality leaves the nonintegrable tube width 1/|v|. Hence E exp(-qL)=infinity for every q>=1/4."
+      },
+      "detail_title": "exact centering and finite unweighted tensor costs do not control a common null cone",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "for independent U,V, the exactly centered packet L=((2+U^2-V^2)^2-4(U^2+V^2))/2 has H=128 and K_W=1088, yet E exp(-qL) diverges for every q>=1/4 along a common-null-cone tube. A strict parabolic-tangent recession margin or a critical-stratum theorem is indispensable. This is an abstract trace-compatible tensor no-go, not an A1 production counterexample",
+      "tag": "NG-2026-07-28-A13-CENTERED-QUADRATIC-NULL-CONE-NORMALIZER"
+    },
+    {
       "anchor": "ng-2026-07-28-a13-averaged-covariance-before-hs-square",
       "branch": "interpret the R-107 complete-cluster determinant covariance as an already averaged matrix and use `||E S||_HS^2` without an explicit nonlinear remainder or sextic tradeoff",
       "claim_ref_basis": {
@@ -2181,30 +2204,6 @@
       "kind": "no_go",
       "summary": "dyadic Riesz boundary modulation forces H6 and the scalar envelope far above the production target",
       "tag": "NG-2026-07-21-A12-SHARP-CUBE-SCALAR-BUDGET"
-    },
-    {
-      "anchor": "f-2026-07-21-a7-zero-frozen-exclusion",
-      "branch": "exclusion of zero-frozen negative commutator directions",
-      "claim_ref_basis": {
-        "A10-CLASSII-RELATIVE-COMMUTATOR-REDUCTION": "structured_exact",
-        "A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE": "structured_unique_family:A7"
-      },
-      "claim_refs": [
-        "A10-CLASSII-RELATIVE-COMMUTATOR-REDUCTION",
-        "A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE"
-      ],
-      "detail": {
-        "consequence": "The relative theorem must classify and entropy-control these directions, not exclude them. The same family proves that `alpha_c=0` is impossible uniformly in the cutoff, but it does not falsify a positive-entropy estimate: its trace loss is `O(KA^2)` against `O(K^4A^2)` Cameron--Martin entropy. Action recovery and the corrected relative log- Laplace estimate remain separate open gates; A7 Nelson closure and the interacting Gibbs measure remain open.",
-        "evidence": "`A10-CLASSII-RELATIVE-COMMUTATOR-REDUCTION`. Put the past field to zero and take one new-shell common-phase plane wave `z=A exp(i k.x)e_1`. Then `B(0)=0`, hence `Q_j^fr=0`, while constant density and moments give `J_A=K_A=0` and zero raw endpoint energy. But `B(z)` is nonzero PSD and `Gamma_<=j` is positive definite, so exactly `C_j=-t_(Gamma_<=j)(B(z))<0`. Primary 47/47, non-importing independent 34/34, and integrated 101/101 checks reproduce the sign, the strict `Gamma_j` frozen convention, and the sharp-cube coefficient.",
-        "failure_mode": "The first wording of `A7-CLASSII-FROZEN-ENERGY-RELATIVE-COMMUTATOR-BOUND` required excluding a direction with zero complete frozen energy and a negative coefficient commutator. That criterion is false after the exact covariance trace is included."
-      },
-      "detail_title": "zero-frozen exclusion criterion",
-      "family_refs": [
-        "A7"
-      ],
-      "kind": "fired_falsifier",
-      "summary": "covariance trace makes an active-doublet common-phase plane wave strictly negative",
-      "tag": "F-2026-07-21-A7-ZERO-FROZEN-EXCLUSION"
     }
   ],
   "kind": "negative_records",

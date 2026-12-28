@@ -5,12 +5,13 @@
 
 Authorities: `negative-results/registry.md`.
 
-**427 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 351 · retraction: 5
+**428 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 352 · retraction: 5
 
 Latest 25 records:
 
 | ID | Type | Tested route |
 |---|---|---|
+| [`NG-2026-12-28-STATE018-FIXED-WAVE`](registry.md#ng-2026-12-28-state018-fixed-wave) | no_go | T-055-STATE-018 |
 | [`NG-2026-12-27-STATE017-POPULATION-MASK`](registry.md#ng-2026-12-27-state017-population-mask) | no_go | T-055-STATE-017 |
 | [`NG-2026-12-27-STATE016-MASKED-SLOPE`](registry.md#ng-2026-12-27-state016-masked-slope) | no_go | T-055-STATE-016 |
 | [`NG-2026-12-27-STATE015-FOUR-WAVE`](registry.md#ng-2026-12-27-state015-four-wave) | no_go | T-055-STATE-015 |
@@ -35,7 +36,6 @@ Latest 25 records:
 | [`NG-2026-12-13-GEO003-SEED-ERASURE`](registry.md#ng-2026-12-13-geo003-seed-erasure) | no_go | T-055-GEO-003 at small exit |
 | [`NG-2026-12-13-GEO001-INVARIANT-ORDER`](registry.md#ng-2026-12-13-geo001-invariant-order) | no_go | T-055-GEO-001 at R-579 minima |
 | [`NG-2026-12-13-EXCH017-SPLIT-PROFILE`](registry.md#ng-2026-12-13-exch017-split-profile) | no_go | EXCH-017 separated midpoint Duhamel derivative on R-585 pairs |
-| [`NG-2026-12-13-EXCH015-GLOBAL-TWO-HIGH-TAIL`](registry.md#ng-2026-12-13-exch015-global-two-high-tail) | no_go | extend EXCH-014 two-high-input tail decay to the full signed mixed free form |
 
 Search without loading the full registry:
 

@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**441 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**442 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-617`](../RESULTS-LEDGER.md#r-617) | Fixed initial waves under cutoff refinement | See authority |
 | [`R-616`](../RESULTS-LEDGER.md#r-616) | Precision required for one past population read | See authority |
 | [`R-615`](../RESULTS-LEDGER.md#r-615) | One fixed past conversion reading beats current-only prediction | See authority |
 | [`R-614`](../RESULTS-LEDGER.md#r-614) | Conditional memory with varying exact records | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-595`](../RESULTS-LEDGER.md#r-595) | Conditional density competition with two growing shells | See authority |
 | [`R-594`](../RESULTS-LEDGER.md#r-594) | Local nonlinear density competition at equal initial contrast | See authority |
 | [`R-593`](../RESULTS-LEDGER.md#r-593) | Nonlinear density growth at fixed energy and charge | See authority |
-| [`R-592`](../RESULTS-LEDGER.md#r-592) | Invariant rigidity of the fixed-charge EXCH minimum | See authority |
 
 Search without loading the full ledger:
 

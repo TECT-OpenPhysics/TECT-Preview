@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-617](#r-617) | T-055-STATE-018 | Two fixed preparations separate under independent cutoff refinement. |
 | [R-616](#r-616) | T-055-STATE-017 | Sufficient precision and complete masking for one past reservoir mean. |
 | [R-615](#r-615) | T-055-STATE-016 | One fixed past reading improves worst-case prediction across the R-614 window. |
 | [R-614](#r-614) | T-055-STATE-015 | Four-wave conditional memory at varying exact records with a late magnitude guarantee. |
@@ -21192,3 +21193,11 @@ population at -T, T=1/8000. At mean population error <=1e-19 the full-law worst 
 [certificate](strategy/physical-candidates/T-055-STATE-017-result-v1.json),
 [boundary](negative-results/registry.md#ng-2026-12-27-state017-population-mask).
 No sharp threshold, physical readout, continuum or T-054 promotion.
+
+### R-617 -- Fixed initial waves under cutoff refinement
+
+At each fixed integer N>M>=0 the paired common fields agree on the full present. On the R-614 excursion event their signed mean conversions separate by at least ell*t on [tau_N/2,tau_N] for every pair K,L>=max(2,ceil(N/2)), ell=0.000225 and tau_N>0 independent of both cutoffs.
+The time is existential and can depend on N. No axial restriction after
+preparation, unique flow, instrument or physical promotion.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-018-result-v1.json),
+[boundary](negative-results/registry.md#ng-2026-12-28-state018-fixed-wave).

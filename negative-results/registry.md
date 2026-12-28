@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-28-STATE018-FIXED-WAVE](#ng-2026-12-28-state018-fixed-wave) | T-055-STATE-018 | Present-only ambiguity persists for fixed initial fields. |
 | [NG-2026-12-27-STATE017-POPULATION-MASK](#ng-2026-12-27-state017-population-mask) | T-055-STATE-017 | Coarse population readings can lose all minimax value under bounded errors. |
 | [NG-2026-12-27-STATE016-MASKED-SLOPE](#ng-2026-12-27-state016-masked-slope) | T-055-STATE-016 | A single noisy past conversion improves but cannot guarantee exact recovery globally. |
 | [NG-2026-12-27-STATE015-FOUR-WAVE](#ng-2026-12-27-state015-four-wave) | T-055-STATE-015 | Non-atomic varying exact records need not close; early absolute accuracy can fail. |
@@ -11737,3 +11738,21 @@ present-only rule. Equality follows by ignoring the past in reverse.
 
 **Consequence.** No worst-case gain at this precision. This does not
 exclude higher precision, restricted noise or a different readout.
+
+### NG-2026-12-28-STATE018-FIXED-WAVE -- Refinement does not remove the fixed-field ambiguity
+
+**Branch / claim.** T-055-STATE-018 / C6: the present low record
+determines future mean conversion once the preparation no longer
+moves with the cutoff.
+
+**Failure mode.** At a common cutoff the paired preparations have
+equal O, H and Q but opposite slopes with a uniform quadratic
+remainder. At each time in the certified interval any one common
+answer misses at least one member by at least ell*tau_N/4.
+
+**Evidence.** [R-617](../claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt) sections 2--5,
+[contract](../strategy/physical-candidates/T-055-STATE-018-contract-v1.json) and [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-fixed-wave.json).
+
+**Consequence.** The obstruction persists for fixed N above the band.
+No exclusion of extra records, finer observation or a unique flow
+for each fully specified preparation.

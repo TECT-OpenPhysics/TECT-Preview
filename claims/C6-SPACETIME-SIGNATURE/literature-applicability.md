@@ -979,3 +979,19 @@ Bounded past-population, one-past-charge and population-minimax
 lookup in archive/legacy and strategy/physical-candidates produced
 no reusable proof. Internal independent estimates, mask enumeration
 and hostile review only. No novelty or external review claim.
+
+### 2026-12-28 -- T-055-STATE-018 / T-137: fixed-wave refinement
+
+Target: a common finite-time separation for the same two initial fields.
+R-614 sections 2--3 APPLY to static moments by integer covering with
+fixed N and identical energy repair. R-607 section 3 axial evolution
+DOES NOT APPLY once K reaches N. R-610 sections 7--8 APPLY to the
+new smooth tangent path after bounding its defect in the full boxes.
+R-584 and R-585 supply energy control and fixed-input compactness, not
+limiting uniqueness. [Sections 3--5](notes/fixed-wave-261228-v1.0.tex.txt)
+check sign, volume, clipping and independent cutoff quantifiers by two
+estimates; scalar and finite mask tests only. No R-616 detector import.
+A bounded archive/legacy and strategy/physical-candidates search for
+fixed waves, fixed carriers and common-data conversion found no
+reusable solution of this question. No external theorem, priority
+claim or external review.

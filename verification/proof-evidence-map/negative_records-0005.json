@@ -1,6 +1,30 @@
 {
   "data": [
     {
+      "anchor": "f-2026-07-21-a7-zero-frozen-exclusion",
+      "branch": "exclusion of zero-frozen negative commutator directions",
+      "claim_ref_basis": {
+        "A10-CLASSII-RELATIVE-COMMUTATOR-REDUCTION": "structured_exact",
+        "A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE": "structured_unique_family:A7"
+      },
+      "claim_refs": [
+        "A10-CLASSII-RELATIVE-COMMUTATOR-REDUCTION",
+        "A7-CLASSII-RENORMALISED-ENERGY-COMPOSITE"
+      ],
+      "detail": {
+        "consequence": "The relative theorem must classify and entropy-control these directions, not exclude them. The same family proves that `alpha_c=0` is impossible uniformly in the cutoff, but it does not falsify a positive-entropy estimate: its trace loss is `O(KA^2)` against `O(K^4A^2)` Cameron--Martin entropy. Action recovery and the corrected relative log- Laplace estimate remain separate open gates; A7 Nelson closure and the interacting Gibbs measure remain open.",
+        "evidence": "`A10-CLASSII-RELATIVE-COMMUTATOR-REDUCTION`. Put the past field to zero and take one new-shell common-phase plane wave `z=A exp(i k.x)e_1`. Then `B(0)=0`, hence `Q_j^fr=0`, while constant density and moments give `J_A=K_A=0` and zero raw endpoint energy. But `B(z)` is nonzero PSD and `Gamma_<=j` is positive definite, so exactly `C_j=-t_(Gamma_<=j)(B(z))<0`. Primary 47/47, non-importing independent 34/34, and integrated 101/101 checks reproduce the sign, the strict `Gamma_j` frozen convention, and the sharp-cube coefficient.",
+        "failure_mode": "The first wording of `A7-CLASSII-FROZEN-ENERGY-RELATIVE-COMMUTATOR-BOUND` required excluding a direction with zero complete frozen energy and a negative coefficient commutator. That criterion is false after the exact covariance trace is included."
+      },
+      "detail_title": "zero-frozen exclusion criterion",
+      "family_refs": [
+        "A7"
+      ],
+      "kind": "fired_falsifier",
+      "summary": "covariance trace makes an active-doublet common-phase plane wave strictly negative",
+      "tag": "F-2026-07-21-A7-ZERO-FROZEN-EXCLUSION"
+    },
+    {
       "anchor": "f-2026-07-21-a7-infinitesimal-commutator-form",
       "branch": "A7 commutator-alone all-eta sufficient bound",
       "claim_ref_basis": {

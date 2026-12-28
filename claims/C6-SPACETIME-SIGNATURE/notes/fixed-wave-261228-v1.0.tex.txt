@@ -1,0 +1,264 @@
+% Title: Fixed initial waves separate under cutoff refinement
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-28; this version issued 2026-12-28
+% Status: R-617; T-055-STATE-018; auxiliary finite Hamiltonian theorem
+
+\section{Purpose and scope}
+
+Can a hidden phase affect the future low band when the two initial
+fields are fixed once, rather than moved to each new cutoff?
+Use the original P1 / EXCH-001 flow with both floors on the periodic
+side-16 three-torus. Write $\langle\cdot\rangle$ for the spatial
+mean, take normalized norms, $\theta_j=2\pi x_j/16$, $e=1/16$,
+$U=\Psi$, $b=\chi$ and $h=U^TU$. The equations in the original
+dimensionless time are
+\[
+ iU'=P_K(R_{\rm P1}(U)-2e b\bar U),\qquad
+ ib'=P_{2K}((1+|b|^2)b-e h).
+\]
+Here $P_j$ keeps the integer box of radius $j$.
+The real Hamiltonian gradient uses the same volume convention
+as the real inner product (R-585, section 2).
+Use the R-614 levels $H/V=E_h$ and
+$Q=V\langle |U|^2/2+|b|^2\rangle=11008/27$, $V=4096$.
+The initial record and future scalar are
+\[
+ O=P_M(UU^\dagger,|b|^2,\bar b UU^T,J)(0),\quad
+ J=\tfrac12\Im(U^\dagger\nabla U+\bar b\nabla b),\quad
+ c_K(t)=\Re\langle\bar b h\rangle(t).
+\]
+
+\paragraph{Result.}
+Fix integers $0\le M<N$ before taking either cutoff.
+For the paired preparations of section 2, the entire initial
+records coincide. On the stated event of probability above
+$10^{-6}$, orient the pair by the sign of its cubic moment.
+There exists $\tau_N>0$ common to this event such that
+\[
+ c_{+,K}(t)-c_{-,L}(t)\ \ge\ \ell t\ \ge\
+ \ell\tau_N/2,\qquad
+ \tau_N/2\le t\le\tau_N,\quad K,L\ge\max(2,\lceil N/2\rceil),
+ \qquad \ell=0.000225 .
+\]
+Either cutoff can vary independently. This is an existence
+interval, not a numerical certification of the R-614 time window.
+It does not say that arbitrary pairs with equal records separate.
+
+\newpage
+\section{One draw, two fixed fields, every refinement}
+
+Use R-614 sections 2--3 with $y=N\theta_2$, $z=N\theta_3$.
+Draw $\phi,\psi$ independently uniformly on the circle and
+$a$ independently uniformly on $[0,A]$, $A=1/100$. Set
+\[
+ B=r\sqrt{\frac{2}{3+a^2}}
+  [\cos y+\cos z+\cos(y+z+\phi)+a\cos(y-z+\psi)],
+ \quad b_0=iB,\quad U_0=\sqrt p\,v\,\frac{\cos^2\theta_1}{\sqrt{3/8}} .
+\]
+Use the same $r$ from R-593, $p=43/216-2r^2$, and the real
+unit direction $v$ at the first R-614 energy zero. The levels and
+this construction are independent of $K$: the masks contain the
+initial fields, all normalized transverse moments are unchanged
+by integer covering, the exchange energy vanishes initially and
+the reservoir has no gradient cost. There is no rescaling after
+projection. Uniformity below uses only compact bounds on $v$,
+not differentiability of the root with respect to the phases.
+
+\paragraph{Matched records.}
+The shift of both phases by $\pi$ reverses
+$s=p\langle B^3\rangle$ and preserves $D=\langle B^4\rangle/r^4$:
+\[
+ s=p\sqrt{2/3}\,r^3(3/(3+a^2))^{3/2}(\cos\phi+a\cos\psi),
+ \qquad
+ D=5/2+\frac{3a^2-a^4+12a\cos\phi\cos\psi}{(3+a^2)^2}.
+\]
+These are exactly the zero modes counted in R-614. Hence $v$
+is unchanged. Both currents vanish, all modes of $B$ have
+transverse radius $N$, and all nonconstant modes of $B^2$
+have radius at least $N$. The record is exactly
+$(P_M(U_0U_0^T),r^2,0,0)$ at fixed coordinates. The paired
+fields need not be negatives pointwise.
+
+\paragraph{Positive mass, not postselection by a future signal.}
+Keep the R-614 event
+$D-5/2>0.99(3A^2-A^4+12A)/(3+A^2)^2$.
+It is observable from $pvv^T$ via the common energy level.
+The proof in R-614 section 3 uses only these moments: the event
+has mass above $10^{-6}$ and $|s|>\ell$. The involution
+preserves the law and splits the signs equally even conditional
+on the exact present on this event. We couple a draw to its
+partner, not two independent draws conditioned on a null equality.
+
+\newpage
+\section{Transverse forcing and a uniform comparison path}
+
+The axial reduction in R-607 section 3 does not apply at $K\ge N$.
+With $h_0=U_0^TU_0$, the real initial profiles give
+\[
+ U'_0=-iP_KR_{\rm P1}(U_0)-2e P_K(BU_0),\qquad
+ b'_0=P_{2K}(B+B^3+i e h_0).
+\]
+In $\Re\langle2\bar b_0 U_0^TU'_0\rangle$ the first
+term averages to zero by axiality and $\langle B\rangle=0$.
+The second may be nonzero as a field, but the projector preserves
+reality, so its contribution before the real part is imaginary.
+Since $h_0$ has axial degree four, $P_{2K}h_0=h_0$.
+Testing $b'_0$ against it gives
+\[
+ c_K(0)=0,\qquad c_K'(0)=\langle h_0(B+B^3)\rangle
+      =p\langle B^3\rangle=s.
+\]
+We have not commuted projection with a cubic product.
+
+\paragraph{Full comparison, not projected axial dynamics.}
+Write $X=(U,b)$, $\Pi=(P_K,P_{2K})$, $G=\nabla_{\rm mean}(H/V)=\nabla_{\rm Leb}H$, and $\mathcal J=-i$ in complex notation.
+Use $Y=X_0+t\mathcal J\Pi G(X_0)$, with defect
+$S=Y'-\mathcal J\Pi G(Y)$. All implicit constants can depend
+on $N$ and the fixed parameters, not on the phases or cutoff.
+For fixed $N$ the initial trigonometric polynomials are uniformly
+bounded in $H^{10}$. The linear term loses at most four derivatives,
+the Class-II term at most two. Its smooth coefficients and their
+derivatives are bounded on bounded ranges by the two positive floors.
+By the product rule and Sobolev multiplication in three dimensions,
+$G$ maps bounded $H^{10}$ balls to bounded $H^6$ sets and is
+Lipschitz from bounded $H^6$ balls into $H^2$. Indeed the
+nonlinear derivative terms are smooth coefficients times either
+one second derivative or two first derivatives; $H^2$ is an algebra.
+Thus for $0\le t\le1$,
+\[
+ \|Y\|_{H^6}+\|Y'\|_{H^6}\le C_N,\qquad
+ \|S\|_{H^2}\le C_N t .
+\]
+The norms sum both components. This uses Sobolev contractions
+of the masks, never a uniform supremum projector bound. Only
+the comparison path has been assigned high norms.
+
+\newpage
+\section{The error for actual orbits}
+
+Use R-610 sections 7--8, not its moving-edge construction.
+Write $\xi=X-Y=(v_1,d)$ and
+\[
+ E=\|v_1\|_{H^2}^2+\|d\|_2^2+\|d\|_4^4,\qquad
+ \mathcal F=H_*(X)-H_*(Y)-(G(Y),\xi)+\Lambda\|\xi\|_2^2/2 ,
+\]
+where $H_*=H/V$ and the pairing is the real spatial mean.
+For clarity, the hypotheses of that argument hold as follows.
+
+\paragraph{Coercivity on $E\le1$.}
+The two comparison components and their time derivatives are
+uniformly bounded with their first spatial derivatives by section 3.
+The true order field stays bounded in supremum on this bootstrap.
+Writing $Y_b=\beta$, the quartic remainder is bounded below by
+$|d|^4/8-|\beta|^2|d|^2/2$ by completing a square. The exchange
+remainder involves $\bar\beta v_1^Tv_1$, $2\bar d Y_U^Tv_1$
+and $\bar d v_1^Tv_1$, bounded in mean by $C_N\|\xi\|_2^2$.
+The real Class-II density has the form
+$\tfrac12(\partial U)^T\mathcal B(U)\partial U$ in real coordinates
+with positive semidefinite $\mathcal B$ (R-585 and R-610).
+The pure gradient square in $v_1$ is nonnegative; the other
+terms cost at most $C_N\|v_1\|_{H^1}^2$. Absorb this and the
+lower dispersion by interpolation against the positive biharmonic
+energy and choose $\Lambda$ large. Thus $\mathcal F$ is comparable
+to $E$. The shift is solely an estimate.
+
+\paragraph{Evolution.}
+With $\Delta G=G(X)-G(Y)$, skew symmetry gives
+\[
+ \mathcal F'=(Y',\Delta G-G'(Y)\xi)-(S,\Delta G)
+            +\Lambda(\xi,\mathcal J\Delta G-S).
+\]
+All test fields are in their boxes. R-610 section 8 bounds the first
+term by $C_NE$ via the integrated third variation, the defect term
+by $C_N\sqrt E(\|S_U\|_{H^2}+\|S_b\|_\infty)$ and the shifted term
+by $C_N(E+t\sqrt E)$. In particular $H^2$ embeds into $L^\infty$
+here. With $\mathcal F(0)=0$, integration of the inequality for
+$\sqrt{\mathcal F+\eta}$ followed by $\eta\downarrow0$ gives
+$\sqrt E\le C_N t^2$ on a common interval $[0,t_N]$:
+choose $t_N\le1$ so the bound is below $1/2$ to close the bootstrap.
+The readout is Lipschitz in the two $L^2$ differences on these
+bounds. Its value on $Y$ is cubic in time with bounded coefficients.
+Consequently $|c_K(t)-st|\le C_Nt^2$.
+
+\newpage
+\section{Independent weak test and positive time}
+
+A second argument uses only the uniform $H^2\times L^4$ energy
+bound of R-584 on this joint level. Put $X_1=U-U_0$, $d_1=b-b_0$.
+Unitary Duhamel for the fourth-order free part gives
+$\|X_1\|_2\le C_Nt$: the free increment costs $t\|\Delta^2U_0\|_2$,
+and the other terms are bounded in $L^2$ by $H^2\subset L^\infty$
+and $\nabla U\in L^4$. For $F(b)=|b|^2b$,
+\[
+ \Im(\bar d_1 F(b))=-\Im(\bar b_0(F(b)-F(b_0))),\qquad
+ \|F(b)-F(b_0)\|_1\le C_N\|d_1\|_2 .
+\]
+Testing by $d_1$ removes the projection. The linear and pair terms
+also cost $C_N\|d_1\|_2$, so $|(\|d_1\|_2^2)'|\le C_N\|d_1\|_2$
+and $\|d_1\|_2\le C_Nt$ by regularizing the square root.
+
+Expand $c_K$ at the initial fields. The nonlinear remainder costs
+$C_N(\|X_1\|_2^2+\|d_1\|_2\|X_1\|_2)$ by the order supremum bound.
+The linear terms test increments against $h_0$ and $2b_0U_0$
+in the real pairing. Move the projections to these tests, whose
+derivatives remain uniformly bounded for fixed $N$ even if clipped.
+Their time derivative pairings change from the initial ones by
+$O_N(t)$: use the cubic bound above, move linear derivatives to
+the test and use the two increment bounds on exchange and potentials.
+In the Class-II weak variation replace $\mathcal B(U),D\mathcal B(U)$
+by their initial values at cost at most
+$C_N\|X_1\|_2(\|\nabla U\|_2+\|\nabla U\|_4^2)$.
+Terms linear in $\nabla X_1$ now integrate by parts against smooth
+initial coefficients; quadratic ones cost at most
+$C_N\|X_1\|_2\|\Delta X_1\|_2$. This proves the same quadratic
+remainder without a high norm of the evolved solution.
+
+\paragraph{Separation.}
+Take a common remainder constant $C_N\ge1$ and
+$\tau_N=\min(t_N,\ell/(2C_N))$. Opposite signs give the bound
+$2\ell t-2C_Nt^2\ge\ell t$ up to $\tau_N$, even for unrelated
+cutoffs. At the same cutoff a common prediction has absolute error
+at least $\ell\tau_N/4$ on at least one member at each time in the window
+(not necessarily the same member at every time).
+
+\newpage
+\section{Devil's-advocate checks and boundary}
+
+\paragraph{Is this just the old edge effect?}
+No. For $K\ge N$ the transverse drive is retained. Dropping it
+would give a different equation. The first derivative calculation
+uses its quadrature, not its absence. At $M=N$ the mixed record
+itself resolves a diagonal, so the strict band inequality matters.
+
+\paragraph{Is a slope test enough?}
+No. Both arguments control the true solution on a common interval.
+The executable checks finite mask regimes and exact algebra, not the
+uniform analytic estimates. The thresholds for slope and event mass
+come from the static R-614 replay, not a fit. The bound is in mean
+conversion units, not population or detector units.
+
+\paragraph{Does a limit follow?}
+For each fixed pair any two subsequential limits furnished by R-585
+inherit the inequality by strong convergence of the fields in its
+stated norms. This does not require the same subsequence. It neither
+establishes uniqueness for one preparation nor provides a rate,
+uniformity in $N$, long-time persistence, or a volume limit.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-617; T-055-STATE-018; C6-SPACETIME-SIGNATURE.
+Precise statement: section 1; separation on the section 2 event.
+Scope: fixed N above M, original finite K/2K masks, side 16.
+Dependencies: P1, EXCH-001, R-584/585, R-607, R-610 and R-614.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; partial Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/fixed_wave.py
+Expected output: FIXED-WAVE: PASS.
+Falsification gate: record leakage, wrong slope or loss of uniformity
+in K for a fixed N in the stated preparation.
+Tier before / after: C6 T1 / T1. No T-054 change.
+No-overclaim statement: no detector, unique flow, physical Pre-A or QFT.
+Next required action: no automatic successor. Recheck on a concrete error.
+\end{verbatim}
+Internal independent derivation and hostile review only. Lean checks
+scalar identities and comparison logic, not the PDE or conditional
+law. External review is invited.
