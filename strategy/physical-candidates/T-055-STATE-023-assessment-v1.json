@@ -1,0 +1,82 @@
+{
+  "id": "T-055-STATE-023-ASSESSMENT-v1",
+  "task_id": "T-142",
+  "date": "2026-12-28",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "parent": "T-055",
+  "exploration_id": "EXP-001904",
+  "classification": "no_progress",
+  "overall_verdict": "HOLD_FOR_EVIDENCE",
+  "claim_bearing": false,
+  "new_result_id": null,
+  "new_negative_id": null,
+  "active_gate_change": false,
+  "physical_promotion": false,
+  "model_adopted": false,
+  "contract": "strategy/physical-candidates/T-055-STATE-023-contract-v1.json",
+  "contract_sha256": "6f9cbb66e730f003b831dfd42427137bbf152798afbcc1b3535d8e735075e9b6",
+  "question": "Can public evidence fix the one-read EXCH population error before a cutoff-uniform gain test on the R-619 family?",
+  "scope": "P1 / EXCH-001, original floors, side-16 periodic three-torus, normalized means, Q=11008/27, H/V=E_h, original dimensionless time, rectangular K and 2K. No detector model assumed.",
+  "family": "Fixed N>M, K>=max(2,ceil(N/2)), both orientations on the R-617 excursion and every R-619 matched perturbation including the reference pairs. Exact present, one noisy past reservoir mean, future real mean conversion, adversarial absolute risk.",
+  "sources": [
+    {
+      "title": "Zhang et al., Many-body chemical reactions in a quantum degenerate gas",
+      "url": "https://arxiv.org/html/2207.08295v2",
+      "locator": "Fig. 3a-b caption and experimental protocol following Fig. 3",
+      "usable": "Coherent atomic and molecular population dynamics; post-reaction detuning and separate imaging.",
+      "missing": "Averages and standard errors of the mean, not an all-shot absolute bound. Not a prior read followed by the original evolution."
+    },
+    {
+      "title": "Nagata et al., phase doubling and entanglement",
+      "url": "https://arxiv.org/html/2505.20581v1",
+      "publication": "https://doi.org/10.1088/1361-6633/ae7540",
+      "locator": "Molecule preparation and imaging; Fig. 3b-c; text following Eq. (2)",
+      "usable": "The conversion gives a physical phase-sensitive signal; time-of-flight diffraction measures normalized molecular momentum populations.",
+      "missing": "Removal of residual atoms and dissociation for molecular detection. Relative populations within the molecular sample do not give total reservoir charge, or absolute error on one prior read."
+    },
+    {
+      "title": "Gokul et al., cavity detection of photoassociation",
+      "url": "https://arxiv.org/html/2402.15114",
+      "locator": "Fig. 2c and subsequent discussion of vacuum Rabi splitting, loading and trap loss",
+      "usable": "Continuous cavity probing of free atoms as a photoassociation proxy.",
+      "missing": "Ongoing loading and untrapped ground-state molecules and free products break a closed two-sector balance. Repeated-measurement standard deviations are not pointwise error bounds."
+    },
+    {
+      "title": "Holland, Lu and Cheuk, bichromatic imaging",
+      "url": "https://arxiv.org/pdf/2208.12159#page=2",
+      "locator": "Fig. 2a-b, definitions of f and fND and data rejection",
+      "usable": "Repeated imaging of trapped CaF; single-site classification and post-imaging occupancy control.",
+      "missing": "Probability of survival conditional on a positive classification with rejection is not an error magnitude for each shot. Occupancy survival does not certify unchanged phase evolution or a matched coupled gas."
+    },
+    {
+      "title": "Wang et al., single- and two-photon coupling",
+      "url": "https://doi.org/10.1038/s41467-025-63783-7",
+      "locator": "Fig. 3 and caption; coherent second harmonic generation",
+      "usable": "A physical analogue of the two-to-one conversion rule.",
+      "missing": "Driven output amplitude and a mean photon number obtained using a simulation do not calibrate the single prior population in the closed EXCH system."
+    },
+    {
+      "title": "Curtis et al., number-resolved detection",
+      "url": "https://rsl.yale.edu/sites/default/files/2024-08/2021-J%20Curtis-Single-shot%20number-resolved%20detection.pdf",
+      "locator": "Fig. 1 and discussion of error mitigation",
+      "usable": "Single-shot number resolution and correction of distributional errors.",
+      "missing": "Number projection and distribution-level mitigation do not ensure a pathwise error bound or preservation of conversion coherence. Not transferable to a different circuit."
+    }
+  ],
+  "search": "Bounded primary literature screen, 2026-12-28 UTC: atom-molecule conversion and phase doubling, nondestructive photoassociation and individual molecule detection, and circuit analogues as controls. No exhaustive absence claim, outreach, instrument test or raw-trace reanalysis.",
+  "read_error_bound": null,
+  "lag": null,
+  "forecast_window": null,
+  "window_test": "NOT_RUN_MISSING_ADMISSION",
+  "smaller_witness": false,
+  "disposition": "No inspected public protocol supplied an independently calibrated single-read error for S on the R-619 family and original trajectory. The gate stops before any new numerical window test. Neither a strict gain nor its impossibility at experimental precision was established.",
+  "normalization": "Conditional unit check only: Q=Qpsi+2 Qchi, S=2 Qchi/V. If both species use a common verified count scale and exhaust the conserved charge, S=(Q/V) 2 Nm/(Na+2 Nm). A fraction internal to the molecular sample is not this ratio. No count identification is assumed.",
+  "hostile": [
+    "Knowing a classification error probability does not bound the size of every error by that probability. Rejected outcomes cannot silently leave the worst case.",
+    "Atomic depletion cannot be assigned to the reservoir without independent loading, loss and unobserved-channel controls. Preserving occupancy does not alone preserve the phase history.",
+    "R-621's sufficient tolerance is not detector data. Neither a failed sufficient bound nor a missing calibration proves equality of risks. Do not splice instruments."
+  ],
+  "verification": "Independent internal molecular spectroscopy and circuit screens; direct source and normalization cross-check; no new calculation, Lean claim, external review or measurement.",
+  "next_action": "Park. Reopen only on one matched public protocol with a calibrated count and time map, independent full-range single-read absolute error and certified impact on the original trajectory (or an equivalent direct native bound). Freeze that evidence before testing a lag. No automatic successor.",
+  "non_claims": "No physical bridge, no general no-go, no larger or smaller numerical witness. No C6 or T-054 gate change, Pre-A, QFT, gravity or continuum conclusion."
+}

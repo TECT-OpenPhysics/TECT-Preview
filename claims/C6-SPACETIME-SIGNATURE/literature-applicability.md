@@ -1031,3 +1031,17 @@ R-616 sections 4 and 6 supply static symmetry and moment inputs, not its moving-
 ### T-055-STATE-022 -- R-621, explicit local budgets
 
 Use only the A1 proposed reference and R-585 section 2, including both regularizers and the mixed tensor. R-604 and the carrier-band note motivate the homogeneous trial rechecked here. R-617 section 2 fixes the matched event; R-618 sections 2--4 and R-619 sections 4--6 give identities but no numerical horizon. R-620 sections 2--3 and 5--7 supply the two masks and risk comparison, not the fixed-scale bound. The new input is the independently fixed contract and explicit constants in sections 2--7 of the new note. No legacy substitute, device, external dynamics or priority claim.
+
+### 2026-12-28 -- T-055-STATE-023 / T-142: population precision admission
+
+R-619 fixes the full perturbation family. R-620 sections 1, 5--7 fix
+the observation and risk. R-621 supplies a sufficient tolerance for
+one analytic witness, not a measured error. No tolerance is inferred
+from the target inequality. Zhang and Nagata probe conversion but not
+the required same-trajectory prior read. Gokul measures free atoms in
+an open system. Holland measures conditional occupancy survival.
+Circuit controls do not provide a joint calibration. See the
+[public source crosswalk](../../strategy/physical-candidates/T-055-STATE-023-assessment-v1.json)
+for original sources, locators, non-transfer tests and reentry conditions.
+No admissible precision found in this bounded review. No lag comparison,
+smaller example, negative theorem, tier change or detector adoption.
