@@ -1,0 +1,71 @@
+{
+  "id": "T-055-STATE-021-CONTRACT-v1",
+  "date": "2026-12-28",
+  "base": "7f7aaac6ff59647c9011769d1c0d7ae00a8d7f42",
+  "task_id": "T-140",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "strategy/physical-candidates/T-055-STATE-020-contract-v1.json": "e7b52cb184130460de124f545d883465ea175af97f7ec8f0bb193f777cbccfe7",
+    "strategy/physical-candidates/T-055-STATE-020-result-v1.json": "46fcbc8659e890caeb435ab2311948d6cd29b43e329cb41452a354734e305cbe",
+    "claims/C6-SPACETIME-SIGNATURE/notes/rough-gap-261228-v1.0.tex.txt": "4cfe8ce8ad26b6ec31c33d9980c51fb665ab0dc8e2b479b2034943ae0a9e5865",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-rough-gap.json": "d6e5c08bdfe154cf08659e7c834557fef1a98b8778941ec557d68fb8fc7fd985",
+    "verification/scripts/rough_gap.py": "45165f5a89adb988e6b1c0abb4e6e09068d3590c11b9495668398ca1ea450659",
+    "strategy/physical-candidates/T-055-STATE-017-contract-v1.json": "3026eae9f561fbed57ae80ba14bf6bfcf3a307e06b51348df6e074ea2e0bd5e8",
+    "claims/C6-SPACETIME-SIGNATURE/notes/past-charge-261227-v1.0.tex.txt": "f8a47e79186a5347b9bab53ef0bcde49b23977992de9f81f1e7540d594415231",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-27-past-charge.json": "fb19c9205acf7d5a08b09daaca0f8756f744c204f97109ab009973b58a02e629",
+    "verification/scripts/past_charge.py": "f9f861fce54ad7cb90cf925b75b343c68057f427326a4f43a8d0a70d2a05a801",
+    "strategy/physical-candidates/T-055-STATE-019-contract-v1.json": "b4619b7ef93dd68cc15ae169dbbe54fc3de685aaf86400a3604ae96c803f5fe5",
+    "strategy/physical-candidates/T-055-STATE-019-result-v1.json": "f61908bc7f12a0124010f4bb9efc09ad1d757727ada4ff7d1bad192a6dd09b90",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-limit-261228-v1.0.tex.txt": "70451f589af12e477144adeaa144b1cbdf62429bc1bb98435ef249f922b5ad69",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-fixed-limit.json": "933af96ebd18424b69d954dcf5ae176641cbb01fff539f60b4ebcec8f2b5b098",
+    "verification/scripts/fixed_limit.py": "702c69b7cad0acb9288f7f0ede224a0dba9ebea33a5e066a10a3d3e1e6fd14fa",
+    "strategy/physical-candidates/T-055-STATE-018-contract-v1.json": "bcc5000711af13c3715d2c3de98ca33ff38520a20ea8740ba22bda5b57b90f46",
+    "strategy/physical-candidates/T-055-STATE-018-result-v1.json": "0cbe316a2c302fb7fc945ae109dc47c5f4a09aa9b444df5b05913c2922943dcf",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt": "9de4bb3c1422bdb7b7e5cd6dfa1e5a01d6947dc527374969d400ab17a4c78adf",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-fixed-wave.json": "120053a48102e2c02b72c90c1cda689f297893ac5ba0cee6b279759bb37522e6",
+    "verification/scripts/fixed_wave.py": "30882a679677a061979a4cfd2c344b8dbc9a51b281550158c8898843d5e3b84c",
+    "claims/C6-SPACETIME-SIGNATURE/notes/edge-current-261215-v1.0.tex.txt": "758b8e457f7a6cafc78aa0ee7062637bdd8fec3a98268b27e8595d252efa50ff",
+    "claims/C6-SPACETIME-SIGNATURE/notes/common-data-reservoir-tails-261121-v1.0.tex.txt": "de8df39972ba3d1a9f2e836bf1cde88f726a83fb04ada10820b72fb189414cdb",
+    "claims/C6-SPACETIME-SIGNATURE/notes/classii-weak-limit-261121-v1.0.tex.txt": "3c6919102f666d1d1f436f9500c6728166685a5afff0c81dc06ee2b463e3bdc1",
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "verification/scripts/pah_v2_gd001_lean.py": "76035cd98d8bba5907776c509b7b0c9afc72e68c5c84bc588611832c6dfecf32",
+    "claims/A1-PRODUCTION-FUNCTIONAL-REALISATION/production_functional_manifest.json": "88da7764302b20b0dde6e10902e94b1e26ec3c5274759c7fa51ca6302868b565"
+  },
+  "question": "Does one bounded-error past population read improve worst-case prediction of the future real mean conversion on the whole R-619 matched neighborhood?",
+  "scope": "P1 / EXCH-001, original floors, side-16 periodic three-torus, normalized means, Q=11008/27, H/V=E_h, original dimensionless time, rectangular K and 2K. No detector.",
+  "inputs": {
+    "family": "strategy/physical-candidates/T-055-STATE-020-contract-v1.json",
+    "event": "R-617 excursion, both orientations, fixed N>M",
+    "read": "Y=S(-h)+eta, S=mean |b|^2, adversarial absolute errors. Use exact present including S(0), Im mean tr W(0).",
+    "target": "All t in [T_N/2,T_N]. Each known cutoff with a uniform bound. No pointwise-in-record gain required.",
+    "masks": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        9,
+        13
+      ]
+    ]
+  },
+  "test": "Compare infimal worst absolute errors of present-only Borel rules and an explicit one-read rule. Retain full delta_N=(ell T_N/(8 A_N))^2 and all original levels; no hidden phase, future samples, law restriction or new regularity. Test h=T_N and state any extra lag criterion.",
+  "stop": "One bounded comparison. No assumed readability or calibrated device. Distinguish simultaneous existential witnesses from arbitrary preselected balls. Hold any unresolved full-radius comparison, without classifying an insufficient estimate as no gain."
+}

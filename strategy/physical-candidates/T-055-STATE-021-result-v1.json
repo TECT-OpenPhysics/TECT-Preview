@@ -1,0 +1,31 @@
+{
+  "id": "T-055-STATE-021-RESULT-v1",
+  "task_id": "T-140",
+  "date": "2026-12-28",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-620",
+  "exploration_id": "EXP-001902",
+  "overall_verdict": "PROVED_JOINT_LOCAL_HOLD_ARBITRARY_PRESET_RADIUS",
+  "question": "Does one bounded-error past population read improve worst-case prediction of the future real mean conversion on the whole R-619 matched neighborhood?",
+  "scope": "P1 / EXCH-001, original floors, side-16 periodic three-torus, normalized means, Q=11008/27, H/V=E_h, original dimensionless time, rectangular K and 2K. No detector.",
+  "family": "Fixed N>M, K>=max(2,ceil(N/2)), both orientations on the R-617 excursion and every R-619 matched perturbation including the reference pairs. Exact present, one noisy past reservoir mean, future real mean conversion, adversarial absolute risk.",
+  "statement": "For all sufficiently short R-619 local witnesses T, the full radius (ell*T/(8*A_N))^2 works at lag h=T. With ell=0.000225 and absolute population error at most 6.25e-8*h^3, one Borel rule improves the minimax error by at least 5*ell*t/48 on T/2<=t<=T, uniformly in K, even pooled.",
+  "method": "Subtract the measured present population and its known backward drift. Separate two quadratic centers, including transverse order feedback; the signed cubic survives both masks. A frozen smooth test against the relative flow gives a centered remainder B_N*(h^4+h*delta^2+h^2*delta+h^3*sqrt(delta)). Use both unperturbed references to lower-bound present-only risk.",
+  "boundary": "Sufficient comparison: remainder <= (2*e*h^3/3)*3e-6, e=1/16. No numerical horizon or certification of arbitrary independently preselected larger R-619 balls. Large adversarial noise can erase the read at a fixed known cutoff; not a sharp threshold.",
+  "verification": "Independent moment counting and sign review, exact convolution and extreme-error controls, 26 executed checks; eight partial Lean declarations. Analytic flow bounds not machine formalized. No external review.",
+  "reproduce": "python -B -X utf8 verification/scripts/past_gap.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/past_gap.py --lean-cache verification/lean/.lake/packages",
+  "expected": "PAST-GAP: PASS",
+  "falsifier": "Incorrect projected jet, failed uniform centered estimate, leakage of hidden data or a violation of the stated risk gap.",
+  "non_claims": "No extra regularity, hidden phase input or future storage. No pointwise gain on each record, uniformity in N, detector, limiting rough uniqueness, physical Pre-A, QFT, gravity or mainline promotion.",
+  "next_action": "No automatic successor. For a specified larger radius certify the section 5 comparison at one lag or test overlapping past records; a loose upper bound alone is inconclusive.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-021-contract-v1.json": "5ee200de79cd1c94fa63bbd84b22d42aa6f177d810749d2d62eee5d069549248",
+    "verification/scripts/past_gap.py": "7ac3aa81bb7753eff0024a95da501c73be137687a635b26405f2c101566e3d82",
+    "verification/lean/Tect/PastGap.lean": "7b26e9b3cf1e2607a47a501e9febe486082cade54e4e2652e306039092e9e76b",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-past-gap.json": "01ec55761b9f9ffd8332d9bea55d1072c393fa3c240c4d301ddd571ccc5bc758",
+    "claims/C6-SPACETIME-SIGNATURE/notes/past-gap-261228-v1.0.tex.txt": "64c205b141310d013ee21aeee0e50f5fa02840fed096a32dec363e7773db3a3e",
+    "claims/C6-SPACETIME-SIGNATURE/notes/past-gap-261228-v1.0.pdf": "7eb8423754f7449948c14c6ac2db2fe9f3348d9e41d31d3803777932e729bfaf"
+  }
+}

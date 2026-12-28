@@ -1,0 +1,295 @@
+% Title: One past population at the rough conversion gap
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-28; this version issued 2026-12-28
+% Status: R-620; T-055-STATE-021; joint local theorem and fixed-radius gate
+
+\section{Purpose and scope}
+
+Fix $N>M\ge0$. Use exactly the R-619 matched data around
+both orientations of every R-617 excursion pair, including the
+original pairs. Take ordinary worst absolute error, not an average.
+Keep P1 / EXCH-001, both floors, $Q=11008/27$, $H/4096=E_h$,
+the side-16 three-torus, normalized means, dimensionless time and
+integer boxes $K,2K$, $K\ge\max(2,\lceil N/2\rceil)$.
+Write $U=\Psi$, $b=\chi$, $H_2=U^TU$, $e=1/16$,
+\[
+ S=\langle |b|^2\rangle,\qquad c+iI=\langle\bar b H_2\rangle.
+\]
+The exact present $O=P_M(P,\sigma,W,J)(0)$ includes $S(0),I(0)$.
+One extra read is $Z=S(-h)+\eta$, $|\eta|\le\varepsilon$, on
+the same trajectory; errors can be state dependent.
+For the true $c(t)$, write $L_0,L_1$ for infima over Borel rules
+using $O$ or $(O,Z)$ respectively. Times and public model parameters
+are known. No probability distribution over perturbations is used.
+
+\paragraph{Local theorem.}
+Let $\ell=0.000225$. For each fixed $N$ there is $T_*(N)>0$
+such that for every admissible R-619 witness time
+$0<T=T_N\le T_*$, every R-619 stability constant $A_N\ge1$,
+and the \emph{whole} corresponding product $L^2$ ball at the
+levels with radius $\delta=(\ell T/(8A_N))^2$, take $h=T$.
+For all $T/2\le t\le T$,
+\[
+ \varepsilon\le (2e/3)(6\cdot10^{-6})h^3/4
+ \quad\Longrightarrow\quad
+ L_1(t)\le L_0(t)-5\ell t/48 .
+\]
+This holds at every cutoff, also for one rule over their union.
+The result is simultaneous with the existential local witnesses
+in R-617--619. There is no extra state selection at this scale.
+Section 5 gives a separate test for a previously chosen $(T,\delta)$;
+we do not silently reduce such a radius or assert that every larger
+R-619 time passes. No calibrated precision is inferred.
+
+\newpage
+\section{The population jet in both masking regimes}
+
+First use the unperturbed reference. For algebra only rotate
+$U,b$ by $\exp(i\tau/2),\exp(i\tau)$. This preserves $S,c,I$
+and time. With $P=P_K$, $Q_b=P_{2K}$, and $R$ the rotated
+order gradient, the exact equations and mean balance are
+\[
+ iU'=P(R(U)-2eb\bar U),\qquad
+ ib'=Q_b(|b|^2b-eH_2),\qquad S'=-2eI .
+\]
+Use R-617 section 2: $U_0$ is real axial of degree two,
+$b_0=iB$ with $B$ real transverse, centered and of box radius $N$.
+Write $H=H_2(0)$, $p=\langle H\rangle$,
+$r^2=\langle B^2\rangle$, $m=\langle B^3\rangle$, $s=pm$,
+$F=Q_b B^3$, $l=\langle B^2F\rangle$ and $j={\bf1}_{K\ge N}$.
+The third and fifth moments are proof variables only.
+
+P1 respects conjugation as in R-616 section 4 and maps axial
+profiles to axial profiles. Since $P(BU_0)=jBU_0$ and $Q_b H=H$,
+\[
+ U'_0=X-iA,\quad X=-2ejBU_0,\quad A=P R(U_0),\quad
+ b'_0=F+ieH,\quad H_2'(0)=-4ejBH+iD,\quad D=-2U_0^TA .
+\]
+Here $A,D$ are real axial. Thus $I(0)=0$ and
+$I'(0)=-e\langle H^2\rangle+4ejpr^2$. Next
+\[
+ \Im b''_0=Q_b(-B^2F+e\Re H_2'(0)),\qquad
+ \Re U''_0=\text{axial}+4e^2 j P(B^2 U_0).
+\]
+Indeed $R'(U_0)X$ is real, its other input is axial, and the
+nonaxial real acceleration comes from $-2eP(BX)$.
+In $I''(0)/2$ the $b''$ and cross terms give $pl/2$ and
+$m\langle D\rangle$. The $H_2''$ term contributes
+$-8e^2js$: $X^TX$ and $U_0^T\Re U''_0$ contribute equally
+after moving $P$ to $BU_0$ and using $j^2=j$. Consequently
+\[
+ J_*:=I''(0)/2=(\langle D\rangle/p-8e^2j)s+pl/2 .
+\]
+
+\newpage
+\section{Cubic separation without knowing the phase}
+
+Write $\beta=r/\sqrt{2(3+a^2)}$, $x=\cos\phi$, $y=\cos\psi$.
+As in R-617, $m=12\beta^3(x+ay)$. Compute
+$l=\langle (Q_b B^2)B^3\rangle$ by exact Fourier pairing:
+\[
+ \frac{l}{2\beta^5}=
+ \begin{cases}
+ (138+72a^2)x+(168+42a^2)ay,&K<N,\\
+ (180+120a^2)x+(240+60a^2)ay,&K\ge N .
+ \end{cases}
+\]
+In the first case $1\le 2K/N<2$, exactly the R-616 section 6
+pair mask. In the second the entire square fits. In units of $N$,
+each zero-sum quintuple is one diagonal triangle plus a cancelling
+pair. Indeed if the net signed diagonal counts are $u,v$, at
+least $|u|+|v|+2\max(|u|,|v|)$ slots are needed, with odd
+$|u|+|v|$. Only one net diagonal is possible.
+A pair along either axis or the same diagonal gives 60 orders
+each, the other diagonal 120. This reproduces the second line.
+
+Use only the static R-616 section 6 enclosures. The initial
+$U_0$ and its scaling direction fit all masks, so
+$d=\langle D\rangle/p$ uses the same derivative of the P1
+energy; $-.0596-.016p<d<-.0593+.016p$.
+The event gives $\ell<|s|<.000230$. When $j=0$,
+$|J_*+.033s|<.004(.000230)$. For $j=1$ let $L_x,L_y$
+be the second-line coefficients of $x,ay$ times $\beta^2/12$.
+Then $.034<L_x<.035$, $L_x<L_y<.047$, and
+\[
+ J_*=(d-8e^2+L_x)s+(L_y-L_x)12p\beta^3ay .
+\]
+Use $12p\beta^3<.000228$, $a\le.01$, $p<.415^2$. In both regimes
+\[
+ \operatorname{sgn}J_*=-\operatorname{sgn}s,\qquad
+ m_*=6\cdot10^{-6}<|J_*|<2\cdot10^{-5}=m^* .
+\]
+No separation is inferred from the linear population drift alone.
+
+\newpage
+\section{Centering gains a power without differentiating rough data}
+
+All $O_N$ bounds below are uniform in the cutoffs and the event
+draw for a fixed small reference horizon, not re-chosen for each
+smaller time. First, for the reference $Y$,
+\[
+ I_Y(\tau)=I_Y'(0)\tau+J_*\tau^2+O_N(|\tau|^3).
+\]
+Here is a justification independent of any infinite flow. Use
+the original unrotated equations and the degree-two Taylor path
+at zero with both projected coefficients. Since the initial
+profiles are bounded in $H^{14}$ at fixed $N$, the first and
+second coefficients are bounded in $H^{10}$ and $H^6$.
+The vector field maps $H^6$ balls smoothly into $H^2$ with
+bounded first two derivatives there (linear order four, smooth
+floored derivative products of order at most two). The defect
+in $H^2$ is therefore $O_N(\tau^2)$ by the two cancellations.
+R-610 sections 7--8 apply with $m=2$ in either time direction
+to this smooth path, giving $O_N(|\tau|^3)$ in $H^2\times L^2$.
+The signal is Lipschitz there on bounded sets. Its first two jets
+are invariant under the rotation used in section 2.
+
+\paragraph{All perturbations, not just matched trigonometric examples.}
+Let $X$ be compared to its own $Y$ at the same cutoff,
+$d=X-Y=(v,w)$, $\|d(0)\|_2\le\delta\le1$.
+R-618's absolute bootstrap works also backwards. R-619
+sections 4--6 then give, for $u=|\tau|$ on a common small interval,
+\[
+ \|v\|_{H^2}^2+\|w\|_2^2+\|w\|_4^4\le C_N\delta .
+\]
+Indeed the initial relative energy is a linear pairing on the
+equal levels and the absolute derivative inequality is two-sided.
+
+In fact $\|d(\tau)\|_2\le C_N(\delta+u\sqrt\delta)$.
+Unitary Duhamel for the fourth-order linear part gives this for
+$v$: the lower order difference costs $C_N\sqrt\delta$ in $L^2$
+by $H^2\subset W^{1,4}\cap L^\infty$, the two floors and
+$b_X\bar U_X-b_Y\bar U_Y=w\bar U_X+b_Y\bar v$.
+Test the reservoir equation against $w$; projection drops out
+and the pure cubic rotates. The remaining terms in
+$|(\|w\|_2^2)'|$ cost $C_N\|w\|_2(\|w\|_2+\|w\|_4^2+\|v\|_2)$.
+Regularizing the square root gives the asserted estimate.
+
+\newpage
+\section{One comparison valid for a specified radius}
+
+Put $f=\Pi\nabla I(Y(0))$ for the real mean pairing with
+$\Pi=(P_K,P_{2K})$. The test has uniformly bounded $H^4$
+norm since the original profiles have fixed support. At time
+$\tau$ the linear test differs from $f$ by $O_N(u)$ in $L^2$
+by R-618. The nonlinear readout remainder is $O_N(\|d\|_2^2)$
+since both order fields and the reference reservoir are bounded
+in supremum. For the frozen pairing, with $\mathcal J=-i$,
+$G=\nabla_{\rm mean}(H_{\rm total}/4096)$ and $A=G'$,
+\[
+ (f,d')=(-\mathcal J f,A_Yd)
+ +(-\mathcal J f,G(X)-G(Y)-A_Yd).
+\]
+Move the symmetric $A_Y$ onto $-\mathcal J f$; its $L^2$ norm
+is bounded by the reference $H^6\times H^4$ bounds.
+The second pairing costs $C_N\delta$ by the R-619 third variation
+test, including $\langle |w|^2+|w|^3\rangle$.
+Integrating gives
+\[
+ |I_X(\tau)-I_Y(\tau)-I_X(0)+I_Y(0)|
+ \le C_N(\delta^2+u\delta+u^2\sqrt\delta).
+\]
+In particular no spatial derivative of a rough reservoir was taken.
+Center the actual read using its own present:
+\[
+ Z_0=Z-S_X(0)-2eh I_X(0),\quad
+ b_j=e^2h^2[(35/18)p^2-4jpr^2],\qquad k=2eh^3/3 .
+\]
+Since $\langle H^2\rangle=(35/18)p^2$, integrating $S'=-2eI$
+backwards yields, for $0<h\le h_0(N)\le1$,
+\[
+ |Z_0-b_j-kJ_*|\le \varepsilon+
+ B_N(h^4+h\delta^2+h^2\delta+h^3\sqrt\delta).
+\]
+
+The sufficient test is that the term with $B_N$ be at most
+$km_*/2$. For $a_0=(\ell/8)^2$ and $\delta\le a_0 h^2$ this
+term is at most $C'_Nh^4$, $C'_N=B_N(1+a_0^2+a_0+\sqrt{a_0})$.
+Choose $B_N>0$ and
+\[
+ T_*=\min(h_0,e m_*/(3C'_N)).
+\]
+Thus $h=T$ works for all the local witnesses of section 1.
+More generally $h=\min(T,T_*)$ works if $T\le A_N T_*$;
+the future window still uses $T$, not $h$.
+
+\newpage
+\section{The decision and its worst-case gain}
+
+Take any passing lag and $\varepsilon\le km_*/4$.
+The two public centers differ by $4e^2pr^2h^2>2k(m^*+m_*)$,
+using $h\le1$, $p=43/216-2r^2$ and
+$.1175720768512<r<.1175720768514$.
+Choose the nearest to $Z_0$ (ties to zero) and predict
+\[
+ \widehat c(t)=\tfrac34\ell t\,\operatorname{sgn}(b_j-Z_0).
+\]
+Indeed the true center lies within $k(m^*+3m_*/4)$, so it is
+selected even if $K$ was not given. The sign is that of $s$ by
+section 3, since the combined uncertainty is strictly below $km_*$.
+This Borel rule inputs neither a phase nor a future value.
+
+Put $z=t/T$, $x=\operatorname{sgn}(s)c_X(t)/(\ell t)$ and
+$R_0=L_0(t)/(\ell t)$. R-617 section 5 bounds the reference
+error from $st$ by $C_Nt^2$ with $C_NT\le\ell/2$.
+R-619 section 6 adds at most $\ell T/8$. Thus
+\[
+ 3/8\le x\le5/3,\qquad z/2+1/(8z)\le5/8
+ \quad(1/2\le z\le1).
+\]
+The two original references share a record. Any present-only rule
+pays at least half their separation; hence $R_0\ge1-z/2\ge1/2$.
+Using the reference of this particular $X$ and its opposite also gives
+\[
+ 2R_0\ge x-1/(8z)+1-z/2\ge x+3/8 .
+\]
+This comparison does not require $X$ to share its reference record.
+For $x\le3/4$, $R_0-|x-3/4|\ge1/8$. Otherwise it is at least
+$15/16-x/2\ge5/48$. Taking worst cases proves the stated gain,
+at least $5\ell T/96$ even for the supremum over the window.
+This is a comparison over the entire family, not a promise of
+improvement on every individual present record.
+
+\newpage
+\section{Devil's-advocate checks and boundary}
+
+\paragraph{Can a read be useless?}
+Yes at large noise. Fix a known $K$ and a passing lag.
+If $\varepsilon\ge k(m^*+m_*/2)$, an adversary can return
+$S(0)+2ehI(0)+b_j$ on the entire family by section 5.
+This is a function of the present, so composing any rule with it
+gives $L_1\ge L_0$; ignoring the read gives equality. This checks
+the cubic scale, not an optimal threshold or a no-go at other lags.
+
+\paragraph{Could this just reuse R-616?}
+No. Dropping the transverse acceleration, using the clipped fifth
+moment when the square fits, or reversing the drift corrupts the
+test. Independent pair counting and ordered convolution, both masks,
+extreme signed errors and scalar risk checks supplement the proof.
+The executed checks and eight Lean lemmas do not certify the flow
+estimates or give a numerical $B_N$. Review is internal only.
+
+\paragraph{Is the radius predetermined?}
+R-618 and R-619 supply existence, not a specified numerical time
+and radius. The joint theorem retains the full radius formula and
+all level-matched data. For an independently fixed larger witness
+we have not proved that section 5 passes. Failure of that sufficient
+test would not disprove predictability. Nothing here establishes a
+measurement protocol, a unique rough limiting flow or a physical
+interpretation of the preparation.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-620; T-055-STATE-021; C6-SPACETIME-SIGNATURE.
+Precise statement: section 1; decision and risk in section 6.
+Scope: fixed N, local time, side 16, exact present.
+Dependencies: P1, EXCH-001, R-584/585/610/616/617/618/619.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; partial Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/past_gap.py
+Expected output: PAST-GAP: PASS.
+Falsification gate: wrong mask, sign, drift, remainder or risk bound.
+Tier before / after: C6 T1 / T1. No T-054 change.
+No-overclaim statement: no detector, physical Pre-A or QFT.
+Next required action: preset-radius test only on new input.
+\end{verbatim}
+External review invited.

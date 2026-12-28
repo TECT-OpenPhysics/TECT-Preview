@@ -54,6 +54,57 @@
       "task_id": "T-139",
       "title": "T-055-STATE-020: Robust conversion gap under exactly matched high modes",
       "verdict": "advanced"
+    },
+    {
+      "boundary": "P1 / EXCH-001, original floors, side-16 periodic three-torus, normalized means, Q=11008/27, H/V=E_h, original dimensionless time, rectangular K and 2K. No detector. Sufficient comparison: remainder <= (2*e*h^3/3)*3e-6, e=1/16. No numerical horizon or certification of arbitrary independently preselected larger R-619 balls. Large adversarial noise can erase the read at a fixed known cutoff; not a sharp threshold. No extra regularity, hidden phase input or future storage. No pointwise gain on each record, uniformity in N, detector, limiting rough uniqueness, physical Pre-A, QFT, gravity or mainline promotion.",
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "decision_reason": "Joint local prediction over the full level-matched neighborhood follows from the centered cubic sign and reference pair lower bounds, not from present-record separation alone.",
+      "evidence_refs": [
+        "strategy/physical-candidates/T-055-STATE-021-result-v1.json#statement",
+        "strategy/physical-candidates/T-055-STATE-021-contract-v1.json#test",
+        "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-past-gap.json#checks",
+        "claims/C6-SPACETIME-SIGNATURE/notes/past-gap-261228-v1.0.tex.txt#section-6",
+        "claims/C6-SPACETIME-SIGNATURE/literature-applicability.md#T-055-STATE-021",
+        "strategy/research-idea-bank-v1.json#IDEA-011"
+      ],
+      "finding": "For all sufficiently short R-619 local witnesses T, the full radius (ell*T/(8*A_N))^2 works at lag h=T. With ell=0.000225 and absolute population error at most 6.25e-8*h^3, one Borel rule improves the minimax error by at least 5*ell*t/48 on T/2<=t<=T, uniformly in K, even pooled.",
+      "formal_refs": {
+        "events": [
+          "20261228-r-620-one-past-population-at-the-rough-gap-2026"
+        ],
+        "negatives": [],
+        "results": [
+          "R-620"
+        ]
+      },
+      "gate_ids": [
+        "C6-BCC-PREMISE-BLOCKED"
+      ],
+      "id": "EXP-001902",
+      "method": [
+        "IDEA-008 and IDEA-011: Use internal exchange and invariant pair coherence for drift subtraction. Test both masks rather than transferring a moving-edge read. Defer a detector claim pending independent calibration.",
+        "Fixed N>M, K>=max(2,ceil(N/2)), both orientations on the R-617 excursion and every R-619 matched perturbation including the reference pairs. Exact present, one noisy past reservoir mean, future real mean conversion, adversarial absolute risk.",
+        "Subtract the measured present population and its known backward drift. Separate two quadratic centers, including transverse order feedback; the signed cubic survives both masks. A frozen smooth test against the relative flow gives a centered remainder B_N*(h^4+h*delta^2+h^2*delta+h^3*sqrt(delta)). Use both unperturbed references to lower-bound present-only risk.",
+        "Independent moment counting and sign review, exact convolution and extreme-error controls, 26 executed checks; eight partial Lean declarations. Analytic flow bounds not machine formalized. No external review."
+      ],
+      "next_action": "No automatic successor. For a specified larger radius certify the section 5 comparison at one lag or test overlapping past records; a loose upper bound alone is inconclusive.",
+      "provenance": "contemporaneous",
+      "question": "Does one bounded-error past population read improve worst-case prediction of the future real mean conversion on the whole R-619 matched neighborhood?",
+      "recorded_at": "2026-12-28T14:10:59Z",
+      "recorded_by": "Codex",
+      "related": [
+        {
+          "id": "EXP-001901",
+          "relation": "continues"
+        }
+      ],
+      "reviewed_on": "2026-12-28",
+      "schema": "tect/proof-exploration/1.0",
+      "task_id": "T-140",
+      "title": "T-055-STATE-021: One noisy population at the rough conversion gap",
+      "verdict": "advanced"
     }
   ],
   "kind": "proof_explorations",

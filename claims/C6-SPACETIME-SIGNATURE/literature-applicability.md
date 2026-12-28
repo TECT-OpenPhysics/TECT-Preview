@@ -1023,3 +1023,7 @@ candidate searches for high-frequency tails, rough perturbations and
 relative energy found no matching proof: Math194 geometry and EXCH-009
 reservoir tails do not imply this gap. No external theorem or priority claim.
 Independent identity via weighted phase symmetry, sharing coercivity and reference bounds. Internal hostile controls: 9N resonance, wrong charge and concentrating tails. Exact finite algebra and seven partial Lean lemmas; not external review.
+
+### T-055-STATE-021 -- R-620, one past population
+
+R-616 sections 4 and 6 supply static symmetry and moment inputs, not its moving-edge dynamics. R-617 sections 2 and 5 specify the event and reference slopes. R-618 sections 3--5 control the smooth reference. R-610 sections 7--8 and R-619 sections 4--6 supply the relative comparison, not the centered estimate. Sections 2--6 of the new note handle both masks and rough perturbations. No instrument assumption or external theorem is imported; no priority claim.

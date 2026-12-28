@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-620](#r-620) | T-055-STATE-021 | One noisy population at the rough conversion gap. |
 | [R-619](#r-619) | T-055-STATE-020 | Robust conversion gap under exactly matched high modes. |
 | [R-618](#r-618) | T-055-STATE-019 | One local conversion curve per fixed preparation. |
 | [R-617](#r-617) | T-055-STATE-018 | Two fixed preparations separate under independent cutoff refinement. |
@@ -21219,3 +21220,10 @@ Nonzero perturbations above M with arbitrarily high new modes preserve both leve
 Compensation above M is allowed; a purely orthogonal addition raises Q. No uniformity in N, numerical tolerance, perturbed limiting uniqueness or assigned probability of the perturbations.
 [Proof](claims/C6-SPACETIME-SIGNATURE/notes/rough-gap-261228-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-020-result-v1.json).
 No physical promotion.
+
+### R-620 -- One noisy population at the rough conversion gap
+
+Fixed N>M, K>=max(2,ceil(N/2)), both orientations on the R-617 excursion and every R-619 matched perturbation including the reference pairs. Exact present, one noisy past reservoir mean, future real mean conversion, adversarial absolute risk.
+For all sufficiently short R-619 local witnesses T, the full radius (ell*T/(8*A_N))^2 works at lag h=T. With ell=0.000225 and absolute population error at most 6.25e-8*h^3, one Borel rule improves the minimax error by at least 5*ell*t/48 on T/2<=t<=T, uniformly in K, even pooled.
+Sufficient comparison: remainder <= (2*e*h^3/3)*3e-6, e=1/16. No numerical horizon or certification of arbitrary independently preselected larger R-619 balls. Large adversarial noise can erase the read at a fixed known cutoff; not a sharp threshold.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/past-gap-261228-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-021-result-v1.json).

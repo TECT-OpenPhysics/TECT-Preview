@@ -58,13 +58,13 @@ flowchart LR
 |---|---:|---|
 | Status cards | 49 | 48 active; 1 refuted |
 | Reference-only interface pointers | 1 | External locators only; no claim, gate, obligation, or theorem authority |
-| Reusable result records | 444 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
+| Reusable result records | 445 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
 | Negative/audit records | 428 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
-| Proof explorations | 1901 | Route decisions: advanced 1384, failed 271, inconclusive 177, parked 69; non-tier-bearing |
-| Accepted chronological events | 1182 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
-| Tasks | 139 | 19 live; 120 completed |
+| Proof explorations | 1902 | Route decisions: advanced 1385, failed 271, inconclusive 177, parked 69; non-tier-bearing |
+| Accepted chronological events | 1183 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
+| Tasks | 140 | 19 live; 121 completed |
 | Current route gates | 18 | 15 claim-card gates plus live-task child targets, deduplicated |
-| Proof evidence inventory | 473 lineage notes / 454 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3241 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
+| Proof evidence inventory | 474 lineage notes / 455 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3242 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
 
 ## Coverage diagnostics
 
@@ -76,7 +76,7 @@ These are visible migration or metadata debts, not silently dropped records.
 | Historical/superseded notes without sibling PDF | 19 | Paths remain in machine inventory; current-note PDF enforcement is unchanged |
 | Grandfathered notes with incomplete standard footer | 118 | Kept visible; notes first issued on/after 2026-07-24 fail the map gate if any mandatory footer label is absent |
 | Claim cards listing a gate whose registered status begins `CLOSED` | 0 | Exposed as reconciliation debt; the map does not silently flip claim cards |
-| Claim-unbound reusable results / negative records | 184 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
+| Claim-unbound reusable results / negative records | 185 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
 | Completed-task references to retired gate identifiers | 5 | Preserved as `historical_gate_reference` nodes anchored to `todo/todo.json`, never mislinked to the current gate registry |
 | Changelog tokens that are not current claim-card IDs | 480 | Preserved in event metadata but never promoted to claim edges; many are historical proof-unit IDs from the legacy extractor |
 | Changelog negative tags absent from the indexed registry | 4 | Preserved as historical event text, rendered without a false registry anchor, and excluded from negative graph edges |
@@ -28983,6 +28983,21 @@ This table is a review aid, not a substitute for the live TODO order.
 - **Formal authorities:** [R-619](../RESULTS-LEDGER.md#r-619), `event:20261228-r-619-robust-conversion-gap-under-high-modes-20`
 - **Located evidence:** [`strategy/physical-candidates/T-055-STATE-020-result-v1.json`](../strategy/physical-candidates/T-055-STATE-020-result-v1.json) (statement); [`strategy/physical-candidates/T-055-STATE-020-contract-v1.json`](../strategy/physical-candidates/T-055-STATE-020-contract-v1.json) (test); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-rough-gap.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-rough-gap.json) (checks); [`claims/C6-SPACETIME-SIGNATURE/notes/rough-gap-261228-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/rough-gap-261228-v1.0.tex.txt) (section-6); [`claims/C6-SPACETIME-SIGNATURE/literature-applicability.md`](../claims/C6-SPACETIME-SIGNATURE/literature-applicability.md) (T-055-STATE-020); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-011)
 
+<a id="exp-001902"></a>
+#### EXP-001902 — T-055-STATE-021: One noisy population at the rough conversion gap
+
+- **Review metadata:** reviewed 2026-12-28; recorded 2026-12-28T14:10:59Z; `contemporaneous`; verdict **advanced**.
+- **Structured scope:** claim [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md); gate [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked); task `T-140`.
+- **Question:** Does one bounded-error past population read improve worst-case prediction of the future real mean conversion on the whole R-619 matched neighborhood?
+- **Finite checks:** (1) IDEA-008 and IDEA-011: Use internal exchange and invariant pair coherence for drift subtraction. Test both masks rather than transferring a moving-edge read. Defer a detector claim pending independent calibration. (2) Fixed N>M, K>=max(2,ceil(N/2)), both orientations on the R-617 excursion and every R-619 matched perturbation including the reference pairs. Exact present, one noisy past reservoir mean, future real mean conversion, adversarial absolute risk. (3) Subtract the measured present population and its known backward drift. Separate two quadratic centers, including transverse order feedback; the signed cubic survives both masks. A frozen smooth test against the relative flow gives a centered remainder B_N*(h^4+h*delta^2+h^2*delta+h^3*sqrt(delta)). Use both unperturbed references to lower-bound present-only risk. (4) Independent moment counting and sign review, exact convolution and extreme-error controls, 26 executed checks; eight partial Lean declarations. Analytic flow bounds not machine formalized. No external review.
+- **Finding:** For all sufficiently short R-619 local witnesses T, the full radius (ell*T/(8*A_N))^2 works at lag h=T. With ell=0.000225 and absolute population error at most 6.25e-8*h^3, one Borel rule improves the minimax error by at least 5*ell*t/48 on T/2<=t<=T, uniformly in K, even pooled.
+- **Decision reason:** Joint local prediction over the full level-matched neighborhood follows from the centered cubic sign and reference pair lower bounds, not from present-record separation alone.
+- **Boundary:** P1 / EXCH-001, original floors, side-16 periodic three-torus, normalized means, Q=11008/27, H/V=E_h, original dimensionless time, rectangular K and 2K. No detector. Sufficient comparison: remainder <= (2*e*h^3/3)*3e-6, e=1/16. No numerical horizon or certification of arbitrary independently preselected larger R-619 balls. Large adversarial noise can erase the read at a fixed known cutoff; not a sharp threshold. No extra regularity, hidden phase input or future storage. No pointwise gain on each record, uniformity in N, detector, limiting rough uniqueness, physical Pre-A, QFT, gravity or mainline promotion.
+- **Next / revisit condition:** No automatic successor. For a specified larger radius certify the section 5 comparison at one lag or test overlapping past records; a loose upper bound alone is inconclusive.
+- **Related explorations:** continues [EXP-001901](#exp-001901)
+- **Formal authorities:** [R-620](../RESULTS-LEDGER.md#r-620), `event:20261228-r-620-one-past-population-at-the-rough-gap-2026`
+- **Located evidence:** [`strategy/physical-candidates/T-055-STATE-021-result-v1.json`](../strategy/physical-candidates/T-055-STATE-021-result-v1.json) (statement); [`strategy/physical-candidates/T-055-STATE-021-contract-v1.json`](../strategy/physical-candidates/T-055-STATE-021-contract-v1.json) (test); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-past-gap.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-past-gap.json) (checks); [`claims/C6-SPACETIME-SIGNATURE/notes/past-gap-261228-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/past-gap-261228-v1.0.tex.txt) (section-6); [`claims/C6-SPACETIME-SIGNATURE/literature-applicability.md`](../claims/C6-SPACETIME-SIGNATURE/literature-applicability.md) (T-055-STATE-021); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-011)
+
 
 ## Claim evidence matrix
 
@@ -29037,7 +29052,7 @@ canonical registries; a dash means no unambiguous registry link, not proof absen
 | [C3-EP](../claims/C3-EP/claim.md)<br/>Equivalence principle via Fermi-frame ODE lemma | T6 / ACTIVE | ANALYTIC | [LINEAGE](../claims/C3-EP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824) | - | - | - |
 | [C4-GRAVITY-1LOOP](../claims/C4-GRAVITY-1LOOP/claim.md)<br/>Gravity sector closure at 1-loop | T5 / ACTIVE | ANALYTIC, EXECUTED | [LINEAGE](../claims/C4-GRAVITY-1LOOP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824), [EXP-000859](#exp-000859), +1 | [SCHEME-2LOOP](../claims/GATES.md#scheme-2loop) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
 | [C5-NEWTON-G](../claims/C5-NEWTON-G/claim.md)<br/>Newton-constant relation (T6/T7-SPLIT management) | T6 / ACTIVE | ANALYTIC, MATCHED | [LINEAGE](../claims/C5-NEWTON-G/LINEAGE.md) (0 notes; 0 runs) | - | [R-2026-legacy-newtonG-label](../negative-results/registry.md#r-2026-legacy-newtong-label) | [EXP-000859](#exp-000859), [EXP-000863](#exp-000863) | [GAP-3](../claims/GATES.md#gap-3), [PRED-G-FREEZE](../claims/GATES.md#pred-g-freeze) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
-| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (77 notes; 2479 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-28-STATE018-FIXED-WAVE](../negative-results/registry.md#ng-2026-12-28-state018-fixed-wave), [NG-2026-12-27-STATE017-POPULATION-MASK](../negative-results/registry.md#ng-2026-12-27-state017-population-mask), +170 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +948 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-619: robust conversion gap under high modes] - 2026-12-28 | - |
+| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (78 notes; 2480 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-28-STATE018-FIXED-WAVE](../negative-results/registry.md#ng-2026-12-28-state018-fixed-wave), [NG-2026-12-27-STATE017-POPULATION-MASK](../negative-results/registry.md#ng-2026-12-27-state017-population-mask), +170 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +949 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-620: one past population at the rough gap] - 2026-12-28 | - |
 
 ### Sector D
 
@@ -29076,6 +29091,7 @@ entries are no-go lemmas, partial reductions, or conditional consolidations.
 
 | Result | Host claim(s) / same-event route history | Core verified content | Honest boundary |
 |---|---|---|---|
+| [R-620](../RESULTS-LEDGER.md#r-620) T-055-STATE-021 | - | One noisy population at the rough conversion gap. | See the detailed result record. |
 | [R-619](../RESULTS-LEDGER.md#r-619) T-055-STATE-020 | - | Robust conversion gap under exactly matched high modes. | See the detailed result record. |
 | [R-618](../RESULTS-LEDGER.md#r-618) T-055-STATE-019 | - | One local conversion curve per fixed preparation. | See the detailed result record. |
 | [R-617](../RESULTS-LEDGER.md#r-617) T-055-STATE-018 | -; same event: [NG-2026-12-28-STATE018-FIXED-WAVE](../negative-results/registry.md#ng-2026-12-28-state018-fixed-wave) | Two fixed preparations separate under independent cutoff refinement. | See the detailed result record. |
@@ -29969,6 +29985,7 @@ The newest 20 entries are shown here. All accepted events, including their notes
 
 | Date | Accepted change | Claims | Negative-result links |
 |---|---|---|---|
+| 2026-12-28 | [R-620: one past population at the rough gap] - 2026-12-28 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-28 | [R-619: robust conversion gap under high modes] - 2026-12-28 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-28 | [R-618: same preparation convergence] - 2026-12-28 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-28 | [R-617: fixed waves under refinement] - 2026-12-28 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-28-STATE018-FIXED-WAVE](../negative-results/registry.md#ng-2026-12-28-state018-fixed-wave) |
@@ -29988,7 +30005,6 @@ The newest 20 entries are shown here. All accepted events, including their notes
 | 2026-12-15 | [R-605 / T-055-STATE-004: native visibility of a hidden reservoir sign] - 2026-12-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-14 | [R-604 / T-055-STATE-003: phase reference versus finite samples] - 2026-12-14 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-14-STATE003-FINITE-SAMPLES](../negative-results/registry.md#ng-2026-12-14-state003-finite-samples) |
 | 2026-12-14 | [R-603 / T-055-STATE-002: no cutoff-uniform inverse] - 2026-12-14 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-14-STATE002-UNIFORM-INVERSE](../negative-results/registry.md#ng-2026-12-14-state002-uniform-inverse) |
-| 2026-12-14 | [R-602 / T-055-STATE-001: phase information and finite state separation] - 2026-12-14 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-14-STATE001-POINTWISE-CLOSURE](../negative-results/registry.md#ng-2026-12-14-state001-pointwise-closure) |
 
 ## Coverage and maintenance contract
 
