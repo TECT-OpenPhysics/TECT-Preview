@@ -1098,3 +1098,22 @@ are spectral mass accounting, phase control, a polynomial degree obstruction
 and a noisy inner/outer implication. Replay R-623; independently test phase
 weights, negative modes, missing closure constraints and cutoff-independent
 budgets. See [contract](../../strategy/physical-candidates/T-055-STATE-026-contract-v1.json).
+
+## T-055-STATE-027: nodal aliases and transport
+
+SATISFIED: R-622 sections 1, 2 and 9, unchanged periodic masks, weights,
+levels, two floors, exact O and original time. R-624 section 1 fixes the
+witness quantifier and both labels. Its charged readings are NOT available.
+R-585 section 2 is used for the actual Class-II variation; R-584 section 1
+for coercivity. Common projected initialization of R-584 is VIOLATED on
+the path: reprove the comparison using sections 2--3 with initial L4
+convergence only. R-619 sections 4--6 compare to a smooth reference only
+at the ordinary endpoint. The opposite endpoint uses a transported
+observable estimate, not rough uniqueness.
+
+The selected legacy and C6 note search for nodal sign, flip and phase
+yielded no ready transport test. No external or legacy theorem is used.
+New steps: fixed-band exact repairs, sign of the shift-six tail, nonlinear
+transfer and a current-corrected path. Independently check signs, masks,
+derivatives, sharp projections and quantifiers. No literature priority claim.
+[Contract](../../strategy/physical-candidates/T-055-STATE-027-contract-v1.json).

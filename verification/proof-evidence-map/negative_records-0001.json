@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-29-state027-nodal-sign",
+      "branch": "T-055-STATE-027",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-027 / C6: fixed continuous initial correlations of P, sigma and W alone replace R-624 with positive cutoff-independent precision while retaining both reference labels.",
+        "consequence": "Stop this replacement, not the raw invariant test. Exact full-norm equality is singular. No general no-go for other measurements or for a particular longer interval.",
+        "evidence": "[R-625](../claims/C6-SPACETIME-SIGNATURE/notes/nodal-screen-261229-v1.0.tex.txt) sections 3--8, [contract](../strategy/physical-candidates/T-055-STATE-027-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-nodal-screen.json).",
+        "failure_mode": "A sign flip across quadratic nodes survives exact finite repairs. The actual signed gap reverses throughout sufficiently short admissible windows. At any one chosen time, a constrained path also gives a zero despite arbitrarily close composite fields."
+      },
+      "detail_title": "Nodal aliases and the sixth transport harmonic",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Nodal aliases defeat robust composite-only admission.",
+      "tag": "NG-2026-12-29-STATE027-NODAL-SIGN"
+    },
+    {
       "anchor": "ng-2026-12-29-state026-degree-four",
       "branch": "T-055-STATE-026",
       "claim_ref_basis": {
@@ -2019,26 +2040,6 @@
       "kind": "no_go",
       "summary": "a two-level Gibbs family has both unitary orientations, relative entropy and energy excess tending to zero, and uniform tilted moments through any fixed order, while the tilted coordinate tail decays only polynomially. Require a genuine two-orientation quasi-invariance/history estimate; this is not a Q3LOCK counterexample",
       "tag": "NG-2026-08-11-PRE-A-ST8-Q3LOCK-ENTROPY-FINITE-MOMENT-DYNAMIC-GAUSSIAN-TAIL-INFERENCE"
-    },
-    {
-      "anchor": "ng-2026-08-11-pre-a-st8-q3lock-energy-form-entropy-finite-moment-automatic-sandwiched-renyi-upgrade",
-      "branch": "infer one uniform `alpha>1` sandwiched-Renyi history estimate from vanishing entropy/energy excess, two-sided energy-form comparison and any fixed finite list of tilted moments",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260811-r-167-v1-8-isolates-fixed-trotter-renyi-history"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "the common-alpha corridor may be closed by a genuine model-specific sandwiched-Renyi or direct restricted-tail domination theorem, but it cannot be declared from the currently registered energy, entropy and finite-moment inputs alone. This is a proof-route implication no-go, not a Q3LOCK dynamics counterexample and not a claim that the required stronger estimate is impossible.",
-        "evidence": "`EXP-000805` / R-167 v1.8 gives an exact two-level unitary family. Both orientations have entropy and energy excess tending to zero and satisfy `(1/2)K<=UKU^*<=2K`. The reference has every fixed Gaussian coefficient and, after choosing the family order above a preregistered ceiling, the tilted moments through that ceiling are uniformly bounded. Nevertheless every fixed-`alpha>1` sandwiched-Renyi divergence diverges. The primary and non-importing independent verifiers also distinguish the full sandwiched quantity from its Petz and binary-measurement reductions by exact rational arithmetic.",
-        "failure_mode": "infer one volume-, source-, mesh-, history- and orientation-uniform sandwiched-Renyi estimate at a fixed `alpha>1` from vanishing relative entropy and energy excess, a two-sided energy-form comparison, all-coefficient Gaussian moments in the reference state, and any fixed finite list of moments in the tilted states."
-      },
-      "detail_title": "current energy and entropy inputs do not imply history quasi-invariance",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "an exact two-level family retains all those inputs and all-coefficient Gaussian reference moments while its sandwiched-Renyi divergence grows without bound. Require a genuine model-specific quasi-invariance or restricted-tail estimate; this is not a Q3LOCK dynamics counterexample",
-      "tag": "NG-2026-08-11-PRE-A-ST8-Q3LOCK-ENERGY-FORM-ENTROPY-FINITE-MOMENT-AUTOMATIC-SANDWICHED-RENYI-UPGRADE"
     }
   ],
   "kind": "negative_records",

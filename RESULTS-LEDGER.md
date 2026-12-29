@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-625](#r-625) | T-055-STATE-027 | A nodal obstruction to composite-only transport prediction. |
 | [R-624](#r-624) | T-055-STATE-026 | Finite invariant readings for the sixth charge harmonic. |
 | [R-623](#r-623) | T-055-STATE-025 | Asymmetric rough data on the same charge-transport window. |
 | [R-622](#r-622) | T-055-STATE-024 | A sixth axial charge harmonic from matched phases. |
@@ -21269,3 +21270,14 @@ Align three anchors in the proof only. Six triangular phase equations and Parsev
 No invariant raw polynomial of degree <=4 separates even the references; a quintic does. This is a degree obstruction, not a minimum count, global classification, numerical precision guarantee, or denial of nonpolynomial alternatives.
 Reuse: local invariant certification, not a detector. C6 T1 unchanged.
 [Proof](claims/C6-SPACETIME-SIGNATURE/notes/phase-triads-261229-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-026-result-v1.json).
+
+<a id="r-625"></a>
+### R-625 -- A nodal obstruction to composite-only transport prediction
+
+Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.
+Both R-622 labels required. Preserve exact present O including current. Additional fixed finitely many spatial readings continuous in the uniform topology of P, sigma, W only; arbitrary component errors up to any positive cutoff-independent allowance.
+For every sufficiently short admissible R-622 witness chosen first, the signed sixth density and integrated transport gaps can both reverse throughout [T/2,T], even matching any fixed band of the composites exactly. Under positive noise, for each chosen time in the window another admissible pair can have exactly zero density gap at that time.
+Flip the order sign across quadratic nodes. A Gram block and an independent energy column repair finite boxes. Shift-six interference gives a positive t^(5/3) term on the minus side against an O(t^(7/4)+t^2+t/K^2) nonlinear comparison error and a vanishing free truncation error. A continuous path with opposite reservoir sidebands repairs current for the zero test.
+A mixed moment distinguishes the two templates. Exact full integrated squared-error tests can isolate their orbits, but lose every uniform positive margin. No exclusion for a particular longer interval, singular or derivative sensors, or extra observations. The zero pair may depend on the chosen time.
+Reuse: distinguish labels from robust transport prediction. C6 T1 unchanged.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/nodal-screen-261229-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-027-result-v1.json).

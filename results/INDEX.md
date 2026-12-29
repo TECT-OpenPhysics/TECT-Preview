@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**449 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**450 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-625`](../RESULTS-LEDGER.md#r-625) | A nodal obstruction to composite-only transport prediction | See authority |
 | [`R-624`](../RESULTS-LEDGER.md#r-624) | Finite invariant readings for the sixth charge harmonic | See authority |
 | [`R-623`](../RESULTS-LEDGER.md#r-623) | Asymmetric rough data on the same charge-transport window | See authority |
 | [`R-622`](../RESULTS-LEDGER.md#r-622) | A sixth axial charge harmonic from matched phases | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-603`](../RESULTS-LEDGER.md#r-603) | No cutoff-uniform inverse on the R-602 joint levels | See authority |
 | [`R-602`](../RESULTS-LEDGER.md#r-602) | Momentum completes the spatial register at finite cutoff | See authority |
 | [`R-601`](../RESULTS-LEDGER.md#r-601) | Finite lifetime and a switch of the highest connecting pass | See authority |
-| [`R-600`](../RESULTS-LEDGER.md#r-600) | First extra density pair on a restored no-input orbit | See authority |
 
 Search without loading the full ledger:
 

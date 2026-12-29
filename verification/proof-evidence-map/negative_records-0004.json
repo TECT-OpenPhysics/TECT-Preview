@@ -1,6 +1,29 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-07-28-a13-four-moment-reserve-only",
+      "branch": "infer the scalar quadratic log-Laplace target for every lower-supported law from four moments and a positive covariance reserve alone",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "claim_route": "Promote the R-115 moment data to a distribution-free theorem: any lower-supported law with four finite moments and `K>2 Var(X)` should obey `log E exp(tX) <= Kt^2/4`.",
+        "consequence": "The generic four-moment-reserve theorem is false. This does not affect R-115, whose load-bearing step certifies the actual packet's Radau nodes, weights, and all-tilt skew gate over the complete parameter rectangle.",
+        "evidence": "R-115 checks every rational bound and reconstructs the support, moments, reserve, and violated inequality exactly. Its primary implementation also includes an adverse three-atom skew fixture so a blanket tilted-variance premise cannot pass silently.",
+        "failure_mode": "Let `X` take values `-1,0,2` with respective weights `1/2,1/4,1/4`, and set `Y=-X`. Then `Y>=-2`, `Var(X)=Var(Y)=3/2`, and `K=16/5>3`. Nevertheless, at `t=1/2`, `E exp(tX)=exp(-1/2)/2+1/4+exp(1)/4 > exp(1/5)`. The elementary rational bounds `exp(-1/2)>29/48`, `exp(1)>1957/720`, and `exp(1/5)<61/50+2/1425` leave the strictly positive gap `2789/273600`."
+      },
+      "detail_title": "lower support, four moments, and positive reserve do not imply the target for every law",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "the three-atom law `X in {-1,0,2}` with weights `(1/2,1/4,1/4)` has `Var(X)=3/2`, admits `K=16/5>2 Var(X)`, yet at `t=1/2` its Laplace transform exceeds `exp(1/5)` by an explicit positive rational lower gap. The blanket theorem is false; R-115 instead uses the actual packet's Radau-node, weight, and all-tilt skew inequalities",
+      "tag": "NG-2026-07-28-A13-FOUR-MOMENT-RESERVE-ONLY"
+    },
+    {
       "anchor": "ng-2026-07-28-a13-fixed-shell-lipschitz-metric-regularity",
       "branch": "derive the complete R-082 root trace margin from a local Lipschitz distance-to-null-set error bound, even first at fixed cutoff",
       "claim_ref_basis": {
@@ -2183,28 +2206,6 @@
       "kind": "audit",
       "summary": "source multiplication by four was not applied to the Cameron--Martin Young allocation",
       "tag": "AUDIT-2026-07-22-A13-FACTOR-FOUR-ALLOCATION"
-    },
-    {
-      "anchor": "ng-2026-07-21-a13-relative-phase-source-budget",
-      "branch": "A13 exact-B standalone source/sextic absorption",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_exact"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "T-049 is closed negatively as a production-budget gate. The result does not say that the exact source constant is infinite and does not rule out joint source-potential cancellation, a redesigned true increment, or a genuinely probabilistic estimate. The successor is `A13-CLASSII-JOINT-SOURCE-POTENTIAL-LOG-LAPLACE`; A13 remains scoped T4 and no Nelson or interacting-measure closure is claimed.",
-        "evidence": "`A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION`. Exact Pauli/Fierz algebra gives separate doublet and singlet local phase nulls and the shell commutator, but an opposite-corner internal SU(2) carrier survives. For the explicit degree-65536 polynomial `a_n=n^(-5/6)`, zero-padded coefficient convolution and an independent alias-free physical-grid route both give `C_rel=0.916052728...`. The conservative comparison is `C_rel>0.9>gamma/3=0.54`, so the budget fails for every `p>=1`. On the same fixed-envelope carrier the shell operator in the determinant is `O(N^-2)`, hence the exact resolvent tends to the identity and preserves the lower limit.",
-        "failure_mode": "T-049 sought a production-compatible deterministic bound for the exact shell-localised source after restoring the Class-II matrix, its phase-null direction, the output shell, and preferably the determinant resolvent. The required source-only condition is `C_rel<gamma/(3p)` for some Nelson exponent `p>=1`."
-      },
-      "detail_title": "exact-B standalone source absorption fails",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "opposite-corner SU(2) relative phase exceeds gamma/3 even with output shell and resolvent",
-      "tag": "NG-2026-07-21-A13-RELATIVE-PHASE-SOURCE-BUDGET"
     }
   ],
   "kind": "negative_records",

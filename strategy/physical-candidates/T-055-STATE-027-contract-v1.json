@@ -1,0 +1,74 @@
+{
+  "id": "T-055-STATE-027-CONTRACT-v1",
+  "date": "2026-12-29",
+  "base": "3a3d342c8da052973afe268505e1feb15d06b888",
+  "task_id": "T-146",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "strategy/physical-candidates/T-055-STATE-026-contract-v1.json": "aad9210891b809df57f5fc604de3f1f4751232b179e7c165f4eaf75dc31a2e9e",
+    "strategy/physical-candidates/T-055-STATE-026-result-v1.json": "7b239d7a3363f3ad0206c62fee0ecdc195e918c3cddadd22d23fb1ce24a2c3ff",
+    "claims/C6-SPACETIME-SIGNATURE/notes/phase-triads-261229-v1.0.tex.txt": "ba767f03c8f6282b3ce22a04472e21bcdb831c61bd8e80f019124d1553b8ca15",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-phase-triads.json": "5c7a534a3360ddacbe193ae3724a077da16b4a6b99f48c96900ab034b678f79b",
+    "verification/scripts/phase_triads.py": "b2e31bcbb5827c33b76961f083fc3949caefe16f1b245de24d196b88957def8d",
+    "claims/C6-SPACETIME-SIGNATURE/notes/robust-sixth-261229-v1.0.tex.txt": "3f9147a6d99cb1664f1262db0b7fcb9065c5d39c29f44dfc2ab1d090195d2abe",
+    "claims/C6-SPACETIME-SIGNATURE/notes/rough-gap-261228-v1.0.tex.txt": "4cfe8ce8ad26b6ec31c33d9980c51fb665ab0dc8e2b479b2034943ae0a9e5865",
+    "claims/C6-SPACETIME-SIGNATURE/notes/sixth-transport-261229-v1.0.tex.txt": "5783486d2f8764e9ba12ebd666c6ae0af676c5dc1885e1ce83d199607e54a082",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt": "9de4bb3c1422bdb7b7e5cd6dfa1e5a01d6947dc527374969d400ab17a4c78adf",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-limit-261228-v1.0.tex.txt": "70451f589af12e477144adeaa144b1cbdf62429bc1bb98435ef249f922b5ad69",
+    "claims/C6-SPACETIME-SIGNATURE/notes/common-data-reservoir-tails-261121-v1.0.tex.txt": "de8df39972ba3d1a9f2e836bf1cde88f726a83fb04ada10820b72fb189414cdb",
+    "claims/C6-SPACETIME-SIGNATURE/notes/classii-weak-limit-261121-v1.0.tex.txt": "3c6919102f666d1d1f436f9500c6728166685a5afff0c81dc06ee2b463e3bdc1"
+  },
+  "question": "Do finitely many initial spatial correlations of P, sigma and W alone certify the R-624 signed sixth-harmonic lower bound with positive precision and the original time witnesses?",
+  "scope": "Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.",
+  "inputs": {
+    "M": 6,
+    "N": 7,
+    "mode": [
+      6,
+      0,
+      0
+    ],
+    "a": "1/100",
+    "diagonal_phases_in_pi": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "charge_weights": [
+      "1/2",
+      "1"
+    ]
+  },
+  "observable": "A=mean cos(6 theta_1) times local charge (product inside mean); D=(A+(t)-A+(0))-(A-(t)-A-(0)). Same axes, no shifts in the test.",
+  "domain": "Keep H,Q and the original Pi_6(P,sigma,W,J) on each preparation. No individual field matching assumption. Same K on the two trajectories; arbitrary rough tails.",
+  "order": "As in R-624: for any R-622 section 9 choice T,K0,d fixed before the test, both exact references must be admitted under all allowed errors. Keep [T/2,T], D>=3d/4 and transport >=d/2 for sufficiently large K. To disprove this quantify a genuine family of allowed windows, not a smaller replacement for a claimed pass.",
+  "readout": "Only initial P=uu*, sigma=|b|^2, W=conj(b)uu^T spatial correlations. Finite fixed continuous readings in the uniform topology, e.g. finite products integrated against finite measures. Error allowance positive per entry independent of K. Keep the old common exact record including J as a constraint. No raw modes, hidden distances, time data, singular sensors, K-dependent gain or added regularity.",
+  "separate": "Distinguish exact fixed-band data, exact integrated squared errors and finite-precision correlations. Test sign and possible zero separately. No general claim about all longer times.",
+  "tests": {
+    "shift": 6,
+    "comparison_shift": 4,
+    "gram_cutoffs": [
+      6,
+      12,
+      20
+    ],
+    "tail_orders": [
+      8,
+      32,
+      128
+    ],
+    "regularity": "9/4",
+    "path_lags": [
+      1,
+      3,
+      6
+    ]
+  },
+  "stop": "Require actual finite solutions for a no-go. An upper-bound failure, unconstrained sign discontinuity or free-flow example alone is not enough. No claim promotion."
+}

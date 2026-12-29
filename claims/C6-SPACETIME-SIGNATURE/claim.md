@@ -837,3 +837,13 @@ Align three anchors in the proof only. Six triangular phase equations and Parsev
 No invariant raw polynomial of degree <=4 separates even the references; a quintic does. This is a degree obstruction, not a minimum count, global classification, numerical precision guarantee, or denial of nonpolynomial alternatives.
 No physical detector, global recovery, rough uniqueness, continuum, physical Pre-A, QFT, gravity or T-054 promotion. C6 T1 unchanged; STATE-023 remains parked.
 [Proof](notes/phase-triads-261229-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-026-result-v1.json).
+
+### R-625 -- T-055-STATE-027 (auxiliary obstruction, T1 unchanged)
+
+Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.
+Both R-622 labels required. Preserve exact present O including current. Additional fixed finitely many spatial readings continuous in the uniform topology of P, sigma, W only; arbitrary component errors up to any positive cutoff-independent allowance.
+For every sufficiently short admissible R-622 witness chosen first, the signed sixth density and integrated transport gaps can both reverse throughout [T/2,T], even matching any fixed band of the composites exactly. Under positive noise, for each chosen time in the window another admissible pair can have exactly zero density gap at that time.
+Flip the order sign across quadratic nodes. A Gram block and an independent energy column repair finite boxes. Shift-six interference gives a positive t^(5/3) term on the minus side against an O(t^(7/4)+t^2+t/K^2) nonlinear comparison error and a vanishing free truncation error. A continuous path with opposite reservoir sidebands repairs current for the zero test.
+A mixed moment distinguishes the two templates. Exact full integrated squared-error tests can isolate their orbits, but lose every uniform positive margin. No exclusion for a particular longer interval, singular or derivative sensors, or extra observations. The zero pair may depend on the chosen time.
+No contradiction to R-624, calibrated readout, rough uniqueness, continuum, physical Pre-A, QFT, gravity or T-054 promotion. C6 T1 unchanged; STATE-023 remains parked.
+[Proof](notes/nodal-screen-261229-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-027-result-v1.json).

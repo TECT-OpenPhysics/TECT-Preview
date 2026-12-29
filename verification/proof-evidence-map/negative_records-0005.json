@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-07-21-a13-relative-phase-source-budget",
+      "branch": "A13 exact-B standalone source/sextic absorption",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_exact"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "T-049 is closed negatively as a production-budget gate. The result does not say that the exact source constant is infinite and does not rule out joint source-potential cancellation, a redesigned true increment, or a genuinely probabilistic estimate. The successor is `A13-CLASSII-JOINT-SOURCE-POTENTIAL-LOG-LAPLACE`; A13 remains scoped T4 and no Nelson or interacting-measure closure is claimed.",
+        "evidence": "`A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION`. Exact Pauli/Fierz algebra gives separate doublet and singlet local phase nulls and the shell commutator, but an opposite-corner internal SU(2) carrier survives. For the explicit degree-65536 polynomial `a_n=n^(-5/6)`, zero-padded coefficient convolution and an independent alias-free physical-grid route both give `C_rel=0.916052728...`. The conservative comparison is `C_rel>0.9>gamma/3=0.54`, so the budget fails for every `p>=1`. On the same fixed-envelope carrier the shell operator in the determinant is `O(N^-2)`, hence the exact resolvent tends to the identity and preserves the lower limit.",
+        "failure_mode": "T-049 sought a production-compatible deterministic bound for the exact shell-localised source after restoring the Class-II matrix, its phase-null direction, the output shell, and preferably the determinant resolvent. The required source-only condition is `C_rel<gamma/(3p)` for some Nelson exponent `p>=1`."
+      },
+      "detail_title": "exact-B standalone source absorption fails",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "opposite-corner SU(2) relative phase exceeds gamma/3 even with output shell and resolvent",
+      "tag": "NG-2026-07-21-A13-RELATIVE-PHASE-SOURCE-BUDGET"
+    },
+    {
       "anchor": "ng-2026-07-21-a13-local-bellman-barrier",
       "branch": "A13 local joint source-potential architecture",
       "claim_ref_basis": {

@@ -1,0 +1,375 @@
+% Title: A nodal obstruction to composite-only transport prediction
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-29; this version issued 2026-12-29
+% Status: R-625; T-055-STATE-027; auxiliary finite-flow obstruction
+
+\section{Purpose and scope}
+
+Keep R-622 sections 1 and 9 and R-624 section 1: P1 / EXCH-001,
+both floors, side-16 periodic three-torus, normalized means, original
+dimensionless time and rectangular masks $P_K,P_{2K}$. Keep
+$H/4096=E_h$, $Q=11008/27$ and the \emph{exact} common initial
+$O=P_6(P,\sigma,W,J)$ on each member, where
+\[
+ P=uu^\dagger,\quad \sigma=|b|^2,\quad W=\bar b uu^T,\quad
+ J=\tfrac12\Im(u^\dagger\nabla u+\bar b\nabla b).
+\]
+Only correlations of the initial triple $C=(P,\sigma,W)$ may be
+added. Put $\theta_j=\kappa x_j$, $\kappa=\pi/8$, $w=\cos(6\theta_1)$,
+$A=\langle w(|u|^2/2+|b|^2)\rangle$, $D=A_+-A_-$. Both initial
+readings vanish. We test the same signed lower bound $3d/4$ on
+$I=[T/2,T]$, and $d/2$ for the integrated transport for large $K$.
+
+\paragraph{No robust replacement.}
+For every sufficiently small positive R-622 witness $T$ fixed first,
+any finite collection of fixed readings continuous at the references
+in the uniform norm of $C$ fails with any positive cutoff-independent
+absolute error allowance. This includes spatial products integrated
+against finite measures, and is not limited to invariant readings.
+Require admission of both reference labels, even just on their exact
+readings. An adversary can reproduce those readings on opposite-sign
+flows. In fact $D<0$ throughout $I$ and integrated transport has
+the wrong sign. For any chosen $t_*\in I$ other admissible data
+even give $D(t_*)=0$. The latter assertion uses noise.
+
+R-624 permits \emph{any} R-622 witnesses. This disproves that
+quantifier, not every larger prescribed window. We do not shorten
+the interval after selecting data. Exact fixed-band and exact
+full-norm tests differ (sections 3 and 8).
+
+\newpage
+\section{A hidden sign across two nodal planes}
+
+Use $x=\theta_1$, $y=7\theta_2$, $z=7\theta_3$ below. With the
+first-root real unit vector $v$, $r,p$ of R-622 and $a=1/100$,
+\[
+ f=F\cos^2 x,\quad F=\sqrt{8p/3},\quad
+ B_\pm=c[\cos y+\cos z\ \pm(\cos(y+z)+a\cos(y-z))],
+ \quad c=r\sqrt{2/(3+a^2)} .
+\]
+The two references are $(fv,iB_\pm)$. Keep the plus reference.
+On the minus side consider $g=f\,{\rm sgn}(\cos x)$ and $b=iB_-$.
+Away from the zeros this is the local sign transformation on $u$
+only. It preserves $C$ pointwise. It is \emph{not} a symmetry
+of the evolution. Both $f$ and $f'$ vanish at the joins, so $g$
+has two weak derivatives in $L^2$, with $g''={\rm sgn}(\cos x)f''$
+almost everywhere. This preserves both dispersion terms. All
+other P1 terms use phase-neutral moments and their first derivatives
+(R-585 section 2 and R-622 section 2). The exchange also agrees.
+Both currents vanish. Thus all levels agree, but $g$ has only
+odd frequencies and is orthogonal to $f$.
+
+With the negative-exponential Fourier convention,
+\[
+ \widehat g_n=\frac{-4F\sin(n\pi/2)}{\pi n(n^2-4)}
+ \quad(n\text{ odd}),\qquad \widehat g_n=0\quad(n\text{ even}).
+\]
+Indeed the sign has odd coefficients $2\sin(n\pi/2)/(\pi n)$;
+multiply by $\cos^2 x$ using weights $1/2,1/4,1/4$.
+Consequently $g\in H^{9/4}$. This regularity is a property of
+the constructed example, not a restriction on the proposed test.
+
+The limiting fields alone prove no finite-flow obstruction. We
+next match the exact constraints by finite polynomials and then
+bound the actual dynamics. No infinite-volume or unique rough
+solution is used.
+
+\newpage
+\section{Exact finite repairs, even on any fixed band}
+
+Fix an arbitrary integer $M\ge6$. Write $C_j=\cos(2jx)$ for
+$0\le j\le\lfloor M/2\rfloor$. For real, even, antiperiodic axial
+$h$ (meaning $h(x+\pi)=-h(x)$), solve
+\[
+ \langle(h^2-f^2)C_j\rangle=0,\qquad
+ H(hv,iB_-)/4096=E_h .
+\]
+These smooth maps on the indicated $H^2$ subspace vanish after
+subtracting their targets at $h=g$. The moment derivatives in
+directions $g C_j$ form the positive definite matrix
+$2\langle g^2 C_i C_j\rangle$: a nonzero trigonometric polynomial
+cannot vanish almost everywhere on the positive-weight set.
+
+Adjoin the direction $\cos(nx)$ for one sufficiently large
+\emph{fixed} odd $n$. Its moment column remains bounded. The
+energy derivative in this direction is
+\[
+ \kappa^4 n^4\widehat g_n + O(1).
+\]
+Indeed variation of the half squared Laplacian gives precisely
+this term by weak pairing with the smooth direction. The remaining
+gradient is in $L^2$: the second-order term acts on $H^2$,
+and integrating the Class-II first variation once gives bounded
+coefficients times second derivatives or products of first
+derivatives in $L^4$. Both floors are retained. The leading term
+has divergent magnitude along odd $n$. Hence the Schur complement
+of the moment block is nonzero for large $n$.
+
+Apply the implicit function theorem with the base vector and
+direction columns as $H^2$ parameters, replacing $g,g C_j$ by
+their $P_K$ truncations and retaining the fixed extra column.
+All parameters converge even in $H^{9/4}$; the correction coefficients
+tend to zero. Thus for every sufficiently large $K$ an exact
+$g_K$ in the box exists, converging in $H^{9/4}$.
+Parity supplies all other moments through $M$. With $b=iB_-$
+unchanged, the two factors in $W$ separate axially and transversely.
+So $P_M C$ agrees exactly, $J=0$, and the charge is exact.
+Also $C$ converges uniformly to the minus template. This is
+stronger than matching a selected set of low moments.
+
+\newpage
+\section{Actual flow versus the free observable}
+
+Put $L=\Delta^2-Z_0\Delta$, $Z_0=-.9252754126$, $S(h)=e^{-ihL}$,
+$N=R_{\rm P1}(u)-Lu-2e b\bar u$ and
+$G=(1+|b|^2)b-eu^Tu$, $e=1/16$. Thus
+\[
+ i\dot u=Lu+P_K N,\qquad i\dot b=P_{2K}G .
+\]
+The conserved levels bound $\|u\|_{H^2}+\|b\|_4$ by R-584
+section 1. The preceding gradient estimate and $H^2$ embedding
+give $\|N\|_2+\|G\|_{4/3}\le C$. Put
+$W_h=S(-h)wS(h)$ (not the conversion field).
+Differentiate $A(S(t-s)u(s),b(s))$ in $s$. With the complex
+mean pairing conjugate in the first slot, the result is
+\[
+ \Im\langle P_K W_{t-s}u,N\rangle+
+ 2\Im\langle P_{2K}wb,G\rangle .
+\]
+The sum with $P_K W_{t-s}, P_{2K}w$ replaced by $w,w$ is zero
+pointwise before averaging by R-622 section 2. This uses the
+factor two; removing an interaction in the state equation would
+not be valid.
+
+On the two fixed shifts of $w$, the dispersion difference is at
+most $C\langle n\rangle^3$. Interpolating the elementary bounds
+$2$ and $h C\langle n\rangle^3$ gives
+\[
+ \|(W_h-w)a\|_2\le C h^{3/4}\|a\|_{H^{9/4}}.
+\]
+Apply this only to $S(s)u(0)$, since the Duhamel remainder
+has $L^2$ norm at most $Cs$ and the operator norm is at most two.
+For section 3 and the references $b(0)$ is smooth and fixed;
+$\|b\|_{H^2}$ stays bounded on a common short interval by the
+$H^2$ algebra and a first-exit estimate on the reservoir equation.
+Thus $G$ is bounded in $L^2$, and the two discarded terms with
+$wu,wb$ cost $O(K^{-2})$ each by Cauchy--Schwarz. Integration gives
+\[
+ A(t)-A(S(t)u(0),b(0))=O(t^{7/4}+t^2+tK^{-2}).
+\]
+
+\newpage
+\section{Sign reversal on the unchanged window}
+
+For $f$ the free increment is zero: no frequencies are six apart.
+For $g$, putting $\omega_n=\kappa^4 n^4+Z_0\kappa^2 n^2$, the
+increment of the free charge test is
+\[
+ \frac12\sum_{n\in\mathbb Z}\widehat g_n\widehat g_{n+6}
+ \big[\cos(t(\omega_{n+6}-\omega_n))-1\big].
+\]
+The prefactor is the order charge weight; the cosine test takes
+the real part. Beyond finitely many indices, odd products are
+negative since the two sines are opposite. Each exceptional
+term costs $O(t^2)$. Choose fixed $0<a_1<a_2$ with
+$24\kappa^4[a_1^3,a_2^3]\subset(0,\pi)$. On the positive odd
+integers with $a_1\le nt^{1/3}\le a_2$ the phase equals
+$24\kappa^4(nt^{1/3})^3+O(t^{1/3})$. Hence $1-\cos$ is bounded
+below. There are at least $c_1 t^{-1/3}$ such indices and each
+absolute product is at least $c_2 t^2$. This proves a lower bound
+$c_3 t^{5/3}-C t^2$ with $c_3>0$. Unitarity and polarization cost
+only $o_K(1)$ uniformly in time when replacing $g$ by $g_K$.
+
+For the plus reference minus the repaired minus state, section 4
+therefore gives
+\[
+ D(t)\le -c_3 t^{5/3}+C(t^{7/4}+t^2+tK^{-2})+o_K(1).
+\]
+Take any sufficiently small admissible $T>0$ so that the pure
+higher powers cost at most a quarter of the leading magnitude.
+Such witnesses exist by R-622 section 9: first its upper
+conditions on $T$, then a sufficiently large $K_0$ and the
+prescribed $d>0$. Now $t\ge T/2$ absorbs all remaining terms
+for sufficiently large $K\ge K_0$. The weighted projection errors
+in the original transport balance are the same discarded terms
+of section 4, hence also negligible. Both signs reverse on all
+of $I$. This holds for each fixed band in section 3. No uniform
+error allowance can distinguish those data from the minus reference:
+true readings converge to the template, so allowed errors can
+produce exactly that template, even if the decision is discontinuous.
+
+\newpage
+\section{A continuous path with the exact present record}
+
+For the absolute test fix $M=6$ in section 3. For $0\le\lambda
+\le\pi/2$ take
+\[
+ u=(\cos\lambda\, f+i\sin\lambda\,g_K)v,\qquad
+ b=iD_\xi(y,z)\,h(x),
+ \qquad D_\xi=\sqrt{1-\xi^2/(2r^2)} B_-+\xi\cos(3y+3z+3\pi).
+\]
+Thus $P_6 P$ is exact by quadrature of the two real profiles,
+$\langle D_\xi^2\rangle=r^2$, and $P_6 W=0$ by transverse
+centering. Transverse current is zero. Write $R$ for axial
+projection through six.
+
+Choose a real smooth $\psi_\delta$ equal to $\operatorname{sgn}(\cos x)$
+off strips of width $\delta$ at the zeros, bounded by one with
+uniformly bounded total variation. Approximate
+$e^{2i\lambda\psi_\delta}$ by a polynomial $h_0$ of degree $m$
+uniformly in $C^1$ for fixed $\delta$, continuously in $\lambda$
+(e.g. Fourier truncation). For real axial polynomials $l,d_0$
+through six, take an integer $L_b>m+18$ and set
+\[
+ h=h_0(1+l)+L_b^{-1/2}
+ [(1+d_0)e^{iL_b x}+(1-d_0)e^{-iL_b x}].
+\]
+Require $L_b+6\le 2K$. The two remaining low constraints are
+exactly
+\[
+ \begin{split}
+ R[(1+l)^2|h_0|^2+2(1+d_0^2)/L_b]&=1,\\
+ R\Im[u^\dagger u'+r^2(1+l)^2\bar h_0 h_0']+4r^2d_0&=0 .
+ \end{split}
+\]
+Here prime uses the dimensionless angle; the current has a common
+factor $\kappa/2$. Mixed bands drop out, envelope derivatives are
+real in each diagonal current, and $(1+d_0)^2-(1-d_0)^2=4d_0$.
+
+Solve the second equation explicitly for $d_0(l)$. It and its
+first derivatives in the finite coordinates are uniformly bounded
+near zero: only $L^1$ estimates on $h_0'$ are needed. Let
+$\delta\downarrow0$, then choose $m$ for $C^1$ error tending to
+zero, $L_b$ increasing as above and $K$ sufficiently large at
+each stage. The first equation converges in the coefficient $C^1$
+sense to $R(1+l)^2=1$, derivative $2I$ at zero. Its unique small
+solution is continuous in $\lambda$ and uniformly $o(1)$, by
+contraction with the inverse limiting derivative.
+
+\newpage
+\section{Energy, endpoint dynamics and an actual zero}
+
+Now $h-e^{2i\lambda\psi_\delta}\to0$ uniformly. The limiting
+order profile is $f e^{i\lambda\,\operatorname{sgn}(\cos x)}v$
+in $H^2$, with the same P1 energy by section 2. The exchange
+energy vanishes by transverse centering. Reservoir quadratic
+energy is fixed; the quartic term is
+$\langle D_\xi^4\rangle\langle|h|^4\rangle/4$. At zero its
+$\xi$ derivative is $c^3\langle|h|^4\rangle/8>0$ by the
+third harmonic identity of R-619 section 2 with both phases $\pi$.
+Hence a continuous uniformly small $\xi=o(1)$ restores energy,
+without changing the low equations. The whole path has $C$
+uniformly close to the minus template. In particular, phase
+mismatch inside the strips in $W$ multiplies $f^2=O(\delta^4)$.
+No traversal of a different observed class is needed.
+
+At zero the data tend in $L^2$ to the smooth minus reference;
+R-619 sections 4--6 give a positive gap against the unchanged
+plus reference on $I$ for large indices. At $\pi/2$ rotate by
+the constant phase $-\pi/2$ with weights $(1,2)$. The order
+input becomes $g_K v$ and the reservoir tends to $iB_-$ in
+$L^4$, not necessarily in $H^2$.
+
+For this endpoint repeat section 4 with one change. Compare $b$
+to the unprojected pointwise reservoir equation initialized at
+$iB_-$ and driven by the \emph{actual} $e u^T u$. As in R-584
+sections 2--3 its Fejer projection is uniformly bounded and
+has vanishing $L^4$ residual by the uniform translation modulus
+of the drive. The initial relative energy tends to zero by $L^4$
+convergence, replacing the common-projection initialization there.
+The same Gronwall estimate therefore gives uniform-in-time
+$L^4$ proximity and relative compactness. Thus
+$\|(1-P_{2K})wb\|_4=o(1)$ uniformly by strong convergence and
+uniform boundedness of the rectangular projections on $L^4$.
+Pair with $G$ in $L^{4/3}$. Section 5 holds with an added $o(1)$,
+so the endpoint has negative gap for the same sufficiently small
+witnesses (take common constants before fixing $T$). For each
+$t_*\in I$, continuity of the actual finite ODE along the path
+gives a member with $D(t_*)=0$. The member may depend on $t_*$
+and $K$. This is an existence proof, not a future-dependent input
+to a classifier.
+
+\newpage
+\section{The different, noiseless question}
+
+The templates \emph{are} distinguishable. For example the
+transversely invariant mean of $\sigma\Im(v^T W v)$ equals
+$-p\langle B_\pm^3\rangle=\mp 3pc^3(1+a)/2$ by the two
+triangles. Separation of labels is not a dynamical guarantee.
+
+With exact aggregate norms there is even a finite, but singular,
+admission test. Require $\langle\|P-f^2vv^T\|^2\rangle=0$.
+Use the two axial-zero, transverse $(7,0),(0,7)$ coefficients
+of $v^TWv$ as anchors. Divide them by $-ipc/2$ to obtain
+$z_1,z_2$; require unit moduli. Translate the templates by the
+two shifts with $e^{7i\Delta_j}=z_j$. Require zero integrated
+squared errors of $\sigma,W$ from the translated templates.
+These are finitely many invariant spatial correlations: expand
+each square into a total norm, fixed template norm and finitely
+many composite coefficients times conjugate anchor monomials
+(use conjugates for negative powers). The shifts are only notation;
+no root choice or charged Fourier input is needed.
+
+At finite cutoff, exact equality of continuous fields follows.
+Then $u=p_0v$ with $|p_0|=f$. At each of $x=\pi/2,3\pi/2$,
+$p_0$ and its axial derivative vanish identically in the other
+angles by the quadratic zero. As a Laurent polynomial in $e^{ix}$
+it is divisible by both squared linear factors, hence by $f$
+up to a unit. The quotient is a unimodular Laurent polynomial
+and thus a single phase monomial: otherwise a generic linear
+functional on its support selects distinct unique extrema giving
+a nonzero extreme difference coefficient in its squared modulus.
+Write the quotient as $e^{i(\alpha+m\cdot\theta)}$. Equality of
+$W$ fixes the reservoir with twice this phase away from the
+nodes, hence everywhere. Mean current is then
+$\kappa m(p/2+r^2)$; the old $O$ forces $m=0$. The remaining
+symmetries preserve the R-622 gap and transport estimates.
+
+This exact boundary test does not admit a neighborhood or a
+positive uniform error. It uses full norms, not merely a fixed
+band of the triple. Neither result contradicts R-624, whose
+readings are not continuous functions of the composite fields.
+
+\newpage
+\section{Devil's-advocate checks and reuse}
+
+\paragraph{A free sign is not a nonlinear example.}
+The shift by six reverses the tail sign; a shift by four does not.
+Low exceptions are not discarded as favorable. The charge weight
+is $1/2$, and the dispersion difference, not dispersion itself,
+is cubic. Merely using $H^2$ in the commutator would tie the two
+powers. The strictly better exponent uses only the exhibited
+initial coefficients, not propagation of added smoothness.
+
+\paragraph{A false current or missing tail would invalidate the path.}
+The scalar flux is computed from the symmetric Fourier multiplier
+$(i+j)/2$ on index pairs. Insufficient carrier separation gives
+aliases. The reservoir mask is twice the order mask; no sharp
+$L^\infty$ projection estimate or uniform reservoir derivative
+bound is invoked for the path.
+
+\paragraph{What the checks do not establish.}
+The verifier checks the moment Jacobian divided by $F^2$ (twice
+the weighted Gram), sign coefficients, degrees, aliases, sideband
+identities and R-624 replay. Lean checks scalar algebra only.
+These checks do not prove the implicit-function, compactness or
+time estimates. Internal independent construction, transfer and
+hostile reviews; external review invited. No exclusion of
+derivative sensors, singular postulates, other preparations,
+extra independently measured currents or a larger specific window.
+No change to the parked physical readout gate.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-625; T-055-STATE-027; T-146; C6-SPACETIME-SIGNATURE.
+Precise statement: section 1; exact exceptions in sections 3 and 8.
+Scope: original torus, finite K/2K flows and sufficiently short witnesses.
+Dependencies: P1, EXCH-001, R-584/585/619/622/623/624.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; partial Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/nodal_screen.py
+Expected output: NODAL-SCREEN: PASS.
+Falsification gate: lost moment rank, current mismatch or leading error.
+Tier before / after: C6 T1 / T1. T-054 unchanged.
+No-overclaim statement: no physical detector, Pre-A, QFT or continuum.
+Next required action: no automatic successor. Reopen on a defect.
+\end{verbatim}

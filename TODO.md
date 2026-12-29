@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 126
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 127
 
 ## In progress
 
@@ -435,4 +435,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-29_
 - **T-145** T-055-STATE-026: phase and transverse invariant initial correlations on the R-623 window  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-624 / EXP-001907: noisy invariant admission on the original time window; invariant degree four fails even on the references. C6 T1 unchanged.
+  - _updated 2026-12-29_
+- **T-146** T-055-STATE-027: certify or obstruct the same sixth charge gap from finite initial P, sigma, W correlations only  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-625 / EXP-001908: robust composite-only replacement disproved; exact aggregate norm equality separated. No change to T-054.
   - _updated 2026-12-29_

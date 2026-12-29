@@ -5,7 +5,7 @@ Compact generated reader surface. The append-only authority is
 record 568 / commit `4db22f4e` and no longer grows.
 Post-cutover full bodies live exactly once in bounded pages under `pages/`.
 
-**1188 accepted events** · latest 25 shown below · machine locator: `index.json`
+**1189 accepted events** · latest 25 shown below · machine locator: `index.json`
 
 Search the complete authority without loading every page:
 
@@ -17,6 +17,7 @@ python verification/scripts/changelog.py search --text <phrase>
 
 | Date | Event | Claims | Full entry |
 |---|---|---|---|
+| 2026-12-29 | `20261229-r-625-a-nodal-obstruction-to-composite-only-tra` — [R-625: A nodal obstruction to composite-only transport prediction] - 2026-12-29 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261229-r-625-a-nodal-obstruction-to-composite-only-tra) |
 | 2026-12-29 | `20261229-r-624-finite-invariant-readings-for-the-sixth-c` — [R-624: Finite invariant readings for the sixth charge harmonic] - 2026-12-29 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261229-r-624-finite-invariant-readings-for-the-sixth-c) |
 | 2026-12-29 | `20261229-r-623-asymmetric-rough-data-on-the-same-charge` — [R-623: Asymmetric rough data on the same charge-transport window] - 2026-12-29 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261229-r-623-asymmetric-rough-data-on-the-same-charge) |
 | 2026-12-29 | `20261229-r-622-a-sixth-axial-charge-harmonic-from-matche` — [R-622: A sixth axial charge harmonic from matched phases] - 2026-12-29 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261229-r-622-a-sixth-axial-charge-harmonic-from-matche) |
@@ -41,7 +42,6 @@ python verification/scripts/changelog.py search --text <phrase>
 | 2026-12-15 | `20261215-r-606-t-055-state-005-native-history-bandwidth` — [R-606 / T-055-STATE-005: native history bandwidth and carrier ambiguity] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261215-r-606-t-055-state-005-native-history-bandwidth) |
 | 2026-12-15 | `20261215-r-605-t-055-state-004-native-visibility-of-a-hi` — [R-605 / T-055-STATE-004: native visibility of a hidden reservoir sign] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261215-r-605-t-055-state-004-native-visibility-of-a-hi) |
 | 2026-12-14 | `20261214-r-604-t-055-state-003-phase-reference-versus-fi` — [R-604 / T-055-STATE-003: phase reference versus finite samples] - 2026-12-14 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261214-r-604-t-055-state-003-phase-reference-versus-fi) |
-| 2026-12-14 | `20261214-r-603-t-055-state-002-no-cutoff-uniform-inverse` — [R-603 / T-055-STATE-002: no cutoff-uniform inverse] - 2026-12-14 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261214-r-603-t-055-state-002-no-cutoff-uniform-inverse) |
 
 ## Post-cutover pages
 
@@ -49,7 +49,7 @@ Each full event body after the cutover occurs in exactly one page.
 
 | Ordinals | Events | Page |
 |---|---:|---|
-| 1169–1188 | 20 | [001169-001218.md](pages/001169-001218.md) |
+| 1169–1189 | 21 | [001169-001218.md](pages/001169-001218.md) |
 | 1119–1168 | 50 | [001119-001168.md](pages/001119-001168.md) |
 | 1069–1118 | 50 | [001069-001118.md](pages/001069-001118.md) |
 | 1019–1068 | 50 | [001019-001068.md](pages/001019-001068.md) |

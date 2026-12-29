@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-29-STATE027-NODAL-SIGN](#ng-2026-12-29-state027-nodal-sign) | T-055-STATE-027 | Nodal aliases defeat robust composite-only admission. |
 | [NG-2026-12-29-STATE026-DEGREE-FOUR](#ng-2026-12-29-state026-degree-four) | T-055-STATE-026 | Invariant polynomials of degree at most four miss the two labels. |
 | [NG-2026-12-29-STATE025-UNRESTRICTED](#ng-2026-12-29-state025-unrestricted) | T-055-STATE-025 | Conserved levels and exact record alone do not force a sixth-harmonic gap. |
 | [NG-2026-12-28-STATE018-FIXED-WAVE](#ng-2026-12-28-state018-fixed-wave) | T-055-STATE-018 | Present-only ambiguity persists for fixed initial fields. |
@@ -11794,3 +11795,22 @@ cancel charge. Each invariant reading therefore agrees on the pair.
 **Consequence.** Even joint postprocessing of these separately invariant
 readings with the common record fails. A neutral quintic separates the
 references. No exclusion of nonpolynomial measurements.
+
+<a id="ng-2026-12-29-state027-nodal-sign"></a>
+### NG-2026-12-29-STATE027-NODAL-SIGN -- Nodal aliases and the sixth transport harmonic
+
+**Branch / claim.** T-055-STATE-027 / C6: fixed continuous initial
+correlations of P, sigma and W alone replace R-624 with positive
+cutoff-independent precision while retaining both reference labels.
+
+**Failure mode.** A sign flip across quadratic nodes survives exact
+finite repairs. The actual signed gap reverses throughout sufficiently
+short admissible windows. At any one chosen time, a constrained path
+also gives a zero despite arbitrarily close composite fields.
+
+**Evidence.** [R-625](../claims/C6-SPACETIME-SIGNATURE/notes/nodal-screen-261229-v1.0.tex.txt) sections 3--8,
+[contract](../strategy/physical-candidates/T-055-STATE-027-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-nodal-screen.json).
+
+**Consequence.** Stop this replacement, not the raw invariant test.
+Exact full-norm equality is singular. No general no-go for other
+measurements or for a particular longer interval.

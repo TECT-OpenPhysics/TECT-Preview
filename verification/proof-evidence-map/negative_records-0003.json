@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "audit-2026-08-03-a13-r125-mutable-surface-pinning",
+      "branch": "treat exact July 30 wording in the evolving A13 status, T-050 route, and Sector-A frontier as immutable R-125 theorem evidence",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "The R-125 v1.0.0 verifier, manifest, and issued result remain immutable. The companion `verification/scripts/audit_r125_historical_live_surface_compatibility.py` reruns the historical verifier into a temporary artifact, fails on any non-live historical defect, and separately checks current status, T-050, taxonomy, frontier, and proof-map invariants. This is a verification-routing repair only: no formula, theorem, tier, gate, phase, PDE, Nelson, or Sector-A verdict changes.",
+        "evidence": "A fresh temporary rerun gives primary `51/51`, non-importing independent `39/39`, and integrated `159/164`. The five failures are exactly `surface/status`, `surface/sector_map`, `semantic/status_no_overclaim`, `semantic/status_next_action`, and `semantic/successor_alignment`; all other historical rows pass. The stored issued result remains `164/164` with aggregate `254/254`. The R-125 manifest and verifier retain their issued SHA-256 pins, and later A13 packages pin the unchanged R-125 manifest.",
+        "failure_mode": "The issued R-125 integrated verifier mixed immutable theorem, source, manifest, note, PDF, and child-run checks with exact July 30 tokens from the evolving A13 `status.json`, T-050 note, and Sector-A theorem-map frontier. Valid successor results through R-150 therefore made the old one-command run report failure even though none of the R-125 mathematics had changed."
+      },
+      "detail_title": "separate immutable proof evidence from live routing",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "audit",
+      "summary": "the frozen R-125 mathematics still reruns, but five live-surface rows become stale after valid successor progress; preserve the historical package and validate current routing with a separate structural companion audit",
+      "tag": "AUDIT-2026-08-03-A13-R125-MUTABLE-SURFACE-PINNING"
+    },
+    {
       "anchor": "ng-2026-08-02-a13-zero-control-future-variance-domination",
       "branch": "prove the earlier-root absolute comparison `V1<=Q1` from the production covariance ordering and full six-row Gram structure",
       "claim_ref_basis": {
@@ -2232,29 +2254,6 @@
       "kind": "no_go",
       "summary": "the Gaussian-null constant active mode has a paid minimum `-(4 sqrt(5)/9)L^3 d_N^(3/2)` with `d_N~0.001248334393361145 N`, while `R E^(3/4)Y^(1/4)` has the exact finite-remainder threshold `R<=3/5`. The Gaussian coefficient norm is unbounded, so neither pathwise route closes Nelson; expectation-level Wick cancellation remains indispensable",
       "tag": "NG-2026-07-28-A13-FULL-BUDGET-CRITICAL-YOUNG"
-    },
-    {
-      "anchor": "ng-2026-07-28-a13-four-moment-reserve-only",
-      "branch": "infer the scalar quadratic log-Laplace target for every lower-supported law from four moments and a positive covariance reserve alone",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "claim_route": "Promote the R-115 moment data to a distribution-free theorem: any lower-supported law with four finite moments and `K>2 Var(X)` should obey `log E exp(tX) <= Kt^2/4`.",
-        "consequence": "The generic four-moment-reserve theorem is false. This does not affect R-115, whose load-bearing step certifies the actual packet's Radau nodes, weights, and all-tilt skew gate over the complete parameter rectangle.",
-        "evidence": "R-115 checks every rational bound and reconstructs the support, moments, reserve, and violated inequality exactly. Its primary implementation also includes an adverse three-atom skew fixture so a blanket tilted-variance premise cannot pass silently.",
-        "failure_mode": "Let `X` take values `-1,0,2` with respective weights `1/2,1/4,1/4`, and set `Y=-X`. Then `Y>=-2`, `Var(X)=Var(Y)=3/2`, and `K=16/5>3`. Nevertheless, at `t=1/2`, `E exp(tX)=exp(-1/2)/2+1/4+exp(1)/4 > exp(1/5)`. The elementary rational bounds `exp(-1/2)>29/48`, `exp(1)>1957/720`, and `exp(1/5)<61/50+2/1425` leave the strictly positive gap `2789/273600`."
-      },
-      "detail_title": "lower support, four moments, and positive reserve do not imply the target for every law",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "the three-atom law `X in {-1,0,2}` with weights `(1/2,1/4,1/4)` has `Var(X)=3/2`, admits `K=16/5>2 Var(X)`, yet at `t=1/2` its Laplace transform exceeds `exp(1/5)` by an explicit positive rational lower gap. The blanket theorem is false; R-115 instead uses the actual packet's Radau-node, weight, and all-tilt skew inequalities",
-      "tag": "NG-2026-07-28-A13-FOUR-MOMENT-RESERVE-ONLY"
     }
   ],
   "kind": "negative_records",
