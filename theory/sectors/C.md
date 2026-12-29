@@ -111,6 +111,7 @@ Tier profile: T6x4 T5x1 T1x1
 | NG-2026-12-27-STATE016-MASKED-SLOPE | Bounded readout noise can mask a small slope | On a positive-mass band, admissible past errors |
 | NG-2026-12-27-STATE017-POPULATION-MASK | Full masking of a past population read | Every preparation can return the same quadratic |
 | NG-2026-12-28-STATE018-FIXED-WAVE | Refinement does not remove the fixed-field ambiguity | At a common cutoff the paired preparations have |
+| NG-2026-12-29-STATE025-UNRESTRICTED | The reference neighborhoods matter | A distinct transverse translate of a repaired state |
 
 ---
 

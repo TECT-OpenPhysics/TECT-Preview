@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-12-29-state025-unrestricted",
+      "branch": "T-055-STATE-025",
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "structured_exact"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "detail": {
+        "branch_claim": "T-055-STATE-025 / C6: the sixth axial charge signals must separate for unrestricted asymmetric high-mode changes at the original levels and exact low record.",
+        "consequence": "No uniform absolute gap without localization. This does not violate the positive neighborhood theorem or imply a failure of the estimate at any specified small radius.",
+        "evidence": "[R-623](../claims/C6-SPACETIME-SIGNATURE/notes/robust-sixth-261229-v1.0.tex.txt) sections 2--4 and 6, [contract](../strategy/physical-candidates/T-055-STATE-025-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-robust-sixth.json).",
+        "failure_mode": "A distinct transverse translate of a repaired state has the identical signal for all times by equivariance. Even excluding translated or reflected partners, two inequivalent repairs of the same plus reference approach one trajectory in the tested readout."
+      },
+      "detail_title": "The reference neighborhoods matter",
+      "family_refs": [],
+      "kind": "no_go",
+      "summary": "Conserved levels and exact record alone do not force a sixth-harmonic gap.",
+      "tag": "NG-2026-12-29-STATE025-UNRESTRICTED"
+    },
+    {
       "anchor": "ng-2026-12-28-state018-fixed-wave",
       "branch": "T-055-STATE-018",
       "claim_ref_basis": {
@@ -2017,26 +2038,6 @@
       "kind": "no_go",
       "summary": "the exact Q3 onsite Hilbert space, product-reference, local-gap, first-order splitting and small-relative-perturbation hypotheses are not established. Build and control a low-doublet reference first; this is an import mismatch, not a no-go for an actual broken-sector gap",
       "tag": "NG-2026-08-11-PRE-A-ST8-Q3LOCK-DIRECT-YAROTSKY-TWO-PHASE-GAP-IMPORT"
-    },
-    {
-      "anchor": "ng-2026-08-11-pre-a-round1-current-version-map-only-admission-repair",
-      "branch": "repair the exact current M1/M2/M5 admission result by adding only an externally relabelled map slot",
-      "claim_ref_basis": {
-        "C6-SPACETIME-SIGNATURE": "explicit_negative_event:20260811-r-168-v1-1-proves-current-version-map-emptiness"
-      },
-      "claim_refs": [
-        "C6-SPACETIME-SIGNATURE"
-      ],
-      "detail": {
-        "consequence": "an external relabel or added response-map slot cannot repair the exact current-version admission result. Changing state, law, kinetic data, regulator, compactness or gauge structure defines a substantively new candidate version and requires all hard rows to be rerun. This is not a no-go for such a future candidate, physical response map or genuinely prospective freeze.",
-        "evidence": "EXP-000810 / R-168 v1.1 applies the frozen ten-row all-PASS rule. The current map-only admitted set has cardinality zero. After the hypothetical map-only addition, eight hard-row cells remain non-PASS: M1 D01 FAIL and D02 NOT_ADMITTED; M2 D03, D05 and D08 NOT_ADMITTED plus D06 NOT_TESTED; M5 D04 and D05 FAIL. Thus every current parent retains at least one non-map blocker.",
-        "failure_mode": "treat the exact current hash-pinned M1-v0, M2-v0 and M5-v0 records as admitted after adding only a map field, while preserving their law, state, reference, boundary, regulator, dynamics, compactness, quotient, critical, validation and robustness data."
-      },
-      "detail_title": "an external map relabel does not repair the frozen non-map failures",
-      "family_refs": [],
-      "kind": "no_go",
-      "summary": "EXP-000810 / R-168 v1.1 leaves eight frozen non-map hard-row cells non-PASS and hence no all-PASS survivor. A state, law, dynamics, regulator, compactness or gauge change is substantively new and must be versioned and fully rerun; this is not a no-go for such a future candidate",
-      "tag": "NG-2026-08-11-PRE-A-ROUND1-CURRENT-VERSION-MAP-ONLY-ADMISSION-REPAIR"
     }
   ],
   "kind": "negative_records",

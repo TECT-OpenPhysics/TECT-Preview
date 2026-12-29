@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-29-STATE025-UNRESTRICTED](#ng-2026-12-29-state025-unrestricted) | T-055-STATE-025 | Conserved levels and exact record alone do not force a sixth-harmonic gap. |
 | [NG-2026-12-28-STATE018-FIXED-WAVE](#ng-2026-12-28-state018-fixed-wave) | T-055-STATE-018 | Present-only ambiguity persists for fixed initial fields. |
 | [NG-2026-12-27-STATE017-POPULATION-MASK](#ng-2026-12-27-state017-population-mask) | T-055-STATE-017 | Coarse population readings can lose all minimax value under bounded errors. |
 | [NG-2026-12-27-STATE016-MASKED-SLOPE](#ng-2026-12-27-state016-masked-slope) | T-055-STATE-016 | A single noisy past conversion improves but cannot guarantee exact recovery globally. |
@@ -11756,3 +11757,21 @@ answer misses at least one member by at least ell*tau_N/4.
 **Consequence.** The obstruction persists for fixed N above the band.
 No exclusion of extra records, finer observation or a unique flow
 for each fully specified preparation.
+
+### NG-2026-12-29-STATE025-UNRESTRICTED -- The reference neighborhoods matter
+
+**Branch / claim.** T-055-STATE-025 / C6: the sixth axial charge
+signals must separate for unrestricted asymmetric high-mode changes
+at the original levels and exact low record.
+
+**Failure mode.** A distinct transverse translate of a repaired state
+has the identical signal for all times by equivariance. Even excluding
+translated or reflected partners, two inequivalent repairs of the same
+plus reference approach one trajectory in the tested readout.
+
+**Evidence.** [R-623](../claims/C6-SPACETIME-SIGNATURE/notes/robust-sixth-261229-v1.0.tex.txt) sections 2--4 and 6,
+[contract](../strategy/physical-candidates/T-055-STATE-025-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-robust-sixth.json).
+
+**Consequence.** No uniform absolute gap without localization.
+This does not violate the positive neighborhood theorem or imply
+a failure of the estimate at any specified small radius.

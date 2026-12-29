@@ -1,0 +1,72 @@
+{
+  "id": "T-055-STATE-025-CONTRACT-v1",
+  "date": "2026-12-29",
+  "base": "589ca2cbfe5591b1db7fa20caaed1b72c6d869b7",
+  "task_id": "T-144",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "strategy/physical-candidates/T-055-STATE-020-contract-v1.json": "e7b52cb184130460de124f545d883465ea175af97f7ec8f0bb193f777cbccfe7",
+    "strategy/physical-candidates/T-055-STATE-020-result-v1.json": "46fcbc8659e890caeb435ab2311948d6cd29b43e329cb41452a354734e305cbe",
+    "strategy/physical-candidates/T-055-STATE-024-contract-v1.json": "0583a1f4a443e9472753762b91ca8c21f2c4257eefcb838c6b1f3ad959d29ce4",
+    "strategy/physical-candidates/T-055-STATE-024-result-v1.json": "0e112327b7f938de5ee0f99a390141b29e7a72e619b8110e34bd7dadeef7ca5b",
+    "claims/C6-SPACETIME-SIGNATURE/notes/rough-gap-261228-v1.0.tex.txt": "4cfe8ce8ad26b6ec31c33d9980c51fb665ab0dc8e2b479b2034943ae0a9e5865",
+    "claims/C6-SPACETIME-SIGNATURE/notes/sixth-transport-261229-v1.0.tex.txt": "5783486d2f8764e9ba12ebd666c6ae0af676c5dc1885e1ce83d199607e54a082",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt": "9de4bb3c1422bdb7b7e5cd6dfa1e5a01d6947dc527374969d400ab17a4c78adf",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-limit-261228-v1.0.tex.txt": "70451f589af12e477144adeaa144b1cbdf62429bc1bb98435ef249f922b5ad69",
+    "verification/scripts/rough_gap.py": "45165f5a89adb988e6b1c0abb4e6e09068d3590c11b9495668398ca1ea450659",
+    "verification/scripts/sixth_transport.py": "e1a037061cae425ddba3e62c9e58645181941b5e5e8b518014e2e677551efb6e",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-rough-gap.json": "d6e5c08bdfe154cf08659e7c834557fef1a98b8778941ec557d68fb8fc7fd985",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-sixth-transport.json": "4c0beb74cbbf77404dbf3beb72c902ba52e30713a8ea3957cd4d4105f3cfd0c7"
+  },
+  "question": "Is the signed axial sixth charge gap stable against asymmetric high modes on the unchanged R-622 window? Do the exact constraints alone suffice?",
+  "scope": "Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.",
+  "inputs": {
+    "M": 6,
+    "N": 7,
+    "mode": [
+      6,
+      0,
+      0
+    ],
+    "a": "1/100",
+    "diagonal_phases_in_pi": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "charge_weights": [
+      "1/2",
+      "1"
+    ]
+  },
+  "observable": "A=mean cos(6 theta_1) times local charge (product inside mean); D=(A+(t)-A+(0))-(A-(t)-A-(0)). Same axes, no shifts in the test.",
+  "present": "Each full Pi_6(P,sigma,W,J) equals the original record at time zero. Each field change is outside the observed box. Compensation in original unobserved modes allowed; no new dynamics.",
+  "order": "First exhibit genuine asymmetric data. For ANY R-622 section 9 T,K0,d already fixed, test one positive normalized product L2 radius independent of cutoff on [T/2,T]. Allow arbitrary members and moving modes inside it. Separately test removing the radius. Never shorten T.",
+  "witness": {
+    "m": "odd >= 11",
+    "frequencies": [
+      "(m,7(m+1)+1,7(m+3))",
+      "(5m,7(m+1),7(m+3)+1)"
+    ],
+    "phase_over_pi": [
+      "1/5",
+      "1/11"
+    ],
+    "second_phase": "0",
+    "tests": [
+      11,
+      13,
+      101
+    ],
+    "asymmetry": "Total density has trivial translated signed-permutation stabilizer. Exclude a translated reflection or time-reversal identification of the two examples."
+  },
+  "accept": "Uniform positive local signed gap and independently bounded integrated weighted projection errors for both blocks. No perturbed smoothness, refit, simulation or altered lag.",
+  "reject": "Only actual admissible solutions can refute a stated quantifier. A large upper estimate means HOLD for that test. Distinguish a nonlocal counterexample from failure in every neighborhood.",
+  "review": "IDEA-005 and IDEA-008 motivate same-law spatial tests; IDEA-011 supplies no instrument. Auxiliary only. No automatic successor."
+}

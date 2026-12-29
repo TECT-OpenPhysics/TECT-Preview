@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-623](#r-623) | T-055-STATE-025 | Asymmetric rough data on the same charge-transport window. |
 | [R-622](#r-622) | T-055-STATE-024 | A sixth axial charge harmonic from matched phases. |
 | [R-621](#r-621) | T-055-STATE-022 | A frozen time and radius for one past population. |
 | [R-620](#r-620) | T-055-STATE-021 | One noisy population at the rough conversion gap. |
@@ -21245,3 +21246,14 @@ M=6, N=7, fourth amplitude 1/100, diagonal phase pairs (0,0) and (pi,pi), same f
 D_K(t)=c5 t^5+O(t^6+t^2/K^2+t/K^4), 3/100000<c5<1/10000. Some T>0, d>0 and K0 work on [T/2,T] for all K>=K0. The initially absent harmonic separates by transport; each discarded-force term is O(K^-4) in L1.
 Existence time, not a numerical lag. The signed harmonic is not a peak count. Other seed structure is present. No rough family, physical instrument, spacetime or T-054 promotion.
 [Proof](claims/C6-SPACETIME-SIGNATURE/notes/sixth-transport-261229-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-024-result-v1.json).
+
+<a id="r-623"></a>
+### R-623 -- Asymmetric rough data on the same charge-transport window
+
+Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.
+Exactly the R-622 present O on each member, field changes only outside box 6, product L2 proximity to the respective reference. Two oblique waves and an unobserved moment repair give asymmetric densities even for moving frequencies.
+For any R-622 section 9 T,K0,d, some cutoff-independent radius delta>0 gives D_X>=3d/4 for all K>=K0 on the entire [T/2,T]. For all K>=K1>=K0 the signed integrated transport is >=d/2 there. No shrinking of T or extra regularity.
+Use R-619 sections 4-6 only against smooth references. Charge polarization controls each readout. Pair the cubic difference against twelve outgoing axial slices; each weighted projection defect is O(K^-4+sqrt(delta)).
+Without localization an asymmetric transverse translate gives identical signals by equivariance; even inequivalent pairs can approach the same reference. This is not failure of a sufficient radius test. No numerical radius or assertion of vanishing defect for every moving family.
+Reuse: finite rough-to-smooth transport comparisons. C6 T1 unchanged; technical synthesis only.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/robust-sixth-261229-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-025-result-v1.json).

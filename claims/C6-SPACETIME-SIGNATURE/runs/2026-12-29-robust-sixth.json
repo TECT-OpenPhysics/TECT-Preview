@@ -1,0 +1,175 @@
+{
+  "id": "R-623",
+  "contract_sha256": "1ad6cf3fc55aee0722bb07cb161862850951567a1a314a420d65fa5d3e4b1385",
+  "verifier_sha256": "634c68b36fa0e9c43f9d171518ae450ff5648c27ca0a71324f256c137bbdbb82",
+  "checks": {
+    "replay_R-619": true,
+    "replay_R-622": true,
+    "pinned_observable": true,
+    "baseline": true,
+    "charge_wrong_weight": true,
+    "B_-1_variance": true,
+    "B_-1_orthogonal": true,
+    "B_-1_repair_derivative": true,
+    "B_1_variance": true,
+    "B_1_orthogonal": true,
+    "B_1_repair_derivative": true,
+    "m11_minimal_mask": true,
+    "m11_separation": true,
+    "m11_W": true,
+    "m11_sigma": true,
+    "m11_phase_balance_1": true,
+    "m11_conditional_1": true,
+    "m11_phase_balance_2": true,
+    "m11_conditional_2": true,
+    "m11_phase_balance_3": true,
+    "m11_conditional_3": true,
+    "m11_phase_balance_4": true,
+    "m11_conditional_4": true,
+    "m11_shells": true,
+    "m11_all_self_0": true,
+    "m11_one_mode_leaves_translations_0": true,
+    "m11_all_self_1": true,
+    "m11_one_mode_leaves_translations_1": true,
+    "m11_distinct_False": true,
+    "m11_distinct_True": true,
+    "m11_diagonal_guard": true,
+    "m11_bad_zero_phase": true,
+    "outer_faces_50": true,
+    "edge_50": true,
+    "m13_minimal_mask": true,
+    "m13_separation": true,
+    "m13_W": true,
+    "m13_sigma": true,
+    "m13_phase_balance_1": true,
+    "m13_conditional_1": true,
+    "m13_phase_balance_2": true,
+    "m13_conditional_2": true,
+    "m13_phase_balance_3": true,
+    "m13_conditional_3": true,
+    "m13_phase_balance_4": true,
+    "m13_conditional_4": true,
+    "m13_shells": true,
+    "m13_all_self_0": true,
+    "m13_one_mode_leaves_translations_0": true,
+    "m13_all_self_1": true,
+    "m13_one_mode_leaves_translations_1": true,
+    "m13_distinct_False": true,
+    "m13_distinct_True": true,
+    "m13_diagonal_guard": true,
+    "m13_bad_zero_phase": true,
+    "outer_faces_57": true,
+    "edge_57": true,
+    "m101_minimal_mask": true,
+    "m101_separation": true,
+    "m101_W": true,
+    "m101_sigma": true,
+    "m101_phase_balance_1": true,
+    "m101_conditional_1": true,
+    "m101_phase_balance_2": true,
+    "m101_conditional_2": true,
+    "m101_phase_balance_3": true,
+    "m101_conditional_3": true,
+    "m101_phase_balance_4": true,
+    "m101_conditional_4": true,
+    "m101_shells": true,
+    "m101_all_self_0": true,
+    "m101_one_mode_leaves_translations_0": true,
+    "m101_all_self_1": true,
+    "m101_one_mode_leaves_translations_1": true,
+    "m101_distinct_False": true,
+    "m101_distinct_True": true,
+    "m101_diagonal_guard": true,
+    "m101_bad_zero_phase": true,
+    "outer_faces_365": true,
+    "edge_365": true,
+    "unsafe_ratio": true,
+    "two_states": true,
+    "four_defects": true,
+    "too_large_bound_not_a_flow": true
+  },
+  "inherited": {
+    "R-619": 20,
+    "R-622": 25
+  },
+  "probes": [
+    {
+      "m": 11,
+      "first": [
+        11,
+        85,
+        98
+      ],
+      "second": [
+        55,
+        84,
+        99
+      ],
+      "K": 50
+    },
+    {
+      "m": 13,
+      "first": [
+        13,
+        99,
+        112
+      ],
+      "second": [
+        65,
+        98,
+        113
+      ],
+      "K": 57
+    },
+    {
+      "m": 101,
+      "first": [
+        101,
+        715,
+        728
+      ],
+      "second": [
+        505,
+        714,
+        729
+      ],
+      "K": 365
+    }
+  ],
+  "scope": "Finite algebra and symmetry fixtures; no PDE, radius or clock simulation.",
+  "partial_lean": {
+    "compiler_version": "Lean (version 4.32.1, x86_64-w64-windows-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)",
+    "toolchain": {
+      "lakefile": "verification/lean/lakefile.toml",
+      "lakefile_sha256": "a67c26b5518afd984e53eae28a0ba4948c6bb01680d7c360e8b36386eb98962b",
+      "lockfile": "verification/lean/lake-manifest.json",
+      "lockfile_sha256": "4308d953726ebe0a8e8fdb7aa5da996c8bfcd45d4a58f6f1b3b40e25d2521964",
+      "mathlib_input_revision": "v4.32.1",
+      "mathlib_revision": "520045ab14e26149ee970e2e617ca04b09bde5d6",
+      "toolchain": "leanprover/lean4:v4.32.1",
+      "toolchain_file": "verification/lean/lean-toolchain",
+      "toolchain_sha256": "8e3538e0ab5f81a3ee04927d8838c8c674e0e112838b4b3ce87ec218143276af"
+    },
+    "source_sha256": "40f999210d47415f8de62de66e1ca40abc8bc99cedbd2168e616b023b9cbeeed",
+    "package_revisions": {
+      "mathlib": "520045ab14e26149ee970e2e617ca04b09bde5d6",
+      "plausible": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+      "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "importGraph": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+      "proofwidgets": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+      "aesop": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+      "Qq": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+      "batteries": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+      "Cli": "88679d088c9720c27ebdf2ba4dafe17341747f94"
+    },
+    "declarations": [
+      "repair_variance",
+      "fourth_average",
+      "density_polarization",
+      "two_errors",
+      "four_defects",
+      "translated_pair"
+    ],
+    "exit_code": 0
+  }
+}

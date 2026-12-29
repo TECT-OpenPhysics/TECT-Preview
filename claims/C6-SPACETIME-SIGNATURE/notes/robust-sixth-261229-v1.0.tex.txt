@@ -1,0 +1,261 @@
+% Title: Asymmetric rough data on the same charge-transport window
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-29; this version issued 2026-12-29
+% Status: R-623; T-055-STATE-025; auxiliary, local robustness only
+
+\section{Purpose and scope}
+
+Keep P1 and EXCH-001, both floors, normalized integrals on the
+periodic three-torus of side 16, $\theta_j=\pi x_j/8$, original
+dimensionless time and rectangular Fourier masks
+$\Pi=(P_K,P_{2K})$. Write $X=(u,b)$ and
+\[
+ \rho=|u|^2/2+|b|^2,\quad w=\cos(6\theta_1),\quad
+ A(X)=\langle w\rho\rangle,\quad q=Q/4096.
+\]
+At time zero require each member to have $H/4096=E_h$,
+$Q=11008/27$ and the original
+\[
+ O=P_6(uu^\dagger,|b|^2,\bar b uu^T,
+     \tfrac12\Im(u^\dagger\nabla u+\bar b\nabla b)).
+\]
+The references $Y_\pm$ are exactly R-622 section 1, including
+$N=7$, $a=1/100$, phases $(0,0),(\pi,\pi)$ and the first energy
+root. The perturbation has zero projection under $P_6$ in each
+field. It may adjust already occupied unobserved modes. Initial
+$A$ is zero by the trace and the second component of $O$.
+
+\paragraph{Statement.}
+Freeze \emph{any} witnesses $T,K_0,d>0$ as in R-622 section 9
+before considering perturbations. Thus the reference gap is at
+least $d$ on $I=[T/2,T]$ for all $K\ge K_0$. Some $\delta>0$
+independent of $K$ works for every pair as above with
+$\|X_\pm(0)-Y_\pm(0)\|_2\le\delta$ (product norm). Namely,
+\[
+ D_X(t)=A(X_+(t))-A(X_-(t))\ge 3d/4
+ \quad(t\in I,\ K\ge K_0).
+\]
+For $K\ge K_1\ge K_0$ the integrated signed transport itself
+is at least $d/2$ on that very window. Section 2 constructs data,
+section 3 excludes spatial symmetries, and section 6 shows why
+one cannot omit localization. No assertion of a numerical radius.
+
+\newpage
+\section{Exact nonempty preparation set}
+
+The reference has $U_0=f(\theta_1)v$ real with
+$f=\sqrt{8p/3}\cos^2\theta_1$, $p=43/216-2r^2>0$ and $|v|=1$.
+Put $y=7\theta_2,z=7\theta_3$, $c=r\sqrt{2/(3+a^2)}$,
+\[
+ B=c[\cos y+\cos z+\cos(y+z+\phi)+a\cos(y-z+\psi)],
+ \quad A_3=\cos(3y+3z+3\phi),\quad b_0=iB .
+\]
+A purely disjoint addition would raise $q$. Instead use the
+R-619 correction with two oblique waves. For odd $m\ge11$ set
+\[
+ k=(m,7(m+1)+1,7(m+3)),\qquad l=(5m,7(m+1),7(m+3)+1),
+\]
+\[
+ Z=\{\cos(k\cdot\theta+\gamma)+\cos(l\cdot\theta)\}/\sqrt2,\qquad
+ (\gamma_+,\gamma_-)=(\pi/5,\pi/11).
+\]
+Require $2K\ge7(m+3)+1$. Keep $U_0$ and take
+\[
+ \widetilde b_0=i(D+hZ),\quad D=\alpha B+sA_3,\quad
+ \alpha=\sqrt{1-(s^2+h^2)/(2r^2)} .
+\]
+At fixed transverse coordinates the axial moments of $Z$ through
+order four are $0,1/2,0,9/16$: an unbalanced sum involving a
+$5m$ needs at least five copies of $m$. The fourth moment is
+$(2(3/8)+6/4)/4$. Thus the second moment of $D+hZ$ is $r^2$
+and the fourth is restored by
+\[
+ F(s,h)=\langle D^4\rangle+3h^2\langle D^2\rangle
+           +9h^4/16-\langle B^4\rangle=0.
+\]
+At zero $F_s=4\langle B^3 A_3\rangle=c^3/2>0$ from the two
+signed diagonal triples and $\alpha_s=0$. Hence the local root
+exists, $s=O(h^2)$ and $\alpha=1+O(h^2)$ by evenness and smoothness,
+uniformly in $m,K$ because the equation is independent of both.
+The exchange energy is zero by reality versus imaginary phase;
+there is no reservoir gradient energy. This proves both levels.
+
+\newpage
+\section{The full record and genuine asymmetry}
+
+Every changed mode is outside the observed box. Nonconstant modes
+of $D^2$ have transverse radius at least seven, while $DZ$ and the
+oscillations of $Z^2$ have axial radius at least $m$. Products with
+$U_0U_0^T$ cannot remove a transverse frequency. Both currents
+are zero pointwise. Hence exactly the original $O$ is retained.
+Orthogonality gives
+\[
+ \|\widetilde b_0-b_0\|_2^2
+ =r^2(1-\alpha)^2+s^2/2+h^2/2=h^2/2+O(h^4).
+\]
+Use a fixed sufficiently small $h>0$ for both states. For every
+large enough $K$ one may keep $m$ fixed or take the largest
+admissible odd $m$. In the latter case no positive uniform
+reservoir Sobolev bound holds.
+
+\paragraph{Test the density itself, not just the field.}
+Suppose a signed permutation and translation of the torus
+identifies two initial densities, possibly the same one. It
+commutes with $P_6$ as an action on functions. The projected density
+$f^2/2+r^2$ pins axis one and shift $t_1\in\pi\mathbb Z$ by its
+second harmonic. Subtract $f^2/2$; the two transformed real reservoir
+profiles agree up to one global sign because their squares agree
+and Laurent polynomials have no zero divisors.
+
+The isolated $k$ shell (box radius distinct from $l$ and all old
+modes) forces $k\mapsto\pm k$. Its entries have distinct positive
+magnitudes, so the linear part is $+1$ or $-1$ times the identity.
+The single transverse cosines force $7t_2,7t_3\in\pi\mathbb Z$.
+The $k$ phase now requires $\gamma_i\equiv\pm\gamma_j$ modulo
+$\pi/7$. Neither cross relation nor either self inversion holds.
+For self translation, a negative sign is impossible: flipping both
+single cosines preserves the diagonal, not its negative.
+
+For the positive sign write the shift as
+$(\pi n,2\pi j/7,2\pi j'/7)$. The $k$ wave requires $mn/2+j/7$
+integral, hence $n$ even and $7\mid j$. The $l$ wave gives
+$7\mid j'$. Only the identity survives. Time reversal by complex
+conjugation preserves density, so it cannot restore a spatial
+identification of the partners either.
+
+\newpage
+\section{Local transfer on the full frozen window}
+
+Work at each common $K$. The two R-622 references satisfy the
+R-617 excursion condition (both cosines have equal sign at maximal
+$a$), and $T\le T_7$ of R-618. Use R-619 sections 4--6, not its
+conversion readout or radius. With $Y=(U,\beta)$ the corresponding
+reference at the same cutoff, $v_1=u-U$, $z_1=b-\beta$, it gives
+\[
+ \sup_{[0,T]}(\|v_1\|_{H^2}^2+\|z_1\|_2^2+\|z_1\|_4^4)
+ \le C\|X(0)-Y(0)\|_2\le C\delta .
+\]
+For clarity, the shifted relative energy of $H/4096$ controls
+the parenthesis by the two floors, reservoir convex remainder
+and the quadratic shift with weights $1,2$. Its initial value is
+a bounded reference linear functional of the displacement by equal
+energy and charge. Its derivative is bounded by a constant times
+itself using only the smooth reference as the Taylor remainder test.
+These are exactly the hypotheses and estimate of R-619. Only the
+references require R-618's $H^6,H^4$ control. No smallness of
+the new high derivatives, or of a perturbed time jet, is inferred.
+
+Put $S X=(u/\sqrt2,b)$, so that $\|S X\|_2=\sqrt q$. Polarization
+in the real pairing and $\|w\|_\infty=1$ give
+\[
+ |A(X)-A(Y)|\le 2\sqrt q\|S(X-Y)\|_2\le C_A\sqrt\delta.
+\]
+Fix $C_A\ge1$ valid on $[0,T]$. For
+$\delta\le\min(1,(d/(8C_A))^2)$ the two errors cost at most
+$d/4$ together. There are no initial errors since $O$ pins $A(0)$.
+This proves the first inequality of section 1 throughout $I$.
+The radius is common to all such data, not only the two-mode repair.
+
+\paragraph{A second comparison.}
+Write $L=\Delta^2-Z_0\Delta$ with the R-622 coefficient
+$Z_0=-.9252754126$. The actual transport functional
+$\Phi(u)=\Im\langle w u^\dagger Lu\rangle$ is Lipschitz on
+bounded $H^2$ sets by $H^{-2},H^2$ duality. Thus each integrated
+transport differs from its reference by at most $C T\sqrt\delta$.
+It is not the measured current in $O$.
+
+\newpage
+\section{Two independent projection errors}
+
+The local identity of R-622 section 2, with the same signs, reads
+\[
+ A'=\Phi(u)-E_u-E_b,\quad
+ E_u=\Im\langle wu^\dagger(1-P_K)G_u\rangle,\quad
+ E_b=2\Im\langle w\bar b(1-P_{2K})G_b\rangle .
+\]
+Here $G$ is the real mean Hamiltonian gradient of R-619. Direct
+exchange cancels only in the unprojected sum. Uniformly on $[0,T]$,
+for $i=u,b$ we show $|E_i|\le C_E(K^{-4}+\sqrt\delta)$.
+
+For each block split the gradient into its value on $Y$ and the
+difference. The reference high part costs $O(K^{-4})$ in $L^2$
+by R-622: linear dispersion stays in its box and the other reference
+terms are bounded in $H^4$. Pair with the actual bounded $L^2$ field.
+The order difference also loses its linear dispersion outside the
+box. The remaining map is locally Lipschitz from $H^2\times L^2$
+to $L^2$: smooth bounded-range coefficients by the floors, one
+second derivative in $L^2$ or two first derivatives in $L^4$,
+and $b\bar u$ by $L^2,L^\infty$. This costs $O(\sqrt\delta)$.
+
+For the reservoir, $G_b=(1+|b|^2)b-u^Tu/16$. With the smooth
+reference bounded in supremum,
+\[
+ \|G_b(X)-G_b(Y)\|_{4/3}
+ \le C(\|z_1\|_2+\|z_1\|_2\|z_1\|_4+\|z_1\|_4^3
+          +\|v_1\|_2)\le C'\sqrt\delta .
+\]
+Move $1-P_{2K}$ to $wb$ by self-adjointness on the finite sums.
+Multiplication by $w$ shifts only the first index by $\pm6$,
+with coefficient $1/2$. Only six outgoing axial slices at each
+face occur. Each slice has $L^4$ norm at most $\|b\|_4$ by Jensen
+in the axial variable. Thus $\|(1-P_{2K})(wb)\|_4\le6\|b\|_4$;
+no smoothness of $b$ or general sharp multiplier limit was used.
+
+Take $C_E\ge1$. Keep $T,d$ and further impose
+$\sqrt\delta\le d/(32TC_E)$ and $K_1^{-4}\le d/(32TC_E)$.
+Each of four accumulated errors through any $t\le T$ costs at
+most $d/16$. Thus on $I$,
+\[
+ \int_0^t(\Phi(u_+)-\Phi(u_-))\,ds\ge 3d/4-4d/16=d/2 .
+\]
+This separates the signal from cutoff leakage. At fixed radius
+the estimate does not assert that every rough leakage tends to zero.
+
+\newpage
+\section{Devil's-advocate checks and the unrestricted question}
+
+\paragraph{Are the constraints alone enough? No.}
+Keep one asymmetric repaired plus state and take its transverse
+translate by $\pi/7$ in $\theta_2$ as the second state, at the
+same cutoff. They are distinct by section 3. Relative even to the
+minus reference, the second change has no field modes inside $P_6$.
+The exact levels and $O$ are unchanged. Translation commutes with
+both masks and the autonomous vector field; finite ODE uniqueness
+gives translated solutions. The weight is independent of this
+translation, hence $D_X=0$ identically. This is an actual failure
+without a radius, not a counterexample to section 1.
+
+Even if related states are excluded, repair two copies of the plus
+reference with the two distinct phases of section 2 and $h\downarrow0$.
+The argument of section 3 still excludes all identifications; the
+second is admissible as a nonlocal change from the minus reference.
+Comparing both to the plus trajectory by section 4 gives
+$\sup_{[0,T]}|D_X|\to0$. Thus even absolute uniform separation
+fails on that larger class. A negative value of a sufficient lower
+estimate alone would establish neither counterexample.
+
+\paragraph{Other controls.}
+Deleting one oblique mode leaves translations. Pure additions
+violate charge, a $1:3$ axial ratio admits fourth-order resonances,
+and testing only the two single transverse cosines can give a
+false sign symmetry. The checks include the diagonal sign and the
+outgoing sharp faces. Finite probes support but do not replace the
+all-$m$ proof. The signal is a signed harmonic in pre-existing space,
+not a peak count, a detector model or a late-time selection law.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-623; T-055-STATE-025; T-144; C6-SPACETIME-SIGNATURE.
+Precise statement: section 1; unrestricted obstruction in section 6.
+Scope: fixed volume, band and reference window, local rough pairs.
+Dependencies: P1, EXCH-001, R-584/585/617/618/619/622.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; partial Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/robust_sixth.py
+Expected output: ROBUST-SIXTH: PASS.
+Falsification gate: leakage, symmetry, loss of the uniform estimate.
+Tier before / after: C6 T1 / T1. No T-054 promotion.
+No-overclaim statement: no physical Pre-A, QFT or continuum conclusion.
+Next required action: no automatic successor. Recheck on a defect.
+\end{verbatim}
+Internal independent and adversarial checks only. Lean covers scalar
+algebra, not flow estimates or symmetry classification. External review invited.

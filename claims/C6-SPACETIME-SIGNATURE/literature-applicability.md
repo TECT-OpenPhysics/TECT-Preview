@@ -1056,3 +1056,24 @@ The difference method in TY-CLM-1107 motivated a comparison only: no
 Wilson state, bound, clock, evidence grade or detector is an input.
 See [certificate](../../strategy/physical-candidates/T-055-STATE-024-result-v1.json) for the source pins,
 independent coefficient collection and unproved reach.
+
+## T-055-STATE-025: a fixed gap under rough asymmetric perturbations
+
+Same P1 / EXCH-001, both floors, three-dimensional periodic side 16, K/2K,
+mean norms, initial full box 6 and original time: SATISFIED. R-617 section 2
+and R-622 sections 1, 2, 9 identify the exact references, weighted
+continuity law and fixed local gap, not a perturbed Taylor expansion.
+R-619 sections 4--6 apply at the same levels to each reference on T_7
+(the phases maximize the excursion at a=1/100); import only its relative
+energy estimate. R-618 sections 3--4 smoothness is SATISFIED for those
+references, UNASSESSED and not used on arbitrary perturbed reservoirs.
+No volume, thermal or physical limit. No detector or external theorem input.
+
+A bounded search of selected legacy files and C6 notes for sixth harmonic,
+sixth axial charge and sixth transport found the R-622 baseline, not a
+rough stability theorem for this test. New work: exact asymmetric repair,
+same-time gap, weighted cutoff errors and the boundary without localization.
+Replay both parent verifiers, check mode support and symmetries separately,
+and test wrong weights, sharp faces and misplaced quantifiers. See
+[contract](../../strategy/physical-candidates/T-055-STATE-025-contract-v1.json)
+for raw pins. This is not an originality claim.

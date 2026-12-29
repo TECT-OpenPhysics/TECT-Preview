@@ -1,0 +1,31 @@
+{
+  "id": "T-055-STATE-025-RESULT-v1",
+  "task_id": "T-144",
+  "date": "2026-12-29",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-623",
+  "exploration_id": "EXP-001906",
+  "overall_verdict": "PROVED_LOCAL_ROUGH_TRANSPORT_DISPROVED_UNRESTRICTED",
+  "question": "Is the signed axial sixth charge gap stable against asymmetric high modes on the unchanged R-622 window? Do the exact constraints alone suffice?",
+  "scope": "Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.",
+  "family": "Exactly the R-622 present O on each member, field changes only outside box 6, product L2 proximity to the respective reference. Two oblique waves and an unobserved moment repair give asymmetric densities even for moving frequencies.",
+  "statement": "For any R-622 section 9 T,K0,d, some cutoff-independent radius delta>0 gives D_X>=3d/4 for all K>=K0 on the entire [T/2,T]. For all K>=K1>=K0 the signed integrated transport is >=d/2 there. No shrinking of T or extra regularity.",
+  "method": "Use R-619 sections 4-6 only against smooth references. Charge polarization controls each readout. Pair the cubic difference against twelve outgoing axial slices; each weighted projection defect is O(K^-4+sqrt(delta)).",
+  "boundary": "Without localization an asymmetric transverse translate gives identical signals by equivariance; even inequivalent pairs can approach the same reference. This is not failure of a sufficient radius test. No numerical radius or assertion of vanishing defect for every moving family.",
+  "negative_id": "NG-2026-12-29-STATE025-UNRESTRICTED",
+  "verification": "84 checks including R-619 and R-622 replays, signed Fourier sums, record tests, translations, reflections, diagonal and sharp-face controls. Six scalar Lean facts. Independent internal geometry and estimate reviews, hostile verifier review corrected a diagonal sign test; no external review.",
+  "reproduce": "python -B -X utf8 verification/scripts/robust_sixth.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/robust_sixth.py --lean-cache verification/lean/.lake/packages",
+  "falsifier": "Low-band leakage, no asymmetric repair, loss of a cutoff-uniform neighborhood, or a violation of the two weighted block estimates on the frozen window. A loose upper bound alone is inconclusive.",
+  "non_claims": "No physical detector, rough uniqueness, persistent structure, continuum, physical Pre-A, QFT, gravity or T-054 promotion. C6 T1 unchanged; STATE-023 remains parked.",
+  "next_action": "No automatic successor. Recheck on a defect; a sharper tolerance or new observable needs a separate assignment.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-025-contract-v1.json": "1ad6cf3fc55aee0722bb07cb161862850951567a1a314a420d65fa5d3e4b1385",
+    "verification/scripts/robust_sixth.py": "634c68b36fa0e9c43f9d171518ae450ff5648c27ca0a71324f256c137bbdbb82",
+    "verification/lean/Tect/RobustSixth.lean": "40f999210d47415f8de62de66e1ca40abc8bc99cedbd2168e616b023b9cbeeed",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-robust-sixth.json": "6c9185a63f97daa93446f3804ebc0066404cf362af7f491bddc627e6e0138a49",
+    "claims/C6-SPACETIME-SIGNATURE/notes/robust-sixth-261229-v1.0.tex.txt": "3f9147a6d99cb1664f1262db0b7fcb9065c5d39c29f44dfc2ab1d090195d2abe",
+    "claims/C6-SPACETIME-SIGNATURE/notes/robust-sixth-261229-v1.0.pdf": "6404ddb0ccb8f479dae6d381fac26f9d55542291e582424b9bfc5ffa6ec697a0"
+  }
+}
