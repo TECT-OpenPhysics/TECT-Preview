@@ -1,0 +1,431 @@
+% Title: A missing sixth harmonic in total charge transport
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-29; this version issued 2026-12-29
+% Status: R-622; T-055-STATE-024; auxiliary fixed-pair local theorem
+
+\section{Purpose and scope}
+
+Keep the two P1 floors and the original EXCH-001 Hamiltonian on
+the periodic side-16 three-torus. Use normalized spatial averages,
+physical derivatives with $\theta_j=\kappa x_j$, $\kappa=\pi/8$,
+dimensionless canonical time and rectangular masks $P_K,P_{2K}$.
+The prior contract selects the following R-617 section 2 pair:
+\[
+ M=6,\quad N=7,\quad a_0=1/100,\quad
+ (\phi,\psi)=(0,0),\ (\pi,\pi),\qquad y=N\theta_2,\ z=N\theta_3,
+\]
+\[
+ U_0=fv,\quad f=\sqrt{8p/3}\cos^2\theta_1,\quad b_0=iB,
+\]
+\[
+ B=r\sqrt{2/(3+a_0^2)}
+ [\cos y+\cos z+\cos(y+z+\phi)+a_0\cos(y-z+\psi)] .
+\]
+Here $r$ is the exact R-593 minimum magnitude,
+$p=43/216-2r^2$ and $v$ is the real unit vector at the R-614
+first energy zero, not an estimated direction. Both inputs fit for
+$K\ge4$. By R-617 the common fourth moment fixes the same $v$,
+$H/4096=E_h$, $Q=11008/27$ and the same entire initial
+$P_M(P,\sigma,W,J)$ at every cutoff. Indeed the nonconstant
+transverse modes in $B,B^2$ are outside this band; $B$ is centered
+and both currents vanish initially. No choice based on a future value.
+
+With $w=\cos(6\theta_1)$ define
+\[
+ \rho=|U|^2/2+|b|^2,\quad A_\pm(t)=\langle w\rho_\pm(t)\rangle,\quad
+ D_K(t)=A_+(t)-A_+(0)-A_-(t)+A_-(0).
+\]
+Initially both tests vanish: $f^2$ has only axial indices $0,\pm2,\pm4$.
+We prove that some $T>0$, $d>0$, $K_0<\infty$ work for
+\[
+ D_K(t)\ge d,\qquad T/2\le t\le T,\quad K\ge K_0 .
+\]
+The effect survives refinement. It concerns a signed Fourier
+component, not the number of peaks or the creation of space.
+
+\newpage
+\section{Local balance and a smooth comparison}
+
+Write $g=2e=1/8$, $R=R_{\rm P1}$ for the unshifted real gradient,
+$L=\Delta^2-Z\Delta$, $Z=-.9252754126$, and
+\[
+ G=(R(U)-g b\bar U,(1+|b|^2)b-eU^TU),\qquad
+ X'=-i\Pi_K G(X),\quad X=(U,b),\quad\Pi_K=(P_K,P_{2K}).
+\]
+The non-dispersive P1 energy, including Class II, is unchanged
+by arbitrary local phase: the latter uses gradients of Hermitian
+moments and the density (R-585 section 2). Thus
+$\Im U^\dagger(R-LU)=0$ pointwise. The exchange terms in
+$\Im(U^\dagger G_U+2\bar b G_b)$ cancel as conjugate pairs.
+Neither fact removes these forces from the state equation.
+Consequently
+\[
+ \dot\rho=\operatorname{div}F-
+ \Im[U^\dagger(1-P_K)G_U+2\bar b(1-P_{2K})G_b],
+\quad
+ F_j=\Im[U^\dagger\partial_j\Delta U
+ -(\partial_j U^\dagger)\Delta U-ZU^\dagger\partial_jU].
+\]
+The integrated defects vanish by orthogonality, not pointwise.
+By R-618 sections 3--4 the true solutions have bounded $H^6,H^4$
+norms on a common short interval. Linear parts stay inside their
+boxes. The remaining gradients are bounded in $H^4$, so each
+discarded term costs $O(K^{-4})$ in $L^1$ by Cauchy--Schwarz.
+In particular $P_K(b\bar U)$ need not equal $b\bar U$.
+
+For real $X_r,Y$ with $U=X_r+iY$, the averaged flux is
+\[
+ \langle w\operatorname{div} F\rangle
+ =\langle X_r,CY\rangle,\qquad C=[w,L]=wL-Lw .
+\]
+It is locally Lipschitz in $H^2$ by pairing $LU$ in $H^{-2}$
+against $wU$. In particular the R-618 limit gives an actual
+limiting flux and the two cutoff defects disappear separately.
+
+\newpage
+\section{Taylor transfer without an infinite-flow hypothesis}
+
+For either initial point construct the smooth degree-four path
+$P=\sum_{j=0}^4 P_j^*t^j$ recursively with
+$(j+1)P_{j+1}^*=-i[t^j]G(P)$ for $j<4$. These are ordinary
+coefficients, not derivatives. They are smooth since the inputs
+are trigonometric and the floors are positive. They need not be
+band limited. With $W_K=\Pi_K P$ the defect satisfies
+\[
+ \|W_K'+i\Pi_KG(W_K)\|_{H^2\times H^2}
+ \le C_0(t^4+K^{-2}).
+\]
+Indeed the unprojected polynomial has residual $O(t^4)$ by Taylor's
+theorem on this smooth path. The tails in $H^6$ cost $O(tK^{-2})$
+from $H^8$ and exact initial fit. The full gradient is Lipschitz
+on bounded $H^6$ pairs into $H^2$ by smooth composition and the
+product rule.
+
+Apply R-618 section 4 to $X_K,W_K$ in the same box. The two paths
+and their first derivatives stay bounded in $H^2\times H^2$ by
+R-618 section 3 and the polynomial construction. For $d=X_K-W_K$,
+$G'$ averaged on the segment gives a shifted energy
+$E\asymp\|d\|_{H^2\times L^2}^2$ with
+\[
+ E'\le C_1 E+C_1\sqrt E(t^4+K^{-2}),\qquad E(0)=0 .
+\]
+Here the Hessian pairing of the Hamiltonian term vanishes by skew
+symmetry on the box; the derivative of the averaged Hessian uses
+R-618 section 2. Integrate for $\sqrt{E+\varepsilon}$ and let
+$\varepsilon\downarrow0$. Restoring the polynomial tail costs
+$O(tK^{-2})$, hence $X_K-P=O(t^5+tK^{-2})$ in this norm.
+Thus integrating the flux polynomial through order four incurs
+only $O(t^6+t^2K^{-2}+tK^{-4})$ in the observable. No uniform
+high time derivatives of the actual solutions are needed.
+
+The second initial point is the complex conjugate of the first
+after the transverse translation $(y,z)\mapsto(y+\pi,z+\pi)$.
+Conjugation preserves P1 (the second Pauli moment changes both
+current signs), the exchange energy and both masks. Time reversal
+and transverse averaging give $A_-(t)=A_+(-t)$. The same symmetry
+holds for the formal paths. Only even powers of the plus flux
+survive in the derivative of the difference.
+
+\newpage
+\section{Collecting the odd response}
+
+Write $u=fv$, $h=f^2$, $A=R(u)$, $H=DR(u)$ on real inputs
+(local notation, not the energy), $I$ the imaginary linearization,
+$H_j=D^j R(u)$ on real directions. Let $E$ average transversely,
+$m=EB^3>0$, $n=EB^5$, $r_*=2m+n$ on the plus preparation.
+Use real and imaginary parts $x+iY$ of the order field and
+$a+i b_i$ of the reservoir. Ordinary series coefficients have
+subscripts. The unprojected recursion uses
+\[
+ \begin{aligned}
+ x'&=\Im R+g(aY-b_i x),& Y'&=-\Re R+g(ax+b_i Y),\\
+ a'&=(1+a^2+b_i^2)b_i-gx\cdot Y,&
+ b_i'&=-(1+a^2+b_i^2)a+e(|x|^2-|Y|^2).
+ \end{aligned}
+\]
+Putting $P_b=B+B^3$ gives
+\[
+\begin{aligned}
+ x_1&=-gBu,\quad Y_1=-A,\quad a_1=P_b,\quad b_{i,1}=eh,\\
+ x_2&=x_*+g^2B^2u/2,\quad x_*=-(IA+geh u)/2,\\
+ Y_2&=g[H(Bu)+P_bu-BA]/2,\\
+ 2a_2&=(1+3B^2)eh+g u\cdot A,\quad
+ 2b_{i,2}=-(1+B^2)P_b-g^2Bh .
+\end{aligned}
+\]
+Since $EB=0$, $EY_2=gmu/2$. Skew symmetry kills this
+contribution against $u$; $E x_1=0$. Thus the constant and
+quadratic coefficients of the averaged flux vanish.
+
+For the fourth coefficient let $L_1=\partial_1^4-Z\partial_1^2$,
+$z_1=[L_1,w]f$, $z_2=[\partial_1^2,w]f$, with $[a,b]=ab-ba$.
+Both tests have only axial frequencies $4,6,8$ up to signs.
+Moving the skew operator onto the left in
+$\sum_{j=0}^3\langle x_j,CY_{4-j}\rangle$ yields an axial part
+against $z_1v$ and a mixed part against $z_2v$ because
+$C=[w,L_1]+2[w,\partial_1^2]\Delta_\perp$.
+
+\newpage
+\section{Axial and transverse terms}
+
+For the axial part the multiplier below is read modulo constant
+multiples of $u$ only after applying the indicated operators.
+Write $Z_2=E(B^2Y_2)$, $Z_3=E(BY_3)$. The recursion gives
+\[
+\begin{aligned}
+ E x_3 &= g[-mA+(r_*-g^2m)u]/6,\\
+ E a_3 &\equiv -2g^2mh/3 \pmod{\text{constants}},\\
+ 3Z_3 &\equiv -g^2 E[B H(B^2u)+B H_2(Bu,Bu)]/2
+                      +g(3emhu/2+Z_2),\\
+ 4 E Y_4 &\equiv -H E x_3+g^3 E H_2(Bu,B^2u)/2
+       +gm(H-I)A/2+g^3 E H_3(Bu,Bu,Bu)/6\\
+ &\quad+g[m x_*-3gemhu/2+(E a_3)u+Z_3+egmhu/2+r_*A/2].
+\end{aligned}
+\]
+Indeed transverse averaging commutes with axial-background
+linearizations. Phase covariance gives $Iu=A$ and
+$D^2 R(u)[iA,iu]=(H-I)A$ by differentiating $DR(U)iU=iR(U)$.
+Terms linear in $B$ or its derivatives vanish on averaging.
+The skew pairing of $E x_3$ with $-A$ removes the $A,A$ term.
+Thus the axial vector is
+\[
+ E Y_4-gZ_3-gm x_*/2+g^2Z_2/2-g(r_*-g^2m)A/6 .
+\]
+Substitute $2 Z_2\equiv g[E B^2H(Bu)-m A]$. Collecting gives
+$gm/24$ times
+\[
+ 4 H A-(r_*/m)(A+Hu)+g^2(\mathcal E-10h u),\qquad
+ \mathcal E=m^{-1} E\partial_s^3
+ [e^{sB}R(e^{sB}u)]_{s=0}.
+\]
+Here $s$ is a differentiation variable only. Explicitly,
+\[
+\begin{aligned}
+ m\mathcal E={}&m(A+Hu)+E H_3(Bu,Bu,Bu)\\
+ &+3E[B H(B^2u)+B^2H(Bu)+H_2(Bu,B^2u)+B H_2(Bu,Bu)].
+\end{aligned}
+\]
+The exponential notation neither changes the law nor inserts
+a time scaling. The script checks the collection before this
+compression; the scalar ring identity is checked also in Lean.
+
+\newpage
+\section{The radial and normal gradients}
+
+Put $q=v_1^2+v_2^2$, $\eta=q^2$, $o=q(v_1,v_2,0)^T-\eta v$,
+so $o\perp v$, $|o|^2=q^3(1-q)$. Here and below $f$ may first
+vary as a real spatial function. With $d_\rho=d_M=10^{-12}$ put
+\[
+ (a_*,b_*,c_*)=(.018,.0075,.009375)/(4+d_M),\qquad
+ j=d_\rho/(f^2+d_\rho),
+\]
+\[
+ K=a_*+2b_*j+c_*j^2,\quad P=a_*+b_*+(b_*+c_*)j,\quad
+ W=K+\mathcal D K/2,\quad V=P+2b_*(1-j)^2 .
+\]
+Here $\mathcal D$ scales $f$ and all its spatial derivatives
+simultaneously, so on functions of $j$ it is
+$-2j(1-j)\partial_j$. Locally $K$ denotes a polynomial, not a mask.
+Define
+\[
+ \mathcal F(S,R)=-4f(S f\Delta f+R|\nabla f|^2),\quad
+ C_f=\mathcal F(K,W),\quad O_f=\mathcal F(P,V).
+\]
+For the constant symmetric matrix $M_0=.4740336473\,1+
+\operatorname{diag}(.15,.18,.22)-.05\,{\bf1}{\bf1}^T$ (first
+term scalar times identity) the full real gradient is
+\[
+ R(fv)=v[Lf+\lambda f^3+\gamma f^5+\eta C_f]+M_0 v f+oO_f,
+ \quad (\lambda,\gamma)=(-.43,1.62).
+\]
+To verify this without losing a normal component, the Pauli moments
+are $n_i h$ with $n=(2v_1v_2,0,v_1^2-v_2^2)$ and $h=f^2$.
+The radial density is $\eta K|\nabla h|^2/2$, giving the
+displayed radial variation. Vary the moments with $h$ held
+fixed in the Class-II integrand of R-585. Integration by parts
+gives their Euler derivatives
+\[
+ n_i[-P\Delta h-b_* h|\nabla h|^2/(h+d_\rho)^2].
+\]
+Indeed the derivative of $P$ in the divergence cancels part of
+the variation of the centered current. Multiplying by $2fT_i v$
+and projecting off $v$ gives $oO_f$. This uses both regulators
+even at zeros of $f$.
+
+\newpage
+\section{Mixed dispersion cannot be dropped}
+
+Set $s_0=(N\kappa)^2$, $k_0=-4s_0/3$ and write $\Delta_b$
+for the transverse Laplacian. Exact sums over the eight signed
+frequencies of $B$ give
+\[
+ E(B^2\Delta_b B)/m=k_0,\quad E[B(\Delta_b B)^2]/m=5s_0^2/3,
+ \quad E[\Delta_b(B^2)\Delta_b B]/m=2s_0^2 .
+\]
+Each triangle has squared lengths $1,1,2$ in units of $N^2$;
+the last identity uses self-adjointness twice. In particular
+$E[B|\nabla B|^2]/m=2s_0/3$ and
+$E[(\Delta_b B)|\nabla B|^2]/m=-2s_0^2/3$.
+
+Write $r_f=v\cdot R(fv)$ and $k(f)=4 f^2K$. On a real
+profile $f l(y,z)$ the extra radial Class-II terms beyond
+axial evaluation are
+\[
+ -\eta[f k(fl)\Delta_b l+f^2 k'(fl)|\nabla l|^2/2].
+\]
+Linear terms acting on $f l$ have only axial modes $0,2$ and
+pair to zero with either test. Thus modulo these low modes,
+\[
+ v\cdot\mathcal E\equiv(1+\mathcal D)^3r_f+
+                    8s_0\eta f^3(4+\mathcal D)^2 K .
+\]
+This follows by setting $l=e^{sB}$ above, multiplying by $l$ and
+taking three derivatives using the triangle identities.
+
+For the mixed part project the recursion onto $v$. Put
+$Q_1=f k(f)$, $Q_2=f^2 k'(f)$. In the same low-mode quotient
+\[
+\begin{aligned}
+ v\cdot Y_2 &\equiv (g/2)[B(\mathcal D-1)r_f-\eta Q_1\Delta_b B],\\
+ v\cdot Y_3 &\equiv (g^2/6)\big\{
+ -B^2[(1+\mathcal D^2-\mathcal D)r_f-3 f^3/2]\\
+ &\quad +\eta Q_1[B\Delta_b B+2|\nabla B|^2]
+ +\eta Q_2[2B\Delta_b B+|\nabla B|^2]\big\}
+ \quad\text{up to axial terms}.
+\end{aligned}
+\]
+Here purely axial terms in $Y_3$ integrate to zero against
+$\Delta_b B$. The factors follow by expanding the radial expression
+with $l=1-gBt+g^2B^2t^2/2$ for the transverse real increments;
+the other second-order increments in $\Re R$ are axial.
+
+\newpage
+\section{Scalar certificate}
+
+The mixed multiplier against $z_2$ is
+$v\cdot E[-2g(\Delta_b B)Y_3+g^2\Delta_b(B^2)Y_2]$.
+Using section 7 it equals $g^3m/3$ times
+\[
+ J=k_0[(\mathcal D^2+\mathcal D/2-1/2)r_f-3f^3/2]
+     -\eta s_0^2(10Q_1+8Q_2)/3
+\]
+modulo the same low modes. Let $\langle\cdot\rangle_1$ denote
+the axial mean and $R_z=\partial_\xi R((f+\xi z_1)v)|_0$.
+Moving the real symmetric $H$ onto the smooth test gives the
+scaled fourth flux coefficient
+\[
+\begin{aligned}
+ S={}&4\langle R_z\cdot R(fv)\rangle_1+
+ 8g^2\langle z_2 J\rangle_1\\
+ &+\langle z_1[-(r_*/m)(1+\mathcal D)r_f
+       +g^2(v\cdot\mathcal E-10f^3)]\rangle_1 .
+\end{aligned}
+\]
+The actual fourth coefficient is $gmS/24$. In $R_z$ the derivative
+of $\mathcal F(A_1,A_2)$ is
+\[
+ -4\{z_1[f(2+\mathcal D)A_1 f''+
+ (1+\mathcal D)A_2(f')^2]+f^2 A_1 z_1''+2f A_2 f' z_1'\}.
+\]
+Ordinary primes here are physical axial derivatives.
+With $F=\sqrt{8p/3}$, the cosine coefficients of $wf$ are
+$F/4,F/2,F/4$ at $4,6,8$. To obtain $z_1$ multiply each by
+$L(n)-L(m')$, $L(n)=(n\kappa)^4+Z(n\kappa)^2$,
+$m'=2,0,2$ respectively; for $z_2$ use $-(n\kappa)^2$
+instead. Thus products of the linear pieces of $R_z$ and $R(fv)$
+integrate to zero. This orthogonality is not used on nonlinear terms.
+
+For $\beta=r/\sqrt{2(3+a_0^2)}$ the ordered signed sums are
+\[
+ m=12(1+a_0)\beta^3,\qquad
+ n=2(180+240a_0+120a_0^2+60a_0^3)\beta^5 .
+\]
+The factor two in the fifth moment counts both orientations
+as in R-620 section 3 when the square fits.
+
+\newpage
+\section{Interval proof and common window}
+
+The accompanying verifier uses python-flint 0.9.0 Arb ball
+arithmetic at 100 bits. It reads the R-593 bracket
+$.1175720768512<r<.1175720768514$ from the pinned R-614
+note, not a fitted energy root. All axial integrands are even and
+$\pi$-periodic. On $[0,\pi/2]$ cover by 4096 equal closed cells
+using $(2i+1+[-1,1])\pi/(4\cdot4096)$. Evaluate the expressions
+on whole cells and average the resulting intervals, not midpoint
+samples. Scaling of the polynomial coefficients uses
+\[
+ (b+\mathcal D)j^i=(b-2i)j^i+2i j^{i+1}.
+\]
+Integrate the blocks multiplying $1,\eta,\eta^2,|o|^2,\mu,
+\mu\eta,\nu$ separately, where $\mu=v^TM_0v$,
+$\nu=o^TM_0v$. In the dot product the first four blocks come
+from radial and orthogonal pieces and the last three from
+cross terms with the mass. The pure mass product has zero mean.
+Use $[0,1]$ for the shape weights, $0\le\mu\le3/4$,
+$|\nu|\le3/4$ by the positive family matrix with norm at most
+$.22$ before adding the scalar mass. No independence assumption
+is needed for interval inclusion. The mixed additions to the
+first two blocks together are strictly positive even over this
+enlargement. The outward tests give
+\[
+ 12<S<30,\qquad 3/100000<c_5=gm S/60<1/10000 .
+\]
+The factor $2/5$ from the fourth flux coefficient to $c_5$
+accounts for both partners and time integration.
+
+Thus $|D_K(t)-c_5 t^5|\le C(t^6+t^2K^{-2}+tK^{-4})$
+for $0\le t\le T_7$ shortened if necessary, $C\ge1$ independent
+of $K$. Let $b_*=3/100000$ here only. Choose $0<T\le T_7$
+with $CT\le b_*/4$, then $K_0\ge4$ with
+$C(T^2K_0^{-2}+TK_0^{-4})\le b_*(T/2)^5/4$.
+On $[T/2,T]$ take $d=b_*(T/2)^5/2$. This is a positive
+existence window, not an instrument-scale timing estimate.
+The same bound holds in the common local limit by R-618.
+
+\newpage
+\section{Devil's-advocate checks and scope}
+
+\paragraph{Could local conversion explain the answer without transport?}
+Not for the tested sum: the weights are fixed by the original
+$Q$. Using $|U|^2+|b|^2$ leaves an exchange source. Using the
+mean of the correct sum instead gives zero difference for all
+times. The nonconstant weight and the original one-half are both
+essential. The local flux is not identified with the recorded $J$.
+
+\paragraph{Could the sixth harmonic just be inherited?}
+It is absent in both initial densities along this axis. Equal
+changes in both preparations cancel in the comparison. Other
+initial spatial structure is present and the two preparations
+are time reversed up to a transverse translation. This is not
+growth from homogeneous data or proof of irreversible selection.
+
+\paragraph{Can the projector or a dropped derivative decide the sign?}
+There are separate estimates for actual discarded forces and for
+transfer of the smooth path. Dropping $2\partial_1^2\Delta_b$
+loses a nonzero contribution even though the observable has
+no transverse frequency. Dropping the normal Class-II gradient
+loses terms in $H A$. Neither deletion is a permissible model.
+During review the comparison oracle for the fifth moment missed
+the conjugate factor two; the signed convolution detected it.
+Both now agree. The two internal coefficient derivations share
+the same equations; the second exposed the transverse term.
+Lean checks six scalar identities and inequalities, not the
+interval library, the full expansion or the PDE. External
+review of the mixed terms and transfer is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-622; T-055-STATE-024; T-143; C6-SPACETIME-SIGNATURE.
+Precise statement: section 1; quantitative jet and window: section 9.
+Scope: fixed R-617 pair, side 16, original time, all large K.
+Dependencies: R-578, R-585, R-593, R-614, R-617, R-618.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; partial Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/sixth_transport.py
+Expected output: SIXTH-TRANSPORT: PASS.
+Falsification gate: wrong charge, moment, mixed sign, tail or margin.
+Tier before / after: C6 T1 / T1. T-054 and T-142 unchanged.
+No-overclaim statement: no rough universality, detector, physical Pre-A,
+space emergence, continuum QFT, gravity or YM conclusion.
+Next required action: no automatic successor. Recheck on a defect.
+\end{verbatim}

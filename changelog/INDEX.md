@@ -5,7 +5,7 @@ Compact generated reader surface. The append-only authority is
 record 568 / commit `4db22f4e` and no longer grows.
 Post-cutover full bodies live exactly once in bounded pages under `pages/`.
 
-**1185 accepted events** · latest 25 shown below · machine locator: `index.json`
+**1186 accepted events** · latest 25 shown below · machine locator: `index.json`
 
 Search the complete authority without loading every page:
 
@@ -17,6 +17,7 @@ python verification/scripts/changelog.py search --text <phrase>
 
 | Date | Event | Claims | Full entry |
 |---|---|---|---|
+| 2026-12-29 | `20261229-r-622-a-sixth-axial-charge-harmonic-from-matche` — [R-622: A sixth axial charge harmonic from matched phases] - 2026-12-29 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261229-r-622-a-sixth-axial-charge-harmonic-from-matche) |
 | 2026-12-28 | `20261228-t-055-state-023-park-the-public-population-prec` — [T-055-STATE-023: park the public population precision gate] - 2026-12-28 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261228-t-055-state-023-park-the-public-population-prec) |
 | 2026-12-28 | `20261228-r-621-a-frozen-time-and-radius-for-one-past-pop` — [R-621: a frozen time and radius for one past population] - 2026-12-28 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261228-r-621-a-frozen-time-and-radius-for-one-past-pop) |
 | 2026-12-28 | `20261228-r-620-one-past-population-at-the-rough-gap-2026` — [R-620: one past population at the rough gap] - 2026-12-28 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261228-r-620-one-past-population-at-the-rough-gap-2026) |
@@ -41,7 +42,6 @@ python verification/scripts/changelog.py search --text <phrase>
 | 2026-12-14 | `20261214-r-603-t-055-state-002-no-cutoff-uniform-inverse` — [R-603 / T-055-STATE-002: no cutoff-uniform inverse] - 2026-12-14 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261214-r-603-t-055-state-002-no-cutoff-uniform-inverse) |
 | 2026-12-14 | `20261214-r-602-t-055-state-001-phase-information-and-fin` — [R-602 / T-055-STATE-001: phase information and finite state separation] - 2026-12-14 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261214-r-602-t-055-state-001-phase-information-and-fin) |
 | 2026-12-14 | `20261214-research-continuity-review-the-first-unmet-evid` — [Research continuity: review the first unmet evidence prerequisite] - 2026-12-14 | — | [bounded page](pages/001119-001168.md#20261214-research-continuity-review-the-first-unmet-evid) |
-| 2026-12-14 | `20261214-r-601-t-055-geo-010-finite-lifetime-and-competi` — [R-601 / T-055-GEO-010: finite lifetime and competing escape saddles] - 2026-12-14 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261214-r-601-t-055-geo-010-finite-lifetime-and-competi) |
 
 ## Post-cutover pages
 
@@ -49,7 +49,7 @@ Each full event body after the cutover occurs in exactly one page.
 
 | Ordinals | Events | Page |
 |---|---:|---|
-| 1169–1185 | 17 | [001169-001218.md](pages/001169-001218.md) |
+| 1169–1186 | 18 | [001169-001218.md](pages/001169-001218.md) |
 | 1119–1168 | 50 | [001119-001168.md](pages/001119-001168.md) |
 | 1069–1118 | 50 | [001069-001118.md](pages/001069-001118.md) |
 | 1019–1068 | 50 | [001019-001068.md](pages/001019-001068.md) |

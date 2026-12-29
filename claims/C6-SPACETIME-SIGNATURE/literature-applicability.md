@@ -1045,3 +1045,14 @@ Circuit controls do not provide a joint calibration. See the
 for original sources, locators, non-transfer tests and reentry conditions.
 No admissible precision found in this bounded review. No lag comparison,
 smaller example, negative theorem, tier change or detector adoption.
+
+## T-055-STATE-024: original charge, not a Wilson inference
+
+The R-617 section 2 pair, R-585 section 2 variation and R-618 sections 2-4
+comparison match the original periodic Hamiltonian, masks and time.
+R-620 section 3 checks the signed fifth moment only. The first transport
+coefficient needs a new commutator and two projection estimates.
+The difference method in TY-CLM-1107 motivated a comparison only: no
+Wilson state, bound, clock, evidence grade or detector is an input.
+See [certificate](../../strategy/physical-candidates/T-055-STATE-024-result-v1.json) for the source pins,
+independent coefficient collection and unproved reach.

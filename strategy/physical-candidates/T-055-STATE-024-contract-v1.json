@@ -1,0 +1,61 @@
+{
+  "id": "T-055-STATE-024-CONTRACT-v1",
+  "date": "2026-12-29",
+  "base": "0d6b02bd31e63991065aed3ebac6a14bcf25fc5e",
+  "task_id": "T-143",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "strategy/physical-candidates/T-055-STATE-019-contract-v1.json": "b4619b7ef93dd68cc15ae169dbbe54fc3de685aaf86400a3604ae96c803f5fe5",
+    "strategy/physical-candidates/T-055-STATE-019-result-v1.json": "f61908bc7f12a0124010f4bb9efc09ad1d757727ada4ff7d1bad192a6dd09b90",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-limit-261228-v1.0.tex.txt": "70451f589af12e477144adeaa144b1cbdf62429bc1bb98435ef249f922b5ad69",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-fixed-limit.json": "933af96ebd18424b69d954dcf5ae176641cbb01fff539f60b4ebcec8f2b5b098",
+    "verification/scripts/fixed_limit.py": "702c69b7cad0acb9288f7f0ede224a0dba9ebea33a5e066a10a3d3e1e6fd14fa",
+    "strategy/physical-candidates/T-055-STATE-018-contract-v1.json": "bcc5000711af13c3715d2c3de98ca33ff38520a20ea8740ba22bda5b57b90f46",
+    "strategy/physical-candidates/T-055-STATE-018-result-v1.json": "0cbe316a2c302fb7fc945ae109dc47c5f4a09aa9b444df5b05913c2922943dcf",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt": "9de4bb3c1422bdb7b7e5cd6dfa1e5a01d6947dc527374969d400ab17a4c78adf",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-28-fixed-wave.json": "120053a48102e2c02b72c90c1cda689f297893ac5ba0cee6b279759bb37522e6",
+    "verification/scripts/fixed_wave.py": "30882a679677a061979a4cfd2c344b8dbc9a51b281550158c8898843d5e3b84c",
+    "claims/C6-SPACETIME-SIGNATURE/notes/edge-current-261215-v1.0.tex.txt": "758b8e457f7a6cafc78aa0ee7062637bdd8fec3a98268b27e8595d252efa50ff",
+    "claims/C6-SPACETIME-SIGNATURE/notes/common-data-reservoir-tails-261121-v1.0.tex.txt": "de8df39972ba3d1a9f2e836bf1cde88f726a83fb04ada10820b72fb189414cdb",
+    "claims/C6-SPACETIME-SIGNATURE/notes/classii-weak-limit-261121-v1.0.tex.txt": "3c6919102f666d1d1f436f9500c6728166685a5afff0c81dc06ee2b463e3bdc1",
+    "strategy/physical-candidates/TECT-EXCH-001-contract-v1.json": "d07cb738d40d9b97a3a2341ada94ac13167e4410edd4ece39fb6ba02504f073e",
+    "verification/scripts/pah_v2_gd001_lean.py": "76035cd98d8bba5907776c509b7b0c9afc72e68c5c84bc588611832c6dfecf32",
+    "claims/A1-PRODUCTION-FUNCTIONAL-REALISATION/production_functional_manifest.json": "88da7764302b20b0dde6e10902e94b1e26ec3c5274759c7fa51ca6302868b565",
+    "claims/C6-SPACETIME-SIGNATURE/notes/carrier-band-261215-v1.0.tex.txt": "11191120ca4a1497b617c567582534cda7d048491f58ac679296e212b8a24534",
+    "codes/foundations/n001_variational_backend.py": "e2b55702d48198b933968f002e3d7e3781075927fe9b2684047d585ed56f70fc",
+    "claims/C6-SPACETIME-SIGNATURE/notes/native-visibility-261215-v1.0.tex.txt": "0a89169d72a4b692427f94abb10d6076aa838a617431b44f909bb4a843aaf6f1",
+    "claims/C6-SPACETIME-SIGNATURE/notes/past-gap-261228-v1.0.tex.txt": "64c205b141310d013ee21aeee0e50f5fa02840fed096a32dec363e7773db3a3e",
+    "claims/C6-SPACETIME-SIGNATURE/notes/four-wave-261227-v1.0.tex.txt": "d3acc8a659f55a4e83192289091fb823c468e0ab6d569bb70d360a4b564d9cf9"
+  },
+  "question": "Do matched R-617 fields create a cutoff-uniform signed sixth axial charge difference?",
+  "scope": "P1 / EXCH-001 with both floors, periodic side 16, Q=11008/27 and H/V=E_h; original dimensionless time and integer rectangular K,2K. R-617 section 2 fixed inputs, first energy root. No perturbation or refit.",
+  "inputs": {
+    "M": 6,
+    "N": 7,
+    "mode": [
+      6,
+      0,
+      0
+    ],
+    "a": "1/100",
+    "diagonal_phases_in_pi": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "charge_weights": [
+      "1/2",
+      "1"
+    ]
+  },
+  "observable": "A=mean cos(6 theta_1) times local charge (product inside mean); D=(A+(t)-A+(0))-(A-(t)-A-(0)). Same axes, no shifts in the test.",
+  "accept": "Exist K0, 0<t1<t2 within R-618 local time, d>0 such that all K>=K0 and all t in this interval have |D_K(t)|>=d. Separate true transport from both projection defects.",
+  "reject": "Refute only for the actual pair with the actual masks; a vanishing finite jet or a large error bound is inconclusive. Hold on uncontrolled remainder. No search over harmonics.",
+  "review": "Single operator-assigned auxiliary question; IDEA-005/008 motivate, IDEA-011 supplies no detector. Difference comparison method only; no Wilson premise, readout inference, general rough uniqueness or physical promotion."
+}

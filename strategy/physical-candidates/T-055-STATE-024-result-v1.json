@@ -1,0 +1,30 @@
+{
+  "id": "T-055-STATE-024-RESULT-v1",
+  "task_id": "T-143",
+  "date": "2026-12-29",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-622",
+  "exploration_id": "EXP-001905",
+  "overall_verdict": "PROVED_FIXED_PAIR_LOCAL_TRANSPORT",
+  "question": "Do matched R-617 fields create a cutoff-uniform signed sixth axial charge difference?",
+  "scope": "P1 / EXCH-001 with both floors, periodic side 16, Q=11008/27 and H/V=E_h; original dimensionless time and integer rectangular K,2K. R-617 section 2 fixed inputs, first energy root. No perturbation or refit.",
+  "family": "M=6, N=7, fourth amplitude 1/100, diagonal phase pairs (0,0) and (pi,pi), same first root. Normalized cosine-six coefficient of |U|^2/2+|b|^2.",
+  "statement": "D_K(t)=c5 t^5+O(t^6+t^2/K^2+t/K^4), 3/100000<c5<1/10000. Some T>0, d>0 and K0 work on [T/2,T] for all K>=K0. The initially absent harmonic separates by transport; each discarded-force term is O(K^-4) in L1.",
+  "method": "Cancel direct exchange, retain the mixed transverse commutator in the charge flux. Enclose the fifth coefficient with both floors and all real unit directions. Compare a projected smooth Taylor path to the true finite solutions via R-618.",
+  "boundary": "Existence time, not a numerical lag. The signed harmonic is not a peak count. Other seed structure is present. No rough family, physical instrument, spacetime or T-054 promotion.",
+  "verification": "25 checks, including R-618 replay, signed convolution, two collections, full-cell Arb bound and mixed contribution. Six partial Lean facts. Independent internal jet derivation, transfer audit and hostile code review, not external review.",
+  "reproduce": "python -B -X utf8 verification/scripts/sixth_transport.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/sixth_transport.py --lean-cache verification/lean/.lake/packages",
+  "falsifier": "Wrong phase pair, charge weight, mixed factor, interval sign or loss of uniform remainder in either mask.",
+  "non_claims": "No detector, full rough uniqueness, persistent spatial order, physical Pre-A, QFT, gravity or continuum promotion. T-142 stays parked.",
+  "next_action": "No automatic successor. Recheck on a defect; changing the pair or asking for robustness requires a separate assignment.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-024-contract-v1.json": "0583a1f4a443e9472753762b91ca8c21f2c4257eefcb838c6b1f3ad959d29ce4",
+    "verification/scripts/sixth_transport.py": "e1a037061cae425ddba3e62c9e58645181941b5e5e8b518014e2e677551efb6e",
+    "verification/lean/Tect/SixthTransport.lean": "bcf26f9bfeba50cc3b97d24a3e3ebaf5a54e6bba347471b9c20502c0af190c63",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-sixth-transport.json": "4c0beb74cbbf77404dbf3beb72c902ba52e30713a8ea3957cd4d4105f3cfd0c7",
+    "claims/C6-SPACETIME-SIGNATURE/notes/sixth-transport-261229-v1.0.tex.txt": "5783486d2f8764e9ba12ebd666c6ae0af676c5dc1885e1ce83d199607e54a082",
+    "claims/C6-SPACETIME-SIGNATURE/notes/sixth-transport-261229-v1.0.pdf": "a40cdca338994b3773e93695667fb9853989a8a43e699f909b02516547a8edbd"
+  }
+}

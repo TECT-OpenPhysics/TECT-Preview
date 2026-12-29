@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 123
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 124
 
 ## In progress
 
@@ -427,3 +427,6 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
 - **T-142** T-055-STATE-023: public precision admission before a one-read forecast test  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - EXP-001904: precision audit complete, forecast parked for independent single-read calibration. No lag test or new witness.
   - _updated 2026-12-28_
+- **T-143** T-055-STATE-024: sixth axial redistribution on the fixed R-617 pair  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-622 / EXP-001905: uniform local transport for one fixed pair. No physical promotion or automatic successor.
+  - _updated 2026-12-29_

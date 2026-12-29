@@ -58,13 +58,13 @@ flowchart LR
 |---|---:|---|
 | Status cards | 49 | 48 active; 1 refuted |
 | Reference-only interface pointers | 1 | External locators only; no claim, gate, obligation, or theorem authority |
-| Reusable result records | 446 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
+| Reusable result records | 447 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
 | Negative/audit records | 428 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
-| Proof explorations | 1904 | Route decisions: advanced 1386, failed 271, inconclusive 177, parked 70; non-tier-bearing |
-| Accepted chronological events | 1185 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
-| Tasks | 142 | 19 live; 123 completed |
+| Proof explorations | 1905 | Route decisions: advanced 1387, failed 271, inconclusive 177, parked 70; non-tier-bearing |
+| Accepted chronological events | 1186 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
+| Tasks | 143 | 19 live; 124 completed |
 | Current route gates | 18 | 15 claim-card gates plus live-task child targets, deduplicated |
-| Proof evidence inventory | 475 lineage notes / 456 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3243 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
+| Proof evidence inventory | 476 lineage notes / 457 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3244 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
 
 ## Coverage diagnostics
 
@@ -76,7 +76,7 @@ These are visible migration or metadata debts, not silently dropped records.
 | Historical/superseded notes without sibling PDF | 19 | Paths remain in machine inventory; current-note PDF enforcement is unchanged |
 | Grandfathered notes with incomplete standard footer | 118 | Kept visible; notes first issued on/after 2026-07-24 fail the map gate if any mandatory footer label is absent |
 | Claim cards listing a gate whose registered status begins `CLOSED` | 0 | Exposed as reconciliation debt; the map does not silently flip claim cards |
-| Claim-unbound reusable results / negative records | 186 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
+| Claim-unbound reusable results / negative records | 187 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
 | Completed-task references to retired gate identifiers | 5 | Preserved as `historical_gate_reference` nodes anchored to `todo/todo.json`, never mislinked to the current gate registry |
 | Changelog tokens that are not current claim-card IDs | 480 | Preserved in event metadata but never promoted to claim edges; many are historical proof-unit IDs from the legacy extractor |
 | Changelog negative tags absent from the indexed registry | 4 | Preserved as historical event text, rendered without a false registry anchor, and excluded from negative graph edges |
@@ -29029,6 +29029,21 @@ This table is a review aid, not a substitute for the live TODO order.
 - **Formal authorities:** `event:20261228-t-055-state-023-park-the-public-population-prec`
 - **Located evidence:** [`strategy/physical-candidates/T-055-STATE-023-assessment-v1.json`](../strategy/physical-candidates/T-055-STATE-023-assessment-v1.json) (sources); [`strategy/physical-candidates/T-055-STATE-023-contract-v1.json`](../strategy/physical-candidates/T-055-STATE-023-contract-v1.json) (admission); [`claims/C6-SPACETIME-SIGNATURE/literature-applicability.md`](../claims/C6-SPACETIME-SIGNATURE/literature-applicability.md) (T-055-STATE-023); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-011); [`strategy/physical-candidates/T-055-STATE-022-result-v1.json`](../strategy/physical-candidates/T-055-STATE-022-result-v1.json) (boundary)
 
+<a id="exp-001905"></a>
+#### EXP-001905 — T-055-STATE-024: A sixth axial charge harmonic from matched phases
+
+- **Review metadata:** reviewed 2026-12-29; recorded 2026-12-29T05:46:35Z; `contemporaneous`; verdict **advanced**.
+- **Structured scope:** claim [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md); gate [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked); task `T-143`.
+- **Question:** Do matched R-617 fields create a cutoff-uniform signed sixth axial charge difference?
+- **Finite checks:** (1) IDEA-005, IDEA-008, IDEA-011: Use the shared law and internal conversion to test a new signed spatial transport difference instead of population precision. Defer the physical pair map; no new calibration. (2) M=6, N=7, fourth amplitude 1/100, diagonal phase pairs (0,0) and (pi,pi), same first root. Normalized cosine-six coefficient of |U|^2/2+|b|^2. (3) Cancel direct exchange, retain the mixed transverse commutator in the charge flux. Enclose the fifth coefficient with both floors and all real unit directions. Compare a projected smooth Taylor path to the true finite solutions via R-618. (4) 25 checks, including R-618 replay, signed convolution, two collections, full-cell Arb bound and mixed contribution. Six partial Lean facts. Independent internal jet derivation, transfer audit and hostile code review, not external review.
+- **Finding:** D_K(t)=c5 t^5+O(t^6+t^2/K^2+t/K^4), 3/100000<c5<1/10000. Some T>0, d>0 and K0 work on [T/2,T] for all K>=K0. The initially absent harmonic separates by transport; each discarded-force term is O(K^-4) in L1.
+- **Decision reason:** Single scoped proof on paired common fields; no model change. Separate mixed flux and both discarded forces; do not infer a detector.
+- **Boundary:** P1 / EXCH-001 with both floors, periodic side 16, Q=11008/27 and H/V=E_h; original dimensionless time and integer rectangular K,2K. R-617 section 2 fixed inputs, first energy root. No perturbation or refit. Existence time, not a numerical lag. The signed harmonic is not a peak count. Other seed structure is present. No rough family, physical instrument, spacetime or T-054 promotion. No detector, full rough uniqueness, persistent spatial order, physical Pre-A, QFT, gravity or continuum promotion. T-142 stays parked.
+- **Next / revisit condition:** No automatic successor. Recheck on a defect; changing the pair or asking for robustness requires a separate assignment.
+- **Related explorations:** continues [EXP-001900](#exp-001900)
+- **Formal authorities:** [R-622](../RESULTS-LEDGER.md#r-622), `event:20261229-r-622-a-sixth-axial-charge-harmonic-from-matche`
+- **Located evidence:** [`strategy/physical-candidates/T-055-STATE-024-result-v1.json`](../strategy/physical-candidates/T-055-STATE-024-result-v1.json) (statement); [`strategy/physical-candidates/T-055-STATE-024-contract-v1.json`](../strategy/physical-candidates/T-055-STATE-024-contract-v1.json) (inputs); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-sixth-transport.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-sixth-transport.json) (checks); [`claims/C6-SPACETIME-SIGNATURE/notes/sixth-transport-261229-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/sixth-transport-261229-v1.0.tex.txt) (section-9); [`claims/C6-SPACETIME-SIGNATURE/literature-applicability.md`](../claims/C6-SPACETIME-SIGNATURE/literature-applicability.md) (T-055-STATE-024); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-005)
+
 
 ## Claim evidence matrix
 
@@ -29083,7 +29098,7 @@ canonical registries; a dash means no unambiguous registry link, not proof absen
 | [C3-EP](../claims/C3-EP/claim.md)<br/>Equivalence principle via Fermi-frame ODE lemma | T6 / ACTIVE | ANALYTIC | [LINEAGE](../claims/C3-EP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824) | - | - | - |
 | [C4-GRAVITY-1LOOP](../claims/C4-GRAVITY-1LOOP/claim.md)<br/>Gravity sector closure at 1-loop | T5 / ACTIVE | ANALYTIC, EXECUTED | [LINEAGE](../claims/C4-GRAVITY-1LOOP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824), [EXP-000859](#exp-000859), +1 | [SCHEME-2LOOP](../claims/GATES.md#scheme-2loop) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
 | [C5-NEWTON-G](../claims/C5-NEWTON-G/claim.md)<br/>Newton-constant relation (T6/T7-SPLIT management) | T6 / ACTIVE | ANALYTIC, MATCHED | [LINEAGE](../claims/C5-NEWTON-G/LINEAGE.md) (0 notes; 0 runs) | - | [R-2026-legacy-newtonG-label](../negative-results/registry.md#r-2026-legacy-newtong-label) | [EXP-000859](#exp-000859), [EXP-000863](#exp-000863) | [GAP-3](../claims/GATES.md#gap-3), [PRED-G-FREEZE](../claims/GATES.md#pred-g-freeze) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
-| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (79 notes; 2481 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-28-STATE018-FIXED-WAVE](../negative-results/registry.md#ng-2026-12-28-state018-fixed-wave), [NG-2026-12-27-STATE017-POPULATION-MASK](../negative-results/registry.md#ng-2026-12-27-state017-population-mask), +170 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +951 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [T-055-STATE-023: park the public population precision gate] - 2026-12-28 | - |
+| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (80 notes; 2482 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-28-STATE018-FIXED-WAVE](../negative-results/registry.md#ng-2026-12-28-state018-fixed-wave), [NG-2026-12-27-STATE017-POPULATION-MASK](../negative-results/registry.md#ng-2026-12-27-state017-population-mask), +170 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +952 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-622: A sixth axial charge harmonic from matched phases] - 2026-12-29 | - |
 
 ### Sector D
 
@@ -29122,6 +29137,7 @@ entries are no-go lemmas, partial reductions, or conditional consolidations.
 
 | Result | Host claim(s) / same-event route history | Core verified content | Honest boundary |
 |---|---|---|---|
+| [R-622](../RESULTS-LEDGER.md#r-622) T-055-STATE-024 | - | A sixth axial charge harmonic from matched phases. | See the detailed result record. |
 | [R-621](../RESULTS-LEDGER.md#r-621) T-055-STATE-022 | - | A frozen time and radius for one past population. | See the detailed result record. |
 | [R-620](../RESULTS-LEDGER.md#r-620) T-055-STATE-021 | - | One noisy population at the rough conversion gap. | See the detailed result record. |
 | [R-619](../RESULTS-LEDGER.md#r-619) T-055-STATE-020 | - | Robust conversion gap under exactly matched high modes. | See the detailed result record. |
@@ -30017,6 +30033,7 @@ The newest 20 entries are shown here. All accepted events, including their notes
 
 | Date | Accepted change | Claims | Negative-result links |
 |---|---|---|---|
+| 2026-12-29 | [R-622: A sixth axial charge harmonic from matched phases] - 2026-12-29 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-28 | [T-055-STATE-023: park the public population precision gate] - 2026-12-28 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-28 | [R-621: a frozen time and radius for one past population] - 2026-12-28 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-28 | [R-620: one past population at the rough gap] - 2026-12-28 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
@@ -30036,7 +30053,6 @@ The newest 20 entries are shown here. All accepted events, including their notes
 | 2026-12-15 | [R-608 / T-055-STATE-007: cubic prediction] - 2026-12-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-15-STATE007-CUBIC-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state007-cubic-closure) |
 | 2026-12-15 | [R-607 / T-055-STATE-006: unresolved triad and native prediction] - 2026-12-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-15-STATE006-LOW-CLOSURE](../negative-results/registry.md#ng-2026-12-15-state006-low-closure) |
 | 2026-12-15 | [R-606 / T-055-STATE-005: native history bandwidth and carrier ambiguity] - 2026-12-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-15-STATE005-BAND-LIMIT](../negative-results/registry.md#ng-2026-12-15-state005-band-limit) |
-| 2026-12-15 | [R-605 / T-055-STATE-004: native visibility of a hidden reservoir sign] - 2026-12-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 
 ## Coverage and maintenance contract
 

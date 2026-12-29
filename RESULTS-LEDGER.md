@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-622](#r-622) | T-055-STATE-024 | A sixth axial charge harmonic from matched phases. |
 | [R-621](#r-621) | T-055-STATE-022 | A frozen time and radius for one past population. |
 | [R-620](#r-620) | T-055-STATE-021 | One noisy population at the rough conversion gap. |
 | [R-619](#r-619) | T-055-STATE-020 | Robust conversion gap under exactly matched high modes. |
@@ -21236,3 +21237,11 @@ L=10^320*N^256; T=L^(-64), A=L^16, delta=(9/320000)^2*L^(-160), h=T. At N=1,M=0:
 At the unchanged time, radius and lag, R-620 section 5 holds with B_N=L^40. The remainder divided by its allowance is at most 32000000*L^(-24)<1. Absolute past population error <=T^3/16000000 gives a minimax improvement >=3*t/128000 on [T/2,T], uniformly over K, even pooled.
 Replacing B_N by L^64 fails the sufficient test without changing any flow; this is not a counterexample. R-620 large adversarial noise masking is a distinct obstruction. No practical scale or arbitrary larger preset radius is certified.
 [Proof](claims/C6-SPACETIME-SIGNATURE/notes/fixed-budget-261228-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-022-result-v1.json).
+
+<a id="r-622"></a>
+### R-622 -- A sixth axial charge harmonic from matched phases
+
+M=6, N=7, fourth amplitude 1/100, diagonal phase pairs (0,0) and (pi,pi), same first root. Normalized cosine-six coefficient of |U|^2/2+|b|^2.
+D_K(t)=c5 t^5+O(t^6+t^2/K^2+t/K^4), 3/100000<c5<1/10000. Some T>0, d>0 and K0 work on [T/2,T] for all K>=K0. The initially absent harmonic separates by transport; each discarded-force term is O(K^-4) in L1.
+Existence time, not a numerical lag. The signed harmonic is not a peak count. Other seed structure is present. No rough family, physical instrument, spacetime or T-054 promotion.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/sixth-transport-261229-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-024-result-v1.json).

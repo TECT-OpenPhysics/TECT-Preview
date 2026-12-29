@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  79 proof units  ·  tier span T1
+## (all notes)/  ·  80 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -88,6 +88,7 @@
 | `profile-variation` | v1.0 | T1* | cutoff-independent profile variation bounds; no uniform L2-quadratic separated midpoint derivative bound. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | signed joint L2-quadratic test only. |
 | `rough-gap` | v1.0 | T1 | section 1. | ANALYTIC, EXACT, EXECUTED; partial Lean only. | no automatic successor. Reopen on a defect. |
 | `shifted-slab` | v1.0 | T1* | three estimates in section 1; full uniform shifted slab question remains open. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | decide the uniform bound on the remaining joint range \|j\| > N^(51/100). |
+| `sixth-transport` | v1.0 | T1* | section 1; quantitative jet and window: section 9. | ANALYTIC, EXACT, EXECUTED; partial Lean only. | no automatic successor. Recheck on a defect. |
 | `spatial-stability` | v1.0 | T1* | section 1; the uniform inverse is false. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only on new authorization, test whether native cross-site coherence suffices with cutoff-… |
 | `spatial-state` | v1.0 | T1* | sections 1-4. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only revisit on new state or reconstruction evidence. |
 | `triad-memory` | v1.0 | T1* | section 1; proof in sections 2--5. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | independently justify a preparation class or test a specified enriched predictor before c… |

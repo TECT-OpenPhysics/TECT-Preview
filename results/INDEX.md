@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**446 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**447 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-622`](../RESULTS-LEDGER.md#r-622) | A sixth axial charge harmonic from matched phases | See authority |
 | [`R-621`](../RESULTS-LEDGER.md#r-621) | A frozen time and radius for one past population | See authority |
 | [`R-620`](../RESULTS-LEDGER.md#r-620) | One noisy population at the rough conversion gap | See authority |
 | [`R-619`](../RESULTS-LEDGER.md#r-619) | Robust conversion gap under exactly matched high modes | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-600`](../RESULTS-LEDGER.md#r-600) | First extra density pair on a restored no-input orbit | See authority |
 | [`R-599`](../RESULTS-LEDGER.md#r-599) | Generation without the seeded peak episodes | See authority |
 | [`R-598`](../RESULTS-LEDGER.md#r-598) | Asymmetric peak recurrence and the limit of paired timing | See authority |
-| [`R-597`](../RESULTS-LEDGER.md#r-597) | Relative prominence and intermittent secondary density peaks | See authority |
 
 Search without loading the full ledger:
 

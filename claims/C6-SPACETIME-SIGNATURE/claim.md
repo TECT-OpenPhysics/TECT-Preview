@@ -809,3 +809,11 @@ At the unchanged time, radius and lag, R-620 section 5 holds with B_N=L^40. The 
 Replacing B_N by L^64 fails the sufficient test without changing any flow; this is not a counterexample. R-620 large adversarial noise masking is a distinct obstruction. No practical scale or arbitrary larger preset radius is certified.
 No extra regularity, hidden phase input or future storage. No pointwise gain on each record, uniformity in N, detector, limiting rough uniqueness, physical Pre-A, QFT, gravity or mainline promotion.
 [Proof](notes/fixed-budget-261228-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-022-result-v1.json).
+
+### R-622 -- T-055-STATE-024 (auxiliary, T1 unchanged)
+
+P1 / EXCH-001 with both floors, periodic side 16, Q=11008/27 and H/V=E_h; original dimensionless time and integer rectangular K,2K. R-617 section 2 fixed inputs, first energy root. No perturbation or refit.
+M=6, N=7, fourth amplitude 1/100, diagonal phase pairs (0,0) and (pi,pi), same first root. Normalized cosine-six coefficient of |U|^2/2+|b|^2.
+D_K(t)=c5 t^5+O(t^6+t^2/K^2+t/K^4), 3/100000<c5<1/10000. Some T>0, d>0 and K0 work on [T/2,T] for all K>=K0. The initially absent harmonic separates by transport; each discarded-force term is O(K^-4) in L1.
+Existence time, not a numerical lag. The signed harmonic is not a peak count. Other seed structure is present. No rough family, physical instrument, spacetime or T-054 promotion.
+[Proof](notes/sixth-transport-261229-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-024-result-v1.json).
