@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**448 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**449 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-624`](../RESULTS-LEDGER.md#r-624) | Finite invariant readings for the sixth charge harmonic | See authority |
 | [`R-623`](../RESULTS-LEDGER.md#r-623) | Asymmetric rough data on the same charge-transport window | See authority |
 | [`R-622`](../RESULTS-LEDGER.md#r-622) | A sixth axial charge harmonic from matched phases | See authority |
 | [`R-621`](../RESULTS-LEDGER.md#r-621) | A frozen time and radius for one past population | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-602`](../RESULTS-LEDGER.md#r-602) | Momentum completes the spatial register at finite cutoff | See authority |
 | [`R-601`](../RESULTS-LEDGER.md#r-601) | Finite lifetime and a switch of the highest connecting pass | See authority |
 | [`R-600`](../RESULTS-LEDGER.md#r-600) | First extra density pair on a restored no-input orbit | See authority |
-| [`R-599`](../RESULTS-LEDGER.md#r-599) | Generation without the seeded peak episodes | See authority |
 
 Search without loading the full ledger:
 

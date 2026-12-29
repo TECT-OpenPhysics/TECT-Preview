@@ -827,3 +827,13 @@ Use R-619 sections 4-6 only against smooth references. Charge polarization contr
 Without localization an asymmetric transverse translate gives identical signals by equivariance; even inequivalent pairs can approach the same reference. This is not failure of a sufficient radius test. No numerical radius or assertion of vanishing defect for every moving family.
 No physical detector, rough uniqueness, persistent structure, continuum, physical Pre-A, QFT, gravity or T-054 promotion. C6 T1 unchanged; STATE-023 remains parked.
 [Proof](notes/robust-sixth-261229-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-025-result-v1.json).
+
+### R-624 -- T-055-STATE-026 (auxiliary, T1 unchanged)
+
+Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.
+Exact R-622 present record on each member. No low-field matching or distance input. Use eleven normalized powers, two axial real correlations and six real neutral quintics at fixed modes through box seven, invariant under weighted phase and transverse translations.
+Freeze R-622 section 9 T,K0,d first. Opposite noisy admissions imply the signed axial sixth charge gap >=3d/4 for all K>=K0 and every t in [T/2,T], and signed integrated transport >=d/2 there for K>=K1>=K0. The cutoff-independent tolerance is positive. Each test accepts a relative neighborhood including moving asymmetric waves.
+Align three anchors in the proof only. Six triangular phase equations and Parseval give squared orbit distance <=257(p+r^2) eta for true discrepancy <=eta. Use measured discrepancy <=eta/2 with component errors <=eta/4; otherwise abstain. Reapply R-619 and R-623 estimates with no low-field match.
+No invariant raw polynomial of degree <=4 separates even the references; a quintic does. This is a degree obstruction, not a minimum count, global classification, numerical precision guarantee, or denial of nonpolynomial alternatives.
+No physical detector, global recovery, rough uniqueness, continuum, physical Pre-A, QFT, gravity or T-054 promotion. C6 T1 unchanged; STATE-023 remains parked.
+[Proof](notes/phase-triads-261229-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-026-result-v1.json).

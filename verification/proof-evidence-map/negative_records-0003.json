@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-08-02-a13-zero-control-future-variance-domination",
+      "branch": "prove the earlier-root absolute comparison `V1<=Q1` from the production covariance ordering and full six-row Gram structure",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "consequence": "Retire absolute rootwise future-variance domination and any Poincare repair of that orientation. This is not a counterexample to the relative action: the zero-control secant is zero, and the negative stationary baseline must be kept inside the EXP-000649 insertion-event difference with the R-063 forest, balanced/returned-low, source, and sextic owners. T-050, A13, every physical-phase question, PDE selection, Nelson, and Sector A remain open.",
+        "evidence": "Set both controls to zero, retain the common heat, and write the rootwise field/current innovations as `(X_j,U_j)`. The R-150 simultaneous antipodal synthesis gives `Cov(X_j,U_j)=0`, hence Gaussian independence. With `A=C6`, `W=r+X1+X2`, `J=A(W)(U1+U2)`, and `bar A=E2[A(W)]`, one has `Phi1=E2 J=bar A U1`. Averaging the exact R-125/R-136 identity `Q1-V1=||Phi1||^2-Theta1` over the earlier root therefore gives `E1(Q1-V1)=-E1,2 ||(A(W)-bar A)D1^(1/2)||_HS^2<0`. Strictness already follows from the three linear Pauli rows: their contribution is `-4 c0 sum_A Tr(S_A D1 S_A Sigma2)`, and each trace is nonnegative while at least one is positive for the positive-definite production covariances. At the conditional point `g1=0`, `Phi1=0` and `Theta1>0`; positive-floor continuity extends the failure to an open set of positive Gaussian measure. See `explorations/log.jsonl#EXP-000651` and the R-125, R-136, and R-150 notes.",
+        "failure_mode": "Prove the earlier `+/-k` root's absolute comparison `V1<=Q1` from the positive production packet difference `D2-D1=(2k^2/V)(4 Gamma(2k)-Gamma(k))` and the positivity of the complete six-row Gram `C6(W)^*C6(W)`."
+      },
+      "detail_title": "the production future variance exceeds its raw endpoint budget",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "at zero control the averaged difference is exactly the negative coefficient-smoothing variance `-E||(C6-E2 C6)D1^(1/2)||_HS^2<0`; rootwise endpoint positivity is retired, while the relative event-complete action and its forest/low/source/sextic companions remain open",
+      "tag": "NG-2026-08-02-A13-ZERO-CONTROL-FUTURE-VARIANCE-DOMINATION"
+    },
+    {
       "anchor": "ng-2026-08-02-a13-r150-last-root-positivity-to-future-feedback",
       "branch": "transport the final-root zero-cross sign through an earlier root whose future contains adapted feedback",
       "claim_ref_basis": {
@@ -2233,29 +2255,6 @@
       "kind": "no_go",
       "summary": "the three-atom law `X in {-1,0,2}` with weights `(1/2,1/4,1/4)` has `Var(X)=3/2`, admits `K=16/5>2 Var(X)`, yet at `t=1/2` its Laplace transform exceeds `exp(1/5)` by an explicit positive rational lower gap. The blanket theorem is false; R-115 instead uses the actual packet's Radau-node, weight, and all-tilt skew inequalities",
       "tag": "NG-2026-07-28-A13-FOUR-MOMENT-RESERVE-ONLY"
-    },
-    {
-      "anchor": "ng-2026-07-28-a13-fixed-shell-lipschitz-metric-regularity",
-      "branch": "derive the complete R-082 root trace margin from a local Lipschitz distance-to-null-set error bound, even first at fixed cutoff",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "claim_route": "Obtain the R-082 null-cone trace margin from a local Lipschitz estimate `dist(u,Z_N)<=C||Xi_0(u,du)||`, beginning at one fixed production cutoff and then seeking uniformity.",
-        "consequence": "Exact plane-wave rigidity does not imply metric regularity, even at fixed cutoff. This retires only the Lipschitz error-bound route. It does not refute the canonical root normalizer or trace margin: R-117 proves the latter in every same-shell direction without using null geometry.",
-        "evidence": "R-117 proof note, Proposition 6.1; primary exact Fourier autocorrelation and unit-sphere checks 42/42; non-importing direct three-coefficient reconstruction 36/36; integrated manifest-pinned verifier.",
-        "failure_mode": "In the legal full shell `S_8`, set `u_t=exp(6 i kappa x_1)(1+i t cos(kappa x_1))e_1` and `chi=0`. Its only Fourier indices are `5,6,7`. Exact autocorrelation gives `dr=-kappa t^2 sin(2 kappa x_1)` and zero determinant row, so the current norm is a positive constant times `t^2`. R-116's exact finite-Fourier null classification and Fourier orthogonality give distance `|t|/sqrt(2)` to leading order. Radial standardization divides by `sqrt(1+t^2/2)` and preserves the order gap. Therefore the ratio of distance to current diverges like `1/|t|`."
-      },
-      "detail_title": "phase modulation defeats a local distance-to-current error bound",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "in the legal shell `S_8`, the active phase-modulated field `u_t=exp(6 i kappa x_1)(1+i t cos(kappa x_1))e_1`, `chi=0`, has null-set distance `O(|t|)` but full homogeneous current `O(t^2)`; standardizing to the unit root sphere changes only a radial `1+O(t^2)` factor. Thus local Lipschitz metric regularity fails. This is a method no-go, not a normalizer counterexample: R-117 instead proves an all-direction canonical same-shell trace margin",
-      "tag": "NG-2026-07-28-A13-FIXED-SHELL-LIPSCHITZ-METRIC-REGULARITY"
     }
   ],
   "kind": "negative_records",

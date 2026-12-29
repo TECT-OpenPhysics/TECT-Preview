@@ -1077,3 +1077,24 @@ Replay both parent verifiers, check mode support and symmetries separately,
 and test wrong weights, sharp faces and misplaced quantifiers. See
 [contract](../../strategy/physical-candidates/T-055-STATE-025-contract-v1.json)
 for raw pins. This is not an originality claim.
+
+## T-055-STATE-026: finite invariant correlations versus an orbit hypothesis
+
+Target: a sufficient noisy initial certificate of the R-622 local signed gap.
+SATISFIED: the R-622 sections 1 and 9 pair, both P1 floors, EXCH-001,
+three-dimensional periodic side 16, mean conventions, K/2K masks, original
+time and H,Q. SATISFIED: R-619 sections 4--6 only compare a finite solution
+at those levels to its own smooth reference. R-623 section 1 individual
+field matching is UNASSESSED on general accepted inputs: reuse sections
+4--5 explicitly after two independent constant symmetry alignments,
+not the restricted theorem by assertion. R-623 sections 2--3 supply
+nontrivial examples. No exchange of time, volume or rough limits.
+
+The C6 notes and selected legacy search for bispectrum, invariant triad
+and invariant sixth-harmonic tests yielded no ready-made admission proof.
+R-604 finite-sample inversion and R-612 global prediction are different
+questions, not inputs. No external result or novelty claim. The new steps
+are spectral mass accounting, phase control, a polynomial degree obstruction
+and a noisy inner/outer implication. Replay R-623; independently test phase
+weights, negative modes, missing closure constraints and cutoff-independent
+budgets. See [contract](../../strategy/physical-candidates/T-055-STATE-026-contract-v1.json).

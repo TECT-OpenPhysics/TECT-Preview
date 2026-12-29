@@ -1,0 +1,31 @@
+{
+  "id": "T-055-STATE-026-RESULT-v1",
+  "task_id": "T-145",
+  "date": "2026-12-29",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-624",
+  "exploration_id": "EXP-001907",
+  "overall_verdict": "PROVED_LOCAL_NOISY_CERTIFICATE_DISPROVED_DEGREE_FOUR",
+  "question": "Can finitely many initial correlations invariant under common weighted phase and transverse translations certify opposite preparation classes and a sixth-harmonic gap without reading microscopic L2 distance?",
+  "scope": "Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.",
+  "family": "Exact R-622 present record on each member. No low-field matching or distance input. Use eleven normalized powers, two axial real correlations and six real neutral quintics at fixed modes through box seven, invariant under weighted phase and transverse translations.",
+  "statement": "Freeze R-622 section 9 T,K0,d first. Opposite noisy admissions imply the signed axial sixth charge gap >=3d/4 for all K>=K0 and every t in [T/2,T], and signed integrated transport >=d/2 there for K>=K1>=K0. The cutoff-independent tolerance is positive. Each test accepts a relative neighborhood including moving asymmetric waves.",
+  "method": "Align three anchors in the proof only. Six triangular phase equations and Parseval give squared orbit distance <=257(p+r^2) eta for true discrepancy <=eta. Use measured discrepancy <=eta/2 with component errors <=eta/4; otherwise abstain. Reapply R-619 and R-623 estimates with no low-field match.",
+  "boundary": "No invariant raw polynomial of degree <=4 separates even the references; a quintic does. This is a degree obstruction, not a minimum count, global classification, numerical precision guarantee, or denial of nonpolynomial alternatives.",
+  "negative_id": "NG-2026-12-29-STATE026-DEGREE-FOUR",
+  "verification": "33 checks plus eight scalar Lean facts. Independent internal phase and transfer reviews; hostile algebra and verifier audit including wrong weights, missing edge and discrete ambiguity. No external review or formalized flow proof.",
+  "reproduce": "python -B -X utf8 verification/scripts/phase_triads.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/phase_triads.py --lean-cache verification/lean/.lake/packages",
+  "falsifier": "A non-neutral reading, a degree-four invariant separating the pair, failed noisy coverage or an admitted pair losing the stated gap. A loose estimate alone is not a counterexample.",
+  "non_claims": "No physical detector, global recovery, rough uniqueness, continuum, physical Pre-A, QFT, gravity or T-054 promotion. C6 T1 unchanged; STATE-023 remains parked.",
+  "next_action": "No automatic successor. Recheck on a defect. A test using only composite fields needs a separate assignment.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-026-contract-v1.json": "aad9210891b809df57f5fc604de3f1f4751232b179e7c165f4eaf75dc31a2e9e",
+    "verification/scripts/phase_triads.py": "b2e31bcbb5827c33b76961f083fc3949caefe16f1b245de24d196b88957def8d",
+    "verification/lean/Tect/PhaseTriads.lean": "201166bdf8e8b2dc11178a8dd3e244a5868781a632dece4070d33917931fef40",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-phase-triads.json": "5c7a534a3360ddacbe193ae3724a077da16b4a6b99f48c96900ab034b678f79b",
+    "claims/C6-SPACETIME-SIGNATURE/notes/phase-triads-261229-v1.0.tex.txt": "ba767f03c8f6282b3ce22a04472e21bcdb831c61bd8e80f019124d1553b8ca15",
+    "claims/C6-SPACETIME-SIGNATURE/notes/phase-triads-261229-v1.0.pdf": "f7689c9bfdb62d93d7b777a0c1a0c14da28bc722be199ee86f9419108b5f5da0"
+  }
+}

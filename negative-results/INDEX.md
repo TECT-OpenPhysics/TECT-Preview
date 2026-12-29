@@ -5,12 +5,13 @@
 
 Authorities: `negative-results/registry.md`.
 
-**429 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 353 · retraction: 5
+**430 registered records** · audit: 65 · fired_falsifier: 6 · no_go: 354 · retraction: 5
 
 Latest 25 records:
 
 | ID | Type | Tested route |
 |---|---|---|
+| [`NG-2026-12-29-STATE026-DEGREE-FOUR`](registry.md#ng-2026-12-29-state026-degree-four) | no_go | T-055-STATE-026 |
 | [`NG-2026-12-29-STATE025-UNRESTRICTED`](registry.md#ng-2026-12-29-state025-unrestricted) | no_go | T-055-STATE-025 |
 | [`NG-2026-12-28-STATE018-FIXED-WAVE`](registry.md#ng-2026-12-28-state018-fixed-wave) | no_go | T-055-STATE-018 |
 | [`NG-2026-12-27-STATE017-POPULATION-MASK`](registry.md#ng-2026-12-27-state017-population-mask) | no_go | T-055-STATE-017 |
@@ -35,7 +36,6 @@ Latest 25 records:
 | [`NG-2026-12-13-GEO005-PEAK-PRESERVATION`](registry.md#ng-2026-12-13-geo005-peak-preservation) | no_go | T-055-GEO-005 over one doubling |
 | [`NG-2026-12-13-GEO004-EXACT-BCC`](registry.md#ng-2026-12-13-geo004-exact-bcc) | no_go | T-055-GEO-004 at matched initial contrast |
 | [`NG-2026-12-13-GEO003-SEED-ERASURE`](registry.md#ng-2026-12-13-geo003-seed-erasure) | no_go | T-055-GEO-003 at small exit |
-| [`NG-2026-12-13-GEO001-INVARIANT-ORDER`](registry.md#ng-2026-12-13-geo001-invariant-order) | no_go | T-055-GEO-001 at R-579 minima |
 
 Search without loading the full registry:
 

@@ -8,6 +8,7 @@ Failures are trust assets. Entries are never deleted. Format:
 result, `F-` fired falsification gate, `NG-` no-go finding.
 
 | Tag | Branch / claim | Summary |
+| [NG-2026-12-29-STATE026-DEGREE-FOUR](#ng-2026-12-29-state026-degree-four) | T-055-STATE-026 | Invariant polynomials of degree at most four miss the two labels. |
 | [NG-2026-12-29-STATE025-UNRESTRICTED](#ng-2026-12-29-state025-unrestricted) | T-055-STATE-025 | Conserved levels and exact record alone do not force a sixth-harmonic gap. |
 | [NG-2026-12-28-STATE018-FIXED-WAVE](#ng-2026-12-28-state018-fixed-wave) | T-055-STATE-018 | Present-only ambiguity persists for fixed initial fields. |
 | [NG-2026-12-27-STATE017-POPULATION-MASK](#ng-2026-12-27-state017-population-mask) | T-055-STATE-017 | Coarse population readings can lose all minimax value under bounded errors. |
@@ -11775,3 +11776,21 @@ plus reference approach one trajectory in the tested readout.
 **Consequence.** No uniform absolute gap without localization.
 This does not violate the positive neighborhood theorem or imply
 a failure of the estimate at any specified small radius.
+
+<a id="ng-2026-12-29-state026-degree-four"></a>
+### NG-2026-12-29-STATE026-DEGREE-FOUR -- Invariant readings through degree four
+
+**Branch / claim.** T-055-STATE-026 / C6: invariant polynomials of total
+raw degree at most four suffice to separate the two R-622 references.
+
+**Failure mode.** A transverse translation reduces the difference to a
+reservoir sign flip. Odd reservoir count is necessary. One factor cannot
+balance transverse momentum and three need at least two order factors to
+cancel charge. Each invariant reading therefore agrees on the pair.
+
+**Evidence.** [R-624](../claims/C6-SPACETIME-SIGNATURE/notes/phase-triads-261229-v1.0.tex.txt) section 6,
+[contract](../strategy/physical-candidates/T-055-STATE-026-contract-v1.json), [checks](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-phase-triads.json).
+
+**Consequence.** Even joint postprocessing of these separately invariant
+readings with the common record fails. A neutral quintic separates the
+references. No exclusion of nonpolynomial measurements.

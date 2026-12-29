@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  81 proof units  ·  tier span T1
+## (all notes)/  ·  82 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -67,6 +67,7 @@
 | `past-gap` | v1.0 | T1 | section 1; decision and risk in section 6. | ANALYTIC, EXACT, EXECUTED; partial Lean only. | preset-radius test only on new input. |
 | `phase-memory` | v1.0 | T1* | section 1; accuracy distinction in section 6. | ANALYTIC, EXACT, EXECUTED, INHERITED; partial… | only on a separately justified preparation or state variable; no automatic successor. |
 | `phase-reference` | v1.0 | T1* | sections 1--5, two distinct data maps. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | only with separate approval, test native access to reservoir phase information without ad… |
+| `phase-triads` | v1.0 | T1* | section 1; noisy rule in section 4; degree in section 6. | ANALYTIC, EXACT, EXECUTED; partial Lean only. | no automatic successor. Reopen on a defect. |
 | `pre-a-q3lock-common-alpha-topology-critical-graph-route-split` | v0.4 | T1 | All-bond kick graph form and one-layer recurrence proved; subcritical finite-volume graph Trotter convergence proved conditionally on strong product … | ANALYTIC + EXACT EXECUTED + INDEPENDENT + PDF… | Prove a non-Leibniz or state-weighted critical onsite topology and thermodynamic boundary… |
 | `pre-a-q3lock-cubic-graph-product-locality-route-split` | v0.2 | T1 | Weighted cubic graph embedding, Q3 force multiplier, moving-center graph comparison, and prescribed-word heat simplex proved. Raw absolute animal and… | ANALYTIC + EXACT EXECUTED + INDEPENDENT + PDF… | Prove either the first-passage RT-PV response plus Hamiltonian energy-tail algebra, or th… |
 | `pre-a-q3lock-fifth-history-rank2-gap-and-m2-response-boundary-checkpoint` | v1.1 | T1 | Actual fixed-beta periodic-Q3 local fifth moment, cubic-growth subset-shear fifth graph transport, two-orientation twentieth history moment and hard … | ANALYTIC + EXACT + primary + non-importing in… | Prove the split/all-exhaustion limit; construct and control the connected oscillator elim… |

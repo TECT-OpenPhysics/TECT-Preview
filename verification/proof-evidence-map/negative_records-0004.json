@@ -1,6 +1,29 @@
 {
   "data": [
     {
+      "anchor": "ng-2026-07-28-a13-fixed-shell-lipschitz-metric-regularity",
+      "branch": "derive the complete R-082 root trace margin from a local Lipschitz distance-to-null-set error bound, even first at fixed cutoff",
+      "claim_ref_basis": {
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
+      },
+      "claim_refs": [
+        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
+      ],
+      "detail": {
+        "claim_route": "Obtain the R-082 null-cone trace margin from a local Lipschitz estimate `dist(u,Z_N)<=C||Xi_0(u,du)||`, beginning at one fixed production cutoff and then seeking uniformity.",
+        "consequence": "Exact plane-wave rigidity does not imply metric regularity, even at fixed cutoff. This retires only the Lipschitz error-bound route. It does not refute the canonical root normalizer or trace margin: R-117 proves the latter in every same-shell direction without using null geometry.",
+        "evidence": "R-117 proof note, Proposition 6.1; primary exact Fourier autocorrelation and unit-sphere checks 42/42; non-importing direct three-coefficient reconstruction 36/36; integrated manifest-pinned verifier.",
+        "failure_mode": "In the legal full shell `S_8`, set `u_t=exp(6 i kappa x_1)(1+i t cos(kappa x_1))e_1` and `chi=0`. Its only Fourier indices are `5,6,7`. Exact autocorrelation gives `dr=-kappa t^2 sin(2 kappa x_1)` and zero determinant row, so the current norm is a positive constant times `t^2`. R-116's exact finite-Fourier null classification and Fourier orthogonality give distance `|t|/sqrt(2)` to leading order. Radial standardization divides by `sqrt(1+t^2/2)` and preserves the order gap. Therefore the ratio of distance to current diverges like `1/|t|`."
+      },
+      "detail_title": "phase modulation defeats a local distance-to-current error bound",
+      "family_refs": [
+        "A13"
+      ],
+      "kind": "no_go",
+      "summary": "in the legal shell `S_8`, the active phase-modulated field `u_t=exp(6 i kappa x_1)(1+i t cos(kappa x_1))e_1`, `chi=0`, has null-set distance `O(|t|)` but full homogeneous current `O(t^2)`; standardizing to the unit root sphere changes only a radial `1+O(t^2)` factor. Thus local Lipschitz metric regularity fails. This is a method no-go, not a normalizer counterexample: R-117 instead proves an all-direction canonical same-shell trace margin",
+      "tag": "NG-2026-07-28-A13-FIXED-SHELL-LIPSCHITZ-METRIC-REGULARITY"
+    },
+    {
       "anchor": "ng-2026-07-28-a13-cross-resonance-pointwise-baseline-payment",
       "branch": "close the physical `k:2k` complete cluster by a termwise nonnegative pointwise payment at each resonant pair",
       "claim_ref_basis": {
@@ -2182,28 +2205,6 @@
       "kind": "no_go",
       "summary": "opposite-corner SU(2) relative phase exceeds gamma/3 even with output shell and resolvent",
       "tag": "NG-2026-07-21-A13-RELATIVE-PHASE-SOURCE-BUDGET"
-    },
-    {
-      "anchor": "ng-2026-07-21-a13-local-bellman-barrier",
-      "branch": "A13 local joint source-potential architecture",
-      "claim_ref_basis": {
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION": "structured_unique_family:A13"
-      },
-      "claim_refs": [
-        "A13-CLASSII-RELATIVE-PHASE-SOURCE-BUDGET-OBSTRUCTION"
-      ],
-      "detail": {
-        "consequence": "This is not a full-action no-go. The exact terminal/past split, the `64/9` mixed Hardy/Riesz lemma, and the one-shell Cameron--Martin/sextic bound show that the registered carrier is subcritical when past potential and entropy are retained. The successor is `A13-CLASSII-CONTROLLED-SHELL-ENERGY-ONE-USE`, a nonlocal adapted-control estimate which must spend Cameron--Martin energy only once. A13 remains T4; no A7 Nelson bound, interacting measure, or T5/T6/T7 promotion is claimed.",
-        "evidence": "The A13 joint-source v1.0 package completes the conditional Gaussian exactly. Independent compact-Fierz and direct-Pauli calculations give `ell_joint=2 ell_frozen` in the homogeneous fast-phase principal-symbol fixture. Envelope, trace, and potential corrections are lower order on the registered modulated-carrier limit, so the limiting source square has a factor four and `4 C_rel=3.6642109130609337>gamma/(3p)` for every `p>=1`. Along a subsequence, cutoff-summable positive replenishments vanish; the remaining finite-bank transport terms are lower order. Thus the coefficient-one estimate and the precisely stated finite-bank class cannot close the production budget.",
-        "failure_mode": "T-050 first sought to repair the A13 standalone source no-go by placing the coefficient increment and local quartic/sextic potential in a single coefficient-one conditional estimate. The same question extends to a finite bank of local Class-II/quartic/sextic polynomial terms with bounded coefficients whose positive coefficient replenishments and scalar transfer errors are summable in the cutoff."
-      },
-      "detail_title": "scoped local joint barriers fail",
-      "family_refs": [
-        "A13"
-      ],
-      "kind": "no_go",
-      "summary": "asymptotic factor-four carrier defeats coefficient-one conditioning and the precisely scoped finite-bank local Bellman class",
-      "tag": "NG-2026-07-21-A13-LOCAL-BELLMAN-BARRIER"
     }
   ],
   "kind": "negative_records",
