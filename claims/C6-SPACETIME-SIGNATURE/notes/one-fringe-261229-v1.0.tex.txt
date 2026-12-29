@@ -1,0 +1,298 @@
+% Title: One short-range fringe restores the transport certificate
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-29; this version issued 2026-12-29
+% Status: R-626; T-055-STATE-028; auxiliary robust admission theorem
+
+\section{Purpose and scope}
+
+Keep P1 / EXCH-001, both floors, the periodic three-torus of side 16,
+normalized means $d\mu=dx/4096$, order and reservoir boxes $K,2K$,
+and the original dimensionless time. At each common cutoff require
+$H/4096=E_h$, $Q=11008/27$ and the exact R-622 present record
+$O=P_6(P,\sigma,W,J)$ of each member, with
+\[
+ P=uu^\dagger,\quad \sigma=|b|^2,\quad W=\bar b uu^T,\quad
+ J=\tfrac12\Im(u^\dagger\nabla u+\bar b\nabla b).
+\]
+Only the additional statistics below are noisy. No individual field
+matching, density floor, extra regularity or raw Fourier reading is used.
+
+\paragraph{Theorem.}
+First fix \emph{any} $T,K_0,d$ from R-622 section 9. Six real
+composite statistics and \emph{one} signed interference statistic
+give two disjoint noisy tests with a positive cutoff-independent
+error allowance. They accept relative neighborhoods of both reference
+orbits. For opposite admissions in label order, write
+\[
+ A=\langle\cos(6\theta_1)(|u|^2/2+|b|^2)\rangle,\quad
+ \theta_j=\pi x_j/8,\qquad I=[T/2,T].
+\]
+Then $A_+(t)-A_-(t)\ge3d/4$ for all $t\in I,\ K\ge K_0$.
+For $K\ge K_1\ge K_0$ the difference of integrated transports
+from zero to $t$ is at least $d/2$ there. Both initial tests vanish.
+Abstention is permitted. There is no data-dependent time restriction.
+
+The extra measurement, averaged over ordered pairs, is
+\[
+ {\cal I}(u)=\iint k(x,y)\Re(u(x)^\dagger u(y))\,d\mu_xd\mu_y,
+ \qquad k=(1-\operatorname{dist}(x,y)^2/9)_+ .
+\]
+Use the shortest periodic Euclidean distance in the original units.
+No individual pair or lag value is available. This is a mathematical
+correlation, not an independently calibrated physical instrument.
+
+\newpage
+\section{Fixed initial statistics and labels}
+
+Use the real first-root direction $v$ and amplitudes $r,p$ of
+R-622 section 1, $p=43/216-2r^2$. Put $a=1/100$,
+$c=r\sqrt{2/(3+a^2)}$, $F=\sqrt{8p/3}$, $f=F\cos^2\theta_1$,
+$y=7\theta_2$, $z=7\theta_3$. For $s=\pm1$ define
+\[
+ B_s(q)=c\Re\left[q_1 e^{iy}+q_2e^{iz}
+       +s(q_1q_2 e^{i(y+z)}+a q_1\bar q_2 e^{i(y-z)})\right].
+\]
+Write $B_s=B_s(1,1)$. The reference is $(fv,iB_s)$.
+For a field define $\omega=v^T Wv$ and two composite anchors
+\[
+ q_1=\frac{\langle \omega e^{-iy}\rangle}{-ipc/2},\qquad
+ q_2=\frac{\langle \omega e^{-iz}\rangle}{-ipc/2}.
+\]
+These symbols specify kernels of the following six real polynomials,
+not extra phase inputs:
+\[
+ E=\langle(\operatorname{tr}P-f^2)^2\rangle,\quad
+ S=\langle\sigma^2\rangle,\quad |q_1|^2,\ |q_2|^2,\qquad
+ H_\pm=\Re\langle i B_\pm(q)\omega\rangle .
+\]
+Products of averages can equivalently be written as multiple spatial
+averages. No division uses the unknown input. Under transverse
+translation each anchor acquires its own displacement phase, so
+$B_\pm(q)$ translates with the data. All seven statistics are invariant
+under transverse translation and common constant phase of weights $(1,2)$.
+
+On label $s$, $\omega=-i f^2 B_s$, so the anchors equal one. The
+targets are $E=0$, $S=S_*=\langle B_s^4\rangle$, both powers one,
+$\mathcal I_*=\mathcal I(fv)$, and
+\[
+ H_s=p r^2,\qquad H_{-s}=p c^2(1-a^2)/2.
+\]
+This follows by orthogonality. Simultaneous transverse angle shifts
+of $\pi$ send one $B$ to minus the other, giving common $S_*$.
+The target vectors are separated by $\Delta=p c^2(1+a^2)>0$
+in maximum norm.
+
+\newpage
+\section{A single deficit controls local phase mismatch}
+
+Suppose all true statistics differ from their label targets by at
+most $0<\eta\le1/2$. The exact tensor mean is $p vv^T$.
+Taking its trace against the orthogonal complement gives
+$\langle|(1-vv^T)u|^2\rangle=0$. Thus $u=\rho h v$ with
+$\rho\ge0$, $|h|=1$; choose $h$ arbitrarily at zeros.
+This is proof notation, not a phase observation. In particular,
+$\|\rho\|_2=\|f\|_2=\sqrt p$ and $\|b\|_2=r$. Since
+$|\rho-f|^2\le|\rho^2-f^2|$, one has
+\[
+ \|\rho-f\|_2\le \eta^{1/4}.
+\]
+Replacing $\rho$ by $f$ in the two slots of the interference
+integral costs at most $2\sqrt p\,\eta^{1/4}$, by Cauchy--Schwarz
+and $0\le k\le1$. Consequently
+\[
+ \begin{split}
+ D&=\mathcal I_*-\mathcal I(fhv)\\
+  &=\tfrac12\iint k(x,y) f(x) f(y)|h(x)-h(y)|^2\,d\mu_xd\mu_y\\
+  &\le\eta+2\sqrt p\,\eta^{1/4}.
+ \end{split}
+\]
+The nonnegative reference profile and signed real part matter:
+a small scalar deficit controls every region's weighted mismatch,
+without cancellations. The amplitude estimate prevents a larger
+amplitude on another pair from masking the phase loss.
+
+\paragraph{Adversarial input.}
+For the R-625 sign $h=\operatorname{sgn}(\cos\theta_1)$, the
+unsigned pair magnitude is identical to the reference. Our signed
+deficit is at least $4 k_* m_0^2$ from just two directed neighbor
+cubes across $x_1=4$, with section 4 constants. R-625 section 3
+repairs converge in $L^2$ and cannot evade this fixed loss by
+increasing the cutoff. The proof below covers arbitrary inputs,
+not just this one sign.
+
+\newpage
+\section{From short pairs to one global phase}
+
+Tile the physical torus by $16^3$ unit cubes. Within a cube
+or between face neighbors, including the periodic seam,
+the squared distance is at most $2^2+1^2+1^2=6$.
+Hence $k\ge k_*=1/3$. Every reference mass satisfies
+\[
+ m_j=\int_{Q_j} f\,d\mu\ge m_0=F/(48\cdot4096).
+\]
+Indeed the axial distance $\tau\le4$ to the nearest nodal plane
+at 4 or 12 gives $f=F\sin^2(\pi\tau/8)\ge F\tau^2/16$ by the
+sine chord. Nodes and midpoints are at integer boundaries; the
+integral of $\tau^2$ on any unit interval of the grid is at least
+$1/3$. This uses only the known reference, not a lower bound on
+the unknown density.
+
+Any two cubes are joined by at most $L=3\cdot8=24$ face steps.
+For identical cubes use one within-cube step. Sample each vertex
+independently with probability $f\,d\mu/m_j$ on its cube, using
+two samples for a within-cube step. Each expected squared difference
+of neighboring phases is at most $2D/(k_*m_0^2)$. Telescoping and
+Cauchy--Schwarz bound the endpoint expectation by $L^2$ times
+this number. This uses no measurements on the cubes.
+
+Mix the independent endpoints with weights $m_j/m$,
+$m=\langle f\rangle=F/2$, and choose $\xi$ as the unit phase
+of $\langle fh\rangle$ (arbitrary if zero). With
+$b_0=|\langle fh\rangle|\le m$,
+\[
+ \begin{split}
+ m\langle f|h-\xi|^2\rangle
+ &=2m(m-b_0)\le2(m^2-b_0^2)\\
+ &=\iint f(x)f(y)|h(x)-h(y)|^2\,d\mu_xd\mu_y\\
+ &\le 2m^2 L^2 D/(k_*m_0^2).
+ \end{split}
+\]
+Thus $\|u-\xi fv\|_2\le C_U\eta^{1/8}$, where
+\[
+ C_U=1+\frac{L}{m_0}\sqrt{2Fm(1+2\sqrt p)/k_*}.
+\]
+Here $f^2\le Ff$ and the amplitude error is added by the triangle
+inequality. The constant is conservative, not a resolution estimate.
+
+\newpage
+\section{Recovering the reservoir across the zeros}
+
+Remove the common phase $(\xi,\xi^2)$ once in the proof, and
+write $u=hv$ here with $h$ now the full complex scalar amplitude.
+Then $\|h-f\|_2\le C_U\eta^{1/8}$ and $\omega=\bar b h^2$.
+The identity
+\[
+ |h^2-f^2|^2=(|h|^2-f^2)^2+4f^2(\Im h)^2
+\]
+gives $\|h^2-f^2\|_2\le\sqrt\eta+2FC_U\eta^{1/8}$.
+
+Let $q'_j=q_j/|q_j|$, well defined since the powers are within
+$\eta$ of one. Put $B=B_s(q')$, $\beta=iB$; this is one fixed
+transverse translate of the template. In particular
+$\|B\|_\infty\le G=c(3+a)$. Each anchor changes by at most
+$\eta$ and each pair product by at most $3\eta$, so
+\[
+ \|B_s(q)-B\|_\infty\le L_B\eta,\qquad L_B=c[2+3(1+a)].
+\]
+Since $\|\omega\|_1\le r(F^2+1)$, replacing the polynomial
+anchors in the score by the unit ones costs at most
+$L_B\eta r(F^2+1)$. No noisy phase is divided by its modulus.
+
+By exact $O$, $\langle f^2\sigma\rangle=pr^2$: the only axial
+indices of $f^2$ are $0,\pm2,\pm4$. The translated reference
+has this same weighted mass. Therefore
+\[
+ \begin{split}
+ M&=\langle f^2|b-\beta|^2\rangle
+ =2pr^2-2\Re\langle iB\bar b f^2\rangle\\
+ &\le 2\eta[1+L_B r(F^2+1)]
+   +2Gr(\sqrt\eta+2FC_U\eta^{1/8})
+ \le C_M\eta^{1/8},
+ \end{split}
+\]
+where $C_M=2[1+L_Br(F^2+1)]+2Gr(1+2FC_U)$.
+The sign is fixed by $iB\overline{iB}=B^2$.
+
+\newpage
+\section{Uniform noise budget and nonempty acceptance}
+
+On $|\cos\theta_1|\le\lambda$, $0<\lambda\le1$, the normalized
+volume is $2\arcsin(\lambda)/\pi\le\lambda$. Since
+$\|b\|_4^4=S\le S_*+1$, Cauchy--Schwarz on this strip and the
+reference weight $f^2\ge F^2\lambda^4$ off it give
+\[
+ \|b-\beta\|_2^2\le C_S\sqrt\lambda+
+       \frac{C_M\eta^{1/8}}{F^2\lambda^4},
+ \qquad C_S=2\sqrt{S_*+1}+2G^2 .
+\]
+This is not division by an unknown density.
+Use the constants $C_A,C_E\ge1$ of R-623 sections 4--5.
+A sufficient choice, in this order, is
+\[
+ \delta=\min\{1,(d/(8C_A))^2,(d/(32TC_E))^2\},\qquad
+ \lambda=\min\{1,(\delta^2/(3C_S))^2\},
+\]
+\[
+ \eta=\min\left\{\tfrac12,\tfrac{\Delta}{2},
+   \left(\frac{\delta^2}{3C_U^2}\right)^4,
+   \left(\frac{\delta^2F^2\lambda^4}{3C_M}\right)^8\right\}.
+\]
+All three squared-error contributions are at most $\delta^2/3$
+each. The product $L^2$ distance after one alignment is thus
+at most $\delta$. No such distance is an input.
+
+Allow absolute errors at most $\eta/4$ in each of the seven
+real outputs in the stated dimensionless normalization. Accept
+a label when all measured discrepancies are at most $\eta/2$;
+otherwise abstain. Both labels cannot pass. True discrepancies
+are at most $3\eta/4$ on admission, and true discrepancies
+at most $\eta/4$ guarantee admission against every allowed error.
+
+The coverage is uniform on a relative neighborhood of each orbit.
+At the exact levels, R-619 sections 4--6 at time zero bound
+$\|u-U\|_{H^2}^2+\|b-b_*\|_4^4$ by a constant times the initial
+product distance to the aligned reference $(U,b_*)$. Thus $P$
+converges in $L^2$, $S$ by $L^4$ continuity, $\omega$ in $L^1$
+by the $H^2$ embedding and $\mathcal I$ by $L^2$ polarization,
+all uniformly. This includes sufficiently small fixed nonzero
+R-623 asymmetric repairs even with moving frequencies.
+
+\newpage
+\section{Transfer, scope and adversarial checks}
+
+Use a fixed alignment for each initial state, not time-dependent
+phase tracking. Both transformations preserve the two masks, the
+levels, the prescribed transverse-constant $O$, the dynamics and
+the axial test. R-624 section 5 applies the estimates in R-623
+sections 4--5 without its individual low-field restriction. The
+proof uses only same-cutoff comparison with each smooth reference
+through the frozen $T\le T_7$. Thus each density error is at most
+$C_A\sqrt\delta\le d/8$; subtracting twice from $d$ leaves $3d/4$.
+
+In R-622 notation $A'=\Phi-E_u-E_b$ with
+$\Phi=\Im\langle w u^\dagger(\Delta^2-Z_0\Delta)u\rangle$,
+$w=\cos(6\theta_1)$ and original $Z_0$. Each discarded term costs
+at most $C_E(K^{-4}+\sqrt\delta)$ by the same relative estimate,
+including the twelve outgoing axial slices in the reservoir bound.
+Take $K_1\ge K_0$ with $K_1^{-4}\le d/(32TC_E)$.
+The four integrated errors then cost at most $d/4$ together.
+This proves the transport claim without asserting that each defect
+vanishes on every moving family.
+
+\paragraph{Devil's-advocate checks.}
+A single fixed separation need not connect all cells; our one value
+integrates a ball, including across the periodic seam. No claim is
+made for arbitrary kernels. Squaring the overlap before averaging
+loses the R-625 sign. Dropping the conjugate in the difference mode
+breaks translation invariance. Neither the auxiliary phases nor an
+unknown microscopic distance are used as measured coordinates.
+The aggregate powers are not fixed-band samples: avoiding those
+full spatial moments is a different problem. The count is not a
+claim of minimal total observations.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-626; T-055-STATE-028; T-147; C6-SPACETIME-SIGNATURE.
+Precise statement: section 1; noise and coverage in section 6.
+Scope: original finite K/2K flows; exact old record; local admission.
+Dependencies: P1, EXCH-001, R-619/622/623/624/625.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; scalar Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/one_fringe.py
+Expected output: ONE-FRINGE: PASS.
+Falsification gate: a wrong-class admission or failed uniform transfer.
+Tier before / after: C6 T1 / T1. T-054 unchanged.
+No-overclaim statement: no detector, physical Pre-A, QFT or continuum.
+Next required action: no automatic successor. Reopen on a defect.
+\end{verbatim}
+The verifier checks finite geometry and algebra, not the dynamics
+proof. Internal independent and hostile reviews; external review invited.

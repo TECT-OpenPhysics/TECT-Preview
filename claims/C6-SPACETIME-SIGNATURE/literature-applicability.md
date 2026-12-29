@@ -1117,3 +1117,20 @@ New steps: fixed-band exact repairs, sign of the shift-six tail, nonlinear
 transfer and a current-corrected path. Independently check signs, masks,
 derivatives, sharp projections and quantifiers. No literature priority claim.
 [Contract](../../strategy/physical-candidates/T-055-STATE-027-contract-v1.json).
+
+## T-055-STATE-028: one finite-range correlation after the nodal test
+
+SATISFIED: R-622 sections 1, 2 and 9, R-624 sections 1 and 4--5:
+same levels, exact O, original masks, time, both labels and witness order.
+R-619 sections 4--6 and R-623 sections 4--5 apply by a fixed alignment,
+not by assuming low-field matching. R-625 sections 2--5 supply an
+adversarial sign. Its composite-only hypothesis is VIOLATED: one new
+signed two-point scalar is read. No modification of dynamics is made.
+
+Selected legacy and C6 note search for coherence deficit, distance-weighted,
+two-point interference and finite-range phase gave no ready certificate.
+No external or legacy theorem is invoked. New steps: weighted cell path
+estimate, polynomial composite scores, near-node strip bound and noise budget.
+Check wrap and nodal edges, anchor signs, overlap magnitude and uniform
+estimates independently. No originality or experimental claim.
+[Contract](../../strategy/physical-candidates/T-055-STATE-028-contract-v1.json).

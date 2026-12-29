@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-626](#r-626) | T-055-STATE-028 | One short-range fringe restores the transport certificate. |
 | [R-625](#r-625) | T-055-STATE-027 | A nodal obstruction to composite-only transport prediction. |
 | [R-624](#r-624) | T-055-STATE-026 | Finite invariant readings for the sixth charge harmonic. |
 | [R-623](#r-623) | T-055-STATE-025 | Asymmetric rough data on the same charge-transport window. |
@@ -21281,3 +21282,14 @@ Flip the order sign across quadratic nodes. A Gram block and an independent ener
 A mixed moment distinguishes the two templates. Exact full integrated squared-error tests can isolate their orbits, but lose every uniform positive margin. No exclusion for a particular longer interval, singular or derivative sensors, or extra observations. The zero pair may depend on the chosen time.
 Reuse: distinguish labels from robust transport prediction. C6 T1 unchanged.
 [Proof](claims/C6-SPACETIME-SIGNATURE/notes/nodal-screen-261229-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-027-result-v1.json).
+
+<a id="r-626"></a>
+### R-626 -- One short-range fringe restores the transport certificate
+
+Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.
+Keep the exact R-622 present record including current. Add six real statistics of P, sigma and W plus a single ordered-pair mean of signed order interference weighted by (1-dist^2/9)_+ on the physical torus. No per-lag data or raw Fourier input.
+For any frozen R-622 section 9 T,K0,d, opposite admissions guarantee axial sixth density gap >=3d/4 on all [T/2,T] for K>=K0 and integrated transport >=d/2 there for K>=K1>=K0. The positive error allowance is independent of K. Whole relative neighborhoods pass, including moving asymmetric repairs.
+A nonnegative phase deficit controls cube neighbors and their periodic paths. Use the reference mass per cube, not a density floor. Convert the resulting global alignment into a weighted reservoir error using W and exact low charge; bound nodal strips using the sigma moment. Section 6 gives the explicit tolerance in terms of R-623 constants.
+Abstain outside the two tests. This is one real aggregate over a range of separations, not a single pair or fixed lag. Full spatial moments are used. No minimal total reading count, numerical precision guarantee, or equipment specification.
+Reuse: local robust transport certificate, not a physical readout. C6 T1 unchanged.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/one-fringe-261229-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-028-result-v1.json).

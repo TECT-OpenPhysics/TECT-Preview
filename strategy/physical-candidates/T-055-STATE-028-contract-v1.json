@@ -1,0 +1,77 @@
+{
+  "id": "T-055-STATE-028-CONTRACT-v1",
+  "date": "2026-12-29",
+  "base": "b027a8bafac57275c8e636e7b4f6e95183c98a34",
+  "task_id": "T-147",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "strategy/physical-candidates/T-055-STATE-027-contract-v1.json": "979abe1454dc1966427382f8ece7590408f07696ad890e2988371ba522cc4ac9",
+    "strategy/physical-candidates/T-055-STATE-027-result-v1.json": "ee9d229832475429d12df2da1df73523f91fda8a110a7b248b227b0a1105afd9",
+    "claims/C6-SPACETIME-SIGNATURE/notes/nodal-screen-261229-v1.0.tex.txt": "02d0ffd3f6dfcdebc64bf96f435fe917c4533041a78577c39860f1cf2e99ca91",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-nodal-screen.json": "838a2becb3e289a5c53c1c9b52267f9c17b879e652b19683fc00abef31c039fb",
+    "verification/scripts/nodal_screen.py": "b901403f2bce2c5ff1aca1156d51bebc0f7e6ed146720b2f6c7feb7dd943f792",
+    "strategy/physical-candidates/T-055-STATE-026-contract-v1.json": "aad9210891b809df57f5fc604de3f1f4751232b179e7c165f4eaf75dc31a2e9e",
+    "strategy/physical-candidates/T-055-STATE-026-result-v1.json": "7b239d7a3363f3ad0206c62fee0ecdc195e918c3cddadd22d23fb1ce24a2c3ff",
+    "claims/C6-SPACETIME-SIGNATURE/notes/phase-triads-261229-v1.0.tex.txt": "ba767f03c8f6282b3ce22a04472e21bcdb831c61bd8e80f019124d1553b8ca15",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-phase-triads.json": "5c7a534a3360ddacbe193ae3724a077da16b4a6b99f48c96900ab034b678f79b",
+    "verification/scripts/phase_triads.py": "b2e31bcbb5827c33b76961f083fc3949caefe16f1b245de24d196b88957def8d",
+    "claims/C6-SPACETIME-SIGNATURE/notes/robust-sixth-261229-v1.0.tex.txt": "3f9147a6d99cb1664f1262db0b7fcb9065c5d39c29f44dfc2ab1d090195d2abe",
+    "claims/C6-SPACETIME-SIGNATURE/notes/rough-gap-261228-v1.0.tex.txt": "4cfe8ce8ad26b6ec31c33d9980c51fb665ab0dc8e2b479b2034943ae0a9e5865",
+    "claims/C6-SPACETIME-SIGNATURE/notes/sixth-transport-261229-v1.0.tex.txt": "5783486d2f8764e9ba12ebd666c6ae0af676c5dc1885e1ce83d199607e54a082",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt": "9de4bb3c1422bdb7b7e5cd6dfa1e5a01d6947dc527374969d400ab17a4c78adf",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-limit-261228-v1.0.tex.txt": "70451f589af12e477144adeaa144b1cbdf62429bc1bb98435ef249f922b5ad69",
+    "claims/C6-SPACETIME-SIGNATURE/notes/common-data-reservoir-tails-261121-v1.0.tex.txt": "de8df39972ba3d1a9f2e836bf1cde88f726a83fb04ada10820b72fb189414cdb",
+    "claims/C6-SPACETIME-SIGNATURE/notes/classii-weak-limit-261121-v1.0.tex.txt": "3c6919102f666d1d1f436f9500c6728166685a5afff0c81dc06ee2b463e3bdc1"
+  },
+  "question": "Can one signed initial distance-weighted real interference scalar in addition to finite P,sigma,W correlations restore R-624 despite R-625?",
+  "scope": "Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.",
+  "inputs": {
+    "M": 6,
+    "N": 7,
+    "mode": [
+      6,
+      0,
+      0
+    ],
+    "a": "1/100",
+    "diagonal_phases_in_pi": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "charge_weights": [
+      "1/2",
+      "1"
+    ]
+  },
+  "observable": "A=mean cos(6 theta_1) times local charge (product inside mean); D=(A+(t)-A+(0))-(A-(t)-A-(0)). Same axes, no shifts in the test.",
+  "domain": "Keep H,Q and the original Pi_6(P,sigma,W,J) on each preparation. No individual field matching assumption. Same K on the two trajectories; arbitrary rough tails.",
+  "order": "First freeze ANY R-622 section 9 T,K0,d. Require original [T/2,T], density gap >=3d/4 for all K>=K0 and integrated transport gap >=d/2 for K>=K1. Require both labels, relative neighborhoods and positive component noise independent of K. Permit abstention outside.",
+  "readout": {
+    "geometry": {
+      "side": 16,
+      "dimension": 3,
+      "cube_side": 1,
+      "radius": 3
+    },
+    "kernel": "(1-dist(x,y)^2/radius^2)_+ on the shortest physical torus distance. One double mean of this weight times Re[u(x)^dagger u(y)]. No pointwise fringe, multiple lags or raw Fourier input.",
+    "composites": [
+      "mean (tr P-f^2)^2",
+      "mean sigma^2",
+      "|z_1|^2",
+      "|z_2|^2",
+      "H_+",
+      "H_-"
+    ],
+    "definition": "Use the two normalized W anchors of R-625 section 8. Replace the unit transverse exponentials in B_s by the measured-field anchor polynomials, using conjugates for negative powers, to define B_s^z. H_s=Re mean i B_s^z (v^T W v). Only invariant real correlations are used.",
+    "noise": "For tolerance eta>0 permit arbitrary errors <=eta/4 per output, accept exactly within eta/2 in max norm of a label template, otherwise abstain."
+  },
+  "tests": "Check wrap edges, nodal faces, positivity and loss under unsigned readings, anchor shifts, label signs and weighted charge factors. Prove transfer without a density floor, hidden distance, propagation of regularity or access to later times.",
+  "stop": "One certificate or actual counterexample, otherwise hold. No new dynamics or instrument claim. No T-054 or C6 tier change."
+}

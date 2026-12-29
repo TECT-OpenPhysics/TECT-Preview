@@ -847,3 +847,13 @@ Flip the order sign across quadratic nodes. A Gram block and an independent ener
 A mixed moment distinguishes the two templates. Exact full integrated squared-error tests can isolate their orbits, but lose every uniform positive margin. No exclusion for a particular longer interval, singular or derivative sensors, or extra observations. The zero pair may depend on the chosen time.
 No contradiction to R-624, calibrated readout, rough uniqueness, continuum, physical Pre-A, QFT, gravity or T-054 promotion. C6 T1 unchanged; STATE-023 remains parked.
 [Proof](notes/nodal-screen-261229-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-027-result-v1.json).
+
+### R-626 -- T-055-STATE-028 (auxiliary, T1 unchanged)
+
+Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.
+Keep the exact R-622 present record including current. Add six real statistics of P, sigma and W plus a single ordered-pair mean of signed order interference weighted by (1-dist^2/9)_+ on the physical torus. No per-lag data or raw Fourier input.
+For any frozen R-622 section 9 T,K0,d, opposite admissions guarantee axial sixth density gap >=3d/4 on all [T/2,T] for K>=K0 and integrated transport >=d/2 there for K>=K1>=K0. The positive error allowance is independent of K. Whole relative neighborhoods pass, including moving asymmetric repairs.
+A nonnegative phase deficit controls cube neighbors and their periodic paths. Use the reference mass per cube, not a density floor. Convert the resulting global alignment into a weighted reservoir error using W and exact low charge; bound nodal strips using the sigma moment. Section 6 gives the explicit tolerance in terms of R-623 constants.
+Abstain outside the two tests. This is one real aggregate over a range of separations, not a single pair or fixed lag. Full spatial moments are used. No minimal total reading count, numerical precision guarantee, or equipment specification.
+No contradiction to R-625, physical calibration, unique rough dynamics, continuum, physical Pre-A, QFT, gravity or T-054 promotion. C6 T1 unchanged; STATE-023 remains parked.
+[Proof](notes/one-fringe-261229-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-028-result-v1.json).
