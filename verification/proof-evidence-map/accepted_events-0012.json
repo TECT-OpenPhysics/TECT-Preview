@@ -3183,6 +3183,45 @@
         "verification/scripts/cell_readback.py"
       ],
       "unresolved_claim_ids": []
+    },
+    {
+      "claim_ids": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "claim_ref_basis": {
+        "C6-SPACETIME-SIGNATURE": "explicit_claim_ids"
+      },
+      "claim_refs": [
+        "C6-SPACETIME-SIGNATURE"
+      ],
+      "date": "2026-12-30",
+      "header": "[R-631: Timing tolerance for the same-cell sixth harmonic] - 2026-12-30",
+      "id": "20261230-r-631-timing-tolerance-for-the-same-cell-sixth",
+      "keywords": [],
+      "linked_result_ids": [
+        "R-622",
+        "R-630",
+        "R-631"
+      ],
+      "negative_results": [],
+      "notes": [
+        "claims/C6-SPACETIME-SIGNATURE/notes/read-skew-261230-v1.0.tex.txt"
+      ],
+      "raw": "## [R-631: Timing tolerance for the same-cell sixth harmonic] - 2026-12-30\n\nSame P1 / EXCH-001, both floors, periodic side 16, K/2K, original time and R-622 first-root pair. Independent bands about H/4096=E_h and Q=11008/27, no rescaling.\nOpposite R-630 admissions at common K>=K0, unchanged bands and cell readout precision. One actual time per state. The timing block extends the inherited synchronous baseline.\nFix Delta=min(T/2,d/(72L)) with the uniform rate L of section 3. Allow any two times in I=[T/2,T] within Delta, or total distance <=Delta to a nominal t in I. Noisy gap >=49d/64. Actual and nominal difference intervals clear zero by at least 55d/72 and 3d/4 respectively.\nTest the original projected gradients with the shifted fields. Use the Class-II first variation in H^-2 and at most six outgoing axial slices per shift in L4. Apply the synchronous gap only at t and the original cell cost at each actual time.\nFor product sets fix timing radii with sum <=Delta. Joint mismatch constrains pairs only, not arbitrary marginal unions. Exceeding a sufficient budget is not a counterexample.\n57 checks including R-630 replay, projection-sign fixture and 11 Lean scalar lemmas twice. Internal independent derivation and hostile paired-set review. No external review or full formalization.\nNo within-array skew, calibrated clocks or detector back-action, infinite flow, physical Pre-A, QFT or gravity. C6 T1 and T-054 unchanged.\nT-152; EXP-001914; strategy/physical-candidates/T-055-STATE-033-result-v1.json.\n\n",
+      "result_ids": [
+        "R-622",
+        "R-630",
+        "R-631"
+      ],
+      "result_link_basis": {
+        "R-622": "explicit_result_id",
+        "R-630": "explicit_result_id",
+        "R-631": "explicit_result_id"
+      },
+      "scripts": [
+        "verification/scripts/read_skew.py"
+      ],
+      "unresolved_claim_ids": []
     }
   ],
   "kind": "accepted_events",

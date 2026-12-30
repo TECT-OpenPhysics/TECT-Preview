@@ -1204,3 +1204,18 @@ sixth readout and cell midpoint tests found no matching proof.
 No legacy or external model theorem is imported. Compare worst-case
 noise and a generic alias independently; no laboratory or priority claim.
 [Contract](../../strategy/physical-candidates/T-055-STATE-032-contract-v1.json).
+
+## T-055-STATE-033: two actual read times
+
+SATISFIED: R-578 finite completeness and equations; R-584 section 1
+and R-629 sections 1--3 for coercivity, both bands and synchronous gap;
+R-585 sections 2--3 and R-622 section 2 for the real mixed variation
+and canonical projections; R-623 for the shifted face argument;
+R-630 section 2 for the conserved-mass cell error.
+NOT IMPORTED: common-data compactness, assumed time smoothness,
+a laboratory clock or a time response law. Derive a one-flow rate
+and test both asynchronous and nominal intervals with hostile timing.
+The selected legacy references and C6 note search for timing skew,
+asynchronous reads and jitter did not supply this claim. No external
+model theorem, calibration or priority claim.
+[Contract](../../strategy/physical-candidates/T-055-STATE-033-contract-v1.json).

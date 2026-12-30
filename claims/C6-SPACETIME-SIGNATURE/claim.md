@@ -897,3 +897,13 @@ Transfer the approximation to the smooth cosine using conserved nonnegative mass
 A generic alias prevents exact unrestricted inversion but is not an admitted overlapping pair. A loose upper bound is not such a pair either. No classification across time or cutoff unions.
 No calibrated instrument or back-action, direct flux measurement, continuum, physical Pre-A, QFT or gravity. C6 T1 and T-054 unchanged.
 [Proof](notes/cell-readback-261230-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-032-result-v1.json).
+
+### R-631 -- T-055-STATE-033 (auxiliary, T1 unchanged)
+
+Same P1 / EXCH-001, both floors, periodic side 16, K/2K, original time and R-622 first-root pair. Independent bands about H/4096=E_h and Q=11008/27, no rescaling.
+Opposite R-630 admissions at common K>=K0, unchanged bands and cell readout precision. One actual time per state. The timing block extends the inherited synchronous baseline.
+Fix Delta=min(T/2,d/(72L)) with the uniform rate L of section 3. Allow any two times in I=[T/2,T] within Delta, or total distance <=Delta to a nominal t in I. Noisy gap >=49d/64. Actual and nominal difference intervals clear zero by at least 55d/72 and 3d/4 respectively.
+Test the original projected gradients with the shifted fields. Use the Class-II first variation in H^-2 and at most six outgoing axial slices per shift in L4. Apply the synchronous gap only at t and the original cell cost at each actual time.
+For product sets fix timing radii with sum <=Delta. Joint mismatch constrains pairs only, not arbitrary marginal unions. Exceeding a sufficient budget is not a counterexample.
+No within-array skew, calibrated clocks or detector back-action, infinite flow, physical Pre-A, QFT or gravity. C6 T1 and T-054 unchanged.
+[Proof](notes/read-skew-261230-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-033-result-v1.json).

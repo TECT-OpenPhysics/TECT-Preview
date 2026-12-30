@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 132
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 133
 
 ## In progress
 
@@ -453,4 +453,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-30_
 - **T-151** T-055-STATE-032: later density readback on the same cells  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-630 / EXP-001913: separate opposite admissions by later density means at R-629 resolution. T-054 unchanged.
+  - _updated 2026-12-30_
+- **T-152** T-055-STATE-033: paired timing tolerance for same-cell readout  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-631 / EXP-001914: positive read skew using the original equations, detector and bands. T-054 unchanged.
   - _updated 2026-12-30_

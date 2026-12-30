@@ -1,0 +1,30 @@
+{
+  "id": "T-055-STATE-033-RESULT-v1",
+  "task_id": "T-152",
+  "date": "2026-12-30",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-631",
+  "exploration_id": "EXP-001914",
+  "overall_verdict": "PROVED_POSITIVE_CUTOFF_INDEPENDENT_READ_SKEW",
+  "question": "Do two R-630 density readouts still distinguish the actual sixth harmonic for a positive cutoff-independent time skew throughout the full original window, using only the original equations and detector budget?",
+  "scope": "Same P1 / EXCH-001, both floors, periodic side 16, K/2K, original time and R-622 first-root pair. Independent bands about H/4096=E_h and Q=11008/27, no rescaling.",
+  "family": "Opposite R-630 admissions at common K>=K0, unchanged bands and cell readout precision. One actual time per state. The timing block extends the inherited synchronous baseline.",
+  "statement": "Fix Delta=min(T/2,d/(72L)) with the uniform rate L of section 3. Allow any two times in I=[T/2,T] within Delta, or total distance <=Delta to a nominal t in I. Noisy gap >=49d/64. Actual and nominal difference intervals clear zero by at least 55d/72 and 3d/4 respectively.",
+  "method": "Test the original projected gradients with the shifted fields. Use the Class-II first variation in H^-2 and at most six outgoing axial slices per shift in L4. Apply the synchronous gap only at t and the original cell cost at each actual time.",
+  "boundary": "For product sets fix timing radii with sum <=Delta. Joint mismatch constrains pairs only, not arbitrary marginal unions. Exceeding a sufficient budget is not a counterexample.",
+  "reproduce": "python -B -X utf8 verification/scripts/read_skew.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/read_skew.py --lean-cache verification/lean/.lake/packages",
+  "falsifier": "A qualifying pair violating a margin, including overlapping reports, or an error in the projected bound.",
+  "non_claims": "No within-array skew, calibrated clocks or detector back-action, infinite flow, physical Pre-A, QFT or gravity. C6 T1 and T-054 unchanged.",
+  "next_action": "No automatic successor. Reopen on a defect or a separately authorized acquisition model.",
+  "verification": "57 checks including R-630 replay, projection-sign fixture and 11 Lean scalar lemmas twice. Internal independent derivation and hostile paired-set review. No external review or full formalization.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-033-contract-v1.json": "9a93be0249dbfa07d36dd6fee527bdceb4b82e37b34ebbd423493ff2c0753d62",
+    "verification/scripts/read_skew.py": "0e3071885bdf05b8f3e3dbdbc2796c998a8e46ea83a9d14338e1127599f4aec5",
+    "verification/lean/Tect/ReadSkew.lean": "ab3faf467ed828f0849142f64b17a2f95f3fc2682f9d8ce5b067e2b77c871cb6",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-30-read-skew.json": "3633f4bcf1d05cc22b04678c31a81f96f61b2b687796c3cb9d6cf5e07104f0fd",
+    "claims/C6-SPACETIME-SIGNATURE/notes/read-skew-261230-v1.0.tex.txt": "e86bb8fbdd7aebf3b5fd7ffc9fa8619dded479058fa6dc414aa68c0fc4db5f77",
+    "claims/C6-SPACETIME-SIGNATURE/notes/read-skew-261230-v1.0.pdf": "02198ae13400be6bef766afeb2db150a0ee2c35f794d631482a70b3818c32a25"
+  }
+}

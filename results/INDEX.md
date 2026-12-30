@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**455 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**456 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-631`](../RESULTS-LEDGER.md#r-631) | Timing tolerance for the same-cell sixth harmonic | See authority |
 | [`R-630`](../RESULTS-LEDGER.md#r-630) | Reading the sixth density harmonic on the original cells | See authority |
 | [`R-629`](../RESULTS-LEDGER.md#r-629) | Independent energy and charge bands at fixed detector precision | See authority |
 | [`R-628`](../RESULTS-LEDGER.md#r-628) | Stable transport with a noisy low record | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-609`](../RESULTS-LEDGER.md#r-609) | Exact EXCH history needs growing predictive dimension | See authority |
 | [`R-608`](../RESULTS-LEDGER.md#r-608) | The projected cubic misses a conjugate response | See authority |
 | [`R-607`](../RESULTS-LEDGER.md#r-607) | Initial low records need not predict later low records | See authority |
-| [`R-606`](../RESULTS-LEDGER.md#r-606) | Resolution of reservoir carriers in native histories | See authority |
 
 Search without loading the full ledger:
 

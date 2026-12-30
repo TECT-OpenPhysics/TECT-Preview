@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-631](#r-631) | T-055-STATE-033 | Timing tolerance for the same-cell sixth harmonic. |
 | [R-630](#r-630) | T-055-STATE-032 | Reading the sixth density harmonic on the original cells. |
 | [R-629](#r-629) | T-055-STATE-031 | Independent energy and charge bands at fixed detector precision. |
 | [R-628](#r-628) | T-055-STATE-030 | Stable transport with a noisy low record. |
@@ -21341,3 +21342,14 @@ Transfer the approximation to the smooth cosine using conserved nonnegative mass
 A generic alias prevents exact unrestricted inversion but is not an admitted overlapping pair. A loose upper bound is not such a pair either. No classification across time or cutoff unions.
 Reuse: synchronized finite-cell readout, not calibration. C6 T1 unchanged.
 [Proof](claims/C6-SPACETIME-SIGNATURE/notes/cell-readback-261230-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-032-result-v1.json).
+
+<a id="r-631"></a>
+### R-631 -- Timing tolerance for the same-cell sixth harmonic
+
+Same P1 / EXCH-001, both floors, periodic side 16, K/2K, original time and R-622 first-root pair. Independent bands about H/4096=E_h and Q=11008/27, no rescaling.
+Opposite R-630 admissions at common K>=K0, unchanged bands and cell readout precision. One actual time per state. The timing block extends the inherited synchronous baseline.
+Fix Delta=min(T/2,d/(72L)) with the uniform rate L of section 3. Allow any two times in I=[T/2,T] within Delta, or total distance <=Delta to a nominal t in I. Noisy gap >=49d/64. Actual and nominal difference intervals clear zero by at least 55d/72 and 3d/4 respectively.
+Test the original projected gradients with the shifted fields. Use the Class-II first variation in H^-2 and at most six outgoing axial slices per shift in L4. Apply the synchronous gap only at t and the original cell cost at each actual time.
+For product sets fix timing radii with sum <=Delta. Joint mismatch constrains pairs only, not arbitrary marginal unions. Exceeding a sufficient budget is not a counterexample.
+Reuse: finite paired timing tolerance, not clock calibration. C6 T1 unchanged.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/read-skew-261230-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-033-result-v1.json).

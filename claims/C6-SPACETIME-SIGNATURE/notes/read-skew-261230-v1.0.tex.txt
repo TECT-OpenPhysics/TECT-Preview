@@ -1,0 +1,217 @@
+% Title: Timing tolerance for the same-cell sixth harmonic
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-30; this version issued 2026-12-30
+% Status: R-631; T-055-STATE-033; auxiliary finite-flow timing theorem
+
+\section{Purpose and scope}
+
+Use the unchanged P1 / EXCH-001 Hamiltonian, both floors, periodic
+side 16, $d\mu=dx/4096$, exact rectangular $K,2K$ masks, original
+dimensionless canonical time and the entire R-629 rectangle of
+energy and charge levels. Freeze any R-622 section 9 witness
+$T,K_0,d$ and the R-630 detector choices. Take any opposite
+admissions at the same finite $K\ge K_0$. Put
+\[
+ w=\cos(6\pi x_1/8),\quad A=\int w(|u|^2/2+|b|^2)\,d\mu ,
+ \qquad I=[T/2,T].
+\]
+R-629 section 1 gives $A_+(t)-A_-(t)\ge25d/32$ at each $t\in I$.
+
+\paragraph{Timing contract.}
+The inherited \texttt{later.time} describes the synchronous baseline;
+\texttt{timing} specifies the two actual times $s_+,s_-$ here.
+One timestamp per state applies jointly to every cell and both
+channels. Sections 2--3 construct a rate $L\ge1$ independent of
+cutoff, initial admission and read time. Fix, before reading,
+\[
+ \Delta_*=\min\{T/2,d/(72L)\}>0 .
+\]
+For any $s_+,s_-\in I$ allow $|s_+-s_-|\le\Delta_*$. More
+generally require some nominal $t\in I$ with
+$|s_+-t|+|s_--t|\le\Delta_*$. The first case takes $t=s_+$.
+Independent offsets up to $\Delta_*/2$ each qualify at every
+nominal time, even the endpoints. The actual times may then
+lie just outside $I$; no synchronous gap there is assumed.
+
+\paragraph{Conclusion.}
+Use only R-630 density means on the original $n^3$ cells at the
+unchanged real error $z_0/4$. The two noisy readings differ in
+label order by at least $49d/64$. Enclosing the true asynchronous
+difference leaves $55d/72$ clearance from zero. Enclosing even the
+nominal difference leaves $3d/4$. Neither timing offsets nor state
+reconstruction are inputs to the sign decision.
+
+\newpage
+\section{Energy ball and the exact derivative}
+
+Write $U,B$ for finite upper bounds on $\|u\|_{H^2},\|b\|_4$.
+Indeed take the R-629 section 2 envelope $s$ covering both fixed
+widths. For $q_*=(11008/27)/4096$ its R-584 completion of
+squares gives, with the same spectral and exchange constants,
+\[
+ \begin{split}
+ D_s&=E_h+s+2\max(0,C/2+D-\mu_t/2)(q_*+s),\\
+ B&=(4D_s)^{1/4},\qquad
+ U=\sqrt{4(q_*+s)+8D_s/Y}.
+ \end{split}
+\]
+Separate conservation of $H,Q$ and finite completeness (R-578)
+give these bounds at all times. This uses neither equality between
+the two levels nor common-data compactness. Let $C_\infty$ be the
+fixed $H^2$ to $L^\infty$ embedding constant and $M=C_\infty U$.
+
+\paragraph{Exact projection.}
+With $e=1/16$ and $R$ the real P1 gradient, R-585 sections 2--3
+and R-622 section 2 give
+\[
+ i\dot u=P_KG_u,\quad G_u=R(u)-2e b\bar u,\qquad
+ i\dot b=P_{2K}G_b,\quad G_b=(1+|b|^2)b-eu^Tu .
+\]
+Differentiate the quadratic density, using
+$\Re(-iz)=\Im z$, and move the orthogonal projections to the
+tests. With $p=P_K(wu)$ and $r=P_{2K}(wb)$ this gives
+\[
+ A'=\Im\int (p^\dagger G_u+2\bar r G_b)\,d\mu .
+\]
+In particular the first pairing is the real variation against
+$ip$, not $-ip$. The factor two on the reservoir survives. We
+do not replace a projected product by the unprojected product.
+
+\paragraph{Order test.}
+The two shifts of $w$ are by $\pm\kappa$ in the first physical
+frequency, $\kappa=6\pi/8<3$. Since
+$1+|\xi\pm\kappa e_1|^2\le2(1+\kappa^2)(1+|\xi|^2)$,
+the triangle inequality with two half weights and contraction of
+$P_K$ give $\|ip\|_{H^2}\le20U$. This bound uses the physical
+wave number, not the integer index as a derivative.
+
+\newpage
+\section{Two dual bounds without higher regularity}
+
+\paragraph{Order gradient.}
+Write $R=(\Delta^2-Z\Delta)u+V'(u)+R_{\rm II}(u)$ as in
+R-622, absorbing the fixed zeroth-order terms into $V'$.
+Let $V_0$ bound $|V'|$ on the amplitude ball of radius $M$.
+For the full mixed real matrix $\mathcal B(z)$ of R-585 section 2
+($z$ realifies $u$), take $B_0,B_1$ to bound its operator norm
+and that of its differential there. These maxima are finite by
+the two original positive floors. For a realified test $h$,
+\[
+ \begin{split}
+ \langle R_{\rm II},h\rangle
+ &=\sum_j\int \left[(\mathcal B\partial_j z)\cdot\partial_j h
+ +\tfrac12(\partial_j z)^T D\mathcal B[h]\,\partial_j z\right]d\mu,\\
+ |\langle R_{\rm II},h\rangle|
+ &\le (B_0 U+B_1 C_\infty U^2/2)\|h\|_{H^2}.
+ \end{split}
+\]
+Here both derivatives on $z$ in the second term are in $L^2$.
+Pair the linear part by two integrations by parts for $\Delta^2$
+and one for $-Z\Delta$. Since $\|b\|_2\le B$, this proves
+\[
+ \|G_u\|_{H^{-2}}\le
+ C_u=(1+|Z|)U+V_0+B_0 U+B_1 C_\infty U^2/2+2eBM .
+\]
+
+\paragraph{Reservoir test.}
+On normalized volume $\|G_b\|_{4/3}\le C_b=B+B^3+eM^2$.
+For $r$ we need a dual $L^4$ bound. The two shifts of $wb$ eject
+at most six axial slices apiece from the $2K$ box, even when
+$K$ is small. Each coefficient as a function of the transverse
+variables has $L^4$ norm at most $B$ by Jensen in the axial
+variable. Modulation preserves that norm. Thus the discarded
+part costs at most $2(1/2)6B$, so $\|r\|_4\le7B$.
+This is the slice argument of R-623, not an $L^\infty$ projector
+bound. No derivatives of $b$ were taken.
+
+By duality and the exact derivative, a common positive rate is
+\[
+ |A'|\le20U C_u+14 B C_b<L:=1+20U C_u+14B C_b .
+\]
+Integration on each finite flow gives $|A(s)-A(t)|\le L|s-t|$
+with no dependence on the finite cutoff. No limit is taken.
+
+\newpage
+\section{Decision and worst-case sets}
+
+At each actual time take $x_j,s_j$ to be the original noisy means
+of $|u|^2,|b|^2$ on cell $j$ with center $c_j$. Use
+\[
+ \widehat A=n^{-3}\sum_j w(c_j)(x_j/2+s_j),\qquad
+ |\widehat A-A|\le E=9z_0/16\le d/1152 .
+\]
+R-630 section 2 applies at any time, not just on $I$: the
+charge density stays nonnegative, its mean is conserved below
+$1/8$, and the mesh is fixed. The center error is at most
+$3z_0/16$; aligned errors cost $3z_0/8$. No error independence
+or temporal smoothness of the meter is assumed.
+
+Let $D_t=A_+(t)-A_-(t)$ and $D_s=A_+(s_+)-A_-(s_-)$.
+Write $g$ for the difference of the two noisy estimates in this
+label order for the proof only. By the triangle inequality
+$|D_s-D_t|\le L\Delta_*\le d/72$ and $|g-D_s|\le2E$. Hence
+\[
+ \begin{split}
+ D_s&\ge25d/32-d/72=221d/288,\\
+ g&\ge221d/288-2E\ge49d/64,\\
+ g-2E&\ge55d/72,\qquad g-(2E+d/72)\ge3d/4.
+ \end{split}
+\]
+In arbitrary input order use $g$ in that order. Return intervals
+centered at $g$ with radii $2E$ (actual) and $2E+d/72$ (nominal).
+Reversal negates both intervals. Either certifies the ordering;
+the sign decision itself needs only the two readings.
+
+\paragraph{Non-overlap with the correct quantifiers.}
+Fix $K,t$ and nonnegative radii $r_++r_-\le\Delta_*$. Form the
+two report sets over their entire respective admissions, all
+admissible noise and independent times $|s_\pm-t|\le r_\pm$.
+Every cross-pair qualifies, so the infimum of the plus reports
+minus the supremum of the minus reports is at least $49d/64$.
+In particular identical noisy density vectors are impossible.
+For a joint skew constraint alone, take the infimum over qualifying
+\emph{pairs}, not separate unions over unrelated times. No global
+single-reading classifier is inferred.
+
+\newpage
+\section{Devil's-advocate review}
+
+\paragraph{Can the reservoir rotation just be dropped? (Dismissed.)}
+As an algebra check only, take $u=0$, $K=2$,
+$b=1+(1+i)e^{3i\theta}$ with $\theta=\pi x_1/8$.
+The unprojected imaginary pairing is zero. In $P_4(wb)$ only
+mode $-3$ survives, with coefficient $(1+i)/2$. There $G_b$ has
+coefficient $1-i$, so the projected derivative is $-2$.
+This tests projection, sign and normalization, not the two
+preparations or the cutoff threshold of the theorem.
+
+\paragraph{Does an inconclusive cost prove overlap? (Dismissed.)}
+Even a pair with equal times and disjoint reports could be assigned
+an arbitrarily loose upper bound on its timing loss. A nonpositive
+lower estimate alone never supplies a common report. A genuine
+refutation must respect the original admissions, cutoff, clock
+budget and componentwise errors.
+
+\paragraph{Which clocks are covered? (Valid limitation.)}
+Two independent full radii $\Delta_*$ can spend twice the joint
+budget. Small mismatch alone with both times arbitrarily far from
+$I$ is insufficient for this argument. Neither cell-by-cell
+asynchrony nor integration over a changing state is assumed here.
+The clock accuracy and detector response are not calibrated.
+The internal independent derivation and hostile timing review are
+not external peer review. External checking is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-631; T-055-STATE-033; T-152; C6-SPACETIME-SIGNATURE.
+Precise statement: section 1; rate in section 3, sets in section 4.
+Scope: finite K/2K; independent level bands; two read times.
+Dependencies: EXCH-001, R-578/584/585/622/623/629/630.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; partial scalar Lean.
+Reproduction command: python -B -X utf8 verification/scripts/read_skew.py
+Expected output: READ-SKEW: PASS.
+Falsification gate: one qualifying pair violating a stated margin.
+Tier before / after: C6 T1 / T1. T-054 unchanged.
+No-overclaim statement: no apparatus, Pre-A, QFT or continuum.
+Next required action: no automatic successor. Reopen on a defect.
+\end{verbatim}
