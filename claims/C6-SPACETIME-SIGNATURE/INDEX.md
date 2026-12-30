@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  86 proof units  ·  tier span T1
+## (all notes)/  ·  87 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -45,6 +45,7 @@
 | `jet-rank` | v1.0 | T1* | section 1; proof in sections 2--5. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | specify resolution before using this for practical prediction. No automatic successor. |
 | `joint-mask` | v1.0 | T1* | joint quadratic bound on the R-586 mask for R-585 paths, with length gain and fixed finite volume. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | isolate the remaining difference terms. |
 | `labelled-finite-dynamics` | v1.0 | T1 | Five finite operator identities for pinned v2. | ANALYTIC, EXACT, EXECUTED; partial Lean. | Separate fixed comparison-map admission. |
+| `level-bands` | v1.0 | T1* | section 1; levels and transfer in sections 2--4. | ANALYTIC, EXACT, EXECUTED; scalar Lean only. | no automatic successor. Reopen on a defect. |
 | `matched-reservoir-linear` | v1.0 | T1* | native order spectra classified; | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | new justified state/law input or exact error; |
 | `mixed-charge-floor` | v1.0 | T1* | uniform product floor on a low-energy sublevel. | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | no automatic successor. |
 | `mixed-endpoint` | v1.0 | T1* | uniform integrated mixed H2 x L2 x L2 bound on a>R^(3/4), \|E\|<R^(5/12), with ordered inputs and exchange. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | separate nonlinear profile control. |

@@ -877,3 +877,13 @@ Pay for transverse mass via the noisy mean tensor, use exact orthogonality in th
 Abstain outside the noisy tests. Full record coverage is relative to the old record neighborhood; no uniform L2 continuity of reservoir current. The P,sigma-only old gate also covers relative L2 neighborhoods. The finite example has its own support threshold, not a new theorem cutoff.
 No noisy energy or charge, detector calibration, global inverse, continuum, physical Pre-A, QFT or gravity. C6 T1 and T-054 unchanged. STATE-023 remains parked.
 [Proof](notes/noisy-record-261230-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-030-result-v1.json).
+
+### R-629 -- T-055-STATE-031 (auxiliary, T1 unchanged)
+
+Same P1 / EXCH-001, both floors, periodic side 16, K/2K, original time and R-622 first-root pair. Independent bands about H/4096=E_h and Q=11008/27, no rescaling.
+Keep the R-628 constructive constants evaluated at the target levels, all detector channels and error budgets, initial comparison, time window and cutoffs. Admit each partner in a common positive rectangle of normalized energy and charge offsets.
+For opposite admissions on all [T/2,T], the axial sixth density gap is at least 25d/32 for K>=K0 and the signed integrated transport gap at least 33d/64 for K>=K1. Each label realizes independently variable levels in a smaller open rectangle.
+Use spare true cell discrepancy and continuous proof majorants. The relative energy has a constant offset Delta F + Lambda Delta q; debit both absolute errors before evolution. Keep the 7/16 squared distance and inflate both parts of the projection bound. An exchange-driven two-variable level map has nonsingular derivative.
+Original levels may differ between preparations, not drift along a trajectory. Constructive majorants, not arbitrary best constants. No inference of the levels or current from cells. Outside the tests abstain; exhausted relaxed estimates are not counterexamples.
+No calibrated precision, global inverse, continuum, physical Pre-A, QFT or gravity. C6 T1 and T-054 unchanged. STATE-023 remains parked.
+[Proof](notes/level-bands-261230-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-031-result-v1.json).

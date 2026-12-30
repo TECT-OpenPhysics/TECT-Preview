@@ -1,0 +1,331 @@
+% Title: Independent energy and charge bands at fixed detector precision
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-30; this version issued 2026-12-30
+% Status: R-629; T-055-STATE-031; auxiliary finite-flow theorem
+
+\section{Purpose and scope}
+
+Keep the two floors of P1 / EXCH-001, the periodic cube of side
+16, mean $dx/4096$, original dimensionless time, and the two
+rectangular masks $\Pi=(P_K,P_{2K})$. Write
+\[
+ X=(u,b),\quad F(X)=H(X)/4096,\quad
+ q(X)=Q(X)/4096=\langle |u|^2/2+|b|^2\rangle,\quad
+ q_*=(11008/27)/4096 .
+\]
+Here $F$ denotes energy density, not the amplitude in R-628.
+Use its two first-root templates and the same common cutoff.
+Fix any R-622 section 9 witness $T,K_0,d$ first. Use the constructive
+bounds of R-584, R-619 and R-623 in R-628 section 2, evaluated at
+the original levels (sections 2 and 4 below explain the convention).
+Freeze every detector choice, including $n,z_0,\rho$, and
+$K_1^{-4}\le d/(32TC_E)$ with the original $C_E$.
+
+\paragraph{Theorem.}
+There exist $\eta_F,\eta_q>0$ independent of $K$.
+For each initial state allow
+\[
+ |F-E_h|\le\eta_F,\qquad |q-q_*|\le\eta_q
+\]
+independently, even between partners. For opposite R-628
+admissions, throughout $[T/2,T]$,
+\[
+ A_+(t)-A_-(t)\ge25d/32\quad(K\ge K_0),\qquad
+ \int_0^t(\Phi_+-\Phi_-)\,ds\ge33d/64\quad(K\ge K_1).
+\]
+Here $A=\langle a_6(|u|^2/2+|b|^2)\rangle$,
+$a_6=\cos(6\pi x_1/8)$ and
+$\Phi=\Im\langle a_6 u^\dagger(\Delta^2-Z_0\Delta)u\rangle$.
+Neither observable is a new initial input.
+
+\paragraph{Unchanged readouts.}
+R-628 sections 2--3: four real means per cell (trace of $uu^\dagger$,
+$|b|^2$ and both parts of $v^T\bar b uu^T v$), one signed ordered
+intercell sum, error $z_0/4$, match within $z_0/2$ to a single
+translated template. Keep all old $\Pi_6(P,\sigma,W,J)$ entries
+with real-component error $\rho/4$ and match within $\rho/2$.
+Otherwise abstain. No refitting after broadening the levels.
+
+\newpage
+\section{Fixed detectors on a slightly larger energy set}
+
+For now take both level deviations at most $s$. R-584 section 1,
+with its spectral constants $Y>0,C$ and exchange cost $D$, gives
+\[
+ \begin{split}
+ b_*&=\max(0,C/2+D-\mu_t/2),\qquad
+ L_s^*=E_h+s+2b_*(q_*+s),\\
+ (Y/4)\|\Delta u\|_2^2+\|b\|_4^4/4&\le L_s^*,\\
+ \|u\|_{H^2}^2&\le4(q_*+s)+8 L_s^*/Y .
+ \end{split}
+\]
+Indeed $(1+|k|^2)^2\le2(1+|k|^4)$ for physical wave numbers.
+These apply at every time by separate conservation on each flow.
+No common-data compactness or extra regularity is assumed.
+
+Use the square root of the last bound for $A_s$, taking its
+maximum with the frozen R-628 majorant $A_0$ if larger at zero.
+Put $M_s=C_\infty A_s$ and
+$L_s=2C_\infty A_s^2+\|\nabla f^2\|_2$ as in R-627,
+where $U(0)=fv$ is the reference order profile.
+All are continuous at zero. Take $s$ sufficiently small that
+$L_s\le L_0+1/12$ and $M_s\le M_0+1$.
+Use the true discrepancy $3z_0/4$, not its relaxation to $z_0$:
+\[
+ \|\operatorname{tr}P-f^2\|_2
+ \le3z_0/4+3h L_s\le z_0+3hL_0\le\epsilon .
+\]
+Here $h=16/n\le z_0$. The transverse mass in R-628 section 3
+is still at most $\tau$ by the measured mean tensor. Therefore
+$M_s\sqrt\tau\le(1+M_0)\sqrt\tau\le\epsilon$ and
+$\||v^Tu|^2-f^2\|_2\le2\epsilon$.
+
+The rest of R-628 sections 3--5 uses only these inequalities
+and the readings: the scalar mass, weighted reservoir mass,
+initial $A$, and $L^2$ reservoir norm come from low means;
+interference splits orthogonally; cells near zeros are bounded
+by their own reservoir averages. Thus the same phase alignment,
+translation and weighted conversion argument give
+\[
+ R_0^2:=\|X(0)-Y_{\rm ref}(0)\|_2^2\le7\delta^2/16,
+ \qquad |A(0)|\le d/64 .
+\]
+The first norm is the product norm after one fixed alignment.
+The disjoint-label test uses the two templates only. No current
+continuity or density floor has been introduced.
+
+\newpage
+\section{How the level errors enter}
+
+Write $Y$ now for the matching reference flow, $z=X-Y=(v_1,w)$,
+$M=\operatorname{diag}(1,2)$ by block, $G=\nabla_{\rm mean} F$,
+$\mathcal J=-i$ and use the real mean pairing. Let $\Delta F$
+and $\Delta q$ denote signed differences from this reference.
+They are constant in time. With the R-619 positive shift $\Lambda$,
+\[
+ \begin{split}
+ D_*&=\Delta F-(G(Y),z)+\Lambda(Mz,z)/2\\
+    &=\Delta F+\Lambda\Delta q-(G(Y)+\Lambda MY,z),\\
+ \Delta q&=(MY,z)+(Mz,z)/2 .
+ \end{split}
+\]
+In particular there is no assumption that the two offsets cancel.
+For $g=G(X)-G(Y)$ and $\mathcal R=g-G'(Y)z$ the exact derivative is
+\[
+ D_*'=(Y',\mathcal R)+\Lambda(Mz,\mathcal J g).
+\]
+Indeed $z'=\mathcal J\Pi g$, $(g,\mathcal J\Pi g)=0$ and
+$\Pi Mz=Mz$. This calculation needs neither level equality.
+The shift is in the estimate only; the generator is unchanged.
+
+Let $B>0$ be the original uniform upper bound on
+$\|G(Y(0))+\Lambda MY(0)\|_2$ over both reference orbits, finite by
+their fixed profiles. Using exactly this reference prefactor, put
+\[
+ R_* = R_0+\frac{|\Delta F|+\Lambda|\Delta q|}{B},
+ \qquad D_*(0)\le B R_* .
+\]
+It is enough to take
+\[
+ \eta_F=\min(s,B\delta/96),\qquad
+ \eta_q=\min(s,B\delta/(96\Lambda)).
+\]
+Here $s>0$ is fixed by sections 2 and 4, independently of $K$.
+Since $\sqrt7/4<2/3$,
+\[
+ R_*<(2/3+2/96)\delta=11\delta/16,\qquad
+ \sqrt{R_*}<(5/6)\sqrt\delta .
+\]
+A sufficient rule for noisy level readings is absolute error at
+most $\eta_i/4$ and measured distance at most $\eta_i/2$ from
+the target in each normalized variable. For raw $H,Q$ multiply
+both bounds by 4096. This rule concerns the given preparation levels,
+not an inference of energy from a cell. The theorem covers the
+entire true rectangle even without a level meter.
+
+\newpage
+\section{Comparison constants without resetting the budget}
+
+We spell out why the proof constants, not sharp best constants,
+have continuous majorants. Use the R-619 sections 4--6 and R-623
+sections 4--5 estimates with the section 2 norm bounds. Their
+values at $s=0$ are the constructive choices in the original
+detector prescription; any larger frozen bounds also suffice.
+Only proof estimates at $s>0$ are being evaluated. We do not
+assume continuity of an optimum on varying level surfaces.
+
+Put $\mathcal E=\|v_1\|_{H^2}^2+\|w\|_2^2+\|w\|_4^4$.
+There are continuous $c_s>0,N_s$ near zero with
+\[
+ c_s\mathcal E\le D_*,\qquad |D_*'|\le N_s\mathcal E .
+\]
+For detail, in the lower bound retain the reservoir quartic
+remainder $\|w\|_4^4/12$ and the leading dispersion. The pure
+Class-II gradient square is nonnegative. Its mixed and coefficient
+remainders cost a coefficient times
+$\|v_1\|_2^2+\|v_1\|_2\|\nabla v_1\|_2$; the exchange remainder
+costs a coefficient times $\|z\|_2^2$ using the order suprema.
+Use the original fixed Young splits and sufficiently large fixed
+shift, with strictly positive residual coefficients at zero.
+Their minimum stays positive near zero.
+
+For the derivative, test the second-order gradient remainder
+against the bounded $H^2$ reference velocity. The Class-II third
+variations put at most two first derivatives in $L^2$, all
+undifferentiated order factors in $L^\infty$. The order Hessian
+bound for the shift term uses the same norm balls. Exchange costs
+$O(\|z\|_2^2)$; the reservoir uses $|w|^3\le |w|^2+|w|^4$
+and a smooth reference, never a perturbed reservoir derivative.
+The implicit coefficients can be built from fixed Sobolev constants,
+the same reference norms, $A_s,M_s,(4L_s^*)^{1/4}$ and maxima
+of smooth order coefficients and their derivatives through order
+three on the amplitude ball. Both floors are fixed positive.
+Each such maximum is continuous by writing the ball as its radius
+times a fixed compact unit ball. This is a finite-dimensional
+coefficient estimate, not compactness of the initial states.
+These sums, products and Young bounds give $N_s$ continuously.
+Thus on $[0,T]$
+\[
+ \mathcal E(t)\le C(s)R_*,\qquad
+ C(s)=B\exp(N_s T/c_s)/c_s .
+\]
+
+\newpage
+\paragraph{Density and projection defects.}
+By polarization $|A(X)-A(Y)|\le C_A(s)\sqrt{R_*}$
+with majorant $(\sqrt{q_*+s}+\sqrt{q_*})\sqrt{C(s)}$.
+For each of the two defects in R-623 section 5 use
+\[
+ |E_i(X)|\le C_E(s)(K^{-4}+\sqrt{R_*}),\qquad i=u,b .
+\]
+Indeed the projected-off reference tails contribute fixed
+$H^4$ bounds times the actual $L^2$ bounds (and the factor two
+for $b$). The linear dispersion has no outgoing part. For the
+order difference the remaining gradient costs a continuous
+local Lipschitz bound times $\sqrt{C(s)R_*}$:
+use $H^2$ into $W^{1,4}$ on the two first derivatives or
+$L^2$ on one second derivative, and $L^2,L^\infty$ on the
+exchange product. For the reservoir difference use the same
+$L^{4/3}$ bound as R-623,
+\[
+ C_{\rm loc}(s)
+ \big(\|w\|_2+\|w\|_2\|w\|_4+\|w\|_4^3+\|v_1\|_2\big)
+ \le 2C_{\rm loc}(s)(\sqrt{C(s)}+C(s)^{3/4})\sqrt{R_*}.
+\]
+Here $R_*\le1$. The other factor is at most
+$2\cdot6(4L_s^*)^{1/4}$ by moving the sharp complement to
+$a_6 b$ and taking six outgoing slices per face with weights
+$1/2$. This proves continuity of the proof majorants for both
+parts of $C_E(s)$, taking maxima and retaining any larger
+frozen bounds at zero.
+
+Choose $s$ small enough for section 2 and simultaneously
+$C_A(s)\le(65/64)C_A$, $C_E(s)\le(65/64)C_E$.
+For instance take the first positive dyadic $s\le q_*/2$
+satisfying the stated bounds with the coercivity minimum positive.
+Existence uses strict slack, not a numerical value of the detector.
+For the original $\sqrt\delta\le\min\{d/(8C_A),d/(32TC_E)\}$
+and original $K_1$, the two multipliers are
+\[
+ \frac{65}{64}\frac56<\frac78,\qquad
+ \frac{65}{64}\left(1+\frac56\right)<\frac{15}{8}.
+\]
+Thus $A_+-A_-\ge d-2(7/8)d/8=25d/32$ on the frozen window.
+Using $A'=\Phi-E_u-E_b$, subtract both true initial costs
+and all four integrated defects. The remaining signed transport
+is at least $(50-2-15)d/64=33d/64$.
+The second multiplier pays inflation even on the $K^{-4}$ term.
+
+\newpage
+\section{Independent variation is real}
+
+Fix either untranslated R-628 template $(fv,iB_0)$, writing
+$B_0$ for its real reservoir profile. Take
+\[
+ u=fv,\quad b=x+i(1+y)B_0,\qquad x,y\in\mathbb R .
+\]
+This uses only existing modes and a zero mode. Write
+$a=1+y$, $p=\langle f^2\rangle>0$, $r^2=\langle B_0^2\rangle>0$,
+$m_4=\langle B_0^4\rangle$, $e=1/16$. The R-619 reservoir
+density is $\sigma/2+\sigma^2/4$ and the exchange contribution
+is $-e\Re(\bar b u^Tu)$. Hence
+\[
+ \begin{split}
+ \Delta q &= x^2+(a^2-1)r^2,\\
+ \Delta F &= \Delta q/2+
+ [x^4+2x^2a^2r^2+(a^4-1)m_4]/4-epx,\\
+ \left.\frac{\partial(F,q)}{\partial(x,y)}\right|_0
+ &=\begin{pmatrix}-ep&r^2+m_4\\0&2r^2\end{pmatrix}.
+ \end{split}
+\]
+
+The determinant $-2epr^2$ is nonzero. The real inverse function
+theorem gives independent two-sided offsets in a common smaller
+open rectangle for the two labels. This is not a claim that every
+point of the larger sufficient rectangle must be populated.
+
+Indeed the fringe and $P$ are unchanged;
+$\Delta\sigma=x^2+(a^2-1)B_0^2$ and the conversion scalar changes
+by $f^2(x-iyB_0)$. The current variation
+$xa\nabla B_0/2$ has zero low projection because the transverse
+frequencies start at seven. All channel changes tend to zero
+uniformly in cutoff, so true discrepancies can be kept below
+$z_0/4,\rho/4$, even with worst-case allowed readout errors.
+These tests are initial only. The family has $A(0)=0$; the proof
+of section 4 did not assume this.
+
+The original exact-level examples remain included. The old
+$P,\sigma$ entries alone still suffice alongside all cell and
+fringe outputs. Their coverage extends to small product $L^2$
+neighborhoods relative to the level bands by polarization,
+the uniform order supremum and fixed cell volume. For the full
+record intersect with its own neighborhood as in R-628; no
+uniform $L^2$ continuity of the current or energy is inferred.
+
+\newpage
+\section{Devil's-advocate review}
+
+\paragraph{Can a bad estimate disprove transport?}
+No. Substituting the relaxed $R_0\le3\delta/4$ and adding two
+$\delta/96$ debits loses the old $(7/8)^2\delta$ comparison.
+Even using $7/8$ unchanged in the tail estimate and multiplying
+by $65/64$ would exceed the old tail allowance. These are
+failures of those estimates, not trajectories. Use the original
+squared distance and the tighter $5/6$ root bound.
+
+\paragraph{Is the charge shift a modified time law?}
+No. It is only a modulated energy. The sign is plus, and the
+linear charge derivative has weights $(1,2)$ for $q$, not for
+raw $Q$. Offset signs need not agree within or across preparations.
+The constants are proof choices of the predecessor at zero,
+not fitted best constants or new detector settings.
+
+\paragraph{Is admission vacuous or level determination automatic?}
+The Jacobian controls an actual finite-profile open image.
+The construction uses the unchanged exchange term. Losing its
+linear rank when the coefficient is formally set to zero in an
+algebra test would not prove impossibility. Neither initial
+energy nor charge is reconstructed from noisy cells. The result
+allows uncertain conserved values, not drift during evolution.
+
+\paragraph{Evidence.}
+Exact algebra, Fourier supports and adverse budgets supplement
+the analytic proof. Lean checks scalar identities and implications,
+not the functional estimates or the inverse function theorem.
+Internal independent and hostile reviews are not external peer
+review. External review is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-629; T-055-STATE-031; T-150; C6-SPACETIME-SIGNATURE.
+Precise statement: section 1; levels and transfer in sections 2--4.
+Scope: local admission, fixed volume/time, finite K/2K.
+Dependencies: P1, EXCH-001, R-584/619/622/623/627/628.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; scalar Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/level_bands.py
+Expected output: LEVEL-BANDS: PASS.
+Falsification gate: admitted level pair losing either signed gap.
+Tier before / after: C6 T1 / T1. T-054 unchanged.
+No-overclaim statement: no detector calibration, Pre-A or limit.
+Next required action: no automatic successor. Reopen on a defect.
+\end{verbatim}

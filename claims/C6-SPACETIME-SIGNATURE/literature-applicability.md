@@ -1170,3 +1170,22 @@ No external or legacy theorem supplies the new margin. Check transverse
 leakage, the complex square, true initial cost and the signed repair
 derivative independently. No priority or laboratory claim.
 [Contract](../../strategy/physical-candidates/T-055-STATE-030-contract-v1.json).
+
+## T-055-STATE-031: independent level tolerances
+
+SATISFIED: R-584 section 1 gives coercivity state by state.
+R-619 sections 4--6 give the shifted remainder and derivative.
+R-622 sections 1, 2, 9 fix the pair, transport and reference gap.
+R-623 sections 4--5 fix the transfer estimates and two sharp tails.
+R-627 sections 2--6 and R-628 sections 2--5 fix detector and errors.
+VIOLATED: equal F,q in the initial estimate and a priori bounds.
+Do not import the equal-level conclusion. Pay both offsets and
+continue the constructive estimates, including the K-dependent tail
+coefficient without changing K1. Test actual level variation using
+the real exchange term and the elementary inverse function theorem.
+
+The selected legacy reference and C6 note search for level bands,
+unequal charge and noisy energy yielded no prior matching proof.
+No legacy or external model theorem is imported. The new test is
+finite-flow admission, not detector calibration or a priority claim.
+[Contract](../../strategy/physical-candidates/T-055-STATE-031-contract-v1.json).

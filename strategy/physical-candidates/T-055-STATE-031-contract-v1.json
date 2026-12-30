@@ -1,0 +1,74 @@
+{
+  "id": "T-055-STATE-031-CONTRACT-v1",
+  "date": "2026-12-30",
+  "base": "93df2e23e7ab9762bf6348292211f2b4ebbecc29",
+  "task_id": "T-150",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "strategy/physical-candidates/T-055-STATE-030-contract-v1.json": "2e781a72e125efa5d19185e12d6fedb0d5a103a0473bfb570521a42fc4e5da75",
+    "strategy/physical-candidates/T-055-STATE-030-result-v1.json": "4f9c2c7c27d1a2c6ab37ba26080e19b0e44f7126178df745de7dda3d0e7f8871",
+    "claims/C6-SPACETIME-SIGNATURE/notes/noisy-record-261230-v1.0.tex.txt": "e4dcb060caf719d8d5dad87f7fdddd756e79e2bbea8bc285848130ad88eb950f",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-30-noisy-record.json": "fd2ce8ffe797a457d17e04016c4fc95cf2e29bb24ff83a94ac025c134e7fa377",
+    "verification/scripts/noisy_record.py": "e313f3b44f27f9c3442fb15498f68f856a1c9fe0b322e7cdb9bdeef48632c164",
+    "strategy/physical-candidates/T-055-STATE-029-contract-v1.json": "c3afdfdc947f48973400af525f72cfa20d207cadb6eaf9dad2ac2ac1189abdb6",
+    "strategy/physical-candidates/T-055-STATE-029-result-v1.json": "e6b97537cfd66a4a6ff8115ce73bcd7c14e8fdd32a86a3d57c5c14f306fe7853",
+    "claims/C6-SPACETIME-SIGNATURE/notes/cell-fringe-261230-v1.0.tex.txt": "b685781c855715af16573255c84e75f7c22d41b4419ae2c3467e08d389209ee2",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-30-cell-fringe.json": "4657f498d8509e8c02c6ead327199e6834416a70a51a0324c0c1b50bdb832398",
+    "verification/scripts/cell_fringe.py": "e8644d9dd28a2752c25f1e25dba38787404677d0efbd97bdb3d2d3c41a8afd6b",
+    "claims/C6-SPACETIME-SIGNATURE/notes/one-fringe-261229-v1.0.tex.txt": "ab4ea510338a309c2d5f4a8c13f0cbccbbe8cb5b4874ae2b3ba7e462bc5abf62",
+    "claims/C6-SPACETIME-SIGNATURE/notes/common-data-reservoir-tails-261121-v1.0.tex.txt": "de8df39972ba3d1a9f2e836bf1cde88f726a83fb04ada10820b72fb189414cdb",
+    "claims/C6-SPACETIME-SIGNATURE/notes/nodal-screen-261229-v1.0.tex.txt": "02d0ffd3f6dfcdebc64bf96f435fe917c4533041a78577c39860f1cf2e99ca91",
+    "claims/C6-SPACETIME-SIGNATURE/notes/phase-triads-261229-v1.0.tex.txt": "ba767f03c8f6282b3ce22a04472e21bcdb831c61bd8e80f019124d1553b8ca15",
+    "claims/C6-SPACETIME-SIGNATURE/notes/robust-sixth-261229-v1.0.tex.txt": "3f9147a6d99cb1664f1262db0b7fcb9065c5d39c29f44dfc2ab1d090195d2abe",
+    "claims/C6-SPACETIME-SIGNATURE/notes/rough-gap-261228-v1.0.tex.txt": "4cfe8ce8ad26b6ec31c33d9980c51fb665ab0dc8e2b479b2034943ae0a9e5865",
+    "claims/C6-SPACETIME-SIGNATURE/notes/sixth-transport-261229-v1.0.tex.txt": "5783486d2f8764e9ba12ebd666c6ae0af676c5dc1885e1ce83d199607e54a082",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt": "9de4bb3c1422bdb7b7e5cd6dfa1e5a01d6947dc527374969d400ab17a4c78adf",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-limit-261228-v1.0.tex.txt": "70451f589af12e477144adeaa144b1cbdf62429bc1bb98435ef249f922b5ad69",
+    "claims/C6-SPACETIME-SIGNATURE/notes/classii-weak-limit-261121-v1.0.tex.txt": "3c6919102f666d1d1f436f9500c6728166685a5afff0c81dc06ee2b463e3bdc1"
+  },
+  "inputs": {
+    "M": 6,
+    "N": 7,
+    "mode": [
+      6,
+      0,
+      0
+    ],
+    "a": "1/100",
+    "diagonal_phases_in_pi": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "charge_weights": [
+      "1/2",
+      "1"
+    ]
+  },
+  "scope": "Same P1 / EXCH-001, both floors, periodic side 16, K/2K, original time and R-622 first-root pair. Independent bands about H/4096=E_h and Q=11008/27, no rescaling.",
+  "observable": "A=mean cos(6 theta_1) times local charge (product inside mean); D=(A+(t)-A+(0))-(A-(t)-A-(0)). Same axes, no shifts in the test.",
+  "order": "First freeze ANY R-622 section 9 T,K0,d. Require original [T/2,T], density gap >=3d/4 for all K>=K0 and integrated transport gap >=d/2 for K>=K1. Require both labels, relative neighborhoods and positive component noise independent of K. Permit abstention outside.",
+  "readout": {
+    "geometry": {
+      "side": 16,
+      "dimension": 3,
+      "cube_side": 1,
+      "radius": 3
+    },
+    "mesh": "n per axis, h=16/n, n set before K. Equal cubic cells. Means, not integrals.",
+    "cell": "Mean tr P, mean sigma, and complex mean v^T W v per cell. Allow arbitrary absolute errors per real output. Simultaneously match a single translated template. No full-space powers and no complex raw field outputs.",
+    "fringe": "One real ordered off-diagonal sum with weights n^(-6) (1-(dist_centers+sqrt(3)h)^2/9)_+ times Re of order cell mean overlaps. Instrument returns the normalized sum only. Same-cell and per-pair readouts forbidden.",
+    "noise": "Original positive per-mean and final sum allowance unchanged. Additionally noisy old entries with a separately constructed uniform positive tolerance. May abstain. No future inputs.",
+    "old": "Require the full noisy old record to fit the common template within a prescribed band. Also prove sufficiency using P and sigma alone from the old record; other fields may be diagnostic. Distinguish coverage under this stronger rule."
+  },
+  "domain": "Opposite admissions at the same cutoff, arbitrary independent offsets in positive bands. No exact H or Q or old record equality. Both references and neighborhoods must pass. No new channels or altered existing errors.",
+  "question": "With every R-628 detector and error threshold fixed, can both energy and total charge have independent positive tolerances without losing either signed gap on the original window?",
+  "tests": "Keep R-628 sections 2-3 using the constructive bounds from R-584/619/623 evaluated before widening. No recomputation of detector parameters. Test the stronger R-628 gaps 25d/32, 33d/64 at the original cutoffs. Track normalized vs total levels, transverse loss, relative energy, four defect terms and true initial mismatch. Test independent level variation on actual initial data. No regularity or noise independence assumptions.",
+  "stop": "One analytic proof or actual counterexample, otherwise identify the missing uniform inequality. Do not infer a dynamical counterexample from a loose budget. No automatic successor or physical claim."
+}

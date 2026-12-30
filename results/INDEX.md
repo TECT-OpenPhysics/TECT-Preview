@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**453 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**454 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-629`](../RESULTS-LEDGER.md#r-629) | Independent energy and charge bands at fixed detector precision | See authority |
 | [`R-628`](../RESULTS-LEDGER.md#r-628) | Stable transport with a noisy low record | See authority |
 | [`R-627`](../RESULTS-LEDGER.md#r-627) | Finite detector cells and one intercell fringe | See authority |
 | [`R-626`](../RESULTS-LEDGER.md#r-626) | One short-range fringe restores the transport certificate | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-607`](../RESULTS-LEDGER.md#r-607) | Initial low records need not predict later low records | See authority |
 | [`R-606`](../RESULTS-LEDGER.md#r-606) | Resolution of reservoir carriers in native histories | See authority |
 | [`R-605`](../RESULTS-LEDGER.md#r-605) | Native visibility of a hidden reservoir sign | See authority |
-| [`R-604`](../RESULTS-LEDGER.md#r-604) | A finite phase reference is not a finite list of readings | See authority |
 
 Search without loading the full ledger:
 

@@ -1,0 +1,30 @@
+{
+  "id": "T-055-STATE-031-RESULT-v1",
+  "task_id": "T-150",
+  "date": "2026-12-30",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-629",
+  "exploration_id": "EXP-001912",
+  "overall_verdict": "PROVED_INDEPENDENT_LEVEL_BANDS_WITH_UNCHANGED_READOUT",
+  "question": "With every R-628 detector and error threshold fixed, can both energy and total charge have independent positive tolerances without losing either signed gap on the original window?",
+  "scope": "Same P1 / EXCH-001, both floors, periodic side 16, K/2K, original time and R-622 first-root pair. Independent bands about H/4096=E_h and Q=11008/27, no rescaling.",
+  "family": "Keep the R-628 constructive constants evaluated at the target levels, all detector channels and error budgets, initial comparison, time window and cutoffs. Admit each partner in a common positive rectangle of normalized energy and charge offsets.",
+  "statement": "For opposite admissions on all [T/2,T], the axial sixth density gap is at least 25d/32 for K>=K0 and the signed integrated transport gap at least 33d/64 for K>=K1. Each label realizes independently variable levels in a smaller open rectangle.",
+  "method": "Use spare true cell discrepancy and continuous proof majorants. The relative energy has a constant offset Delta F + Lambda Delta q; debit both absolute errors before evolution. Keep the 7/16 squared distance and inflate both parts of the projection bound. An exchange-driven two-variable level map has nonsingular derivative.",
+  "boundary": "Original levels may differ between preparations, not drift along a trajectory. Constructive majorants, not arbitrary best constants. No inference of the levels or current from cells. Outside the tests abstain; exhausted relaxed estimates are not counterexamples.",
+  "reproduce": "python -B -X utf8 verification/scripts/level_bands.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/level_bands.py --lean-cache verification/lean/.lake/packages",
+  "falsifier": "An actual admitted pair on the prescribed bands violating either gap. Recheck if a dependence on the cutoff enters a proof majorant.",
+  "non_claims": "No calibrated precision, global inverse, continuum, physical Pre-A, QFT or gravity. C6 T1 and T-054 unchanged. STATE-023 remains parked.",
+  "next_action": "No automatic successor. Reopen on a concrete defect or separately authorized precision target.",
+  "verification": "33 checks including R-628 replay, ten scalar Lean facts. Internal independent transfer and witness review and hostile detector and code checks. No full formalization or external review.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-031-contract-v1.json": "ab66f27efc897af05251eca10fdd43a1d4ff974ecc5e33beccd5b677c3156d25",
+    "verification/scripts/level_bands.py": "c8325d856d11f55d6e258cab086c0c6117bfc36c4aeef9d3618c342f662db5fb",
+    "verification/lean/Tect/LevelBands.lean": "c5ef764c276a41b1668e408bbf15a37176d6eb39775b34bef51289abb328ae97",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-30-level-bands.json": "e0bd5acbd6416133d1c0fce667cbd0cad8d19a4260394319b41353365f48403e",
+    "claims/C6-SPACETIME-SIGNATURE/notes/level-bands-261230-v1.0.tex.txt": "6113c6b576356673b2a337d049c90573695a4236ffad20edbfcd2bbadc155c5a",
+    "claims/C6-SPACETIME-SIGNATURE/notes/level-bands-261230-v1.0.pdf": "75fefdcde4adad58df93704d31b1a420f108dfd71f7f72eda080902b577744e3"
+  }
+}
