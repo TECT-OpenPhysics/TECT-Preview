@@ -1,0 +1,30 @@
+{
+  "id": "T-055-STATE-030-RESULT-v1",
+  "task_id": "T-149",
+  "date": "2026-12-30",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-628",
+  "exploration_id": "EXP-001911",
+  "overall_verdict": "PROVED_NOISY_LOW_RECORD_AT_FIXED_CELL_BUDGET",
+  "question": "With positive errors also on the old low record, do the same cell channels protect the frozen R-627 time window and both lower bounds independently of cutoff?",
+  "scope": "Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.",
+  "family": "Only H,Q exact. With the R-627 energy bound chosen globally on the levels, retain its mesh, four real means per cell and one signed intercell sum, its thresholds and witness order. Allow positive deterministic noise on every real and imaginary low record entry.",
+  "statement": "Opposite admissions give density difference >=25d/32 for K>=K0 and integrated transport >=33d/64 for K>=K1 throughout the original [T/2,T]. True unequal records occur at equal levels. The old P and sigma entries alone suffice alongside all R-627 detector channels.",
+  "method": "Pay for transverse mass via the noisy mean tensor, use exact orthogonality in the signed sum and retain the sharper square-root amplitude bound. The strict product-distance budget covers both the weighted mass error and the actual initial sixth difference. A signed third harmonic repairs a mixed axial perturbation.",
+  "boundary": "Abstain outside the noisy tests. Full record coverage is relative to the old record neighborhood; no uniform L2 continuity of reservoir current. The P,sigma-only old gate also covers relative L2 neighborhoods. The finite example has its own support threshold, not a new theorem cutoff.",
+  "reproduce": "python -B -X utf8 verification/scripts/noisy_record.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/noisy_record.py --lean-cache verification/lean/.lake/packages",
+  "falsifier": "Overlapping labels or an admissible opposite pair losing either gap with these errors; recheck on a concrete defect.",
+  "non_claims": "No noisy energy or charge, detector calibration, global inverse, continuum, physical Pre-A, QFT or gravity. C6 T1 and T-054 unchanged. STATE-023 remains parked.",
+  "next_action": "No automatic successor. Reopen on a defect or a separately authorized change in level precision.",
+  "verification": "73 checks including R-627 replay and ten scalar Lean facts twice. Independent internal transfer, direction and proof reviews; hostile code review corrected key collision and symbolic equality checks before issuance. No external or full formal review.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-030-contract-v1.json": "2e781a72e125efa5d19185e12d6fedb0d5a103a0473bfb570521a42fc4e5da75",
+    "verification/scripts/noisy_record.py": "e313f3b44f27f9c3442fb15498f68f856a1c9fe0b322e7cdb9bdeef48632c164",
+    "verification/lean/Tect/NoisyRecord.lean": "9119b52ccb52f1db6d6ec3288e9ae75f8c51d9b2c8aa4720510bf3b67deaed03",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-30-noisy-record.json": "fd2ce8ffe797a457d17e04016c4fc95cf2e29bb24ff83a94ac025c134e7fa377",
+    "claims/C6-SPACETIME-SIGNATURE/notes/noisy-record-261230-v1.0.tex.txt": "e4dcb060caf719d8d5dad87f7fdddd756e79e2bbea8bc285848130ad88eb950f",
+    "claims/C6-SPACETIME-SIGNATURE/notes/noisy-record-261230-v1.0.pdf": "ac4e711271bd879ab231b0bebe1d6a4fbce1b81acc0b50c46d8f537890f203b1"
+  }
+}

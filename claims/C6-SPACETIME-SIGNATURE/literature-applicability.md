@@ -1152,3 +1152,21 @@ tests, one common template shift and a cell cover of the nodal mass.
 Independent and hostile review check the mean normalization, ordered
 pairs, labels and cover. No detector calibration or priority claim.
 [Contract](../../strategy/physical-candidates/T-055-STATE-029-contract-v1.json).
+
+## T-055-STATE-030: noisy low record at fixed detector budget
+
+SATISFIED: R-584 section 1 and R-619 sections 4--6 give global
+equal-level control; R-623 sections 4--5 and R-624 section 5 give
+the same-cutoff estimates. R-622 sections 1, 2 and 9 fix the pair,
+balance and window. R-626 section 4 uses only the reference masses
+after scalarization. The detector is R-627 sections 1--2 and 6.
+VIOLATED: exact O in R-627. Do not import its collinearity, exact
+weighted mass, or vanishing initial sixth signal. Prove each replacement.
+R-623 section 2 supplies the repair direction, not the new moment formula.
+
+The selected legacy and C6 search for noisy low or old records and
+intercell fringes found the prior R-627 question but no matching proof.
+No external or legacy theorem supplies the new margin. Check transverse
+leakage, the complex square, true initial cost and the signed repair
+derivative independently. No priority or laboratory claim.
+[Contract](../../strategy/physical-candidates/T-055-STATE-030-contract-v1.json).

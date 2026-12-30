@@ -1,0 +1,334 @@
+% Title: Stable transport with a noisy low record
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-30; this version issued 2026-12-30
+% Status: R-628; T-055-STATE-030; auxiliary finite-flow theorem
+
+\section{Purpose and scope}
+
+Keep P1 / EXCH-001 with both floors, the side-16 periodic three-torus,
+$d\mu=dx/4096$, original dimensionless time and the $K,2K$ boxes.
+Only $H/4096=E_h$ and $Q=11008/27$ are exact. In particular, two
+initial records need not agree with one another or with a template.
+Use the original means, $\theta_j=\pi x_j/8$ and
+\[
+ P=uu^\dagger,\quad \sigma=|b|^2,\quad W=\bar b uu^T,\quad
+ J=\tfrac12\Im(u^\dagger\nabla u+\bar b\nabla b).
+\]
+Let $O=\Pi_6(P,\sigma,W,J)$, retaining all normalized Fourier
+coefficients in the old box. Fix the first-root direction $v$ and
+the two orbits $(fv,iB)$ from R-627 section 1. In its notation
+\[
+ \begin{split}
+ f&=F\cos^2\theta_1,\quad F=\sqrt{8p/3},\quad
+ p=43/216-2r^2>0,\quad a=1/100,\\
+ B&=c\Re[q_1e^{iy}+q_2e^{iz}
+     +s(q_1q_2e^{i(y+z)}+a q_1\bar q_2 e^{i(y-z)})],\\
+ c&=r\sqrt{2/(3+a^2)},\quad G=c(3+a),\quad
+ y=7\theta_2,\quad z=7\theta_3 .
+ \end{split}
+\]
+Here $s=\pm1$, $|q_j|=1$ are the transverse translate parameters,
+and $r$ is the original fixed positive magnitude. The template
+record $O_*$ is common. Write
+$A(t)=\langle\cos(6\theta_1)(|u|^2/2+\sigma)\rangle$.
+
+\paragraph{Theorem.}
+For any R-622 section 9 witness $T,K_0,d$ fixed first, the
+R-627 cells and one intercell sum still suffice with strictly
+positive uniform errors also on $O$. For opposite admissions at
+the same cutoff, on \emph{all} $[T/2,T]$, the signed density
+difference is at least $25d/32>3d/4$ for $K\ge K_0$.
+The signed integrated transport difference is at least
+$33d/64>d/2$ for the same $K\ge K_1$ as in R-627.
+
+\newpage
+\section{Fix the detector first}
+
+Choose the R-627 section 3 bound $A_0$ on $\|u\|_{H^2}$ using
+the entire equal-level set. This is permitted before any test:
+R-584 section 1 bounds $\|\Delta u\|_2$ from the energy and
+$\|u\|_2^2\le2Q/4096$, as used in R-619 section 4. Hence
+$\|u\|_\infty\le M_0=C_\infty A_0$ without an extra assumption.
+Use this convention from the outset, not a smaller bound known
+only for exact $O$. With the R-623 comparison constants and
+R-626 path constant $C_U$, freeze the R-627 sections 3--6 choices
+\[
+ \begin{split}
+ \delta&=\min\{1,(d/(8C_A))^2,(d/(32TC_E))^2\},\\
+ C_S&=4G^2+2,\quad C_M=2+2Gr(1+2FC_U),\\
+ \lambda&=\min\{1/2,\delta^2/(6C_S)\},\\
+ \epsilon&=\min\{1/2,pc/12,(\delta^2/(3C_U^2))^4,
+                   (\delta^2 F^2\lambda^4/(3C_M))^8\},\\
+ z_0&=\epsilon/D,\quad n=\lceil16/\min\{\lambda,z_0\}\rceil,
+ \quad h=16/n .
+ \end{split}
+\]
+Use precisely the $D$ of R-627 section 4. No subsequent
+adjustment to $n$, the cell error or the time window is needed.
+
+Read each cube mean of $\operatorname{tr}P,\sigma$ and the real
+and imaginary parts of $\omega=v^T Wv$. With center distance
+$d_{ij}$ periodic and $[u]_j$ denoting a mean, the last real
+channel is the \emph{single} output
+\[
+ I_h(u)=n^{-6}\sum_{i\ne j}
+ \big(1-(d_{ij}+\sqrt3h)^2/9\big)_+
+           \Re([u]_i^\dagger[u]_j).
+\]
+No individual raw means or overlaps are inputs. Allow error
+$z_0/4$ per new real reading. Require all measured discrepancies
+at most $z_0/2$ from the same translated cell template of that
+label, including its discrete fringe. Otherwise abstain.
+The two labels cannot both fit even without $O$: compare the
+two templates to each other by R-627 sections 4--5. Their complex
+cell differences are at most $2z_0$, both have the stated $L^1$
+bound, and the three normalized coefficients would give
+$2\le 3(4\epsilon/(pc))\le1$.
+
+\newpage
+\section{Noise on the entire old record}
+
+Let $m$ be the number of components of $u$. Set
+\[
+ \tau=\min\{\epsilon/8,(\epsilon/(1+M_0))^2,r^2,d/64\},
+ \qquad \rho=\tau/[4(m+1)(1+F^2)]>0 .
+\]
+Allow absolute errors $\rho/4$ in \emph{every} real and imaginary
+old entry. Require the measured old record within $\rho/2$ of
+$O_*$ entrywise, or abstain. True discrepancies are then at most
+$3\rho/4$ per real entry. All guarantees also hold with the old
+gate restricted to $P,\sigma$ (the old $W,J$ may be diagnostic).
+These are two nested rules on the same data; neither assumes a
+true record equality. No distribution or independence is needed.
+
+Write $u=Hv+w$ with $H=v^T u$, $w\perp v$ pointwise; the scalar
+$H$ hereafter denotes this component, not the Hamiltonian.
+The mean matrix differs from $pvv^T$ in operator norm at most
+$2m\rho$ by the entry bound, and its trace differs by at most
+$2m\rho$. Positivity therefore gives
+\[
+ |\|H\|_2^2-p|\le\tau,\quad
+ \|w\|_2^2\le4m\rho\le\tau,\quad
+ |\|b\|_2^2-r^2|\le\tau .
+\]
+Also
+\[
+ |\langle f^2\sigma\rangle-pr^2|\le 2F^2\rho\le\tau,
+ \qquad |A(0)|\le(m+2)\rho\le\tau.
+\]
+Indeed the Fourier coefficients of $f^2$ have absolute sum $F^2$
+and indices $0,\pm2,\pm4$ on the axis. The cosine uses the two
+sixth coefficients, with charge weights $1/2,1$. The inequalities
+are imposed before alignment: no invariance of a noisy rectangular
+error box under a complex phase rotation is needed.
+
+\newpage
+\section{Recover the unused phase margin}
+
+R-627 section 3's cell averaging estimate still gives
+$\|\operatorname{tr}P-f^2\|_2\le z_0+3hL\le\epsilon$.
+It only needs $A_0$ and the means. Thus
+\[
+ \||H|^2-f^2\|_2\le\epsilon+M_0\sqrt\tau\le2\epsilon .
+\]
+For the continuum spatial pair integral $I$ of R-626 evaluated
+at finite cutoff, use R-627 section 3 on the scalar $H$.
+All intercell cross terms with $w$ vanish by orthogonality;
+$|I_h(w)|\le\|w\|_2^2$ by the bounded kernel. Put
+$C_I=p(4\sqrt3/3+1)$. Since $h\le1$,
+\[
+ \begin{split}
+ |I(Hv)-I_h(Hv)|&\le(p+\tau)(4\sqrt3/3+1)h,\\
+ |I(Hv)-I(fv)|&\le z_0+2C_I h+5\tau\le2\epsilon .
+ \end{split}
+\]
+This pays both quadrature costs and the discarded transverse mass.
+
+Write $H=|H|\zeta$, $|\zeta|=1$, arbitrary at zeros.
+Crucially use the actual density norm, not its relaxed square
+bound from R-627. Then $\||H|-f\|_2\le\sqrt{2\epsilon}$.
+Both $\sqrt p$ and $\sqrt{p+\tau}$ are below one. By polarization,
+\[
+ 0\le I(fv)-I(f\zeta v)\le2\epsilon+2\sqrt{2\epsilon}
+ \le5\sqrt\epsilon .
+\]
+The nonnegative deficit equals the R-626 section 3 weighted
+pair difference. Section 4 there bounds the aligned $L^2$ error
+of $f\zeta$ by $B_0$ times its square root, with
+\[
+ B_0=\frac{24}{m_0}\sqrt{2F(F/2)/(1/3)},\quad
+ m_0=\frac{F}{48\cdot4096},\quad
+ C_U=1+B_0\sqrt{1+2\sqrt p}.
+\]
+Only the fixed reference weights enter the path argument, not
+the measured mass. Rotate both fields once with weights $(1,2)$.
+Then $\|H-f\|_2\le3C_U\epsilon^{1/4}$ and
+$\|u-fv\|_2\le4C_U\epsilon^{1/4}$ by adding $\sqrt\tau$.
+
+\newpage
+\section{Reservoir control and strict slack}
+
+Set $x=\epsilon^{1/8}$. Section 2 gives
+$x\le\delta/(\sqrt3 C_U)\le1/24$. Thus
+$\|u-fv\|_2\le C_U x/4$.
+Because $v$ is real the measured $\omega$ is exactly
+$\bar b H^2$ even with $w\ne0$. As $\|b\|_2\le2r$ and
+$\|\operatorname{tr}P\|_2\le F^2+1$, the $L^1$ bound on
+$\omega$ costs at most twice the R-627 constant $R=r(F^2+1)$.
+Its center-value test against $iB$ therefore gives
+\[
+ |\langle iB(\omega+i f^2 B)\rangle|\le 2\epsilon .
+\]
+In detail the cell discrepancy costs $2z_0 U$ and the two center
+errors together at most $2\sqrt3 h RV$, with
+$U=1+G$, $V=(7\pi/8)\sqrt2 U$, covered by $2Dz_0$.
+
+Use the complex square identity of R-626 section 5 after alignment:
+\[
+ \|H^2-f^2\|_2\le 2\epsilon+6F C_U x^2.
+\]
+The contribution of the true, no longer exact, weighted mass
+must be paid once. Since $\langle f^2 B^2\rangle=pr^2$,
+\[
+ \begin{split}
+ M&=\langle f^2|b-iB|^2\rangle\\
+  &=\langle f^2\sigma\rangle+pr^2-2\Re\langle iB\bar b f^2\rangle\\
+  &\le \tau+4\epsilon+4Gr(2\epsilon+6F C_U x^2)\\
+  &\le 6 C_M x^2\le C_M x/4 .
+ \end{split}
+\]
+R-627's nodal cover still has volume at most $2\lambda$ and
+each touching cell has $[\sigma]_j\le G^2+1$. Outside the cover
+$f^2\ge F^2\lambda^4$. Hence the initial aligned product distance
+$R_0$ satisfies
+\[
+ R_0^2\le C_U^2 x^2/16+2C_S\lambda+
+ \frac{C_M x}{4 F^2\lambda^4}
+ \le \frac{1/16+1+1/4}{3}\delta^2=\frac7{16}\delta^2 .
+\]
+In particular $R_0\le3\delta/4$ and
+$\sqrt{R_0}\le(7/8)\sqrt\delta$.
+
+\newpage
+\section{Pay the actual initial difference}
+
+R-619 sections 4--6 and R-623 sections 4--5 apply at the same
+cutoff, as in R-624 section 5. Equal energy and charge make the
+initial shifted relative energy a smooth reference linear test.
+Its growth bound needs no individual low-mode equality. Thus
+the density comparison costs $C_A\sqrt{R_0}$ per solution,
+and each of the two projection defects costs
+$C_E(K^{-4}+\sqrt{R_0})$ per solution. Only the references
+need smooth propagation. Fixed transverse translations and constant
+phases commute with the masks and dynamics and preserve the axial
+test and integrated transport, even for a noisy record.
+No alignment changes during evolution.
+
+For any $K\ge K_0$ and $t\in[T/2,T]$ this yields
+\[
+ \Delta A(t)=A_+(t)-A_-(t)\ge d-2(7/8)d/8=25d/32.
+\]
+For $K\ge K_1$ use exactly $K_1^{-4}\le d/(32TC_E)$
+as before. With $a_6=\cos(6\theta_1)$ the original balance is
+$A'=\Phi-E_u-E_b$,
+$\Phi=\Im\langle a_6 u^\dagger(\Delta^2-Z_0\Delta)u\rangle$.
+The four integrated defect costs total at most
+$4(1+7/8)d/32=15d/64$. Hence
+\[
+ \int_0^t(\Phi_+-\Phi_-)\,ds
+ \ge \Delta A(t)-|\Delta A(0)|-15d/64
+ \ge (50-2-15)d/64=33d/64 .
+\]
+The old relaxed budget $3d/4-d/4$ would not pay for any initial
+mismatch. Exhausting that budget would be a failed estimate,
+not a pair of solutions violating the conclusion.
+
+\paragraph{Coverage.}
+Both references pass even for worst-case errors. True records
+within $\rho/4$ and channels within $z_0/4$ suffice. The
+$P,\sigma$ low coefficients are uniformly continuous in product
+$L^2$ on the levels by polarization. The R-627 section 6 cell
+bounds still hold using $|H|\le |u|$ and fixed cell volume.
+Thus the rule that needs only old $P,\sigma$ covers uniform
+relative $L^2$ neighborhoods; the full test covers their
+intersection with the stated old-record neighborhood, including
+small R-623 moving repairs. We do not infer uniform $L^2$
+continuity of the reservoir current.
+
+\newpage
+\section{A true unequal-record family}
+
+For each sign use the untranslated $B$ with $\phi=0,\pi$
+respectively as in R-623 section 2. Keep $u=fv$, and set
+\[
+ \begin{split}
+ C&=\cos(3y+3z+3\phi),\quad Z=\cos(6\theta_1) B/r,\\
+ D_1&=\alpha B+\ell C,\qquad
+ \alpha=\sqrt{1-(\ell^2+j^2)/(2r^2)},\quad b=i(D_1+jZ) .
+ \end{split}
+\]
+These fixed profiles fit when $2K\ge21$. Orthogonality gives
+$\langle B C\rangle=0$, $\langle C^2\rangle=\langle Z^2\rangle=1/2$
+and $\langle D_1 Z\rangle=0$, so $\|b\|_2^2=r^2$ exactly.
+Unlike R-623, solve the actual new fourth-moment equation
+\[
+ \left\langle D_1^4+3j^2D_1^2 B^2/r^2+
+       3j^4 B^4/(8r^4)-B^4\right\rangle=0 .
+\]
+At zero its $\ell$ derivative is $4\langle B^3 C\rangle=c^3/2$:
+only the two extremal diagonal triples contribute. Local implicit
+solution yields $\ell=O(j^2)$ by evenness. There is no reservoir
+gradient energy and the exchange term vanishes by reality versus
+imaginary phase. This preserves both levels exactly.
+The initial axial coefficient is
+\[
+ A(0)=j\langle D_1 B\rangle/r=\alpha j r .
+\]
+Only the mixed term survives the axial average. Choose opposite
+nonzero $j$ of sufficiently small fixed magnitude in the two
+labels. The true initial difference is nonzero; both currents
+vanish. All measurements converge to the respective templates
+as $j\to0$ independently of $K$ by the fixed finite profiles.
+Thus the full test is not merely an exact-record test with noisy
+numbers printed on top. The witness does not raise the cutoff
+thresholds of the theorem.
+
+\newpage
+\section{Devil's-advocate review}
+
+\paragraph{What if a mean entry error hides a transverse mode?}
+A norm bound on the array without positivity would not give the
+needed statement. Here the residual mass is trace minus a
+nonnegative longitudinal quadratic form, and its cost is the
+square root of a mean error. Dropping this square root or
+asserting pointwise collinearity is invalid.
+
+\paragraph{Can reservoir fluctuations or current spoil the test?}
+Only the $L^2$ mass, smooth weighted mean, measured weak conversion
+and direct cell cover are used. No derivative of $b$ and no
+reconstruction of the old current from a cell are required.
+A state failing the full current gate need not violate transport.
+
+\paragraph{Are the numbers a numerical experiment?}
+No. The verifier uses exact rational budget controls, signed
+Fourier convolution for both corrections and finite adverse
+fixtures for the initial cost, projection and normalization.
+The witness checks use the derivative of the actual moment,
+not a fitted root or a future observation. They do not compute
+a feasible instrument tolerance. Internal independent and hostile
+checks are not external peer review; external review is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-628; T-055-STATE-030; T-149; C6-SPACETIME-SIGNATURE.
+Precise statement: sections 1--3; transfer and coverage in section 6.
+Scope: finite K/2K, both levels exact, all initial channels noisy.
+Dependencies: P1, EXCH-001, R-584/619/622/623/624/626/627.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; scalar Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/noisy_record.py
+Expected output: NOISY-RECORD: PASS.
+Falsification gate: ambiguous labels or an admitted failed gap.
+Tier before / after: C6 T1 / T1. T-054 unchanged.
+No-overclaim statement: no instrument, Pre-A, QFT or continuum.
+Next required action: no automatic successor. Reopen on a defect.
+\end{verbatim}

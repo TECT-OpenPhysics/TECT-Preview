@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 129
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 130
 
 ## In progress
 
@@ -444,4 +444,7 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
   - _updated 2026-12-29_
 - **T-148** T-055-STATE-029: certify the frozen transport gap using finite cell means and one signed intercell sum  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-627 / EXP-001910: four real composite means per cell and one signed intercell sum suffice uniformly in cutoff, with exact O and unchanged window. No T-054 change.
+  - _updated 2026-12-30_
+- **T-149** T-055-STATE-030: noisy low record and fixed detector transport  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-628 / EXP-001911: positive noise on the old record at fixed R-627 detector budget with both levels exact. T-054 unchanged.
   - _updated 2026-12-30_

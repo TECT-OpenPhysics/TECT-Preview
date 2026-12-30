@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-628](#r-628) | T-055-STATE-030 | Stable transport with a noisy low record. |
 | [R-627](#r-627) | T-055-STATE-029 | Finite detector cells and one intercell fringe. |
 | [R-626](#r-626) | T-055-STATE-028 | One short-range fringe restores the transport certificate. |
 | [R-625](#r-625) | T-055-STATE-027 | A nodal obstruction to composite-only transport prediction. |
@@ -21305,3 +21306,14 @@ Bound cell density error from energy, omit self pairs at cost p/n^3, and test W 
 Abstain outside both labels. Uniformity over shifts does not imply invariance of decisions at the noise edge. Per-mean errors and one final sum error only. No practical grid size, unchanged R-626 tolerance, absolute calibration, noisy old record, or optimality.
 Reuse: local mathematical readout, not experimental validation. C6 T1 unchanged.
 [Proof](claims/C6-SPACETIME-SIGNATURE/notes/cell-fringe-261230-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-029-result-v1.json).
+
+<a id="r-628"></a>
+### R-628 -- Stable transport with a noisy low record
+
+Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.
+Only H,Q exact. With the R-627 energy bound chosen globally on the levels, retain its mesh, four real means per cell and one signed intercell sum, its thresholds and witness order. Allow positive deterministic noise on every real and imaginary low record entry.
+Opposite admissions give density difference >=25d/32 for K>=K0 and integrated transport >=33d/64 for K>=K1 throughout the original [T/2,T]. True unequal records occur at equal levels. The old P and sigma entries alone suffice alongside all R-627 detector channels.
+Pay for transverse mass via the noisy mean tensor, use exact orthogonality in the signed sum and retain the sharper square-root amplitude bound. The strict product-distance budget covers both the weighted mass error and the actual initial sixth difference. A signed third harmonic repairs a mixed axial perturbation.
+Abstain outside the noisy tests. Full record coverage is relative to the old record neighborhood; no uniform L2 continuity of reservoir current. The P,sigma-only old gate also covers relative L2 neighborhoods. The finite example has its own support threshold, not a new theorem cutoff.
+Reuse: noisy local transport, not a physical identification. C6 T1 unchanged.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/noisy-record-261230-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-030-result-v1.json).

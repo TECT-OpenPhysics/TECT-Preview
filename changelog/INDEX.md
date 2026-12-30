@@ -5,7 +5,7 @@ Compact generated reader surface. The append-only authority is
 record 568 / commit `4db22f4e` and no longer grows.
 Post-cutover full bodies live exactly once in bounded pages under `pages/`.
 
-**1191 accepted events** · latest 25 shown below · machine locator: `index.json`
+**1192 accepted events** · latest 25 shown below · machine locator: `index.json`
 
 Search the complete authority without loading every page:
 
@@ -17,6 +17,7 @@ python verification/scripts/changelog.py search --text <phrase>
 
 | Date | Event | Claims | Full entry |
 |---|---|---|---|
+| 2026-12-30 | `20261230-r-628-stable-transport-with-a-noisy-low-record` — [R-628: Stable transport with a noisy low record] - 2026-12-30 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261230-r-628-stable-transport-with-a-noisy-low-record) |
 | 2026-12-30 | `20261230-r-627-finite-detector-cells-and-one-intercell-f` — [R-627: Finite detector cells and one intercell fringe] - 2026-12-30 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261230-r-627-finite-detector-cells-and-one-intercell-f) |
 | 2026-12-29 | `20261229-r-626-one-short-range-fringe-restores-the-trans` — [R-626: One short-range fringe restores the transport certificate] - 2026-12-29 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261229-r-626-one-short-range-fringe-restores-the-trans) |
 | 2026-12-29 | `20261229-r-625-a-nodal-obstruction-to-composite-only-tra` — [R-625: A nodal obstruction to composite-only transport prediction] - 2026-12-29 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261229-r-625-a-nodal-obstruction-to-composite-only-tra) |
@@ -41,7 +42,6 @@ python verification/scripts/changelog.py search --text <phrase>
 | 2026-12-15 | `20261215-r-609-t-055-state-008-prediction-rank-2026-12-1` — [R-609 / T-055-STATE-008: prediction rank] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261215-r-609-t-055-state-008-prediction-rank-2026-12-1) |
 | 2026-12-15 | `20261215-r-608-t-055-state-007-cubic-prediction-2026-12` — [R-608 / T-055-STATE-007: cubic prediction] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261215-r-608-t-055-state-007-cubic-prediction-2026-12) |
 | 2026-12-15 | `20261215-r-607-t-055-state-006-unresolved-triad-and-nati` — [R-607 / T-055-STATE-006: unresolved triad and native prediction] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261215-r-607-t-055-state-006-unresolved-triad-and-nati) |
-| 2026-12-15 | `20261215-r-606-t-055-state-005-native-history-bandwidth` — [R-606 / T-055-STATE-005: native history bandwidth and carrier ambiguity] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001119-001168.md#20261215-r-606-t-055-state-005-native-history-bandwidth) |
 
 ## Post-cutover pages
 
@@ -49,7 +49,7 @@ Each full event body after the cutover occurs in exactly one page.
 
 | Ordinals | Events | Page |
 |---|---:|---|
-| 1169–1191 | 23 | [001169-001218.md](pages/001169-001218.md) |
+| 1169–1192 | 24 | [001169-001218.md](pages/001169-001218.md) |
 | 1119–1168 | 50 | [001119-001168.md](pages/001119-001168.md) |
 | 1069–1118 | 50 | [001069-001118.md](pages/001069-001118.md) |
 | 1019–1068 | 50 | [001019-001068.md](pages/001019-001068.md) |
