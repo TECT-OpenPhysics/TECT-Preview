@@ -22,6 +22,7 @@ policy in `governance/development-history.md`.
 
 | ID | Result | Summary |
 |---|---|---|
+| [R-627](#r-627) | T-055-STATE-029 | Finite detector cells and one intercell fringe. |
 | [R-626](#r-626) | T-055-STATE-028 | One short-range fringe restores the transport certificate. |
 | [R-625](#r-625) | T-055-STATE-027 | A nodal obstruction to composite-only transport prediction. |
 | [R-624](#r-624) | T-055-STATE-026 | Finite invariant readings for the sixth charge harmonic. |
@@ -21293,3 +21294,14 @@ A nonnegative phase deficit controls cube neighbors and their periodic paths. Us
 Abstain outside the two tests. This is one real aggregate over a range of separations, not a single pair or fixed lag. Full spatial moments are used. No minimal total reading count, numerical precision guarantee, or equipment specification.
 Reuse: local robust transport certificate, not a physical readout. C6 T1 unchanged.
 [Proof](claims/C6-SPACETIME-SIGNATURE/notes/one-fringe-261229-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-028-result-v1.json).
+
+<a id="r-627"></a>
+### R-627 -- Finite detector cells and one intercell fringe
+
+Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.
+Keep exact Pi_6(P,sigma,W,J). Read four real composite cell means per cube and one ordered intercell sum of signed order interference, padded to physical range three. No individual field or separate pair readings.
+For any frozen R-622 section 9 T,K0,d, a fixed finite n^3 grid and positive per-channel noise budget suffice for opposite admissions to imply the axial sixth density gap >=3d/4 on all [T/2,T] for K>=K0 and integrated transport gap >=d/2 for K>=K1. Both relative neighborhoods pass, including moving asymmetric repairs.
+Bound cell density error from energy, omit self pairs at cost p/n^3, and test W weakly against one translated pattern. Cover the zero strip by cells and bound reservoir mass there directly, not by substituting squared cell means for full moments. Section 6 fixes the grid and error before K.
+Abstain outside both labels. Uniformity over shifts does not imply invariance of decisions at the noise edge. Per-mean errors and one final sum error only. No practical grid size, unchanged R-626 tolerance, absolute calibration, noisy old record, or optimality.
+Reuse: local mathematical readout, not experimental validation. C6 T1 unchanged.
+[Proof](claims/C6-SPACETIME-SIGNATURE/notes/cell-fringe-261230-v1.0.tex.txt), [certificate](strategy/physical-candidates/T-055-STATE-029-result-v1.json).

@@ -5,10 +5,11 @@
 
 Authorities: `RESULTS-LEDGER.md`.
 
-**451 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
+**452 registered results.** Latest 25 are shown; full statements, boundaries, proof anchors, and publication targets remain in the authority.
 
 | ID | Result | Tier/scope |
 |---|---|---|
+| [`R-627`](../RESULTS-LEDGER.md#r-627) | Finite detector cells and one intercell fringe | See authority |
 | [`R-626`](../RESULTS-LEDGER.md#r-626) | One short-range fringe restores the transport certificate | See authority |
 | [`R-625`](../RESULTS-LEDGER.md#r-625) | A nodal obstruction to composite-only transport prediction | See authority |
 | [`R-624`](../RESULTS-LEDGER.md#r-624) | Finite invariant readings for the sixth charge harmonic | See authority |
@@ -33,7 +34,6 @@ Authorities: `RESULTS-LEDGER.md`.
 | [`R-605`](../RESULTS-LEDGER.md#r-605) | Native visibility of a hidden reservoir sign | See authority |
 | [`R-604`](../RESULTS-LEDGER.md#r-604) | A finite phase reference is not a finite list of readings | See authority |
 | [`R-603`](../RESULTS-LEDGER.md#r-603) | No cutoff-uniform inverse on the R-602 joint levels | See authority |
-| [`R-602`](../RESULTS-LEDGER.md#r-602) | Momentum completes the spatial register at finite cutoff | See authority |
 
 Search without loading the full ledger:
 

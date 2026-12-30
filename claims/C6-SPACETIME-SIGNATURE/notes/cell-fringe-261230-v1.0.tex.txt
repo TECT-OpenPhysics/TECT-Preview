@@ -1,0 +1,285 @@
+% Title: Finite detector cells and one intercell fringe
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-30; this version issued 2026-12-30
+% Status: R-627; T-055-STATE-029; auxiliary robust admission theorem
+
+\section{Purpose and scope}
+
+Keep P1 / EXCH-001 with both floors on the periodic side-16 three-torus,
+$d\mu=dx/4096$, the $K,2K$ boxes, dimensionless canonical time,
+$H/4096=E_h$, $Q=11008/27$, and the exact R-622 initial record
+$O=\Pi_6(P,\sigma,W,J)$ including current. These are domain conditions;
+only the new readings have errors. Use
+\[
+ P=uu^\dagger,\quad \sigma=|b|^2,\quad W=\bar b uu^T,\qquad
+ \omega=v^T Wv,\quad \theta_j=\pi x_j/8 .
+\]
+Use the first-root real unit vector $v$ and $r$ in R-622 section 1.
+For $s=\pm1$, unit complex $q_1,q_2$, set
+\[
+ \begin{split}
+ a&=1/100,\quad p=43/216-2r^2,\quad F=\sqrt{8p/3},\\
+ c&=r\sqrt{2/(3+a^2)},\quad f=F\cos^2\theta_1,\quad
+ y=7\theta_2,\quad z=7\theta_3,\\
+ B&=c\Re[q_1e^{iy}+q_2e^{iz}
+      +s(q_1q_2e^{i(y+z)}+a q_1\bar q_2 e^{i(y-z)})].
+ \end{split}
+\]
+The templates $(fv,\beta)$, $\beta=iB$, are exactly transverse
+translates of the two references. $G=c(3+a)$ bounds $|B|$.
+An overall phase with weights $(1,2)$ is invisible to the readings.
+
+\paragraph{Theorem.}
+Freeze any R-622 section 9 witness $T,K_0,d$ first. A finite
+cubic grid and a strictly positive error allowance, both independent
+of $K$, suffice for local admission. For any two opposite admissions
+in label order, on the entire interval $[T/2,T]$,
+\[
+ A_+(t)-A_-(t)\ge3d/4,\qquad
+ A(t)=\langle\cos(6\theta_1)(|u|^2/2+|b|^2)\rangle
+\]
+for all $K\ge K_0$. Integrated transport from zero differs by at
+least $d/2$ for $K\ge K_1\ge K_0$. Both orbits and relative
+neighborhoods pass. The test may abstain; it is not a global inverse.
+
+\newpage
+\section{Finite data, including the exact interference convention}
+
+Tile by $n^3$ cubes $C_j$ of side $h=16/n$ and mass $w=n^{-3}$.
+Write $[g]_j=w^{-1}\int_{C_j}g\,d\mu$. Measure four real channels
+per cube:
+\[
+ [\operatorname{tr}P]_j,\quad [\sigma]_j,\quad
+ \Re[\omega]_j,\quad\Im[\omega]_j.
+\]
+Measure just one more real channel. With $d_{ij}$ the shortest
+periodic Euclidean distance between centers and $k(t)=(1-t^2/9)_+$,
+it is
+\[
+ I_h=w^2\sum_{i\ne j}k(d_{ij}+\sqrt3 h)
+              \Re\big([u]_i^\dagger [u]_j\big).
+\]
+This specifies an integrated bilinear response, not $[u]_j$ as
+accessible data. Pairs are ordered. Self pairs are omitted. Every
+contributing point pair has distance below three. There is no
+separation-resolved array, raw field or microscopic norm input.
+Noise applies to the final sum, not to hypothetical internal fields.
+
+\paragraph{Rule.}
+For the $z_0>0$ specified in section 6, allow arbitrary errors
+of size at most $z_0/4$ per real reading. Accept $s$ if for some
+single transverse translate all $4n^3+1$ measured entries differ
+from that template's \emph{cell} entries by at most $z_0/2$.
+Otherwise abstain. Template means follow by integrating the displayed
+trigonometric polynomials. The translate search is compact, with
+real polynomial constraints on two unit circles: no unknown phase
+is supplied. Section 5 excludes simultaneous labels.
+
+True component discrepancies for an admitted label are at most
+$3z_0/4\le z_0$. In particular the complex mean discrepancy costs
+at most $2z_0$. The proof compares to the same translate throughout.
+Free translations need not commute with grid sampling. We require
+uniform guarantees for all shifts, not identical cell vectors or
+an invariant decision on the edge of the acceptance band.
+
+\newpage
+\section{Two uniform replacements}
+
+Let $g=\operatorname{tr}P-f^2$. By R-584 section 1 the original
+energy bounds $\|\Delta u\|_2$ on these levels: the spectral lower
+bound has positive leading coefficient $Y/2$ and all negative
+remainders cost at most a constant times $\|u\|_2^2=p$.
+This is its statewise coercivity, not its common-data conclusion.
+In particular fix $A_0$ bounding $\|u\|_{H^2}$ uniformly.
+The Fourier Cauchy--Schwarz bound using the summable weights
+$(1+|\pi m/8|^2)^{-2}$ in three dimensions gives
+$\|u\|_\infty\le C_\infty A_0$. Hence fix
+$L=2C_\infty A_0^2+\|\nabla f^2\|_2$ bounding $\|\nabla g\|_2$.
+Averaging on length-$h$ intervals costs at most $h$ times the
+$L^2$ derivative norm by Jensen and the fundamental theorem of
+calculus. Telescope the three commuting contractive averages.
+Since $|[g]_j|\le z_0$, this gives
+\[
+ \|g\|_2\le z_0+3hL .
+\]
+No such derivative bound is used for the reservoir.
+
+Let $I$ denote the continuum spatial integral in R-626 section 1
+at the same finite cutoff. The distance error relative to
+$d_{ij}+\sqrt3h$ is at most $2\sqrt3h$. The kernel is
+$2/3$-Lipschitz, including at three. On distinct cells the cost
+is bounded by $(4\sqrt3h/3)\|u\|_1^2$; on equal cells use
+\[
+ \sum_j\left(\int_{C_j}|u|\,d\mu\right)^2\le w\|u\|_2^2=wp.
+\]
+For $h\le1$ put $C_I=p(4\sqrt3/3+1)$. Thus
+\[
+ |I-I_h|\le C_I h,\qquad |I(u)-I(fv)|\le z_0+2C_I h .
+\]
+The second inequality pays for both the state and the template.
+There is no assumption that the subcell fringe is small pointwise.
+
+\newpage
+\section{The phase and conversion estimates}
+
+Take $h\le z_0\le1$ and
+$\epsilon=D z_0\le1/2$, with $D$ as below. For
+$D\ge\max\{1+3L,1+2C_I\}$ the previous bounds give
+$\|g\|_2^2\le\epsilon^2\le\epsilon$ and
+$|I(u)-I(fv)|\le\epsilon$. Exact mean $P=pvv^T$ forces
+$u$ to lie on the complex line of $v$. Apply only R-626
+sections 3--4 (these two discrepancies, not the reservoir test):
+after one constant phase alignment write $u=Hv$ with
+\[
+ \|H-f\|_2\le C_U\epsilon^{1/8},\qquad
+ \|H^2-f^2\|_2\le\sqrt\epsilon+2FC_U\epsilon^{1/8}.
+\]
+Indeed that proof replaces $|H|$ by $f$ and bounds the nonnegative
+pair phase deficit along connected unit cubes, including across
+the nodes. The second inequality follows from the complex square
+identity in R-626 section 5. The alignment leaves $\omega$ unchanged.
+
+Put $\omega_*=-i f^2 B$ and $R=r(F^2+1)$. Both
+$\|\omega\|_1,\|\omega_*\|_1\le R$ by Cauchy--Schwarz and
+$\|\operatorname{tr}P\|_2\le F^2+1$. For a smooth complex test
+$\phi$, replace it by its center value on each cube:
+\[
+ |\langle\phi(\omega-\omega_*)\rangle|
+ \le 2z_0\|\phi\|_\infty+\sqrt3 h R\,\mathrm{Lip}(\phi).
+\]
+Only the test needs to be resolved. Use $\phi=iB$ and the three
+exponentials $e^{-iy},e^{-iz},e^{-i(y+z)}$. All have supremum
+at most $U=1+G$ and Lipschitz constant at most
+$V=(7\pi/8)\sqrt2\,U$. Fix
+\[
+ D=\max\{1+3L,1+2C_I,2U+\sqrt3 RV\}.
+\]
+Each displayed pairing error is then at most $\epsilon$.
+These integrals enter the proof, not the measurement list.
+
+\newpage
+\section{Disjoint labels and the nodal cover}
+
+For a template the three exponential pairings in section 4 are
+$-ipc/2$ times $(q_1,q_2,sq_1q_2)$ by orthogonality. If opposite
+templates both fit, each normalized entry differs by at most
+$e=4\epsilon/(pc)$ between them. The difference of the unsigned
+products is at most $2e$ by telescoping on the unit circle, whereas
+the sum has modulus at most $e$. Consequently $2\le3e$, impossible
+for $\epsilon\le pc/12$. No deconvolution or division by a measured
+quantity occurs.
+
+Exact $O$ gives $\langle f^2\sigma\rangle=pr^2$, since $f^2$
+has axial indices $0,\pm2,\pm4$. Also
+$\langle f^2 B^2\rangle=pr^2$. The $iB$ pairing and section 4 yield
+\[
+ \begin{split}
+ M&=\langle f^2|b-iB|^2\rangle
+ =2pr^2-2\Re\langle iB\bar b f^2\rangle\\
+ &\le2\epsilon+2Gr(\sqrt\epsilon+2FC_U\epsilon^{1/8})
+ \le C_M\epsilon^{1/8},\\
+ C_M&=2+2Gr(1+2FC_U).
+ \end{split}
+\]
+Here $\omega=\bar b H^2$ after alignment.
+
+For $0<\lambda\le1/2$ cover $|\cos\theta_1|\le\lambda$ by every
+cell touching this strip. The union lies in
+$|\cos\theta_1|\le\lambda+\pi h/8$ and thus has normalized volume
+at most $2\lambda$ if $h\le\lambda$, using
+$2\arcsin t/\pi\le t$ on $[0,1]$. On each such cell,
+$[\sigma]_j\le G^2+1$ by the noisy test. With $C_S=4G^2+2$,
+integrating $|b-iB|^2\le2\sigma+2G^2$ on the cover and using
+$f^2\ge F^2\lambda^4$ elsewhere gives
+\[
+ \|b-iB\|_2^2\le2C_S\lambda+
+        C_M\epsilon^{1/8}/(F^2\lambda^4).
+\]
+In particular the unresolved variance need not vanish. Squaring
+a cell mean of $\sigma$ would have given a lower bound on its
+second moment, not the upper bound needed by the old argument.
+
+\newpage
+\section{Construction in the required order}
+
+Use the fixed R-623 sections 4--5 constants $C_A,C_E\ge1$ for
+the original window. Choose
+\[
+ \begin{split}
+ \delta&=\min\{1,(d/(8C_A))^2,(d/(32TC_E))^2\},\\
+ \lambda&=\min\{1/2,\delta^2/(6C_S)\},\\
+ \epsilon&=\min\{1/2,pc/12,(\delta^2/(3C_U^2))^4,
+              (\delta^2 F^2\lambda^4/(3C_M))^8\},\\
+ z_0&=\epsilon/D,\qquad
+ n=\left\lceil16/\min\{\lambda,z_0\}\right\rceil .
+ \end{split}
+\]
+All are fixed before varying $K$. These are sufficient bounds, not
+a practical grid size or a claim of optimal precision. The three
+contributions to squared product distance cost at most
+$\delta^2/3$ each. Thus after alignment the initial product distance
+is at most $\delta$. No unknown distance is read.
+
+For coverage, true discrepancies at most $z_0/4$ guarantee acceptance
+against all allowed errors. Both reference orbits give zero
+discrepancy. On the exact levels, product $L^2$ proximity controls
+the $L^1$ changes of $\operatorname{tr}P$ and $\sigma$ by polarization.
+For $\omega$ use the uniform $L^\infty$ bound on $u$ from section 3:
+\[
+ \|\bar b H^2-\bar\beta f^2\|_1
+ \le (C_\infty A_0)^2\|b-\beta\|_2
+       +G(\sqrt p+\sqrt p)\|H-f\|_2 .
+\]
+Cell means cost at most $w^{-1}$ times the $L^1$ error, finite
+independently of $K$. The bilinear form defining $I_h$ has norm
+at most one on $L^2$ by the bounded kernel and normalized measure.
+Thus its discrepancy is at most $2\sqrt p\,\|H-f\|_2$.
+This proves uniform relative neighborhoods, including sufficiently
+small nonzero moving asymmetric repairs from R-623. Neither the
+neighborhood radius nor the precision is asserted equal to R-626's.
+
+\newpage
+\section{Devil's-advocate review and transfer}
+
+Use only the transfer step of R-626 section 7, via R-624 section 5:
+the two fixed symmetries preserve the masks, exact record and axial
+test. There is no individual low-field matching requirement. Each
+density error costs at most $C_A\sqrt\delta\le d/8$ by R-623.
+The signed gap is therefore at least $d-2d/8=3d/4$.
+For the R-622 balance $A'=\Phi-E_u-E_b$, take the same threshold
+$K_1\ge K_0$ with $K_1^{-4}\le d/(32TC_E)$. Each of four integrated
+errors costs at most $TC_E(K^{-4}+\sqrt\delta)\le d/16$.
+Both initial axial tests vanish by $O$, leaving
+\[
+ \int_0^t(\Phi_+-\Phi_-)\,ds\ge3d/4-4d/16=d/2 .
+\]
+This separates true transport from truncation without asserting
+vanishing defects on arbitrary moving inputs.
+
+\paragraph{Failure controls.}
+A point fringe or unsigned overlap loses the argument; compare
+the sign control of R-625. Ignoring wrap edges or counting unordered
+pairs without doubling changes the instrument. A coarse grid can
+lose every nonzero weight. The $n^{-6}$ factor applies to means;
+using just one cell volume is incorrect. Noisy real and imaginary
+parts cannot be charged as one real error. Subcell variance defeats
+the naive moment substitution. Neither positivity of the unknown
+density nor extra reservoir regularity enters the replacement.
+The exact old $O$ is not recovered from these cells.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-627; T-055-STATE-029; T-148; C6-SPACETIME-SIGNATURE.
+Precise statement: sections 1--2; mesh and error in section 6.
+Scope: fixed levels and record; original K/2K family, local tests.
+Dependencies: P1, EXCH-001, R-584/619/622/623/624/625/626.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; scalar Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/cell_fringe.py
+Expected output: CELL-FRINGE: PASS.
+Falsification gate: ambiguous admission or lost uniform transfer.
+Tier before / after: C6 T1 / T1. T-054 unchanged.
+No-overclaim statement: no calibrated detector, Pre-A, QFT or limit.
+Next required action: no automatic successor. Reopen on a defect.
+\end{verbatim}
+Finite controls are not a formalization of the dynamics. Internal
+independent and hostile reviews only. External review invited.

@@ -1,0 +1,30 @@
+{
+  "id": "T-055-STATE-029-RESULT-v1",
+  "task_id": "T-148",
+  "date": "2026-12-30",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-627",
+  "exploration_id": "EXP-001910",
+  "overall_verdict": "PROVED_FINITE_CELL_ADMISSION_WITH_ONE_INTERCELL_SUM",
+  "question": "Can finite cell means of P, sigma, W and one signed intercell sum replace full spatial statistics for the same transport window with cutoff-independent positive measurement tolerance?",
+  "scope": "Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.",
+  "family": "Keep exact Pi_6(P,sigma,W,J). Read four real composite cell means per cube and one ordered intercell sum of signed order interference, padded to physical range three. No individual field or separate pair readings.",
+  "statement": "For any frozen R-622 section 9 T,K0,d, a fixed finite n^3 grid and positive per-channel noise budget suffice for opposite admissions to imply the axial sixth density gap >=3d/4 on all [T/2,T] for K>=K0 and integrated transport gap >=d/2 for K>=K1. Both relative neighborhoods pass, including moving asymmetric repairs.",
+  "method": "Bound cell density error from energy, omit self pairs at cost p/n^3, and test W weakly against one translated pattern. Cover the zero strip by cells and bound reservoir mass there directly, not by substituting squared cell means for full moments. Section 6 fixes the grid and error before K.",
+  "boundary": "Abstain outside both labels. Uniformity over shifts does not imply invariance of decisions at the noise edge. Per-mean errors and one final sum error only. No practical grid size, unchanged R-626 tolerance, absolute calibration, noisy old record, or optimality.",
+  "reproduce": "python -B -X utf8 verification/scripts/cell_fringe.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/cell_fringe.py --lean-cache verification/lean/.lake/packages",
+  "falsifier": "A doubly admitted input, a loss across the nodal cover, or an admitted pair violating the original gap at the stated thresholds.",
+  "non_claims": "No physical readout, rough uniqueness, continuum, Pre-A, QFT, gravity or T-054 promotion. C6 T1 unchanged. STATE-023 remains parked.",
+  "next_action": "No automatic successor. Reopen on a defect; practical resolution or noise in the old record needs separate review.",
+  "verification": "67 checks including R-626 replay and nine Lean scalar facts twice. Internal independent mathematical review plus hostile code and sign checks. Rational fixtures do not compute a practical grid. No external review or full formalization.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-029-contract-v1.json": "c3afdfdc947f48973400af525f72cfa20d207cadb6eaf9dad2ac2ac1189abdb6",
+    "verification/scripts/cell_fringe.py": "e8644d9dd28a2752c25f1e25dba38787404677d0efbd97bdb3d2d3c41a8afd6b",
+    "verification/lean/Tect/CellFringe.lean": "15fd6fcb99e4c5bcdaf7f3c2149fe9f9e0fde5b5b90f7ecd18df0428cc5ce8af",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-30-cell-fringe.json": "4657f498d8509e8c02c6ead327199e6834416a70a51a0324c0c1b50bdb832398",
+    "claims/C6-SPACETIME-SIGNATURE/notes/cell-fringe-261230-v1.0.tex.txt": "b685781c855715af16573255c84e75f7c22d41b4419ae2c3467e08d389209ee2",
+    "claims/C6-SPACETIME-SIGNATURE/notes/cell-fringe-261230-v1.0.pdf": "6ab76b2db540a0dfa657b5893a23a2d3264f9f84ea1ca5a7b290110222c02007"
+  }
+}

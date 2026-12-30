@@ -58,13 +58,13 @@ flowchart LR
 |---|---:|---|
 | Status cards | 49 | 48 active; 1 refuted |
 | Reference-only interface pointers | 1 | External locators only; no claim, gate, obligation, or theorem authority |
-| Reusable result records | 451 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
+| Reusable result records | 452 | Curated theorems, reductions, partial advances, and no-go lemmas with proof anchors |
 | Negative/audit records | 431 indexed + 3 legacy process lessons | No-go, falsifier, retraction, and process-audit trust assets with evidence and consequence |
-| Proof explorations | 1909 | Route decisions: advanced 1390, failed 272, inconclusive 177, parked 70; non-tier-bearing |
-| Accepted chronological events | 1190 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
-| Tasks | 147 | 19 live; 128 completed |
+| Proof explorations | 1910 | Route decisions: advanced 1391, failed 272, inconclusive 177, parked 70; non-tier-bearing |
+| Accepted chronological events | 1191 | Complete history is preserved in the JSON map and `changelog/log.jsonl`; use `changelog/INDEX.md` for bounded reading |
+| Tasks | 148 | 19 live; 129 completed |
 | Current route gates | 18 | 15 claim-card gates plus live-task child targets, deduplicated |
-| Proof evidence inventory | 480 lineage notes / 461 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3248 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
+| Proof evidence inventory | 481 lineage notes / 462 sibling PDFs / 9 legacy unordered root notes / 9 paired root PDFs / 3249 run JSON files / 124 claim-level manifests / 40 bundle manifests / 45 frozen embedded manifests | Complete paths and disjoint manifest classes are stored per claim in the machine map; 19 historical/superseded lineage-note paths lack a sibling PDF and 118 grandfathered evidence notes have incomplete standard footers, all kept visible |
 
 ## Coverage diagnostics
 
@@ -76,7 +76,7 @@ These are visible migration or metadata debts, not silently dropped records.
 | Historical/superseded notes without sibling PDF | 19 | Paths remain in machine inventory; current-note PDF enforcement is unchanged |
 | Grandfathered notes with incomplete standard footer | 118 | Kept visible; notes first issued on/after 2026-07-24 fail the map gate if any mandatory footer label is absent |
 | Claim cards listing a gate whose registered status begins `CLOSED` | 0 | Exposed as reconciliation debt; the map does not silently flip claim cards |
-| Claim-unbound reusable results / negative records | 191 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
+| Claim-unbound reusable results / negative records | 192 / 17 | Ambiguous family references stay unbound; no claim edge is invented |
 | Completed-task references to retired gate identifiers | 5 | Preserved as `historical_gate_reference` nodes anchored to `todo/todo.json`, never mislinked to the current gate registry |
 | Changelog tokens that are not current claim-card IDs | 480 | Preserved in event metadata but never promoted to claim edges; many are historical proof-unit IDs from the legacy extractor |
 | Changelog negative tags absent from the indexed registry | 4 | Preserved as historical event text, rendered without a false registry anchor, and excluded from negative graph edges |
@@ -29104,6 +29104,21 @@ This table is a review aid, not a substitute for the live TODO order.
 - **Formal authorities:** [R-626](../RESULTS-LEDGER.md#r-626), `event:20261229-r-626-one-short-range-fringe-restores-the-trans`
 - **Located evidence:** [`strategy/physical-candidates/T-055-STATE-028-result-v1.json`](../strategy/physical-candidates/T-055-STATE-028-result-v1.json) (statement); [`strategy/physical-candidates/T-055-STATE-028-contract-v1.json`](../strategy/physical-candidates/T-055-STATE-028-contract-v1.json) (inputs); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-one-fringe.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-one-fringe.json) (checks); [`claims/C6-SPACETIME-SIGNATURE/notes/one-fringe-261229-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/one-fringe-261229-v1.0.tex.txt) (section-6); [`claims/C6-SPACETIME-SIGNATURE/literature-applicability.md`](../claims/C6-SPACETIME-SIGNATURE/literature-applicability.md) (T-055-STATE-028); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-011)
 
+<a id="exp-001910"></a>
+#### EXP-001910 — T-055-STATE-029: Finite detector cells and one intercell fringe
+
+- **Review metadata:** reviewed 2026-12-30; recorded 2026-12-30T00:15:47Z; `contemporaneous`; verdict **advanced**.
+- **Structured scope:** claim [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md); gate [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked); task `T-148`.
+- **Question:** Can finite cell means of P, sigma, W and one signed intercell sum replace full spatial statistics for the same transport window with cutoff-independent positive measurement tolerance?
+- **Finite checks:** (1) Test a finite readout on the same microscopic model. Use the conversion field against a common shifted template and retain one signed neutral intercell sum. Defer physical calibration and any interpretation of geometry. (2) Keep exact Pi_6(P,sigma,W,J). Read four real composite cell means per cube and one ordered intercell sum of signed order interference, padded to physical range three. No individual field or separate pair readings. (3) Bound cell density error from energy, omit self pairs at cost p/n^3, and test W weakly against one translated pattern. Cover the zero strip by cells and bound reservoir mass there directly, not by substituting squared cell means for full moments. Section 6 fixes the grid and error before K. (4) 67 checks including R-626 replay and nine Lean scalar facts twice. Internal independent mathematical review plus hostile code and sign checks. Rational fixtures do not compute a practical grid. No external review or full formalization.
+- **Finding:** For any frozen R-622 section 9 T,K0,d, a fixed finite n^3 grid and positive per-channel noise budget suffice for opposite admissions to imply the axial sixth density gap >=3d/4 on all [T/2,T] for K>=K0 and integrated transport gap >=d/2 for K>=K1. Both relative neighborhoods pass, including moving asymmetric repairs.
+- **Decision reason:** Finite initial channel count and nonzero allowance no longer require full moments. Auxiliary support only; no T-054 change.
+- **Boundary:** Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root. Abstain outside both labels. Uniformity over shifts does not imply invariance of decisions at the noise edge. Per-mean errors and one final sum error only. No practical grid size, unchanged R-626 tolerance, absolute calibration, noisy old record, or optimality. No physical readout, rough uniqueness, continuum, Pre-A, QFT, gravity or T-054 promotion. C6 T1 unchanged. STATE-023 remains parked.
+- **Next / revisit condition:** No automatic successor. Reopen on a defect; practical resolution or noise in the old record needs separate review.
+- **Related explorations:** continues [EXP-001909](#exp-001909)
+- **Formal authorities:** [R-627](../RESULTS-LEDGER.md#r-627), `event:20261230-r-627-finite-detector-cells-and-one-intercell-f`
+- **Located evidence:** [`strategy/physical-candidates/T-055-STATE-029-result-v1.json`](../strategy/physical-candidates/T-055-STATE-029-result-v1.json) (statement); [`strategy/physical-candidates/T-055-STATE-029-contract-v1.json`](../strategy/physical-candidates/T-055-STATE-029-contract-v1.json) (readout); [`claims/C6-SPACETIME-SIGNATURE/runs/2026-12-30-cell-fringe.json`](../claims/C6-SPACETIME-SIGNATURE/runs/2026-12-30-cell-fringe.json) (checks); [`claims/C6-SPACETIME-SIGNATURE/notes/cell-fringe-261230-v1.0.tex.txt`](../claims/C6-SPACETIME-SIGNATURE/notes/cell-fringe-261230-v1.0.tex.txt) (section-6); [`claims/C6-SPACETIME-SIGNATURE/literature-applicability.md`](../claims/C6-SPACETIME-SIGNATURE/literature-applicability.md) (T-055-STATE-029); [`strategy/research-idea-bank-v1.json`](../strategy/research-idea-bank-v1.json) (IDEA-011)
+
 
 ## Claim evidence matrix
 
@@ -29158,7 +29173,7 @@ canonical registries; a dash means no unambiguous registry link, not proof absen
 | [C3-EP](../claims/C3-EP/claim.md)<br/>Equivalence principle via Fermi-frame ODE lemma | T6 / ACTIVE | ANALYTIC | [LINEAGE](../claims/C3-EP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824) | - | - | - |
 | [C4-GRAVITY-1LOOP](../claims/C4-GRAVITY-1LOOP/claim.md)<br/>Gravity sector closure at 1-loop | T5 / ACTIVE | ANALYTIC, EXECUTED | [LINEAGE](../claims/C4-GRAVITY-1LOOP/LINEAGE.md) (0 notes; 0 runs) | - | - | [EXP-000824](#exp-000824), [EXP-000859](#exp-000859), +1 | [SCHEME-2LOOP](../claims/GATES.md#scheme-2loop) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
 | [C5-NEWTON-G](../claims/C5-NEWTON-G/claim.md)<br/>Newton-constant relation (T6/T7-SPLIT management) | T6 / ACTIVE | ANALYTIC, MATCHED | [LINEAGE](../claims/C5-NEWTON-G/LINEAGE.md) (0 notes; 0 runs) | - | [R-2026-legacy-newtonG-label](../negative-results/registry.md#r-2026-legacy-newtong-label) | [EXP-000859](#exp-000859), [EXP-000863](#exp-000863) | [GAP-3](../claims/GATES.md#gap-3), [PRED-G-FREEZE](../claims/GATES.md#pred-g-freeze) | [R-170 v1.0 initial literature applicability audit] - 2026-08-14 | - |
-| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (84 notes; 2486 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-29-STATE027-NODAL-SIGN](../negative-results/registry.md#ng-2026-12-29-state027-nodal-sign), [NG-2026-12-29-STATE026-DEGREE-FOUR](../negative-results/registry.md#ng-2026-12-29-state026-degree-four), +173 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +956 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-626: One short-range fringe restores the transport certificate] - 2026-12-29 | - |
+| [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md)<br/>Emergent 3+1 dimensionality and Lorentzian signature | T1 / ACTIVE | CONDITIONAL | [LINEAGE](../claims/C6-SPACETIME-SIGNATURE/LINEAGE.md) (85 notes; 2487 runs) | [R-479](../RESULTS-LEDGER.md#r-479), [R-478](../RESULTS-LEDGER.md#r-478), +93 | [NG-2026-12-29-STATE027-NODAL-SIGN](../negative-results/registry.md#ng-2026-12-29-state027-nodal-sign), [NG-2026-12-29-STATE026-DEGREE-FOUR](../negative-results/registry.md#ng-2026-12-29-state026-degree-four), +173 | [EXP-000623](#exp-000623), [EXP-000624](#exp-000624), +957 | [C6-BCC-PREMISE-BLOCKED](../claims/GATES.md#c6-bcc-premise-blocked), [LEGACY-SELECTIVE-INDEX-AND-ON-DEMAND-REVALIDATION](../claims/GATES.md#legacy-selective-index-and-on-demand-revalidation), [PA-ROUND1-EVIDENCE-ROLE-AND-MINIMUM-MANIFEST-FREEZE](../claims/GATES.md#pa-round1-evidence-role-and-minimum-manifest-freeze) | [R-627: Finite detector cells and one intercell fringe] - 2026-12-30 | - |
 
 ### Sector D
 
@@ -29197,6 +29212,7 @@ entries are no-go lemmas, partial reductions, or conditional consolidations.
 
 | Result | Host claim(s) / same-event route history | Core verified content | Honest boundary |
 |---|---|---|---|
+| [R-627](../RESULTS-LEDGER.md#r-627) T-055-STATE-029 | - | Finite detector cells and one intercell fringe. | See the detailed result record. |
 | [R-626](../RESULTS-LEDGER.md#r-626) T-055-STATE-028 | - | One short-range fringe restores the transport certificate. | See the detailed result record. |
 | [R-625](../RESULTS-LEDGER.md#r-625) T-055-STATE-027 | -; same event: [NG-2026-12-29-STATE027-NODAL-SIGN](../negative-results/registry.md#ng-2026-12-29-state027-nodal-sign) | A nodal obstruction to composite-only transport prediction. | See the detailed result record. |
 | [R-624](../RESULTS-LEDGER.md#r-624) T-055-STATE-026 | -; same event: [NG-2026-12-29-STATE026-DEGREE-FOUR](../negative-results/registry.md#ng-2026-12-29-state026-degree-four), [NG-2026-12-29-STATE027-NODAL-SIGN](../negative-results/registry.md#ng-2026-12-29-state027-nodal-sign) | Finite invariant readings for the sixth charge harmonic. | See the detailed result record. |
@@ -30100,6 +30116,7 @@ The newest 20 entries are shown here. All accepted events, including their notes
 
 | Date | Accepted change | Claims | Negative-result links |
 |---|---|---|---|
+| 2026-12-30 | [R-627: Finite detector cells and one intercell fringe] - 2026-12-30 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-29 | [R-626: One short-range fringe restores the transport certificate] - 2026-12-29 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-29 | [R-625: A nodal obstruction to composite-only transport prediction] - 2026-12-29 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-29-STATE027-NODAL-SIGN](../negative-results/registry.md#ng-2026-12-29-state027-nodal-sign) |
 | 2026-12-29 | [R-624: Finite invariant readings for the sixth charge harmonic] - 2026-12-29 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-29-STATE026-DEGREE-FOUR](../negative-results/registry.md#ng-2026-12-29-state026-degree-four) |
@@ -30119,7 +30136,6 @@ The newest 20 entries are shown here. All accepted events, including their notes
 | 2026-12-20 | [T-055-STATE-012: parity readout eligibility] - 2026-12-20 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | - |
 | 2026-12-20 | [R-612 / T-055-STATE-011: moment order] - 2026-12-20 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-20-STATE011-MOMENT-ORDER](../negative-results/registry.md#ng-2026-12-20-state011-moment-order) |
 | 2026-12-15 | [R-611 / T-055-STATE-010: bounded band] - 2026-12-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-15-STATE010-LOCAL-BAND](../negative-results/registry.md#ng-2026-12-15-state010-local-band) |
-| 2026-12-15 | [R-610 / T-055-STATE-009: fixed tolerance] - 2026-12-15 | [C6-SPACETIME-SIGNATURE](../claims/C6-SPACETIME-SIGNATURE/claim.md) | [NG-2026-12-15-STATE009-EDGE-CURRENT](../negative-results/registry.md#ng-2026-12-15-state009-edge-current) |
 
 ## Coverage and maintenance contract
 

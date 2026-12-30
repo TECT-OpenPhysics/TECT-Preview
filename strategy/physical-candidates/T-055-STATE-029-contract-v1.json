@@ -1,0 +1,66 @@
+{
+  "id": "T-055-STATE-029-CONTRACT-v1",
+  "date": "2026-12-30",
+  "base": "f4b5300877f4be8909943f81704d9907c420fd9a",
+  "task_id": "T-148",
+  "parent": "T-055",
+  "claim_id": "C6-SPACETIME-SIGNATURE",
+  "source_sha256": {
+    "strategy/physical-candidates/T-055-STATE-028-contract-v1.json": "1a9d7a17ffc3dcb1433e72b3694a3a0feb0ccbba417d4e8e417c26cace94e27f",
+    "strategy/physical-candidates/T-055-STATE-028-result-v1.json": "d4159dae6308ab8b009fdfe51a59e2fdb468826b3a9371bd2d239fecb711e01b",
+    "claims/C6-SPACETIME-SIGNATURE/notes/one-fringe-261229-v1.0.tex.txt": "ab4ea510338a309c2d5f4a8c13f0cbccbbe8cb5b4874ae2b3ba7e462bc5abf62",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-29-one-fringe.json": "b76ce91ca847ba4e6a9ef270425d987ab56e32e61c9db9eaa38aabaff81498e4",
+    "verification/scripts/one_fringe.py": "00fdc942e744a45b4f5c9355aa2b94386402d162184310c24ef31071facebf57",
+    "claims/C6-SPACETIME-SIGNATURE/notes/common-data-reservoir-tails-261121-v1.0.tex.txt": "de8df39972ba3d1a9f2e836bf1cde88f726a83fb04ada10820b72fb189414cdb",
+    "claims/C6-SPACETIME-SIGNATURE/notes/nodal-screen-261229-v1.0.tex.txt": "02d0ffd3f6dfcdebc64bf96f435fe917c4533041a78577c39860f1cf2e99ca91",
+    "claims/C6-SPACETIME-SIGNATURE/notes/phase-triads-261229-v1.0.tex.txt": "ba767f03c8f6282b3ce22a04472e21bcdb831c61bd8e80f019124d1553b8ca15",
+    "claims/C6-SPACETIME-SIGNATURE/notes/robust-sixth-261229-v1.0.tex.txt": "3f9147a6d99cb1664f1262db0b7fcb9065c5d39c29f44dfc2ab1d090195d2abe",
+    "claims/C6-SPACETIME-SIGNATURE/notes/rough-gap-261228-v1.0.tex.txt": "4cfe8ce8ad26b6ec31c33d9980c51fb665ab0dc8e2b479b2034943ae0a9e5865",
+    "claims/C6-SPACETIME-SIGNATURE/notes/sixth-transport-261229-v1.0.tex.txt": "5783486d2f8764e9ba12ebd666c6ae0af676c5dc1885e1ce83d199607e54a082",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-wave-261228-v1.0.tex.txt": "9de4bb3c1422bdb7b7e5cd6dfa1e5a01d6947dc527374969d400ab17a4c78adf",
+    "claims/C6-SPACETIME-SIGNATURE/notes/fixed-limit-261228-v1.0.tex.txt": "70451f589af12e477144adeaa144b1cbdf62429bc1bb98435ef249f922b5ad69",
+    "claims/C6-SPACETIME-SIGNATURE/notes/classii-weak-limit-261121-v1.0.tex.txt": "3c6919102f666d1d1f436f9500c6728166685a5afff0c81dc06ee2b463e3bdc1"
+  },
+  "inputs": {
+    "M": 6,
+    "N": 7,
+    "mode": [
+      6,
+      0,
+      0
+    ],
+    "a": "1/100",
+    "diagonal_phases_in_pi": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "charge_weights": [
+      "1/2",
+      "1"
+    ]
+  },
+  "scope": "Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.",
+  "observable": "A=mean cos(6 theta_1) times local charge (product inside mean); D=(A+(t)-A+(0))-(A-(t)-A-(0)). Same axes, no shifts in the test.",
+  "domain": "Keep H,Q and the original Pi_6(P,sigma,W,J) on each preparation. No individual field matching assumption. Same K on the two trajectories; arbitrary rough tails.",
+  "order": "First freeze ANY R-622 section 9 T,K0,d. Require original [T/2,T], density gap >=3d/4 for all K>=K0 and integrated transport gap >=d/2 for K>=K1. Require both labels, relative neighborhoods and positive component noise independent of K. Permit abstention outside.",
+  "readout": {
+    "geometry": {
+      "side": 16,
+      "dimension": 3,
+      "cube_side": 1,
+      "radius": 3
+    },
+    "mesh": "n per axis, h=16/n, n set before K. Equal cubic cells. Means, not integrals.",
+    "cell": "Mean tr P, mean sigma, and complex mean v^T W v per cell. Allow arbitrary absolute errors per real output. Simultaneously match a single translated template. No full-space powers and no complex raw field outputs.",
+    "fringe": "One real ordered off-diagonal sum with weights n^(-6) (1-(dist_centers+sqrt(3)h)^2/9)_+ times Re of order cell mean overlaps. Instrument returns the normalized sum only. Same-cell and per-pair readouts forbidden.",
+    "noise": "Uniform positive deterministic allowance per real cell channel and on the final fringe. Old present record exact. May abstain. No future inputs."
+  },
+  "tests": "Discarded same cells, sign reversal, periodic seam, zero strip, transverse shifts, subcell reservoir variance, normalization, triangle separation of labels, positive noise, two cutoffs and original time.",
+  "stop": "One proof, disproof or specific obstruction. No detector calibration, model change or mainline promotion."
+}

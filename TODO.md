@@ -4,7 +4,7 @@ Generated from `todo/todo.json` by `verification/scripts/todo.py` -- **never han
 Portable: copying the TECT folder carries this ledger; a fresh cowork session reads it in the session-entry prelude (AGENTS.md §1).
 For bounded daily reading use `management/INDEX.md`; this compatibility view deliberately preserves every completed task.
 
-Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 128
+Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibility history) 129
 
 ## In progress
 
@@ -442,3 +442,6 @@ Counts: In progress 12 · Next up 0 · Blocked 2 · Backlog 5 · Done (compatibi
 - **T-147** T-055-STATE-028: certify the original transport gap with composite readings and one finite-range interference scalar  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
   - R-626 / EXP-001909: composite statistics and one finite-range signed interference reading suffice for the frozen transport gap. No T-054 change.
   - _updated 2026-12-29_
+- **T-148** T-055-STATE-029: certify the frozen transport gap using finite cell means and one signed intercell sum  _(owner: Codex; claim: C6-SPACETIME-SIGNATURE; gate: C6-BCC-PREMISE-BLOCKED)_
+  - R-627 / EXP-001910: four real composite means per cell and one signed intercell sum suffice uniformly in cutoff, with exact O and unchanged window. No T-054 change.
+  - _updated 2026-12-30_

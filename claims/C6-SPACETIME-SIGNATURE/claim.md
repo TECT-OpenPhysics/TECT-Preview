@@ -857,3 +857,13 @@ A nonnegative phase deficit controls cube neighbors and their periodic paths. Us
 Abstain outside the two tests. This is one real aggregate over a range of separations, not a single pair or fixed lag. Full spatial moments are used. No minimal total reading count, numerical precision guarantee, or equipment specification.
 No contradiction to R-625, physical calibration, unique rough dynamics, continuum, physical Pre-A, QFT, gravity or T-054 promotion. C6 T1 unchanged; STATE-023 remains parked.
 [Proof](notes/one-fringe-261229-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-028-result-v1.json).
+
+### R-627 -- T-055-STATE-029 (auxiliary, T1 unchanged)
+
+Same P1 / EXCH-001 with both floors, side 16 periodic three-torus, original time, K/2K boxes, Q=11008/27, H/4096=E_h. Use the same R-622 pair and first energy root.
+Keep exact Pi_6(P,sigma,W,J). Read four real composite cell means per cube and one ordered intercell sum of signed order interference, padded to physical range three. No individual field or separate pair readings.
+For any frozen R-622 section 9 T,K0,d, a fixed finite n^3 grid and positive per-channel noise budget suffice for opposite admissions to imply the axial sixth density gap >=3d/4 on all [T/2,T] for K>=K0 and integrated transport gap >=d/2 for K>=K1. Both relative neighborhoods pass, including moving asymmetric repairs.
+Bound cell density error from energy, omit self pairs at cost p/n^3, and test W weakly against one translated pattern. Cover the zero strip by cells and bound reservoir mass there directly, not by substituting squared cell means for full moments. Section 6 fixes the grid and error before K.
+Abstain outside both labels. Uniformity over shifts does not imply invariance of decisions at the noise edge. Per-mean errors and one final sum error only. No practical grid size, unchanged R-626 tolerance, absolute calibration, noisy old record, or optimality.
+No physical readout, rough uniqueness, continuum, Pre-A, QFT, gravity or T-054 promotion. C6 T1 unchanged. STATE-023 remains parked.
+[Proof](notes/cell-fringe-261230-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-029-result-v1.json).

@@ -1134,3 +1134,21 @@ estimate, polynomial composite scores, near-node strip bound and noise budget.
 Check wrap and nodal edges, anchor signs, overlap magnitude and uniform
 estimates independently. No originality or experimental claim.
 [Contract](../../strategy/physical-candidates/T-055-STATE-028-contract-v1.json).
+
+## T-055-STATE-029: finite means, not continuous moments
+
+SATISFIED: R-584 section 1 (statewise coercivity only), R-619 section 4,
+R-622 sections 1 and 9 (first root, levels, exact O and frozen window),
+R-626 sections 3--4 (two true order discrepancies only) and section 7
+via R-624 section 5 and R-623 sections 4--5 (aligned comparison).
+NOT USED: R-584 common-data tail convergence, R-626 whole-space
+reservoir moment or polynomial tests. R-625 composite-only hypothesis
+is VIOLATED by one signed bilinear output.
+
+The selected legacy and C6 search for intercell fringes or finite
+detector cells returned no earlier certificate. No external or legacy
+theorem is used. New work: padded disjoint-cell quadrature, weak W
+tests, one common template shift and a cell cover of the nodal mass.
+Independent and hostile review check the mean normalization, ordered
+pairs, labels and cover. No detector calibration or priority claim.
+[Contract](../../strategy/physical-candidates/T-055-STATE-029-contract-v1.json).
