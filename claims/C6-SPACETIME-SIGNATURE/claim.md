@@ -887,3 +887,13 @@ Use spare true cell discrepancy and continuous proof majorants. The relative ene
 Original levels may differ between preparations, not drift along a trajectory. Constructive majorants, not arbitrary best constants. No inference of the levels or current from cells. Outside the tests abstain; exhausted relaxed estimates are not counterexamples.
 No calibrated precision, global inverse, continuum, physical Pre-A, QFT or gravity. C6 T1 and T-054 unchanged. STATE-023 remains parked.
 [Proof](notes/level-bands-261230-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-031-result-v1.json).
+
+### R-630 -- T-055-STATE-032 (auxiliary, T1 unchanged)
+
+Same P1 / EXCH-001, both floors, periodic side 16, K/2K, original time and R-622 first-root pair. Independent bands about H/4096=E_h and Q=11008/27, no rescaling.
+Every opposite R-629 admission, unchanged bands, n and per-real error z0/4. At each common time and cutoff read only the two density means on each original cell.
+On [T/2,T] at any common K>=K0 the center-weighted average reads the axial sixth harmonic within d/1152. Opposite noisy report sets are separated by at least 449d/576 and their error intervals by at least 7d/9.
+Transfer the approximation to the smooth cosine using conserved nonnegative mass, bounded already by initial cell admission. Pay separately for coherent errors and unresolved axial location. Enclose each actual signal again after comparing reports.
+A generic alias prevents exact unrestricted inversion but is not an admitted overlapping pair. A loose upper bound is not such a pair either. No classification across time or cutoff unions.
+No calibrated instrument or back-action, direct flux measurement, continuum, physical Pre-A, QFT or gravity. C6 T1 and T-054 unchanged.
+[Proof](notes/cell-readback-261230-v1.0.tex.txt), [result](../../strategy/physical-candidates/T-055-STATE-032-result-v1.json).

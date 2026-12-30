@@ -9,7 +9,7 @@
 
 **Falsifier.** A consistency requirement of the low-energy theory forcing a dimension $\neq 3+1$ or a Euclidean/degenerate signature in the IR.
 
-## (all notes)/  ·  87 proof units  ·  tier span T1
+## (all notes)/  ·  88 proof units  ·  tier span T1
 
 | Proof unit | Cur | Tier | What it proves (footer: precise statement) | Evidence | Next action |
 |---|---|---|---|---|---|
@@ -18,6 +18,7 @@
 | `bounded-band` | v1.0 | T1* | section 1; constructions in sections 2--9. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | assess a bounded-order measurement class before seeking a physical reduction. No auto-sta… |
 | `carrier-band` | v1.0 | T1* | sections 1, 3--6. | ANALYTIC, INHERITED, EXECUTED; partial Lean. | independent preparation or resolution law before using the register as a cutoff-independe… |
 | `cell-fringe` | v1.0 | T1* | sections 1--2; mesh and error in section 6. | ANALYTIC, EXACT, EXECUTED; scalar Lean only. | no automatic successor. Reopen on a defect. |
+| `cell-readback` | v1.0 | T1* | section 1; report intervals in section 3. | ANALYTIC, EXACT, EXECUTED; scalar Lean only. | no automatic successor. Reopen on a defect. |
 | `classii-weak-limit` | v1.0 | T1* | defect-free original projected Class-II variation and coupled subsequential distributional equations. | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | only a separately admitted uniqueness test. |
 | `common-data-reservoir-tails` | v1.0 | T1* | uniform reservoir L2 Fourier tails on each finite canonical time window for common H2 x Linfty data. | ANALYTIC, EXACT, EXECUTED, CONDITIONAL. | only an admitted coupled limit identification. |
 | `comparison-contract-admission` | v1.0 | T1 | Full finite comparison-definition admission | Analytic, exact checks, partial Lean | Specify one full-label generator-defect target |

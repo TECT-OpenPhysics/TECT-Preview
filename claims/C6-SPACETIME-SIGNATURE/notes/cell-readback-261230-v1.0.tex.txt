@@ -1,0 +1,182 @@
+% Title: Reading the sixth density harmonic on the original cells
+% Claim: C6-SPACETIME-SIGNATURE
+% Version: v1.0 -- first issued 2026-12-30; this version issued 2026-12-30
+% Status: R-630; T-055-STATE-032; auxiliary finite-flow readout
+
+\section{Purpose and scope}
+
+Fix P1 / EXCH-001, both floors, the periodic side-16 box with
+$d\mu=dx/4096$, the $K,2K$ masks and the original time.
+Use R-629 sections 1--4 without changing either level band,
+any initial admission rule, the mesh or the precision. Write
+\[
+ X=\operatorname{tr} P=|u|^2,\qquad S=\sigma=|b|^2,\qquad
+ m=X/2+S,\qquad q=\int m\,d\mu=Q/4096.
+\]
+The axial observable is $A=\int a m\,d\mu$ with
+$a(x)=\cos(6\pi x_1/8)$. For any frozen R-622 witness
+$T,K_0,d$, any common $K\ge K_0$ and every common
+$t\in[T/2,T]$, R-629 gives $A_+(t)-A_-(t)\ge25d/32$
+for \emph{every} pair of opposite admissions. The signs are
+labels, not signs of the individual harmonics.
+
+\paragraph{Readout.}
+Use the same $n^3$ cubes of side $h=16/n$, centers $c_j$,
+and normalized mass $w=n^{-3}$. At this time read only
+\[
+ x_j=[X]_j+e_j,\quad s_j=[S]_j+f_j,\quad
+ |e_j|,|f_j|\le z_0/4,\qquad [g]_j=w^{-1}\int_{C_j}g\,d\mu .
+\]
+Compute, without a label or initial field as input,
+\[
+ \widehat A=w\sum_j a(c_j)(x_j/2+s_j).
+\]
+No later current, conversion, interference or direct Fourier
+coefficient is supplied. These are observations of the original
+flows, not a model of measurement back-action.
+
+\paragraph{Theorem.}
+The single-reading error is at most $d/1152$. The two sets of
+possible reported values are separated in label order by at least
+$449d/576$. Even after enlarging each report by its deterministic
+error radius, their intervals are separated by at least $7d/9$.
+These statements are uniform in $K,t$ in the stated comparison.
+
+\newpage
+\section{Why no new resolution choice is needed}
+
+Use R-627 sections 4 and 6, R-628 sections 2 and 4, and the
+unchanged R-629 constructive convention. In their notation
+$D,C_U,C_A\ge1$, $0<\delta\le1$ and $\sqrt\delta\le d/(8C_A)$.
+The cell and precision prescriptions already imply
+\[
+ h\le z_0=\epsilon/D\le(\delta^2/(3 C_U^2))^4
+ \le\delta^8/81\le\min(1/81,d/648).
+\]
+In particular the mesh is not chosen again after seeing the signal.
+
+\paragraph{Mass without narrowing the level bands.}
+At time zero, acceptance of the noisy density means implies
+true discrepancies at most $z_0/2+z_0/4$ from the corresponding
+translated template, for each real component separately. A
+translation need not preserve an individual cell mean. The sum
+of all template cell masses is nevertheless the same
+$q_*=(11008/27)/4096=43/432$. Consequently
+\[
+ q(t)=q(0)\le q_*+\tfrac32\,\tfrac34 z_0
+ \le 43/432+1/72=49/432<1/8 .
+\]
+Only the original conservation law is used during evolution.
+In particular this is a consequence of admission, not an extra
+condition on the energy or charge tolerance.
+
+\paragraph{Move the approximation onto the test function.}
+Insert $w[m]_j=\int_{C_j}m\,d\mu$. The exact error is
+\[
+ \widehat A-A
+ =w\sum_j a(c_j)(e_j/2+f_j)
+  +\sum_j\int_{C_j}(a(c_j)-a(x))m(x)\,d\mu .
+\]
+The first term costs at most $3z_0/8$ since $w n^3=1$.
+All noise signs may align. The second costs at most
+$(3\pi/4)(h/2)q\le3z_0/16$ by nonnegativity of the true
+density, $\pi<4$, and the periodic axial distance bound $h/2$.
+Only the first coordinate matters. No bound on any derivative,
+pointwise maximum or cell variance of the reservoir is needed.
+It follows that
+\[
+ |\widehat A-A|\le E:=9z_0/16\le d/1152 .
+\]
+The radius $E$ is usable from the existing precision prescription
+alone. The algorithm does not evaluate an unknown $d$.
+
+\newpage
+\section{Report sets and a label-free decision}
+
+At fixed common $K,t$, let $\mathcal S_\pm$ contain \emph{all}
+reports for the respective initial admissions with all permitted
+errors, including jointly adverse errors. Both sets are nonempty
+by R-629 section 5. For every $x\in\mathcal S_+$,
+$y\in\mathcal S_-$, apply R-629 to the underlying two trajectories.
+Section 2 yields
+\[
+ \begin{split}
+ \inf\mathcal S_+ - \sup\mathcal S_-
+ &\ge 25d/32-2E\ge449d/576,\\
+ \inf_{x\in\mathcal S_+}(x-E)-\sup_{y\in\mathcal S_-}(y+E)
+ &\ge25d/32-4E\ge7d/9>3d/4 .
+ \end{split}
+\]
+The first line bounds actual noisy report separation, not merely
+a distance between the references. It excludes any common noisy
+cell vector: identical vectors have identical weighted sums.
+The second pays again to enclose both true harmonics. These are
+deterministic enclosures, not confidence intervals.
+
+\paragraph{Decision without a reference table.}
+For two reports in arbitrary input order, subtract the second from
+the first to obtain $g$. Return $[g-2E,g+2E]$ for the true difference.
+If this interval is positive, the first has the larger harmonic;
+if negative, the second does. Otherwise abstain. For opposite
+admissions this rule never abstains, and its certified absolute
+lower endpoint (after ordering) is at least $7d/9$. No microscopic
+state, free phase, noiseless later observation or fitted threshold
+enters this decision. Its premise is that the initial pair was
+admitted oppositely; the rule alone does not establish admission.
+
+\paragraph{Quantifiers.}
+The margin is uniform over the original time window, even if
+errors change arbitrarily with time. This is a pointwise statement
+for any synchronized later read, not a demand for infinitely many
+measurements. It need not separate a union over unrelated cutoffs,
+asynchronous times, or unknown spatial origins. It is a readout
+of density, not a direct measurement of the transport integral.
+
+\newpage
+\section{Devil's-advocate review}
+
+\paragraph{Aliasing (valid limitation).}
+Consider unrestricted nonnegative profiles on the regular grid
+starting at zero. With $\theta=\pi x_1/8$, compare
+$1+\cos((n+6)\theta)$ and $1+\frac6{n+6}\cos(6\theta)$.
+Their cell integrals agree: the two sine primitives have equal
+oscillatory parts at every $\theta=2\pi j/n$. Their true sixth
+harmonics differ by $3/(n+6)$ by orthogonality. This rules out
+generic exact inversion from means, not the inequality here.
+These profiles are not an admitted opposite pair. A failed
+sufficient estimate would not itself exhibit overlap either.
+
+\paragraph{Noise and factors (dismissed).}
+The half belongs to the trace, not to the reservoir. Cell
+\emph{means} require weights $w$; an unnormalized sum would
+spuriously amplify aligned errors by the number of cells.
+Even adversarial coherent errors are covered. A common input
+offset, independent errors and sign reversals need no separate
+statistical model.
+
+\paragraph{Concentration (dismissed).}
+Arbitrarily concentrated nonnegative mass only samples the
+oscillation of the cosine inside a cell times the total mass.
+Replacing the mass by a signed quantity would invalidate this
+argument without a variation bound.
+
+\paragraph{Laboratory interpretation (upheld).}
+There is no demonstration that the detector exists or preserves
+the flow. Independent internal estimates and hostile alias and
+source checks are not external review. External review of the
+inherited admissions and the common-clock assumption is invited.
+
+\section{Result footer}
+\begin{verbatim}
+Result ID: R-630; T-055-STATE-032; T-151; C6-SPACETIME-SIGNATURE.
+Precise statement: section 1; report intervals in section 3.
+Scope: finite K/2K, fixed level bands, simultaneous density means.
+Dependencies: P1, EXCH-001, R-622/627/628/629.
+Evidence grade: ANALYTIC, EXACT, EXECUTED; scalar Lean only.
+Reproduction command: python -B -X utf8 verification/scripts/cell_readback.py
+Expected output: CELL-READBACK: PASS.
+Falsification gate: overlap at one admitted common cutoff and time.
+Tier before / after: C6 T1 / T1. T-054 unchanged.
+No-overclaim statement: no instrument, Pre-A, QFT or continuum.
+Next required action: no automatic successor. Reopen on a defect.
+\end{verbatim}

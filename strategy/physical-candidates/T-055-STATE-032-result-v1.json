@@ -1,0 +1,30 @@
+{
+  "id": "T-055-STATE-032-RESULT-v1",
+  "task_id": "T-151",
+  "date": "2026-12-30",
+  "parent": "T-055",
+  "classification": "auxiliary_support",
+  "result_id": "R-630",
+  "exploration_id": "EXP-001913",
+  "overall_verdict": "PROVED_SAME_CELL_READBACK_AT_FIXED_PRECISION",
+  "question": "Do later density means alone on the unchanged R-629 grid and at the original precision separate the actual axial sixth harmonics with positive margin uniformly in cutoff throughout the original window?",
+  "scope": "Same P1 / EXCH-001, both floors, periodic side 16, K/2K, original time and R-622 first-root pair. Independent bands about H/4096=E_h and Q=11008/27, no rescaling.",
+  "family": "Every opposite R-629 admission, unchanged bands, n and per-real error z0/4. At each common time and cutoff read only the two density means on each original cell.",
+  "statement": "On [T/2,T] at any common K>=K0 the center-weighted average reads the axial sixth harmonic within d/1152. Opposite noisy report sets are separated by at least 449d/576 and their error intervals by at least 7d/9.",
+  "method": "Transfer the approximation to the smooth cosine using conserved nonnegative mass, bounded already by initial cell admission. Pay separately for coherent errors and unresolved axial location. Enclose each actual signal again after comparing reports.",
+  "boundary": "A generic alias prevents exact unrestricted inversion but is not an admitted overlapping pair. A loose upper bound is not such a pair either. No classification across time or cutoff unions.",
+  "reproduce": "python -B -X utf8 verification/scripts/cell_readback.py",
+  "lean_replay": "python -B -X utf8 verification/scripts/cell_readback.py --lean-cache verification/lean/.lake/packages",
+  "falsifier": "Actual admitted pair with overlapping readings or violation of an enclosure at common K,t.",
+  "non_claims": "No calibrated instrument or back-action, direct flux measurement, continuum, physical Pre-A, QFT or gravity. C6 T1 and T-054 unchanged.",
+  "next_action": "No automatic successor. Reopen on a defect or separately authorized timing question.",
+  "verification": "42 checks including R-629 replay and nine Lean scalar facts twice. Independent internal estimate and hostile alias and source review. Added five direct dependency pins omitted from the draft and enforced membership before issuance. No external review or full formalization.",
+  "evidence_sha256": {
+    "strategy/physical-candidates/T-055-STATE-032-contract-v1.json": "7cbf7355969e09321402321f31ac5b831843b959b2c794dfd4a85d2190d604d6",
+    "verification/scripts/cell_readback.py": "9d7c4082a05cd369eaa53bb7b25ed9be252053fca3d41facb8e7a8634af19710",
+    "verification/lean/Tect/CellReadback.lean": "9b27ea5a34cbde4ad959cfb7ba70eacc787641ad59a68ea53cf8b01538db0566",
+    "claims/C6-SPACETIME-SIGNATURE/runs/2026-12-30-cell-readback.json": "36e98e4413f07906f9e80da55c7103f66bd7fe3d5c1faa19f34a086fd99c0f48",
+    "claims/C6-SPACETIME-SIGNATURE/notes/cell-readback-261230-v1.0.tex.txt": "fe5e58d3ed094234cbf922aa1618eed2d98b5cf01b75e58fffbd936eeae5b517",
+    "claims/C6-SPACETIME-SIGNATURE/notes/cell-readback-261230-v1.0.pdf": "edf5aaea2988e462b474d17bc041297144574e5729c0d7d3e14463f78128dc35"
+  }
+}

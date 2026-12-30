@@ -1189,3 +1189,18 @@ unequal charge and noisy energy yielded no prior matching proof.
 No legacy or external model theorem is imported. The new test is
 finite-flow admission, not detector calibration or a priority claim.
 [Contract](../../strategy/physical-candidates/T-055-STATE-031-contract-v1.json).
+
+## T-055-STATE-032: later density readback
+
+SATISFIED: R-627 sections 2,4,6 specify means, geometry and precision.
+R-628 sections 2--4 retain the same grid and C_U. R-629 sections
+1--5 give the opposite-pair gap and coverage on the R-622 window.
+NOT SUPPLIED: later readout separation, exact subcell recovery or
+an instrument. Prove uniform error using nonnegative mass and the
+smooth weight, without a dynamic regularity assumption.
+
+The selected legacy reference and C6 note search for later density,
+sixth readout and cell midpoint tests found no matching proof.
+No legacy or external model theorem is imported. Compare worst-case
+noise and a generic alias independently; no laboratory or priority claim.
+[Contract](../../strategy/physical-candidates/T-055-STATE-032-contract-v1.json).

@@ -5,7 +5,7 @@ Compact generated reader surface. The append-only authority is
 record 568 / commit `4db22f4e` and no longer grows.
 Post-cutover full bodies live exactly once in bounded pages under `pages/`.
 
-**1193 accepted events** · latest 25 shown below · machine locator: `index.json`
+**1194 accepted events** · latest 25 shown below · machine locator: `index.json`
 
 Search the complete authority without loading every page:
 
@@ -17,6 +17,7 @@ python verification/scripts/changelog.py search --text <phrase>
 
 | Date | Event | Claims | Full entry |
 |---|---|---|---|
+| 2026-12-30 | `20261230-r-630-reading-the-sixth-density-harmonic-on-the` — [R-630: Reading the sixth density harmonic on the original cells] - 2026-12-30 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261230-r-630-reading-the-sixth-density-harmonic-on-the) |
 | 2026-12-30 | `20261230-r-629-independent-energy-and-charge-bands-at-fi` — [R-629: Independent energy and charge bands at fixed detector precision] - 2026-12-30 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261230-r-629-independent-energy-and-charge-bands-at-fi) |
 | 2026-12-30 | `20261230-r-628-stable-transport-with-a-noisy-low-record` — [R-628: Stable transport with a noisy low record] - 2026-12-30 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261230-r-628-stable-transport-with-a-noisy-low-record) |
 | 2026-12-30 | `20261230-r-627-finite-detector-cells-and-one-intercell-f` — [R-627: Finite detector cells and one intercell fringe] - 2026-12-30 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261230-r-627-finite-detector-cells-and-one-intercell-f) |
@@ -41,7 +42,6 @@ python verification/scripts/changelog.py search --text <phrase>
 | 2026-12-15 | `20261215-r-611-t-055-state-010-bounded-band-2026-12-15` — [R-611 / T-055-STATE-010: bounded band] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261215-r-611-t-055-state-010-bounded-band-2026-12-15) |
 | 2026-12-15 | `20261215-r-610-t-055-state-009-fixed-tolerance-2026-12-1` — [R-610 / T-055-STATE-009: fixed tolerance] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261215-r-610-t-055-state-009-fixed-tolerance-2026-12-1) |
 | 2026-12-15 | `20261215-r-609-t-055-state-008-prediction-rank-2026-12-1` — [R-609 / T-055-STATE-008: prediction rank] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261215-r-609-t-055-state-008-prediction-rank-2026-12-1) |
-| 2026-12-15 | `20261215-r-608-t-055-state-007-cubic-prediction-2026-12` — [R-608 / T-055-STATE-007: cubic prediction] - 2026-12-15 | C6-SPACETIME-SIGNATURE | [bounded page](pages/001169-001218.md#20261215-r-608-t-055-state-007-cubic-prediction-2026-12) |
 
 ## Post-cutover pages
 
@@ -49,7 +49,7 @@ Each full event body after the cutover occurs in exactly one page.
 
 | Ordinals | Events | Page |
 |---|---:|---|
-| 1169–1193 | 25 | [001169-001218.md](pages/001169-001218.md) |
+| 1169–1194 | 26 | [001169-001218.md](pages/001169-001218.md) |
 | 1119–1168 | 50 | [001119-001168.md](pages/001119-001168.md) |
 | 1069–1118 | 50 | [001069-001118.md](pages/001069-001118.md) |
 | 1019–1068 | 50 | [001019-001068.md](pages/001019-001068.md) |
